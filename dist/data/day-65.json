@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 65,
+  "title": "永續政策與法規遵循、Part 7 單篇長文同義轉換",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 65 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 65 學習概覽",
+      "markdown": "- 永續政策與法規遵循 30 字：sustainability、emissions、carbon footprint、mandatory、exempt、threshold、phase out、grace period 等法規公告高頻字\n- 文法：法規文體與同義改寫句型，require that + 原形動詞、be required to / be exempt from / be subject to、provided that vs unless、名詞化改寫、目的與結果的 to V / so that / as a result of\n- Listening：Part 3 咖啡店討論禁用塑膠杯蓋、Part 4 大樓永續措施公告＋收運時間圖表題、Part 4 顧問語音留言的說話者意圖題\n- Part 7：一篇市府法規長文搭配內部備忘錄與 Email，練習同義轉換題（written warning → a notice in writing、two-year contract → a longer commitment）、門檻判斷與補助計算\n- 完成 50 題後，把錯題分成「同義轉換沒認出（換詞性、換說法）」與「規範用語結構錯（that 子句原形、介系詞搭配、unless vs provided that）」兩類\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| sustainability | 永續性 | the company's long-term sustainability goals |\n| emissions | 排放（量） | cut greenhouse gas emissions by 30 percent |\n| carbon footprint | 碳足跡 | reduce the carbon footprint of our shipping operations |\n| renewable energy | 再生能源 | switch to renewable energy sources |\n| regulation | 法規；規定 | a new regulation on commercial food waste |\n| comply with | 遵守（規定） | comply with local environmental laws |\n| mandatory | 強制的；義務的 | mandatory reporting of energy use |\n| exempt | 豁免的；免除的 | small businesses are exempt from the requirement |\n| audit | 稽核；審計 | undergo an annual environmental audit |\n| certification | 認證；證書 | obtain green building certification |\n| phase out | 逐步淘汰 | phase out single-use plastic bags |\n| recyclable | 可回收的 | fully recyclable packaging |\n| disposal | 處置；丟棄 | the safe disposal of chemical waste |\n| hazardous | 有害的；危險的 | store hazardous materials in labeled containers |\n| violation | 違規；違反 | a violation of the safety code |\n| penalty | 罰則；罰款 | face a penalty of up to $1,000 |\n| enforce | 執行；強制實施 | strictly enforce the new rules |\n| guideline | 指引；準則 | follow the updated labeling guidelines |\n| initiative | 倡議；計畫 | launch a company-wide recycling initiative |\n| incentive | 誘因；獎勵 | offer tax incentives to businesses that go green |\n| eco-friendly | 環保的 | eco-friendly cleaning products |\n| energy-efficient | 節能的 | install energy-efficient lighting |\n| offset | 抵銷；彌補 | offset carbon emissions by planting trees |\n| threshold | 門檻；臨界值 | exceed the 200-kilogram threshold |\n| disclose | 揭露；公開 | disclose emissions data to investors |\n| adhere to | 遵守；堅持 | adhere to strict environmental standards |\n| environmental impact | 環境影響 | minimize the environmental impact of production |\n| packaging | 包裝 | reduce excess packaging |\n| retrofit | （為舊設備或建築）加裝改造 | retrofit older buildings with solar panels |\n| grace period | 寬限期 | a 90-day grace period before fines apply |"
+    },
+    {
+      "title": "② 今日文法｜法規文體與同義改寫句型",
+      "markdown": "主題：**法規文體與同義改寫句型：require that + 原形動詞、be required to / be exempt from、provided that / unless、名詞化改寫、目的與結果**\n\n### 規則 1｜require / insist / recommend that + S + 原形動詞\n\n法規、契約與稽核報告常用「要求、建議、堅持」類動詞（require、request、insist、recommend、mandate、propose），後面的 that 子句用原形動詞（美式省略 should），主詞是第三人稱單數也不加 s，被動用 be p.p.。名詞形 It is essential / mandatory that … 同樣適用。\n\n> The regulation requires that each factory submit an emissions report every quarter, and that hazardous materials be stored in labeled containers.\n\n### 規則 2｜規範用語：be required to / be subject to / be exempt from / be prohibited from\n\nbe required to + V（必須）、be subject to + N（受…約束）、be exempt from + N（免除）、be prohibited from + V-ing（禁止）、be eligible for + N（有資格）。注意介系詞後面接名詞或動名詞，這些搭配是 Part 5 介系詞題與 Part 7 同義轉換的高頻來源。\n\n> Businesses below the threshold are exempt from the requirement, but larger firms are subject to unannounced inspections.\n\n### 規則 3｜條件連接詞：provided that / as long as / unless / in the event that\n\nprovided (that)、as long as = 只要；unless = if not（除非）；in the event that、in case of + N = 萬一。Part 5 常把 unless 和 provided that 放在一起考，先判斷是「符合條件就可以」還是「不符合才會」。\n\n> Existing equipment may still be used provided that it is upgraded by December 31; unless it is upgraded, a penalty will apply.\n\n### 規則 4｜名詞化：Part 7 同義轉換最常見的手法\n\n長文改寫常把動詞換成名詞、主動換成被動、具體換成概括：comply → compliance、violate → violation、dispose of → disposal、reduce → reduction、generate → produce。看到選項時，先把原文的動作與對象找出來，再看選項是否用不同詞性說出同一件事；只換字但改了數字、對象或時間的就是陷阱。\n\n> Original: The city will fine businesses that do not separate their food waste. → Paraphrase: Noncompliance with the separation rule will result in a penalty.\n\n### 規則 5｜目的與結果：to V / so that + 子句 / as a result of + N\n\n目的：to V、in order to V、so as to V、so that + S + can / could；結果：as a result of + 名詞（介系詞片語）、As a result,（副詞，接完整句子）、consequently。so that 後面一定要有主詞與動詞。\n\n> The plant installed new filters so that it could meet the stricter limits; as a result, its emissions fell by 18 percent."
+    },
+    {
+      "title": "03 Listening｜Switching to Compostable Lids",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Priya, have you seen the notice from the city council? Starting March first, cafés and restaurants won't be allowed to use plastic lids or straws that can't be recycled. Woman: Yes, I read it last night. The good news is that there's a ninety-day grace period, so we won't be fined right away. But we still need to find a new supplier soon. Man: Our current supplier does offer compostable lids, but they cost almost twice as much as the ones we use now. Woman: That's true, but the city is offering a rebate to small businesses that make the switch before the deadline. That should cover a good part of the difference. Man: In that case, I'll call the supplier this afternoon and ask them to send us some samples, so we can test them with our hot drinks."
+    },
+    {
+      "title": "04 Listening｜Building Sustainability Announcement",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Northgate Tower — Waste Collection Schedule\n\n| Day | Items Collected |\n|---|---|\n| Monday | Paper and cardboard |\n| Tuesday | Plastic and metal |\n| Wednesday | Food waste |\n| Thursday | Electronics |\n\n聽力稿：\n\n> Good morning, everyone. This is Gregory Hale from Facilities at Northgate Tower. As part of our building's sustainability initiative, I'd like to update you on a few changes. First, beginning next month, the city will require all office buildings larger than ten thousand square meters to report their energy use every quarter. To meet this requirement, technicians will be installing smart meters on every floor next week, so you may see them working in the hallways. Second, please take a look at the waste collection schedule posted next to the elevators. Starting next week, electronics will be collected on the same day as paper and cardboard, since the same recycling contractor now handles both. Finally, I'm pleased to announce that tenants who cut their electricity use by at least ten percent this year will receive a discount on their maintenance fees. Tips for saving energy are available on the tenant portal."
+    },
+    {
+      "title": "05 Listening｜Consultant Voice Mail About an Audit",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Hello, Ms. Tanaka. This is Robert Kline from GreenLedger Consulting, returning your call about the environmental audit of your Osaka plant. I've reviewed the preliminary report, and overall the results look very good. Your plant easily meets the new limits on emissions. There is one issue, however. The regulation also requires that hazardous materials be stored in clearly labeled containers, and the inspectors found several unlabeled drums in the east warehouse. Now, the final inspection isn't until October twelfth. I'll e-mail you a copy of the labeling guidelines today, and I'd recommend assigning one person to oversee the process. Once the labels are in place, please send me a few photos so I can include them in our final report. You can reach me at 555-0174."
+    },
+    {
+      "title": "⑥ Reading｜City Notice, Memo, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n### City Notice\n\n> CLARION CITY DEPARTMENT OF ENVIRONMENTAL SERVICES\n> Date: January 15\n>\n> **New Requirements for Commercial Food Waste**\n>\n> Beginning July 1, all businesses in Clarion City that generate more than 200 kilograms of food waste per week will be required to separate food waste from general trash and to have it collected by a licensed composting service. Businesses that fall below this threshold are exempt from the requirement; however, they are encouraged to participate voluntarily.\n>\n> The department will enforce the regulation through unannounced inspections. A business found in violation will first receive a written warning. A second violation within twelve months will result in a penalty of $500, and each additional violation will result in a penalty of $1,000.\n>\n> To help businesses prepare, the department will offer free on-site consultations from March 1 to May 31. In addition, businesses that sign a contract with a licensed composting service before May 1 will be eligible for a one-time grant covering 40 percent of their first year of collection costs, up to a maximum of $2,000 per location. A list of licensed providers is available at clarioncity.gov/compost.\n\n用途：參考文件\n\n### Memo\n\n> To: Location Managers, Clarion City\n> From: Marcus Webb, Director of Operations, Fennimore Hospitality\n> Date: April 8\n> Subject: Food waste regulation\n>\n> As you know, the city's new food waste rules take effect on July 1. Based on last quarter's records, our three Clarion City locations generate the following amounts of food waste per week:\n> - Harbor View Hotel: about 450 kg\n> - Main Street Bistro: about 260 kg\n> - Lakeside Café: about 120 kg\n>\n> I have received quotes from two licensed composting services. GreenCycle charges $90 per week per location, with no minimum contract period. EarthLoop charges $75 per week per location but requires a two-year contract. Because the grant deadline is approaching, please send me your preferred provider by April 20.\n\n用途：參考文件\n\n### E-mail\n\n> From: Hannah Cole, Manager, Main Street Bistro\n> To: Marcus Webb\n> Date: April 15\n> Subject: RE: Food waste regulation\n>\n> Dear Marcus,\n>\n> I would recommend GreenCycle for the bistro. EarthLoop is less expensive, but our lease ends next spring, and we may move to a space outside the city. I would rather not be locked into a long agreement.\n>\n> By the way, an adviser from the city visited us on March 12 and suggested that we adjust our portion sizes. She estimated that this alone could cut our food waste by about 15 percent.\n>\n> Best regards,\n> Hannah Cole\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Daniel Moreau, Sustainability Coordinator, Verida Utilities\n> Date: February 10\n> Subject: Paperless billing\n>\n> Beginning April 1, Verida Utilities will send all invoices to clients electronically. This change is part of our commitment to [1] _____ our environmental impact. Last year, we printed and mailed more than 300,000 paper invoices. [2] _____\n>\n> Clients who still wish to receive paper invoices may request them by contacting Customer Service. [3] _____, a fee of $2 per invoice will apply to such requests after June 30. Training on the new billing software [4] _____ in March; please register through the HR portal by February 28."
+    },
+    {
+      "title": "⑨ Day 65 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 62、Day 63、Day 64**，並延伸到今天的永續政策與法規遵循主題。\n\n### 複習重點\n- Day 62：by（期限）vs until（持續）、within（期間內）；今天的「7 月 1 日起生效」「5 月 1 日前簽約」都是期限，用 by / before，不用 until\n- Day 63：混合假設與 Only after 倒裝；今天 Part 5 第 11 題（Only after … was the factory allowed）與第 14 題（Had the plant installed … would have avoided）再練一次\n- Day 64：Part 6 連接副詞與時態錨點；今天 Part 6 第 3 題 However（讓步轉折）、第 4 題依發文日期 2 月 10 日判斷 will be held\n- 今日文法：require / insist that + 原形動詞（submit、be reviewed）；comply with、adhere to、be exempt from、be entrusted with 的介系詞；provided that = 只要，unless = 除非\n- Part 7 同義轉換：written warning → a notice in writing、two-year contract → a longer commitment、generate → produce；看到數字先比對門檻（200 kg）再作答\n- 補助計算：$90 × 52 = $4,680，× 40% = $1,872，低於上限 $2,000；用 EarthLoop 的 $75 算會得到 $1,560 的陷阱答案\n- Part 4 圖表題：電子產品改到「和紙類同一天」，對照圖表是 Monday，不要選原本的 Thursday\n\n### 錯題標籤\n- `G`：Grammar\n- `SUBJ`：Subjunctive after require / insist (that + 原形)\n- `COLLO`：Verb + Preposition Collocation (comply with / adhere to / exempt from)\n- `COND`：Conditional Connectors (provided that / unless)\n- `PARA`：Paraphrase / Synonym\n- `FORM`：Word Form (nominalization)\n- `INV`：Inversion\n- `TRANS`：Transition Words\n- `L`：Listening\n- `GRAPH`：Graphic Question\n- `INTENT`：Speaker's Intent\n- `I`：Information Integration\n- `CALC`：Calculation\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，用 mandatory、exempt、threshold、phase out、grace period、disclose 各寫一句企業法規情境的句子。\n- 規範用語造句：require that、insist that 各寫一句（注意原形動詞），再用 be required to、be subject to、be exempt from、be eligible for 各寫一句。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；介系詞搭配題寫出完整片語（comply with、in accordance with、entrusted with）。\n- Part 7 同義轉換練習：從市府公告挑 5 句，各用「換詞性」或「主動改被動」改寫一次，例如 will first receive a written warning → will first be warned in writing。\n- Reading 整合題重做：列出三個據點與 200 kg 門檻的比較，並寫出 $90 × 52 × 40% = $1,872 與上限 $2,000 的比較算式。\n- Day 65 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 66 零售電商與退換貨字彙（refund、exchange、defective、store credit）與比較結構。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "sustainability",
+      "meaning": "永續性",
+      "phrase": "the company's long-term sustainability goals"
+    },
+    {
+      "id": 2,
+      "word": "emissions",
+      "meaning": "排放（量）",
+      "phrase": "cut greenhouse gas emissions by 30 percent"
+    },
+    {
+      "id": 3,
+      "word": "carbon footprint",
+      "meaning": "碳足跡",
+      "phrase": "reduce the carbon footprint of our shipping operations"
+    },
+    {
+      "id": 4,
+      "word": "renewable energy",
+      "meaning": "再生能源",
+      "phrase": "switch to renewable energy sources"
+    },
+    {
+      "id": 5,
+      "word": "regulation",
+      "meaning": "法規；規定",
+      "phrase": "a new regulation on commercial food waste"
+    },
+    {
+      "id": 6,
+      "word": "comply with",
+      "meaning": "遵守（規定）",
+      "phrase": "comply with local environmental laws"
+    },
+    {
+      "id": 7,
+      "word": "mandatory",
+      "meaning": "強制的；義務的",
+      "phrase": "mandatory reporting of energy use"
+    },
+    {
+      "id": 8,
+      "word": "exempt",
+      "meaning": "豁免的；免除的",
+      "phrase": "small businesses are exempt from the requirement"
+    },
+    {
+      "id": 9,
+      "word": "audit",
+      "meaning": "稽核；審計",
+      "phrase": "undergo an annual environmental audit"
+    },
+    {
+      "id": 10,
+      "word": "certification",
+      "meaning": "認證；證書",
+      "phrase": "obtain green building certification"
+    },
+    {
+      "id": 11,
+      "word": "phase out",
+      "meaning": "逐步淘汰",
+      "phrase": "phase out single-use plastic bags"
+    },
+    {
+      "id": 12,
+      "word": "recyclable",
+      "meaning": "可回收的",
+      "phrase": "fully recyclable packaging"
+    },
+    {
+      "id": 13,
+      "word": "disposal",
+      "meaning": "處置；丟棄",
+      "phrase": "the safe disposal of chemical waste"
+    },
+    {
+      "id": 14,
+      "word": "hazardous",
+      "meaning": "有害的；危險的",
+      "phrase": "store hazardous materials in labeled containers"
+    },
+    {
+      "id": 15,
+      "word": "violation",
+      "meaning": "違規；違反",
+      "phrase": "a violation of the safety code"
+    },
+    {
+      "id": 16,
+      "word": "penalty",
+      "meaning": "罰則；罰款",
+      "phrase": "face a penalty of up to $1,000"
+    },
+    {
+      "id": 17,
+      "word": "enforce",
+      "meaning": "執行；強制實施",
+      "phrase": "strictly enforce the new rules"
+    },
+    {
+      "id": 18,
+      "word": "guideline",
+      "meaning": "指引；準則",
+      "phrase": "follow the updated labeling guidelines"
+    },
+    {
+      "id": 19,
+      "word": "initiative",
+      "meaning": "倡議；計畫",
+      "phrase": "launch a company-wide recycling initiative"
+    },
+    {
+      "id": 20,
+      "word": "incentive",
+      "meaning": "誘因；獎勵",
+      "phrase": "offer tax incentives to businesses that go green"
+    },
+    {
+      "id": 21,
+      "word": "eco-friendly",
+      "meaning": "環保的",
+      "phrase": "eco-friendly cleaning products"
+    },
+    {
+      "id": 22,
+      "word": "energy-efficient",
+      "meaning": "節能的",
+      "phrase": "install energy-efficient lighting"
+    },
+    {
+      "id": 23,
+      "word": "offset",
+      "meaning": "抵銷；彌補",
+      "phrase": "offset carbon emissions by planting trees"
+    },
+    {
+      "id": 24,
+      "word": "threshold",
+      "meaning": "門檻；臨界值",
+      "phrase": "exceed the 200-kilogram threshold"
+    },
+    {
+      "id": 25,
+      "word": "disclose",
+      "meaning": "揭露；公開",
+      "phrase": "disclose emissions data to investors"
+    },
+    {
+      "id": 26,
+      "word": "adhere to",
+      "meaning": "遵守；堅持",
+      "phrase": "adhere to strict environmental standards"
+    },
+    {
+      "id": 27,
+      "word": "environmental impact",
+      "meaning": "環境影響",
+      "phrase": "minimize the environmental impact of production"
+    },
+    {
+      "id": 28,
+      "word": "packaging",
+      "meaning": "包裝",
+      "phrase": "reduce excess packaging"
+    },
+    {
+      "id": 29,
+      "word": "retrofit",
+      "meaning": "（為舊設備或建築）加裝改造",
+      "phrase": "retrofit older buildings with solar panels"
+    },
+    {
+      "id": 30,
+      "word": "grace period",
+      "meaning": "寬限期",
+      "phrase": "a 90-day grace period before fines apply"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Switching to Compostable Lids",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Opening a second café",
+            "B": "Complying with a new packaging rule",
+            "C": "Hiring additional staff",
+            "D": "Renovating their store"
+          },
+          "answer": "B",
+          "explanation": "男子一開頭就提到市議會的通知：3 月 1 日起不能再用無法回收的塑膠杯蓋與吸管，兩人接著討論換供應商，主題是遵守新的包裝規定。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the woman, what will the city provide?",
+          "options": {
+            "A": "Free recycling bins",
+            "B": "Longer business hours",
+            "C": "Training for employees",
+            "D": "A partial refund for businesses that switch early"
+          },
+          "answer": "D",
+          "explanation": "the city is offering a rebate to small businesses that make the switch before the deadline：rebate（退款補助）被同義轉換成 a partial refund，switch before the deadline 改寫為 switch early。"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man do this afternoon?",
+          "options": {
+            "A": "Request some product samples",
+            "B": "Visit the city council",
+            "C": "Pay a fine",
+            "D": "Update the menu"
+          },
+          "answer": "A",
+          "explanation": "I'll call the supplier this afternoon and ask them to send us some samples：下午要向供應商索取樣品。有寬限期所以不會馬上被罰款，C 是陷阱。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Building Sustainability Announcement",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A city official",
+            "B": "A recycling contractor",
+            "C": "A building facilities manager",
+            "D": "An electrician"
+          },
+          "answer": "C",
+          "explanation": "This is Gregory Hale from Facilities at Northgate Tower，並宣布大樓的永續措施與收運時間，是大樓設施管理人員。"
+        },
+        {
+          "id": 2,
+          "prompt": "What will happen next week?",
+          "options": {
+            "A": "Smart meters will be installed.",
+            "B": "The elevators will be closed.",
+            "C": "A city inspector will visit.",
+            "D": "Maintenance fees will increase."
+          },
+          "answer": "A",
+          "explanation": "technicians will be installing smart meters on every floor next week：下週會在各樓層安裝智慧電表。"
+        },
+        {
+          "id": 3,
+          "prompt": "Look at the graphic. On which day will electronics be collected starting next week?",
+          "options": {
+            "A": "Thursday",
+            "B": "Tuesday",
+            "C": "Wednesday",
+            "D": "Monday"
+          },
+          "answer": "D",
+          "explanation": "說話者說 electronics will be collected on the same day as paper and cardboard，圖表上 Paper and cardboard 是 Monday，所以電子產品改為週一收；Thursday 是原本的日期，是陷阱。"
+        },
+        {
+          "id": 4,
+          "prompt": "What incentive does the speaker mention?",
+          "options": {
+            "A": "Free parking spaces",
+            "B": "Reduced maintenance fees",
+            "C": "Gift cards for tenants",
+            "D": "Extra storage space"
+          },
+          "answer": "B",
+          "explanation": "tenants who cut their electricity use by at least ten percent ... will receive a discount on their maintenance fees：discount 改寫為 reduced。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Consultant Voice Mail About an Audit",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To discuss the results of an inspection",
+            "B": "To schedule a job interview",
+            "C": "To request a payment",
+            "D": "To cancel an appointment"
+          },
+          "answer": "A",
+          "explanation": "returning your call about the environmental audit ... I've reviewed the preliminary report：來電是為了說明稽核（inspection）的初步結果。"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the speaker mention?",
+          "options": {
+            "A": "The plant's emissions are too high.",
+            "B": "A warehouse is too small.",
+            "C": "Some containers are not properly labeled.",
+            "D": "A report has been lost."
+          },
+          "answer": "C",
+          "explanation": "the inspectors found several unlabeled drums in the east warehouse：有幾個桶子沒有標示。排放量反而 easily meets the new limits，A 是相反陷阱。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"the final inspection isn't until October twelfth\"?",
+          "options": {
+            "A": "To apologize for a delay",
+            "B": "To reassure the listener that there is time to fix a problem",
+            "C": "To request an earlier inspection date",
+            "D": "To correct an error in a report"
+          },
+          "answer": "B",
+          "explanation": "前一句剛說出問題（標示不全），接著說最終檢查要到 10 月 12 日，再提供指引與建議，意圖是讓對方安心：還有時間改善。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the speaker ask the listener to send?",
+          "options": {
+            "A": "A signed contract",
+            "B": "An invoice",
+            "C": "Laboratory results",
+            "D": "Some photographs"
+          },
+          "answer": "D",
+          "explanation": "please send me a few photos so I can include them in our final report：請對方寄照片。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "City Notice, Memo, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the notice?",
+          "options": {
+            "A": "To announce the opening of a composting facility",
+            "B": "To recruit volunteers for a city program",
+            "C": "To report the results of a survey",
+            "D": "To explain a new requirement for businesses"
+          },
+          "answer": "D",
+          "explanation": "標題 New Requirements for Commercial Food Waste，第一段說明 7 月 1 日起的食物廢棄物分類規定，目的是說明企業的新義務。"
+        },
+        {
+          "id": 2,
+          "prompt": "In the notice, the word \"generate\" in paragraph 1, line 1, is closest in meaning to",
+          "options": {
+            "A": "earn",
+            "B": "produce",
+            "C": "inspire",
+            "D": "operate"
+          },
+          "answer": "B",
+          "explanation": "generate more than 200 kilograms of food waste 指「產生」廢棄物，同義字是 produce；generate revenue 才接近 earn，是同義字題常見陷阱。"
+        },
+        {
+          "id": 3,
+          "prompt": "According to the notice, what happens to a business after its first violation?",
+          "options": {
+            "A": "It receives a notice in writing.",
+            "B": "It must pay $500.",
+            "C": "It loses its business license.",
+            "D": "It must attend a training session."
+          },
+          "answer": "A",
+          "explanation": "A business found in violation will first receive a written warning：written warning 改寫為 a notice in writing；$500 是第二次違規才罰。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which location is NOT required to follow the new regulation?",
+          "options": {
+            "A": "Harbor View Hotel",
+            "B": "Main Street Bistro",
+            "C": "Lakeside Café",
+            "D": "None of the locations"
+          },
+          "answer": "C",
+          "explanation": "門檻是每週超過 200 公斤。Lakeside Café 約 120 公斤，低於門檻，屬於 exempt；飯店 450 公斤、餐酒館 260 公斤都必須遵守。"
+        },
+        {
+          "id": 5,
+          "prompt": "What is indicated about EarthLoop?",
+          "options": {
+            "A": "It is not a licensed provider.",
+            "B": "It charges more than GreenCycle.",
+            "C": "It requires a longer commitment.",
+            "D": "It serves only hotels."
+          },
+          "answer": "C",
+          "explanation": "EarthLoop ... requires a two-year contract，GreenCycle 則 no minimum contract period：two-year contract 改寫為 a longer commitment。EarthLoop 每週 $75 比較便宜，B 是相反陷阱。"
+        },
+        {
+          "id": 6,
+          "prompt": "Why does Ms. Cole recommend GreenCycle?",
+          "options": {
+            "A": "The bistro might change locations.",
+            "B": "GreenCycle is less expensive.",
+            "C": "GreenCycle provides free containers.",
+            "D": "A colleague suggested it."
+          },
+          "answer": "A",
+          "explanation": "our lease ends next spring, and we may move to a space outside the city. I would rather not be locked into a long agreement：可能搬家，所以不想綁長約。"
+        },
+        {
+          "id": 7,
+          "prompt": "How much grant money could Main Street Bistro receive if it signs with GreenCycle before May 1?",
+          "options": {
+            "A": "$2,000",
+            "B": "$1,560",
+            "C": "$4,680",
+            "D": "$1,872"
+          },
+          "answer": "D",
+          "explanation": "GreenCycle 每週 $90 × 52 週 = $4,680（第一年費用）；補助 40%：$4,680 × 0.4 = $1,872，低於每個據點上限 $2,000，所以是 $1,872。$1,560 是用 EarthLoop $75 算出的結果。"
+        },
+        {
+          "id": 8,
+          "prompt": "What is suggested about Main Street Bistro?",
+          "options": {
+            "A": "It generates less than 200 kilograms of food waste per week.",
+            "B": "It has used a free service offered by the city.",
+            "C": "It has already been fined.",
+            "D": "It will close in May."
+          },
+          "answer": "B",
+          "explanation": "Email 說市府顧問 3 月 12 日到店建議調整份量，對照通知：3 月 1 日至 5 月 31 日提供 free on-site consultations，可推論餐酒館已使用市府的免費諮詢服務。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The new regulation requires that every manufacturer _____ its annual emissions data by March 31.",
+          "options": {
+            "A": "submit",
+            "B": "submits",
+            "C": "submitted",
+            "D": "submitting"
+          },
+          "answer": "A",
+          "explanation": "require that + S + 原形動詞（假設語氣現在式），主詞是第三人稱單數也不加 s（規則 1）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Factories that fail to _____ with the updated safety standards may face significant penalties.",
+          "options": {
+            "A": "adhere",
+            "B": "follow",
+            "C": "comply",
+            "D": "obey"
+          },
+          "answer": "C",
+          "explanation": "comply with 是固定搭配；adhere 要接 to，follow 和 obey 是及物動詞，不需要 with。"
+        },
+        {
+          "id": 3,
+          "prompt": "Businesses with fewer than ten employees are _____ from the new reporting requirement.",
+          "options": {
+            "A": "exemption",
+            "B": "exempt",
+            "C": "exempting",
+            "D": "exempts"
+          },
+          "answer": "B",
+          "explanation": "be exempt from + N：be 動詞後接形容詞 exempt（規則 2）。"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ the company had already reduced its energy use by 15 percent, it still fell short of the city's target.",
+          "options": {
+            "A": "Despite",
+            "B": "However",
+            "C": "Because",
+            "D": "Although"
+          },
+          "answer": "D",
+          "explanation": "空格後是完整子句且前後語意轉折，用連接詞 Although；Despite 是介系詞不能接子句，However 是副詞不能連接兩個子句。"
+        },
+        {
+          "id": 5,
+          "prompt": "All hazardous waste must be disposed of _____ accordance with local regulations.",
+          "options": {
+            "A": "on",
+            "B": "in",
+            "C": "at",
+            "D": "by"
+          },
+          "answer": "B",
+          "explanation": "in accordance with（依照）是法規文件的固定片語。"
+        },
+        {
+          "id": 6,
+          "prompt": "The firm hired an outside auditor _____ verify that its sustainability report was accurate.",
+          "options": {
+            "A": "to",
+            "B": "so that",
+            "C": "for",
+            "D": "in order"
+          },
+          "answer": "A",
+          "explanation": "表目的「為了」+ 原形動詞用 to V（或 in order to V）；so that 後面要接子句，in order 少了 to（規則 5）。"
+        },
+        {
+          "id": 7,
+          "prompt": "Single-use plastic bags will be _____ phased out over the next two years.",
+          "options": {
+            "A": "graduate",
+            "B": "gradual",
+            "C": "graduation",
+            "D": "gradually"
+          },
+          "answer": "D",
+          "explanation": "修飾過去分詞 phased out 要用副詞 gradually。"
+        },
+        {
+          "id": 8,
+          "prompt": "Businesses may continue using their current equipment _____ they upgrade it by the end of next year.",
+          "options": {
+            "A": "unless",
+            "B": "despite",
+            "C": "otherwise",
+            "D": "provided that"
+          },
+          "answer": "C",
+          "explanation": "「只要在明年底前升級，就可以繼續使用」是條件，用 provided that；unless = if not，語意相反（規則 3）。"
+        },
+        {
+          "id": 9,
+          "prompt": "Publicly traded companies are required to _____ the results of their environmental audits to shareholders.",
+          "options": {
+            "A": "disclose",
+            "B": "uncover",
+            "C": "conceal",
+            "D": "dispose"
+          },
+          "answer": "A",
+          "explanation": "disclose ... to shareholders（向股東揭露）；conceal 是隱瞞，dispose 要接 of 且意思是丟棄。"
+        },
+        {
+          "id": 10,
+          "prompt": "The city's grant program is intended to encourage the _____ of solar panels on commercial buildings.",
+          "options": {
+            "A": "install",
+            "B": "installation",
+            "C": "installed",
+            "D": "installer"
+          },
+          "answer": "B",
+          "explanation": "the ___ of 中間要名詞，表示「安裝這件事」用 installation；installer 是安裝人員，語意不合（規則 4 名詞化）。"
+        },
+        {
+          "id": 11,
+          "prompt": "Only after the inspection was completed _____ the factory allowed to resume operations.",
+          "options": {
+            "A": "is",
+            "B": "has",
+            "C": "had",
+            "D": "was"
+          },
+          "answer": "D",
+          "explanation": "Only after + 子句放句首，主要子句要倒裝；過去時間、被動 be allowed，所以用 was the factory allowed。"
+        },
+        {
+          "id": 12,
+          "prompt": "The new packaging is not only lighter _____ fully recyclable.",
+          "options": {
+            "A": "and also",
+            "B": "or",
+            "C": "but also",
+            "D": "as well"
+          },
+          "answer": "C",
+          "explanation": "not only A but also B 是對稱連接詞。"
+        },
+        {
+          "id": 13,
+          "prompt": "Ms. Okafor's team has been _____ with overseeing the company's transition to renewable energy.",
+          "options": {
+            "A": "assigned",
+            "B": "entrusted",
+            "C": "appointed",
+            "D": "responsible"
+          },
+          "answer": "B",
+          "explanation": "be entrusted with + N/V-ing（被託付）；assigned 要接 to，appointed 接 as / to，responsible 接 for。"
+        },
+        {
+          "id": 14,
+          "prompt": "Had the plant installed the new filters earlier, it _____ the fine.",
+          "options": {
+            "A": "would have avoided",
+            "B": "will avoid",
+            "C": "avoided",
+            "D": "would avoid"
+          },
+          "answer": "A",
+          "explanation": "Had + S + p.p. 是 If 省略的過去假設倒裝，主要子句用 would have p.p.。"
+        },
+        {
+          "id": 15,
+          "prompt": "Emissions from the Harlow facility have fallen sharply, _____ a result of the new filtration system.",
+          "options": {
+            "A": "for",
+            "B": "with",
+            "C": "by",
+            "D": "as"
+          },
+          "answer": "D",
+          "explanation": "as a result of + N（因為…的結果），規則 5。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which option best completes blank [1]?",
+          "options": {
+            "A": "reduction",
+            "B": "reduced",
+            "C": "reducing",
+            "D": "reduce"
+          },
+          "answer": "C",
+          "explanation": "commitment to 的 to 是介系詞，後面接動名詞 reducing，再接受詞 our environmental impact；reduction 是名詞，後面不能直接接受詞。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best completes blank [2]?",
+          "options": {
+            "A": "Switching to digital delivery will save an estimated 2.4 tons of paper annually.",
+            "B": "As a result, the billing department will be closed next month.",
+            "C": "These clients have praised our new mobile app.",
+            "D": "However, printing costs have fallen considerably."
+          },
+          "answer": "A",
+          "explanation": "前句說去年寄出 30 萬張紙本帳單，接著說改成電子寄送每年能省多少紙最自然；B 的關閉部門、C 沒有前文可回指的 These clients、D 的轉折都與上下文不合。"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "Therefore",
+            "B": "Otherwise",
+            "C": "Similarly",
+            "D": "However"
+          },
+          "answer": "D",
+          "explanation": "前句「仍可申請紙本」，後句「但 6 月 30 日後要收費」，是讓步轉折，用 However。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which option best completes blank [4]?",
+          "options": {
+            "A": "has been held",
+            "B": "will be held",
+            "C": "was held",
+            "D": "had been held"
+          },
+          "answer": "B",
+          "explanation": "發文日期 2 月 10 日，訓練在 3 月，而且要在 2 月 28 日前報名，是未來事件，用 will be held。"
+        }
+      ]
+    },
+    {
+      "id": "day-65-quiz",
+      "title": "Day 65 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The company aims to reduce its carbon _____ by 30 percent before 2030.",
+          "options": {
+            "A": "print",
+            "B": "footprint",
+            "C": "trace",
+            "D": "mark"
+          },
+          "answer": "B",
+          "explanation": "carbon footprint（碳足跡）是固定搭配。"
+        },
+        {
+          "id": 2,
+          "prompt": "Wearing protective gloves is _____ for all staff who handle chemicals.",
+          "options": {
+            "A": "optional",
+            "B": "voluntary",
+            "C": "exempt",
+            "D": "mandatory"
+          },
+          "answer": "D",
+          "explanation": "處理化學品的員工「必須」戴手套，用 mandatory；optional、voluntary 是自願的，語意相反。"
+        },
+        {
+          "id": 3,
+          "prompt": "The supermarket chain plans to _____ plastic bags by the end of the year.",
+          "options": {
+            "A": "phase out",
+            "B": "carry out",
+            "C": "fill out",
+            "D": "turn out"
+          },
+          "answer": "A",
+          "explanation": "phase out（逐步淘汰）塑膠袋；carry out 是執行，fill out 是填寫，turn out 是結果是。"
+        },
+        {
+          "id": 4,
+          "prompt": "The board insisted that the sustainability report _____ reviewed by an independent firm.",
+          "options": {
+            "A": "is",
+            "B": "was",
+            "C": "be",
+            "D": "being"
+          },
+          "answer": "C",
+          "explanation": "insist that + S + (should) 原形動詞，被動用 be reviewed（規則 1）。"
+        },
+        {
+          "id": 5,
+          "prompt": "Companies whose emissions exceed the legal _____ will be subject to additional inspections.",
+          "options": {
+            "A": "threshold",
+            "B": "doorway",
+            "C": "entrance",
+            "D": "border"
+          },
+          "answer": "A",
+          "explanation": "exceed the threshold（超過門檻）；doorway、entrance 是實體的門口。"
+        },
+        {
+          "id": 6,
+          "prompt": "To _____ its emissions, the airline invests in reforestation projects.",
+          "options": {
+            "A": "offer",
+            "B": "offend",
+            "C": "offset",
+            "D": "outline"
+          },
+          "answer": "C",
+          "explanation": "offset emissions（抵銷排放），以植林抵銷碳排是常見情境。"
+        },
+        {
+          "id": 7,
+          "prompt": "Which sentence is closest in meaning to \"Tenants are required to sort recyclables before disposal\"?",
+          "options": {
+            "A": "Tenants may not throw away recyclable items.",
+            "B": "Tenants must separate recyclable items before throwing them away.",
+            "C": "Tenants are paid to recycle.",
+            "D": "Tenants should buy recyclable products."
+          },
+          "answer": "B",
+          "explanation": "Part 7 同義轉換：are required to → must，sort → separate，before disposal（名詞）→ before throwing them away（動詞片語）。"
+        },
+        {
+          "id": 8,
+          "prompt": "The new office building was designed to be highly energy-_____.",
+          "options": {
+            "A": "efficiency",
+            "B": "efficiently",
+            "C": "effective",
+            "D": "efficient"
+          },
+          "answer": "D",
+          "explanation": "energy-efficient 是複合形容詞，be 動詞後接形容詞；effective 是有效的，不與 energy 搭配。"
+        },
+        {
+          "id": 9,
+          "prompt": "Failure to _____ the new labeling rules may result in a fine.",
+          "options": {
+            "A": "adhere",
+            "B": "comply",
+            "C": "observe",
+            "D": "agree"
+          },
+          "answer": "C",
+          "explanation": "空格後直接接受詞 the rules，要用及物動詞 observe（遵守）；adhere to、comply with、agree to 都需要介系詞。"
+        },
+        {
+          "id": 10,
+          "prompt": "Several older buildings will be _____ with solar panels and improved insulation.",
+          "options": {
+            "A": "retrofitted",
+            "B": "retired",
+            "C": "refunded",
+            "D": "reclaimed"
+          },
+          "answer": "A",
+          "explanation": "be retrofitted with（加裝改造）是舊建築節能改善的常用字。"
+        },
+        {
+          "id": 11,
+          "prompt": "The inspector found no _____ of the safety code during her visit.",
+          "options": {
+            "A": "violate",
+            "B": "violated",
+            "C": "violator",
+            "D": "violations"
+          },
+          "answer": "D",
+          "explanation": "no + 名詞，語意是「違規事項」用 violations；violator 是違規者，不能 of the safety code。"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ the new regulations, all packaging must list its recycled content.",
+          "options": {
+            "A": "Because",
+            "B": "Under",
+            "C": "Although",
+            "D": "Whether"
+          },
+          "answer": "B",
+          "explanation": "空格後是名詞片語，under the regulations（根據法規）；Because、Although、Whether 後面要接子句。"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "法規文體先抓三件事：誰必須做（be required to／require that + 原形動詞）、誰可以免除（be exempt from、低於 threshold）、不做的後果（warning → penalty）。Part 7 同義轉換題會換詞性或換說法：written warning → a notice in writing、two-year contract → a longer commitment、generate → produce，數字、對象、時間不能被改掉。Part 5 介系詞搭配 comply with、adhere to、in accordance with、be entrusted with 要整組記；provided that = 只要，unless = 除非。補助計算先算全年費用 $90 × 52 = $4,680，再乘 40% 得 $1,872，最後和上限 $2,000 比較。",
+  "nextDay": "零售電商與退換貨／Part 3 意圖題、比較結構進階"
+}
