@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 66,
+  "title": "零售電商與退換貨、Part 3 意圖題、比較結構進階",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 66 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 66 學習概覽",
+      "markdown": "- 零售電商與退換貨 30 字：refund、exchange、defective、store credit、restocking fee、back-ordered、final sale、prepaid 等退換貨與網購高頻字\n- 文法：比較結構進階，倍數比較 three times as … as、the + 比較級, the + 比較級、比較級強調 much / far / considerably、比較對象一致 that of / those of、than any other + 單數名詞與 superior to\n- Listening：Part 3 顧客換貨對話的意圖題、Part 3 退貨率圖表＋意圖題、Part 4 百貨公司廣播的說話者意圖題\n- Part 7：網路家具商退換貨政策＋顧客 Email＋客服回覆，練習期限推算（開封家電 15 天）、例外條款與店內抵用金計算\n- 完成 50 題後，把錯題分成「意圖題沒抓到言外之意（抱怨、拒絕、暗示時間不夠）」與「比較結構錯（very + 比較級、than 後對象不一致、superior than）」兩類\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| refund | 退款 | issue a full refund within 30 days |\n| exchange | 換貨；交換 | exchange the shirt for a larger size |\n| defective | 有瑕疵的；故障的 | return a defective product for repair |\n| store credit | 店內抵用金 | receive store credit instead of cash |\n| proof of purchase | 購買證明 | present the original proof of purchase |\n| return policy | 退貨政策 | our standard 30-day return policy |\n| merchandise | 商品；貨品 | unworn merchandise with the tags attached |\n| out of stock | 缺貨 | the item is temporarily out of stock |\n| back-ordered | （缺貨）延後交貨的 | the blender is back-ordered until May 3 |\n| warranty | 保固 | covered under a two-year limited warranty |\n| replacement | 替換品；更換 | ship a replacement free of charge |\n| restocking fee | 重新上架費 | charge a 15 percent restocking fee |\n| retailer | 零售商 | a leading online retailer of home goods |\n| checkout | 結帳（處） | apply the discount code at checkout |\n| promotional code | 優惠碼 | enter a promotional code for free shipping |\n| clearance | 清倉（拍賣） | clearance items are marked with a red tag |\n| final sale | 售出不退換 | all final-sale items cannot be returned |\n| tracking number | 貨件追蹤號碼 | check the delivery status with your tracking number |\n| expedited shipping | 加急運送 | upgrade to expedited shipping for $12 |\n| fulfillment center | 出貨（物流）中心 | orders are packed at our fulfillment center |\n| inventory | 庫存 | take inventory after the holiday season |\n| loyalty program | 會員集點計畫 | earn double points through our loyalty program |\n| eligible | 符合資格的 | eligible for free return shipping |\n| prepaid | 預付的 | a prepaid return label |\n| damaged in transit | 運送途中損壞 | the package was damaged in transit |\n| reimburse | 償還；核銷（費用） | reimburse customers for return shipping costs |\n| complimentary | 免費贈送的 | complimentary gift wrapping on all orders |\n| markdown | 降價；折扣 | a 40 percent markdown on winter coats |\n| counterfeit | 仿冒的 | counterfeit goods sold by third-party sellers |\n| customer satisfaction | 顧客滿意度 | improve customer satisfaction ratings |"
+    },
+    {
+      "title": "② 今日文法｜比較結構進階",
+      "markdown": "主題：**比較結構進階：倍數比較、the + 比較級 … the + 比較級、比較級強調、比較對象一致、最高級的替代說法**\n\n### 規則 1｜倍數比較：X times as + 原級 + as／X times + 比較級 + than／X times the + N + of\n\n倍數放在 as … as 前面：twice as much as、three times as high as；也可以用 three times higher than 或 three times the price of。Part 5 常考 as … as 中間只能放原級，不能放比較級；half 只能用 half as … as。\n\n> Footwear has a return rate four times as high as that of home goods, and premium shipping costs twice as much as the standard option.\n\n### 規則 2｜the + 比較級 …, the + 比較級 …（越…就越…）\n\n兩邊都要有 the + 比較級，後面接主詞與動詞（主詞動詞有時可省略）。less / fewer 也適用：the fewer returns, the lower the costs。\n\n> The more accurate our size charts are, the fewer returns we receive.\n\n### 規則 3｜比較級的強調：much / far / even / considerably / significantly / a lot + 比較級\n\n強調比較級用 much、far、even、still、considerably、significantly、slightly（稍微）；very 只能修飾原級，不能說 very cheaper。強調最高級用 by far the + 最高級、the very + 最高級。\n\n> The new model is considerably lighter than last year's, and it is by far the most popular item in our catalog.\n\n### 規則 4｜比較對象要一致：that of / those of / one\n\n比較的是「A 的某某」和「B 的某某」，than 後面要用 that of（單數）、those of（複數）代替前面的名詞，不能直接比人和價格。Part 6 與 Part 5 常用這點出代名詞題。\n\n> Prices at our outlet stores are lower than those at our downtown location, and this year's return rate is lower than that of last year.\n\n### 規則 5｜最高級的替代說法與拉丁比較\n\n比較級 + than any other + 單數名詞、No other + 單數名詞 + is as … as、Nothing is more … than 都等於最高級。superior / inferior / prior / senior / prefer 後面用 to，不用 than；of the two 用 the + 比較級，三者以上用最高級。\n\n> The tablet sells better than any other product in the department, and many reviewers say it is superior to its main competitor."
+    },
+    {
+      "title": "03 Listening｜Exchanging a Damaged Desk",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, I ordered a standing desk from your Web site last week, and when it arrived yesterday, one of the legs was cracked. I'd like to exchange it for a new one. Man: I'm very sorry about that. Let me pull up your order. All right, I see it here. Unfortunately, that model is back-ordered until the twentieth of next month. Woman: Next month? I'm starting a new job from home on Monday. Man: I understand. Well, we do have the next model up in stock. It's a little larger and normally costs about forty dollars more, but since the damage was our fault, I can send it to you at no extra charge, and it would arrive by Friday. Woman: That would be perfect. What should I do with the damaged desk? Man: I'll e-mail you a prepaid return label. Just drop the box off at any of our partner shipping locations within fourteen days."
+    },
+    {
+      "title": "04 Listening｜Reducing Online Returns",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Brightway Online — Return Rates by Category (Last Quarter)\n\n| Category | Return Rate |\n|---|---|\n| Footwear | 24% |\n| Clothing | 18% |\n| Electronics | 8% |\n| Home goods | 6% |\n\n聽力稿：\n\n> Woman: Daniel, thanks for putting together last quarter's return figures. What stands out? Man: Well, footwear is still our biggest problem. Its return rate is four times as high as that of home goods, and when we survey customers, most of them say the shoes run small. Woman: So the more accurate our size charts are, the fewer shoes we'll get back. Man: Exactly. I'd suggest adding a fit guide based on customer reviews to every shoe page. Woman: Good idea. And what about the category with the second-highest rate? I heard most of those returns happen because the colors look different on screen. Man: That's right. The photography team says they can reshoot all of those product images next month. Woman: Hmm, next month is our biggest sale of the year. Man: Then I'll ask them whether they can start this week instead."
+    },
+    {
+      "title": "05 Listening｜Department Store Sale Announcement",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Attention, Hallworth Department Store shoppers. This weekend only, all winter coats and boots are marked down by forty percent. Please note that our return policy for this sale is different from usual. Items purchased during the sale may be returned within fourteen days instead of the usual thirty, and clearance items with a red tag are final sale. Members of our loyalty program will earn double points on every purchase over one hundred dollars, so if you haven't signed up yet, just ask any cashier. Now, we know the line at the customer service desk on the third floor is quite long this morning. We've opened a second return counter next to the main entrance on the first floor. Lines there are much shorter. Finally, please be aware that the store will close at eight o'clock tonight, two hours earlier than usual, so that our staff can take inventory. Thank you for shopping at Hallworth."
+    },
+    {
+      "title": "⑥ Reading｜Return Policy, E-mail, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Web Page\n\n> CASTELLAN HOME — Returns and Exchanges\n>\n> Most items may be returned within 30 days of delivery for a full refund to the original payment method. Items must be unused and in their original packaging.\n>\n> **Exceptions**\n> - Opened electronics and small appliances may be returned within 15 days of delivery. A 15 percent restocking fee applies unless the item is defective.\n> - For large furniture (any item weighing more than 30 kg), a $49 return shipping fee will be deducted from your refund. If the item arrived damaged or defective, we will arrange a pickup free of charge.\n> - Clearance items marked \"Final Sale\" cannot be returned or exchanged.\n>\n> **Store credit option**\n> Customers who choose store credit instead of a refund receive credit worth 110 percent of their refund amount, after any fees have been deducted.\n>\n> **Castellan Plus members** enjoy a 60-day return period and free return shipping on all eligible items.\n\n用途：參考文件\n\n### E-mail\n\n> From: Oliver Grant\n> To: Customer Care, Castellan Home\n> Date: October 18\n> Subject: Return request, order #48817\n>\n> Hello,\n>\n> On October 2, I received order #48817, which included a bookcase ($320, 38 kg), a desk lamp ($60), and a coffee grinder ($150).\n>\n> The bookcase arrived in perfect condition, but it is much wider than I expected and does not fit in my apartment. I have also opened and used the coffee grinder twice. It works properly, but it is far noisier than my old one. I would like to return both items. I will keep the lamp.\n>\n> I am not a Castellan Plus member. If possible, I would prefer to receive store credit for the bookcase, since I plan to buy a smaller one from you.\n>\n> Thank you,\n> Oliver Grant\n\n用途：參考文件\n\n### Reply\n\n> From: Mei Tanaka, Customer Care, Castellan Home\n> To: Oliver Grant\n> Date: October 19\n> Subject: RE: Return request, order #48817\n>\n> Dear Mr. Grant,\n>\n> Thank you for contacting us. I'm sorry to say that we are unable to accept the return of the coffee grinder, as the return period for opened small appliances has already ended.\n>\n> We are happy to process the return of the bookcase. A courier will pick it up on October 24, and the store credit, calculated according to our policy, will be added to your account within two business days of pickup.\n>\n> I would also like to mention one option. If you join Castellan Plus before the pickup date, the return shipping fee for the bookcase will be waived. Membership costs $39 per year.\n>\n> Sincerely,\n> Mei Tanaka\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Rosa Alvarez\n> From: Customer Service, Nordale Outfitters\n> Date: May 6\n> Subject: Your order #20317\n>\n> Dear Ms. Alvarez,\n>\n> Thank you for your recent order. We are writing to let you know that the Ridgeline hiking boots you ordered on May 4 are temporarily out of stock. Our supplier has informed us that new inventory [1] _____ at our fulfillment center by May 20. [2] _____\n>\n> If you would prefer not to wait, you may cancel your order at any time before it ships, and you will receive a full refund. [3] _____, you may choose the Summit model, which is slightly more expensive but [4] _____ waterproof than the boots you originally selected. In that case, we will cover the price difference."
+    },
+    {
+      "title": "⑨ Day 66 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 63、Day 64、Day 65**，並延伸到今天的零售電商與退換貨主題。\n\n### 複習重點\n- Day 63：Not until / Only after 倒裝；今天 Part 5 第 13 題（Not until the package had been scanned … were customers able）再練一次\n- Day 64：Part 6 連接副詞；今天 Part 6 第 3 題 Alternatively（提供另一個選項）、小考第 9 題 as a result（因果）\n- Day 65：require that + 原形動詞、provided that = 只要；今天 Part 5 第 14 題 requires that all items be returned、小考第 8 題 provided that\n- 今日文法：倍數比較 four times as high as、the more …, the fewer …、much / far / considerably + 比較級（不用 very）、than that of / those of、superior to\n- Part 3 意圖題：「I'm starting a new job on Monday」= 等不了、「next month is our biggest sale」= 時間不行要提早、「Lines there are much shorter」= 建議改去別處；先想說話者「為什麼在這時候說這句話」\n- Part 7 期限推算：10 月 2 日到貨 + 15 天 = 10 月 17 日，10 月 18 日才申請已過期；抵用金計算 ($320 − $49) × 110% = $298.10，先扣費再加成\n- Part 3 圖表題：second-highest 對照圖表是 Clothing 18%，不要選最高的 24%\n\n### 錯題標籤\n- `G`：Grammar\n- `COMP`：Comparatives (as … as / the + 比較級 / much + 比較級)\n- `PARALLEL`：Comparison Parallelism (that of / those of)\n- `SUPER`：Superlatives & Latin Comparatives (any other / superior to)\n- `COND`：Conditional Connectors (provided that / in case)\n- `INV`：Inversion\n- `TRANS`：Transition Words\n- `L`：Listening\n- `INTENT`：Speaker's Intent\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase / Synonym\n- `I`：Information Integration\n- `DATE`：Deadline Calculation\n- `CALC`：Calculation\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，用 refund、exchange、store credit、restocking fee、back-ordered、final sale 各寫一句網購退換貨情境的句子。\n- 比較結構造句：倍數比較（three times as … as）、the + 比較級 …, the + 比較級、much / far + 比較級、than those of、than any other + 單數名詞各寫一句。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；把 very cheaper、superior than、as higher as 這類錯誤句改正並寫出原因。\n- Part 3 意圖題練習：重聽三段聽力，把「I'm starting a new job from home on Monday」「next month is our biggest sale of the year」「Lines there are much shorter」各用一句中文寫出言外之意。\n- Reading 整合題重做：寫出 10 月 2 日 + 15 天 = 10 月 17 日的期限推算，以及 ($320 − $49) × 1.1 = $298.10 的抵用金算式；再算加入 Plus（$39）後抵用金變多少、划不划算。\n- Day 66 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 67 保險與醫療行政字彙（premium、deductible、coverage、claim、reschedule）與 Part 4 語音留言。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "refund",
+      "meaning": "退款",
+      "phrase": "issue a full refund within 30 days"
+    },
+    {
+      "id": 2,
+      "word": "exchange",
+      "meaning": "換貨；交換",
+      "phrase": "exchange the shirt for a larger size"
+    },
+    {
+      "id": 3,
+      "word": "defective",
+      "meaning": "有瑕疵的；故障的",
+      "phrase": "return a defective product for repair"
+    },
+    {
+      "id": 4,
+      "word": "store credit",
+      "meaning": "店內抵用金",
+      "phrase": "receive store credit instead of cash"
+    },
+    {
+      "id": 5,
+      "word": "proof of purchase",
+      "meaning": "購買證明",
+      "phrase": "present the original proof of purchase"
+    },
+    {
+      "id": 6,
+      "word": "return policy",
+      "meaning": "退貨政策",
+      "phrase": "our standard 30-day return policy"
+    },
+    {
+      "id": 7,
+      "word": "merchandise",
+      "meaning": "商品；貨品",
+      "phrase": "unworn merchandise with the tags attached"
+    },
+    {
+      "id": 8,
+      "word": "out of stock",
+      "meaning": "缺貨",
+      "phrase": "the item is temporarily out of stock"
+    },
+    {
+      "id": 9,
+      "word": "back-ordered",
+      "meaning": "（缺貨）延後交貨的",
+      "phrase": "the blender is back-ordered until May 3"
+    },
+    {
+      "id": 10,
+      "word": "warranty",
+      "meaning": "保固",
+      "phrase": "covered under a two-year limited warranty"
+    },
+    {
+      "id": 11,
+      "word": "replacement",
+      "meaning": "替換品；更換",
+      "phrase": "ship a replacement free of charge"
+    },
+    {
+      "id": 12,
+      "word": "restocking fee",
+      "meaning": "重新上架費",
+      "phrase": "charge a 15 percent restocking fee"
+    },
+    {
+      "id": 13,
+      "word": "retailer",
+      "meaning": "零售商",
+      "phrase": "a leading online retailer of home goods"
+    },
+    {
+      "id": 14,
+      "word": "checkout",
+      "meaning": "結帳（處）",
+      "phrase": "apply the discount code at checkout"
+    },
+    {
+      "id": 15,
+      "word": "promotional code",
+      "meaning": "優惠碼",
+      "phrase": "enter a promotional code for free shipping"
+    },
+    {
+      "id": 16,
+      "word": "clearance",
+      "meaning": "清倉（拍賣）",
+      "phrase": "clearance items are marked with a red tag"
+    },
+    {
+      "id": 17,
+      "word": "final sale",
+      "meaning": "售出不退換",
+      "phrase": "all final-sale items cannot be returned"
+    },
+    {
+      "id": 18,
+      "word": "tracking number",
+      "meaning": "貨件追蹤號碼",
+      "phrase": "check the delivery status with your tracking number"
+    },
+    {
+      "id": 19,
+      "word": "expedited shipping",
+      "meaning": "加急運送",
+      "phrase": "upgrade to expedited shipping for $12"
+    },
+    {
+      "id": 20,
+      "word": "fulfillment center",
+      "meaning": "出貨（物流）中心",
+      "phrase": "orders are packed at our fulfillment center"
+    },
+    {
+      "id": 21,
+      "word": "inventory",
+      "meaning": "庫存",
+      "phrase": "take inventory after the holiday season"
+    },
+    {
+      "id": 22,
+      "word": "loyalty program",
+      "meaning": "會員集點計畫",
+      "phrase": "earn double points through our loyalty program"
+    },
+    {
+      "id": 23,
+      "word": "eligible",
+      "meaning": "符合資格的",
+      "phrase": "eligible for free return shipping"
+    },
+    {
+      "id": 24,
+      "word": "prepaid",
+      "meaning": "預付的",
+      "phrase": "a prepaid return label"
+    },
+    {
+      "id": 25,
+      "word": "damaged in transit",
+      "meaning": "運送途中損壞",
+      "phrase": "the package was damaged in transit"
+    },
+    {
+      "id": 26,
+      "word": "reimburse",
+      "meaning": "償還；核銷（費用）",
+      "phrase": "reimburse customers for return shipping costs"
+    },
+    {
+      "id": 27,
+      "word": "complimentary",
+      "meaning": "免費贈送的",
+      "phrase": "complimentary gift wrapping on all orders"
+    },
+    {
+      "id": 28,
+      "word": "markdown",
+      "meaning": "降價；折扣",
+      "phrase": "a 40 percent markdown on winter coats"
+    },
+    {
+      "id": 29,
+      "word": "counterfeit",
+      "meaning": "仿冒的",
+      "phrase": "counterfeit goods sold by third-party sellers"
+    },
+    {
+      "id": 30,
+      "word": "customer satisfaction",
+      "meaning": "顧客滿意度",
+      "phrase": "improve customer satisfaction ratings"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Exchanging a Damaged Desk",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the woman report?",
+          "options": {
+            "A": "An item she ordered arrived damaged.",
+            "B": "Her order was sent to the wrong address.",
+            "C": "She was charged the wrong price.",
+            "D": "She cannot log in to her account."
+          },
+          "answer": "A",
+          "explanation": "女子說桌子昨天送到時 one of the legs was cracked（一隻桌腳裂了），所以問題是商品送達時已損壞。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"I'm starting a new job from home on Monday\"?",
+          "options": {
+            "A": "To ask for a discount on a larger order",
+            "B": "To explain why she is canceling her order",
+            "C": "To request a later delivery date",
+            "D": "To explain why she cannot wait for the item"
+          },
+          "answer": "D",
+          "explanation": "男子說原型號要到下個月才補貨，女子回「我週一就要開始在家工作」，言外之意是等不了那麼久，需要更快拿到桌子。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man offer to do?",
+          "options": {
+            "A": "Provide a more expensive model at no additional cost",
+            "B": "Send a technician to repair the desk",
+            "C": "Reserve the item until it is back in stock",
+            "D": "Refund the woman's shipping fee"
+          },
+          "answer": "A",
+          "explanation": "男子提出寄送 the next model up（較大、平常貴約 40 美元），because the damage was our fault, at no extra charge，也就是免費升級成較貴的型號。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Reducing Online Returns",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Ways to reduce the number of product returns",
+            "B": "Changes to a shipping contract",
+            "C": "Plans to open a new warehouse",
+            "D": "The results of an employee survey"
+          },
+          "answer": "A",
+          "explanation": "兩人看上一季各類別退貨率，並討論尺寸表、試穿指南與重拍商品照片，主題是如何減少退貨。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the man, why do customers return footwear?",
+          "options": {
+            "A": "The deliveries are often late.",
+            "B": "The items are smaller than expected.",
+            "C": "The materials are of poor quality.",
+            "D": "The prices are higher than in stores."
+          },
+          "answer": "B",
+          "explanation": "男子說顧客多半表示 the shoes run small（鞋子尺寸偏小），同義轉換成 smaller than expected。"
+        },
+        {
+          "id": 3,
+          "prompt": "Look at the graphic. What return rate does the woman ask about?",
+          "options": {
+            "A": "24%",
+            "B": "6%",
+            "C": "8%",
+            "D": "18%"
+          },
+          "answer": "D",
+          "explanation": "女子問 the category with the second-highest rate（退貨率第二高的類別），對照圖表是 Clothing 18%；24% 是最高的 Footwear，是陷阱。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the woman imply when she says, \"next month is our biggest sale of the year\"?",
+          "options": {
+            "A": "The photography team needs more staff.",
+            "B": "Prices will be reduced next month.",
+            "C": "The work should be completed sooner.",
+            "D": "Sales targets have already been met."
+          },
+          "answer": "C",
+          "explanation": "攝影團隊下個月才能重拍，女子回「下個月是全年最大檔期」，暗示等到那時太晚，應該提早完成；男子也接著說要請他們這週就開始。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Department Store Sale Announcement",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where is the announcement being made?",
+          "options": {
+            "A": "At a shipping company",
+            "B": "At a clothing factory",
+            "C": "At a department store",
+            "D": "At a trade show"
+          },
+          "answer": "C",
+          "explanation": "開頭 Attention, Hallworth Department Store shoppers，地點是百貨公司。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the speaker, what is different about items bought during the sale?",
+          "options": {
+            "A": "They have a shorter return period.",
+            "B": "They will be delivered for free.",
+            "C": "They cannot be gift-wrapped.",
+            "D": "They must be paid for in cash."
+          },
+          "answer": "A",
+          "explanation": "特賣期間購買的商品 may be returned within fourteen days instead of the usual thirty，退貨期限變短。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"Lines there are much shorter\"?",
+          "options": {
+            "A": "To encourage listeners to go to a different location",
+            "B": "To announce that the store is closing early",
+            "C": "To explain a change in the return policy",
+            "D": "To apologize for a staffing shortage"
+          },
+          "answer": "A",
+          "explanation": "前一句說三樓客服櫃台排很長，一樓入口旁新開了第二個退貨櫃台，再說那裡排隊短很多，目的是建議顧客改去那個櫃台。"
+        },
+        {
+          "id": 4,
+          "prompt": "What will happen this evening?",
+          "options": {
+            "A": "A new loyalty program will be launched.",
+            "B": "Additional discounts will be offered.",
+            "C": "The store will close earlier than usual.",
+            "D": "A second return counter will open."
+          },
+          "answer": "C",
+          "explanation": "店今晚八點關門，比平常早兩小時，為了盤點庫存；第二個退貨櫃台是今天早上已經開的。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Return Policy, E-mail, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the Web page?",
+          "options": {
+            "A": "To advertise a seasonal clearance sale",
+            "B": "To describe the benefits of a new product line",
+            "C": "To explain the conditions for returning merchandise",
+            "D": "To announce a change in delivery times"
+          },
+          "answer": "C",
+          "explanation": "網頁標題 Returns and Exchanges，內容是一般退貨期限、例外與抵用金規定，目的是說明退貨條件。"
+        },
+        {
+          "id": 2,
+          "prompt": "What is indicated about items marked \"Final Sale\"?",
+          "options": {
+            "A": "They are delivered free of charge.",
+            "B": "They are not eligible for return.",
+            "C": "They can be exchanged within 15 days.",
+            "D": "They come with an extended warranty."
+          },
+          "answer": "B",
+          "explanation": "Clearance items marked \"Final Sale\" cannot be returned or exchanged，改寫成 not eligible for return；也不能換貨，所以 15 天內換貨是錯的。"
+        },
+        {
+          "id": 3,
+          "prompt": "On the Web page, the word \"deducted\" in the second item under \"Exceptions,\" is closest in meaning to",
+          "options": {
+            "A": "reported",
+            "B": "concluded",
+            "C": "delivered",
+            "D": "subtracted"
+          },
+          "answer": "D",
+          "explanation": "a $49 return shipping fee will be deducted from your refund 指從退款中「扣除」，同義字是 subtracted。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why was the return of the coffee grinder refused?",
+          "options": {
+            "A": "The item was found to be defective.",
+            "B": "The original packaging was missing.",
+            "C": "The request was made after the deadline.",
+            "D": "The item was marked \"Final Sale.\""
+          },
+          "answer": "C",
+          "explanation": "咖啡磨豆機已開封，屬於 opened small appliances，期限是到貨後 15 天：10 月 2 日 + 15 天 = 10 月 17 日；Grant 先生 10 月 18 日才寄信，已超過期限，回覆也說 the return period … has already ended。"
+        },
+        {
+          "id": 5,
+          "prompt": "What does Mr. Grant say about the coffee grinder?",
+          "options": {
+            "A": "It stopped working after two uses.",
+            "B": "It is smaller than he expected.",
+            "C": "It is louder than the one he used before.",
+            "D": "It was more expensive than the lamp he ordered."
+          },
+          "answer": "C",
+          "explanation": "far noisier than my old one 改寫成 louder than the one he used before；它 works properly，沒有壞掉。比較級在 Part 7 也是同義轉換的常見來源。"
+        },
+        {
+          "id": 6,
+          "prompt": "How much store credit will Mr. Grant most likely receive for the bookcase if he does not join Castellan Plus?",
+          "options": {
+            "A": "$320.00",
+            "B": "$298.10",
+            "C": "$271.00",
+            "D": "$352.00"
+          },
+          "answer": "B",
+          "explanation": "書櫃 38 kg 超過 30 kg 且送達時完好，要扣 $49：$320 − $49 = $271；選抵用金可得退款金額的 110%（扣費之後計算）：$271 × 1.1 = $298.10。$352 是沒先扣費直接 × 1.1 的陷阱。"
+        },
+        {
+          "id": 7,
+          "prompt": "Why will a fee be charged for the return of the bookcase?",
+          "options": {
+            "A": "It was purchased during a clearance sale.",
+            "B": "It is a heavy item that was not delivered damaged.",
+            "C": "It was returned more than 30 days after delivery.",
+            "D": "It is an electronic product that was opened."
+          },
+          "answer": "B",
+          "explanation": "大型家具（超過 30 kg）退貨要扣 $49 運費，只有 arrived damaged or defective 才免費取件；書櫃 38 kg 且 arrived in perfect condition，所以要收費。10 月 18 日申請仍在 30 天內。"
+        },
+        {
+          "id": 8,
+          "prompt": "What does Ms. Tanaka suggest Mr. Grant do?",
+          "options": {
+            "A": "Sign up for a membership before October 24",
+            "B": "Purchase a different coffee grinder",
+            "C": "Send the bookcase back by courier himself",
+            "D": "Contact the manufacturer about the warranty"
+          },
+          "answer": "A",
+          "explanation": "回覆最後提到 If you join Castellan Plus before the pickup date（10 月 24 日），退貨運費可免除；換句話說，是建議在取件日前加入會員。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The new vacuum cleaner is _____ lighter than last year's model, which makes it popular with older customers.",
+          "options": {
+            "A": "more",
+            "B": "very",
+            "C": "much",
+            "D": "most"
+          },
+          "answer": "C",
+          "explanation": "強調比較級 lighter 用 much（規則 3）；very 只能修飾原級，more lighter 是重複比較。"
+        },
+        {
+          "id": 2,
+          "prompt": "Online sales this quarter were nearly three times _____ those of the same period last year.",
+          "options": {
+            "A": "higher as",
+            "B": "the highest of",
+            "C": "as high as",
+            "D": "as higher than"
+          },
+          "answer": "C",
+          "explanation": "倍數比較：three times as + 原級 + as（規則 1）；as … as 中間只能放原級，higher as 與 as higher than 都是混用錯誤。"
+        },
+        {
+          "id": 3,
+          "prompt": "The _____ customers have to wait for a refund, the less likely they are to shop with us again.",
+          "options": {
+            "A": "length",
+            "B": "longer",
+            "C": "longest",
+            "D": "long"
+          },
+          "answer": "B",
+          "explanation": "the + 比較級 …, the + 比較級 …（規則 2）：後半句是 the less likely，前半句也要用比較級 the longer。"
+        },
+        {
+          "id": 4,
+          "prompt": "Prices at our outlet stores are generally lower than _____ at our downtown location.",
+          "options": {
+            "A": "them",
+            "B": "those",
+            "C": "that",
+            "D": "it"
+          },
+          "answer": "B",
+          "explanation": "比較的是 prices（複數），than 後面用 those 代替，比較對象才一致（規則 4）；that 用於單數名詞。"
+        },
+        {
+          "id": 5,
+          "prompt": "Customers who return defective merchandise are _____ for either a full refund or a replacement.",
+          "options": {
+            "A": "capable",
+            "B": "available",
+            "C": "accountable",
+            "D": "eligible"
+          },
+          "answer": "D",
+          "explanation": "be eligible for + N（有資格獲得）；capable 接 of，available 指「可取得的」，accountable 接 for 指「負責」，語意不合。"
+        },
+        {
+          "id": 6,
+          "prompt": "Of the three shipping options we tested, express delivery was the _____ reliable.",
+          "options": {
+            "A": "very",
+            "B": "most",
+            "C": "much",
+            "D": "more"
+          },
+          "answer": "B",
+          "explanation": "三者以上比較用最高級 the most（規則 5）；of the two 才用 the + 比較級。"
+        },
+        {
+          "id": 7,
+          "prompt": "Reviewers agree that the new headphones are superior _____ the previous model in both sound quality and battery life.",
+          "options": {
+            "A": "from",
+            "B": "over",
+            "C": "to",
+            "D": "than"
+          },
+          "answer": "C",
+          "explanation": "superior / inferior 是拉丁比較，後面接 to，不接 than（規則 5）。"
+        },
+        {
+          "id": 8,
+          "prompt": "No other retailer in the region offers a return policy as _____ as Halvorsen's.",
+          "options": {
+            "A": "generous",
+            "B": "generosity",
+            "C": "more generous",
+            "D": "generously"
+          },
+          "answer": "A",
+          "explanation": "No other + N … as + 原級 + as 表示最高級（規則 5）；as … as 中間放形容詞原級 generous 修飾 policy。"
+        },
+        {
+          "id": 9,
+          "prompt": "Please keep your receipt _____ you need to exchange the item at a later date.",
+          "options": {
+            "A": "unless",
+            "B": "so that",
+            "C": "whereas",
+            "D": "in case"
+          },
+          "answer": "D",
+          "explanation": "in case + 子句 = 以防萬一；保留收據是為了「萬一要換貨」。unless 是「除非」，so that 表目的但語意不通順。"
+        },
+        {
+          "id": 10,
+          "prompt": "The tablet is currently selling better than _____ other product in our electronics department.",
+          "options": {
+            "A": "every",
+            "B": "any",
+            "C": "all",
+            "D": "some"
+          },
+          "answer": "B",
+          "explanation": "比較級 + than any other + 單數名詞 = 最高級（規則 5）；all other 要接複數名詞。"
+        },
+        {
+          "id": 11,
+          "prompt": "Because the blender was damaged _____ transit, the retailer shipped a replacement at no charge.",
+          "options": {
+            "A": "by",
+            "B": "in",
+            "C": "at",
+            "D": "on"
+          },
+          "answer": "B",
+          "explanation": "damaged in transit（在運送途中損壞）是固定搭配，in transit = 運送中。"
+        },
+        {
+          "id": 12,
+          "prompt": "Members of the loyalty program can _____ their points for discounts at checkout.",
+          "options": {
+            "A": "redeem",
+            "B": "deduct",
+            "C": "reimburse",
+            "D": "refund"
+          },
+          "answer": "A",
+          "explanation": "redeem points（兌換點數）是固定搭配；refund 是退款、deduct 是扣除、reimburse 是核銷費用，受詞都不會是 points。"
+        },
+        {
+          "id": 13,
+          "prompt": "Not until the package had been scanned at the fulfillment center _____ able to track it online.",
+          "options": {
+            "A": "customers are",
+            "B": "had customers been",
+            "C": "were customers",
+            "D": "customers were"
+          },
+          "answer": "C",
+          "explanation": "Not until + 子句放句首，主要子句要倒裝：were customers able（Day 63 倒裝複習）；時態跟前面的過去完成式對應用過去式。"
+        },
+        {
+          "id": 14,
+          "prompt": "The return policy requires that all items _____ in their original packaging.",
+          "options": {
+            "A": "be returned",
+            "B": "are returned",
+            "C": "were returned",
+            "D": "returning"
+          },
+          "answer": "A",
+          "explanation": "require that + S + 原形動詞，被動用 be + p.p.（Day 65 複習）。"
+        },
+        {
+          "id": 15,
+          "prompt": "Since the warehouse upgrade, orders have been processed _____ than ever before.",
+          "options": {
+            "A": "quick",
+            "B": "most quickly",
+            "C": "quickly",
+            "D": "more quickly"
+          },
+          "answer": "D",
+          "explanation": "修飾動詞 processed 用副詞，後面有 than，所以用副詞比較級 more quickly。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which option best completes blank [1]?",
+          "options": {
+            "A": "arrived",
+            "B": "has arrived",
+            "C": "arriving",
+            "D": "will arrive"
+          },
+          "answer": "D",
+          "explanation": "信件日期 5 月 6 日，到貨時間 by May 20 還在未來，所以用未來式 will arrive；arriving 缺少動詞，不能當子句的主要動詞。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best completes blank [2]?",
+          "options": {
+            "A": "Our store hours have also been extended for the holidays.",
+            "B": "We will ship your boots as soon as they become available.",
+            "C": "Thank you for returning the boots so promptly.",
+            "D": "Your package was delivered to your address yesterday."
+          },
+          "answer": "B",
+          "explanation": "前句說新庫存 5 月 20 日前到貨，接著說「一有貨就出貨」最自然；已送達、謝謝退回與營業時間都和缺貨待補的上下文不合。"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "Nevertheless",
+            "B": "Therefore",
+            "C": "Alternatively",
+            "D": "For instance"
+          },
+          "answer": "C",
+          "explanation": "前一句提供第一個選擇（取消訂單全額退款），後一句提供另一個選擇（改選 Summit 款），用 Alternatively（或者）；不是因果、轉折或舉例。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which option best completes blank [4]?",
+          "options": {
+            "A": "as",
+            "B": "far more",
+            "C": "very",
+            "D": "most"
+          },
+          "answer": "B",
+          "explanation": "後面有 than，要用比較級；far 可強調比較級，far more waterproof than（規則 3）；very 不能修飾比較，most 是最高級，as 要配 as。"
+        }
+      ]
+    },
+    {
+      "id": "day-66-quiz",
+      "title": "Day 66 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The customer requested a _____ because the jacket arrived with a broken zipper.",
+          "options": {
+            "A": "reservation",
+            "B": "replica",
+            "C": "reminder",
+            "D": "replacement"
+          },
+          "answer": "D",
+          "explanation": "商品有瑕疵要求「替換品」replacement；replica 是複製品，reminder 是提醒，reservation 是預約。"
+        },
+        {
+          "id": 2,
+          "prompt": "Because the sweater was purchased on clearance, it is _____ and cannot be returned.",
+          "options": {
+            "A": "in stock",
+            "B": "back-ordered",
+            "C": "prepaid",
+            "D": "final sale"
+          },
+          "answer": "D",
+          "explanation": "清倉商品售出不退換 = final sale；in stock 是有庫存，back-ordered 是缺貨待補，prepaid 是預付。"
+        },
+        {
+          "id": 3,
+          "prompt": "The later you place your order, the _____ it is that it will arrive before the holiday.",
+          "options": {
+            "A": "unlikely",
+            "B": "least likely",
+            "C": "less likely",
+            "D": "less likelier"
+          },
+          "answer": "C",
+          "explanation": "the + 比較級 …, the + 比較級 …：前面 the later，後面也要比較級 the less likely；less likelier 是重複比較。"
+        },
+        {
+          "id": 4,
+          "prompt": "The premium membership costs twice _____ the basic plan but includes free expedited shipping.",
+          "options": {
+            "A": "as much as",
+            "B": "as many as",
+            "C": "much as",
+            "D": "more than"
+          },
+          "answer": "A",
+          "explanation": "倍數比較 twice as much as；費用（金額）用 much，不可數；twice more than 不是標準用法。"
+        },
+        {
+          "id": 5,
+          "prompt": "The return rate for footwear is significantly higher than _____ for accessories.",
+          "options": {
+            "A": "one",
+            "B": "those",
+            "C": "this",
+            "D": "that"
+          },
+          "answer": "D",
+          "explanation": "比較的是 the return rate（單數），than 後面用 that 代替，比較對象一致。"
+        },
+        {
+          "id": 6,
+          "prompt": "This year's holiday sales were _____ than expected, so additional staff were hired at the fulfillment center.",
+          "options": {
+            "A": "very stronger",
+            "B": "more strongest",
+            "C": "strongly",
+            "D": "considerably stronger"
+          },
+          "answer": "D",
+          "explanation": "比較級 stronger 可用 considerably 強調；very 不能修飾比較級，more strongest 是錯誤形式，strongly 是副詞且沒有比較。"
+        },
+        {
+          "id": 7,
+          "prompt": "A customer who is told that her order is back-ordered replies, \"But I've already been charged for it.\" What does she most likely mean?",
+          "options": {
+            "A": "She wants to add another item to her order.",
+            "B": "She is unhappy about paying for an item she has not received.",
+            "C": "She thinks the price has been reduced.",
+            "D": "She plans to pay with a different credit card."
+          },
+          "answer": "B",
+          "explanation": "意圖題：聽到缺貨待補時說「但我已經被扣款了」，言外之意是不滿已付款卻拿不到商品，可能想要退款或盡快處理。"
+        },
+        {
+          "id": 8,
+          "prompt": "Customers may exchange items without a receipt _____ they present the credit card used for the purchase.",
+          "options": {
+            "A": "provided that",
+            "B": "unless",
+            "C": "even though",
+            "D": "so that"
+          },
+          "answer": "A",
+          "explanation": "provided that = 只要（符合條件就可以），Day 65 複習；unless 是「除非不…」，語意相反。"
+        },
+        {
+          "id": 9,
+          "prompt": "Halvorsen's online store will be merged with its parent company's site next month; _____, customer accounts will be transferred automatically.",
+          "options": {
+            "A": "as a result",
+            "B": "in contrast",
+            "C": "however",
+            "D": "otherwise"
+          },
+          "answer": "A",
+          "explanation": "前後是因果關係（網站合併 → 帳號自動轉移），用 as a result（Day 64 連接副詞複習）。"
+        },
+        {
+          "id": 10,
+          "prompt": "Of all the delivery services we tested, Rapido was by _____ the most dependable.",
+          "options": {
+            "A": "very",
+            "B": "much",
+            "C": "more",
+            "D": "far"
+          },
+          "answer": "D",
+          "explanation": "強調最高級用 by far the + 最高級；by much 不是正確用法。"
+        },
+        {
+          "id": 11,
+          "prompt": "Please include your tracking number _____ you contact customer service about a missing package.",
+          "options": {
+            "A": "unless",
+            "B": "whenever",
+            "C": "whereas",
+            "D": "despite"
+          },
+          "answer": "B",
+          "explanation": "whenever + 子句 = 每當；despite 是介系詞不接子句，whereas 表對比，unless 表條件相反。"
+        },
+        {
+          "id": 12,
+          "prompt": "A $250 jacket is marked down 30 percent, and loyalty members receive an additional 10 percent off the sale price. How much does a member pay?",
+          "options": {
+            "A": "$157.50",
+            "B": "$150.00",
+            "C": "$175.00",
+            "D": "$167.50"
+          },
+          "answer": "A",
+          "explanation": "先算特價：$250 × 0.7 = $175；會員再打九折：$175 × 0.9 = $157.50。$150 是把 30% + 10% 直接相加成 40% 的陷阱。"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "比較結構先看有沒有 than：有 than 就用比較級，強調用 much / far / considerably，不能用 very；倍數放在 as … as 前（four times as high as），as 中間只放原級；the + 比較級, the + 比較級 兩邊都要比較級；than 後面用 that of / those of 讓比較對象一致；superior to 不用 than，than any other 後接單數名詞。Part 3 意圖題要問「說話者為什麼在這時說這句話」：「我週一就要開始工作」= 等不了、「下個月是最大檔期」= 要提早、「那邊排隊短很多」= 建議改去。Part 7 退貨題先推算期限（10 月 2 日 + 15 天 = 10 月 17 日），抵用金先扣費再加成：($320 − $49) × 1.1 = $298.10。",
+  "nextDay": "保險與醫療行政（預約、給付）／Part 4 語音留言"
+}
