@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 67,
+  "title": "保險與醫療行政（預約、給付）、Part 4 語音留言",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 67 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 67 學習概覽",
+      "markdown": "- 保險與醫療行政 30 字：premium、deductible、coverage、claim、copayment、pre-authorization、referral、in-network、itemized bill、no-show 等預約與給付高頻字\n- 文法：情態動詞與義務表達進階，must / have to vs. must not / need not、should have / must have / need not have + p.p.、be required to / be supposed to、情態動詞 + 被動（must be met）、Should 倒裝條件\n- Listening：Part 3 預約 MRI 的事前核准對話、Part 4 診所改期語音留言＋時段表圖表題、Part 4 保險理賠語音留言的說話者意圖題\n- Part 7：保險給付摘要＋診所帳單＋保戶 Email，練習自付額與 80% 給付計算、網內／網外判讀與轉診條件\n- 完成 50 題後，把錯題分成「語音留言漏抓要求與期限（請回電、補文件、幾點前）」與「情態動詞語意錯（must not vs. need not、should have vs. must have）」兩類\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| premium | 保費 | a monthly premium of $210 |\n| deductible | 自付額（起付額） | meet the annual deductible of $500 |\n| coverage | 承保範圍；保障 | dental coverage for employees and their families |\n| claim | 理賠申請；索賠 | file a claim within 90 days |\n| policyholder | 保戶；投保人 | policyholders must notify the insurer of any changes |\n| beneficiary | 受益人 | name a spouse as the primary beneficiary |\n| copayment | 部分負擔（定額掛號費） | a $25 copayment for each office visit |\n| out-of-pocket | 自掏腰包的；自付的 | out-of-pocket expenses for prescriptions |\n| pre-authorization | 事前核准 | obtain pre-authorization for an MRI |\n| in-network | （保險）特約網內的 | choose an in-network physician to lower costs |\n| physician | 醫師（內科） | your primary care physician |\n| referral | 轉診（單） | a referral from your family doctor |\n| specialist | 專科醫師 | be referred to a heart specialist |\n| outpatient | 門診的（不需住院） | an outpatient procedure at the local clinic |\n| prescription | 處方（藥） | refill a prescription at the pharmacy |\n| pharmacy | 藥局 | pick up medication at the hospital pharmacy |\n| medical history | 病史；病歷 | complete a form about your medical history |\n| consent form | 同意書 | sign a consent form before the procedure |\n| reschedule | 改期；重新安排時間 | reschedule the appointment for next Tuesday |\n| check-up | 健康檢查 | an annual check-up with your physician |\n| insurance card | 保險卡 | present your insurance card at the front desk |\n| itemized bill | 明細帳單 | request an itemized bill from the billing office |\n| dependent | 受扶養人；眷屬 | add a dependent to your health plan |\n| pre-existing condition | 既往症（投保前已有的疾病） | coverage for pre-existing conditions |\n| waive | 免除；放棄（收費、權利） | waive the late cancellation fee |\n| no-show | 未依約到場者；爽約 | a $40 fee for no-shows |\n| confidential | 機密的 | patient records are kept strictly confidential |\n| enrollment | 加保；註冊登記 | the open enrollment period ends on November 30 |\n| intake form | 初診（資料）登記表 | fill out a new patient intake form |\n| contingent on | 視…而定；以…為條件 | coverage is contingent on a referral |"
+    },
+    {
+      "title": "② 今日文法｜情態動詞與義務表達進階",
+      "markdown": "主題：**情態動詞與義務表達進階：must / need not、情態動詞 + have + p.p.、be required to / be supposed to、情態動詞被動、Should 倒裝條件**\n\n### 規則 1｜must / have to（必須）vs. must not（禁止）vs. need not / don't have to（不必）\n\nmust not 是「不可以」，need not、don't have to 是「不需要」，兩者意思完全不同，Part 5 最常拿來互相當陷阱。need 當情態動詞時後面直接接原形，否定是 need not，不能說 needs not。\n\n> Patients must bring a photo ID to their first visit, but they need not bring their insurance card if the information has not changed.\n\n### 規則 2｜情態動詞 + have + p.p.：對過去的後悔與推論\n\nshould have + p.p.＝「早該…（但沒做）」；must have + p.p.＝「一定已經…」（有把握的推論）；can't have + p.p.＝「不可能已經…」；need not have + p.p.＝「其實不必…（但做了）」。看到 by now、last week、already 等過去或完成的線索，就要選 have + p.p.\n\n> You need not have paid at the front desk; the clinic should have billed your insurer directly.\n\n### 規則 3｜be required to / be supposed to / be expected to / be obliged to + 原形\n\n這些是被動形式的義務句型，主詞是「被要求的人」：Patients are required to arrive early。不能說 Patients are necessary to…，necessary 要用 It is necessary for patients to…。be supposed to 常表示「按規定應該」，在語音留言裡也可以表示「本來應該（但沒做到）」。\n\n> Policyholders are required to notify the insurer within 48 hours of an emergency admission.\n\n### 規則 4｜情態動詞 + be + p.p.：被動情態\n\n主詞是「事情」時要用被動：the deductible must be met、claims should be submitted、your claim may be denied。看主詞能不能自己做這個動作，自己不會「meet」的就用 be met。\n\n> The annual deductible must be met before the plan pays for specialist visits.\n\n### 規則 5｜may / might / could 推測與許可，Should 倒裝條件\n\nmay / might / could 表示可能，may 也可以表示許可（Patients may be asked to reschedule）。正式通知常用 Should + 主詞 + 原形 表示「萬一」，等於 If you should…，是 Day 51 倒裝條件的延伸。had better 語氣強烈，是「最好…否則會有麻煩」，不用在正式條款。\n\n> Should you need to cancel, please call at least 24 hours in advance, or a no-show fee may be charged."
+    },
+    {
+      "title": "03 Listening｜Scheduling an MRI Scan",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Hello, this is Victor Osei. My doctor referred me to your center for an MRI of my left knee, and I'd like to book an appointment for sometime this week if possible. Woman: Thank you, Mr. Osei. I see the referral from Dr. Lindqvist here. Before we can schedule the scan, though, your insurance provider, Harbor Mutual, requires pre-authorization for all MRIs. That usually takes three to five business days. Man: Oh, I didn't realize that. Is that something I need to request myself? Woman: No, the request has to come from the physician who ordered the scan. If you call Dr. Lindqvist's office this morning, they can submit it online, and we'll contact you as soon as it's approved. Man: OK. In the meantime, is there any paperwork I should take care of? Woman: Yes. I'll e-mail you our patient intake form and a consent form. Please fill them out and bring them with you, along with your insurance card, on the day of the scan."
+    },
+    {
+      "title": "04 Listening｜Voicemail: Rescheduling a Follow-up Visit",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Westbrook Family Clinic — Available Appointments (Week of June 16)\n\n| Day | Time | Physician |\n|---|---|---|\n| Monday | 8:30 A.M. | Dr. Patel |\n| Tuesday | 2:00 P.M. | Dr. Moreau |\n| Wednesday | 4:15 P.M. | Dr. Patel |\n| Thursday | 10:00 A.M. | Dr. Moreau |\n\n聽力稿：\n\n> Hi, this message is for Grace Lindell. This is Tomás calling from the Westbrook Family Clinic about your follow-up appointment with Dr. Patel, which is scheduled for this Friday, June thirteenth, at nine A.M. Unfortunately, Dr. Patel will be attending a medical conference in Chicago that day, so we need to reschedule your visit. I've listed the available times for next week in the e-mail we sent you this morning. Since Dr. Patel is the one who reviewed your test results, I'd recommend staying with her rather than switching to another physician. And you mentioned last time that mornings are difficult for you because of your work schedule, so the afternoon slot would probably suit you best. One more thing. Our records show that your insurance plan changed on June first, but we still have your old card on file. We'll need a copy of the new card before your visit, and you can simply upload a photo of it through our patient portal. Please call us back at 555-0148 to confirm the new time. We'll hold the slot for you until the end of the day tomorrow."
+    },
+    {
+      "title": "05 Listening｜Voicemail: An Insurance Claim on Hold",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Hello, Mr. Ferreira. This is Ingrid Sato from the claims department at Crestview Insurance, returning your call about the claim you submitted for your emergency room visit on April twenty-second. I've reviewed your file, and the visit is covered under your policy. However, we can't process the claim yet, because the hospital sent us only a summary of the total charges. We need an itemized bill that lists each service separately. You can request one from the hospital's billing office, and they usually send it within a week. Please keep in mind that all supporting documents must be received within sixty days of the date of service, which in your case means by June twenty-first. Now, I know you mentioned that you're traveling overseas next month. If you won't be available to follow up, you can authorize a family member to handle the claim for you by completing the authorization form on our Web site. Once we have everything, payment normally takes about ten business days. And just so you know, starting next Monday, our claims line will be open until seven P.M. on weekdays instead of five, so it should be easier to reach us after work."
+    },
+    {
+      "title": "⑥ Reading｜Plan Summary, Statement, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Plan Summary\n\n> BRIGHTLINE HEALTH — Silver 500 Plan: Summary of Benefits\n>\n> **Annual deductible:** $500 per person. The deductible is the amount you pay for covered services each calendar year before the plan begins to pay.\n>\n> **Preventive care** (annual check-ups, routine screenings, vaccinations): covered at 100 percent when provided by an in-network physician. The deductible does not apply. Preventive care from out-of-network providers is not covered.\n>\n> **Specialist visits and laboratory tests:** after the deductible has been met, the plan pays 80 percent of in-network costs and 60 percent of out-of-network costs. Coverage for specialist visits is contingent on a referral from your primary care physician.\n>\n> **Claims:** In-network providers file claims on your behalf. For services from out-of-network providers, policyholders must submit claims themselves within 90 days of the date of service.\n>\n> **Not covered:** cosmetic procedures and services that are not medically necessary.\n>\n> To find out whether a physician is in our network, visit the provider directory at brightlinehealth.com.\n\n用途：參考文件\n\n### Patient Statement\n\n> LAKEVIEW MEDICAL GROUP — Patient Statement\n>\n> Patient: Hannah Ruiz | Statement date: April 2 | Insurance: Brightline Health, Silver 500 Plan\n>\n> | Date | Service | Provider | Charge | Plan paid | Your share |\n> |---|---|---|---|---|---|\n> | Mar. 4 | Annual check-up | Dr. Ana Reyes | $220.00 | $0.00* | $220.00 |\n> | Mar. 4 | Blood test | Lakeview Laboratory | $150.00 | $0.00 | $150.00 |\n> | Mar. 18 | Dermatology consultation (referral on file) | Dr. Paul Okafor | $380.00 | $264.00 | $116.00 |\n>\n> **Total amount due: $486.00** — Payment due by April 30\n>\n> \\* Brightline Health: provider not found in network directory.\n>\n> Deductible status (Brightline Health): $500.00 of $500.00 met for this calendar year.\n\n用途：參考文件\n\n### E-mail\n\n> From: Hannah Ruiz\n> To: Member Services, Brightline Health\n> Date: April 5\n> Subject: Claim for March 4 check-up (Member ID BH-55172)\n>\n> Dear Member Services,\n>\n> I received a statement from Lakeview Medical Group showing that my annual check-up on March 4 was not covered because Dr. Ana Reyes was \"not found\" in your network directory. Dr. Reyes joined Lakeview Medical Group in February, after my previous physician retired, and when I checked your online directory yesterday, she was listed as an in-network primary care physician. I suspect the directory had simply not been updated when the claim was processed.\n>\n> Could you please reprocess this claim? I understand that the other charges on the statement are correct, and I will pay them by the due date.\n>\n> Also, I am planning to see an allergist in May. Since Dr. Reyes is now my primary care physician, I assume I should contact her office first. Please let me know if any other documents are required.\n>\n> Sincerely,\n> Hannah Ruiz\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Patients of Riverside Medical Associates\n> From: Patient Services\n> Date: August 4\n> Subject: Changes to our appointment policy\n>\n> Dear Patients,\n>\n> Beginning on September 1, Riverside Medical Associates will introduce a new online scheduling system. Through our patient portal, you will be able to book, change, or cancel appointments at any time of the day. [1] _____\n>\n> We are also updating our cancellation policy. From September 1, patients who cancel less than 24 hours before a scheduled visit [2] _____ a $35 fee. Please note that this fee is not covered by insurance.\n>\n> In addition, please make sure that your insurance information is up to date. If your coverage has changed recently, you [3] _____ a photo of your new insurance card to the portal before your next visit. [4] _____, your claim may be denied, and you could be billed for the full cost of the visit."
+    },
+    {
+      "title": "⑨ Day 67 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 64、Day 65、Day 66**，並延伸到今天的保險與醫療行政主題。\n\n### 複習重點\n- Day 64：Part 6 連接副詞；今天 Part 5 第 13 題 However（轉折）、Part 6 第 4 題 Otherwise（否則）\n- Day 65：require that + 原形動詞、as long as / provided that；今天 Part 5 第 12 題 requires that every claim be accompanied、第 14 題 as long as\n- Day 66：倍數比較與比較級強調；今天 Part 5 第 11 題 twice as high as（as 中間放原級）、小考第 9 題 considerably more … than\n- 今日文法：must not（禁止）≠ need not（不必）；should have / must have / need not have + p.p.；be required to（不能說 are necessary to）；must be met 被動；Should you need to cancel 倒裝\n- Part 4 語音留言：先抓「誰打來、為什麼、要聽者做什麼、期限」四件事；改期留言要對照圖表排除條件（同一位醫師＋下午 → 週三 4:15）\n- Part 4 意圖題：「I know you're traveling overseas next month」= 引出可以委託家人處理的替代方案\n- Part 7 給付計算：自付額剩 $200，先自付 $200，再付剩下 $330 的 20%＝$66，合計 $266；預防保健在網內 100% 給付、不扣自付額\n\n### 錯題標籤\n- `G`：Grammar\n- `MODAL`：Modal Verbs (must not / need not / should have)\n- `PASS`：Modal Passive (must be met / may be denied)\n- `INV`：Should Inversion\n- `TRANS`：Transition Words\n- `COMP`：Comparatives\n- `L`：Listening\n- `VOICE`：Voicemail (request / deadline)\n- `INTENT`：Speaker's Intent\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase / Synonym\n- `I`：Information Integration\n- `CALC`：Deductible / Coverage Calculation\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，用 premium、deductible、copayment、pre-authorization、referral、itemized bill 各寫一句看病或保險理賠情境的句子。\n- 情態動詞造句：must not 與 need not 各一句（意思要相反），should have、must have、need not have + p.p. 各一句，再寫一句 Should you need to … 的正式通知句。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；把 needs not、are necessary to、must meet the deductible（主詞是 deductible 時）這類錯誤改正並寫出原因。\n- Part 4 語音留言練習：重聽兩段留言，各用四行筆記寫出「誰打來／為什麼／要聽者做什麼／期限」，再對照圖表說明為什麼選週三 4:15。\n- Reading 整合題重做：寫出 $500 − $150 − $50 = $300（三月前已付的自付額），以及 $150 + $50 + ($330 × 20%) = $266 的算式；再算如果皮膚科是網外（60% 給付）要自付多少。\n- Day 67 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 68 辦公室搬遷與不動產字彙（lease、tenant、landlord、floor plan、move-in date）與 Part 7 三篇時序推論。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "premium",
+      "meaning": "保費",
+      "phrase": "a monthly premium of $210"
+    },
+    {
+      "id": 2,
+      "word": "deductible",
+      "meaning": "自付額（起付額）",
+      "phrase": "meet the annual deductible of $500"
+    },
+    {
+      "id": 3,
+      "word": "coverage",
+      "meaning": "承保範圍；保障",
+      "phrase": "dental coverage for employees and their families"
+    },
+    {
+      "id": 4,
+      "word": "claim",
+      "meaning": "理賠申請；索賠",
+      "phrase": "file a claim within 90 days"
+    },
+    {
+      "id": 5,
+      "word": "policyholder",
+      "meaning": "保戶；投保人",
+      "phrase": "policyholders must notify the insurer of any changes"
+    },
+    {
+      "id": 6,
+      "word": "beneficiary",
+      "meaning": "受益人",
+      "phrase": "name a spouse as the primary beneficiary"
+    },
+    {
+      "id": 7,
+      "word": "copayment",
+      "meaning": "部分負擔（定額掛號費）",
+      "phrase": "a $25 copayment for each office visit"
+    },
+    {
+      "id": 8,
+      "word": "out-of-pocket",
+      "meaning": "自掏腰包的；自付的",
+      "phrase": "out-of-pocket expenses for prescriptions"
+    },
+    {
+      "id": 9,
+      "word": "pre-authorization",
+      "meaning": "事前核准",
+      "phrase": "obtain pre-authorization for an MRI"
+    },
+    {
+      "id": 10,
+      "word": "in-network",
+      "meaning": "（保險）特約網內的",
+      "phrase": "choose an in-network physician to lower costs"
+    },
+    {
+      "id": 11,
+      "word": "physician",
+      "meaning": "醫師（內科）",
+      "phrase": "your primary care physician"
+    },
+    {
+      "id": 12,
+      "word": "referral",
+      "meaning": "轉診（單）",
+      "phrase": "a referral from your family doctor"
+    },
+    {
+      "id": 13,
+      "word": "specialist",
+      "meaning": "專科醫師",
+      "phrase": "be referred to a heart specialist"
+    },
+    {
+      "id": 14,
+      "word": "outpatient",
+      "meaning": "門診的（不需住院）",
+      "phrase": "an outpatient procedure at the local clinic"
+    },
+    {
+      "id": 15,
+      "word": "prescription",
+      "meaning": "處方（藥）",
+      "phrase": "refill a prescription at the pharmacy"
+    },
+    {
+      "id": 16,
+      "word": "pharmacy",
+      "meaning": "藥局",
+      "phrase": "pick up medication at the hospital pharmacy"
+    },
+    {
+      "id": 17,
+      "word": "medical history",
+      "meaning": "病史；病歷",
+      "phrase": "complete a form about your medical history"
+    },
+    {
+      "id": 18,
+      "word": "consent form",
+      "meaning": "同意書",
+      "phrase": "sign a consent form before the procedure"
+    },
+    {
+      "id": 19,
+      "word": "reschedule",
+      "meaning": "改期；重新安排時間",
+      "phrase": "reschedule the appointment for next Tuesday"
+    },
+    {
+      "id": 20,
+      "word": "check-up",
+      "meaning": "健康檢查",
+      "phrase": "an annual check-up with your physician"
+    },
+    {
+      "id": 21,
+      "word": "insurance card",
+      "meaning": "保險卡",
+      "phrase": "present your insurance card at the front desk"
+    },
+    {
+      "id": 22,
+      "word": "itemized bill",
+      "meaning": "明細帳單",
+      "phrase": "request an itemized bill from the billing office"
+    },
+    {
+      "id": 23,
+      "word": "dependent",
+      "meaning": "受扶養人；眷屬",
+      "phrase": "add a dependent to your health plan"
+    },
+    {
+      "id": 24,
+      "word": "pre-existing condition",
+      "meaning": "既往症（投保前已有的疾病）",
+      "phrase": "coverage for pre-existing conditions"
+    },
+    {
+      "id": 25,
+      "word": "waive",
+      "meaning": "免除；放棄（收費、權利）",
+      "phrase": "waive the late cancellation fee"
+    },
+    {
+      "id": 26,
+      "word": "no-show",
+      "meaning": "未依約到場者；爽約",
+      "phrase": "a $40 fee for no-shows"
+    },
+    {
+      "id": 27,
+      "word": "confidential",
+      "meaning": "機密的",
+      "phrase": "patient records are kept strictly confidential"
+    },
+    {
+      "id": 28,
+      "word": "enrollment",
+      "meaning": "加保；註冊登記",
+      "phrase": "the open enrollment period ends on November 30"
+    },
+    {
+      "id": 29,
+      "word": "intake form",
+      "meaning": "初診（資料）登記表",
+      "phrase": "fill out a new patient intake form"
+    },
+    {
+      "id": 30,
+      "word": "contingent on",
+      "meaning": "視…而定；以…為條件",
+      "phrase": "coverage is contingent on a referral"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Scheduling an MRI Scan",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where does the woman most likely work?",
+          "options": {
+            "A": "At an insurance company",
+            "B": "At a pharmacy",
+            "C": "At a medical imaging center",
+            "D": "At a physical therapy clinic"
+          },
+          "answer": "C",
+          "explanation": "男子說醫師把他轉介到「your center」做 MRI，女子負責安排掃描時間，所以她在醫學影像中心工作。"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman say about Harbor Mutual?",
+          "options": {
+            "A": "It recently changed its name.",
+            "B": "It must approve MRIs in advance.",
+            "C": "It does not cover knee injuries.",
+            "D": "It will contact the man directly."
+          },
+          "answer": "B",
+          "explanation": "女子說 Harbor Mutual requires pre-authorization for all MRIs，也就是 MRI 必須事先核准；pre-authorization 被改寫成 approve in advance。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman ask the man to bring on the day of the scan?",
+          "options": {
+            "A": "A referral letter from his doctor",
+            "B": "A deposit for the procedure",
+            "C": "Copies of his previous test results",
+            "D": "Completed forms and his insurance card"
+          },
+          "answer": "D",
+          "explanation": "女子會 e-mail intake form 和 consent form，請他填好並 bring them with you, along with your insurance card。轉診單醫院已經收到（I see the referral），不必再帶。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Voicemail: Rescheduling a Follow-up Visit",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To reschedule an appointment",
+            "B": "To share some test results",
+            "C": "To confirm a payment",
+            "D": "To recommend a specialist"
+          },
+          "answer": "A",
+          "explanation": "留言說 Dr. Patel 週五無法看診，so we need to reschedule your visit，目的是改期。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why is Dr. Patel unavailable on Friday?",
+          "options": {
+            "A": "She is on vacation.",
+            "B": "She is moving to another clinic.",
+            "C": "She will attend a conference.",
+            "D": "She is covering for a colleague."
+          },
+          "answer": "C",
+          "explanation": "Dr. Patel will be attending a medical conference in Chicago that day，所以那天不在。"
+        },
+        {
+          "id": 3,
+          "prompt": "Look at the graphic. When will the listener most likely see a doctor?",
+          "options": {
+            "A": "Monday at 8:30 A.M.",
+            "B": "Tuesday at 2:00 P.M.",
+            "C": "Wednesday at 4:15 P.M.",
+            "D": "Thursday at 10:00 A.M."
+          },
+          "answer": "C",
+          "explanation": "說話者建議繼續看 Dr. Patel，又說聽者早上不方便、the afternoon slot would suit you best。Dr. Patel 的下午時段只有週三 4:15；週二 2:00 雖是下午但是 Dr. Moreau。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the speaker say the clinic needs?",
+          "options": {
+            "A": "A signed consent form",
+            "B": "A copy of the listener's new insurance card",
+            "C": "Payment for a missed visit",
+            "D": "A referral from a specialist"
+          },
+          "answer": "B",
+          "explanation": "保險在 6 月 1 日換了，診所只有舊卡，We'll need a copy of the new card before your visit，可以從病患入口網站上傳照片。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Voicemail: An Insurance Claim on Hold",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To explain why a claim cannot be processed yet",
+            "B": "To announce an increase in premiums",
+            "C": "To confirm a hospital appointment",
+            "D": "To request an overdue payment"
+          },
+          "answer": "A",
+          "explanation": "說話者說這次就醫有保障，However, we can't process the claim yet，因為缺明細帳單，所以是說明理賠為何卡住。"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the listener need to obtain?",
+          "options": {
+            "A": "A new insurance card",
+            "B": "A referral from a doctor",
+            "C": "A signed contract",
+            "D": "An itemized bill from the hospital"
+          },
+          "answer": "D",
+          "explanation": "We need an itemized bill that lists each service separately，可向醫院帳務部門申請。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"I know you mentioned that you're traveling overseas next month\"?",
+          "options": {
+            "A": "To recommend that he buy travel insurance",
+            "B": "To suggest that someone else could handle the claim for him",
+            "C": "To explain why his payment will be delayed",
+            "D": "To ask him to visit the office before he leaves"
+          },
+          "answer": "B",
+          "explanation": "下一句就是 If you won't be available to follow up, you can authorize a family member to handle the claim，提到出國是為了引出「可以委託家人處理」的替代方案。"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, what will change next Monday?",
+          "options": {
+            "A": "The location of the claims office",
+            "B": "The deadline for submitting documents",
+            "C": "The hours of the claims phone line",
+            "D": "The form used to authorize family members"
+          },
+          "answer": "C",
+          "explanation": "starting next Monday, our claims line will be open until seven P.M. on weekdays instead of five，理賠專線營業時間延長。文件期限 6 月 21 日沒有改變。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Plan Summary, Statement, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated about preventive care in the plan summary?",
+          "options": {
+            "A": "It requires a referral from a physician.",
+            "B": "It is not subject to the deductible.",
+            "C": "It is covered at 80 percent.",
+            "D": "It must be scheduled online."
+          },
+          "answer": "B",
+          "explanation": "Preventive care 段落寫 The deductible does not apply，也就是不受自付額限制；80 percent 是專科與檢驗。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the plan summary, when must policyholders file a claim themselves?",
+          "options": {
+            "A": "When a service costs more than $500",
+            "B": "When they visit a specialist",
+            "C": "When they do not have a referral",
+            "D": "When they are treated by an out-of-network provider"
+          },
+          "answer": "D",
+          "explanation": "In-network providers file claims on your behalf；For services from out-of-network providers, policyholders must submit claims themselves，網外才要自己申請。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why did Brightline Health pay nothing for the March 4 check-up?",
+          "options": {
+            "A": "The physician was not listed as in-network.",
+            "B": "The deductible had not yet been met.",
+            "C": "The check-up was considered cosmetic.",
+            "D": "The claim was submitted after 90 days."
+          },
+          "answer": "A",
+          "explanation": "帳單星號註明 provider not found in network directory，而摘要說網外的預防保健 not covered，所以給付 0 元。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does Ms. Ruiz say about Dr. Reyes?",
+          "options": {
+            "A": "She retired in February.",
+            "B": "She charged an incorrect amount for a blood test.",
+            "C": "She recently joined Lakeview Medical Group.",
+            "D": "She works for Brightline Health."
+          },
+          "answer": "C",
+          "explanation": "Email：Dr. Reyes joined Lakeview Medical Group in February, after my previous physician retired。退休的是前一位醫師，不是 Dr. Reyes。"
+        },
+        {
+          "id": 5,
+          "prompt": "If the check-up is reprocessed as in-network preventive care, how much will Ms. Ruiz owe Lakeview Medical Group in total?",
+          "options": {
+            "A": "$220.00",
+            "B": "$266.00",
+            "C": "$330.00",
+            "D": "$486.00"
+          },
+          "answer": "B",
+          "explanation": "網內預防保健 100% 給付，check-up 的 $220 不用付；剩下血液檢查 $150 ＋ 皮膚科自付 $116 ＝ $266（也就是 $486 − $220）。"
+        },
+        {
+          "id": 6,
+          "prompt": "How much of her annual deductible had Ms. Ruiz paid before March 4?",
+          "options": {
+            "A": "$0",
+            "B": "$150",
+            "C": "$200",
+            "D": "$300"
+          },
+          "answer": "D",
+          "explanation": "三月時血液檢查 $150 全額算自付額；皮膚科 $380 中保險付 $264 ＝ $330 × 80%，代表其中 $50 是自付額。三月共付 $200 後達到 $500，所以三月前已付 $500 − $200 ＝ $300。"
+        },
+        {
+          "id": 7,
+          "prompt": "What will Ms. Ruiz most likely do before her appointment in May?",
+          "options": {
+            "A": "Ask Dr. Reyes for a referral",
+            "B": "Pay an out-of-network fee",
+            "C": "Submit a claim within 90 days",
+            "D": "Apply for a new member ID"
+          },
+          "answer": "A",
+          "explanation": "摘要說 Coverage for specialist visits is contingent on a referral from your primary care physician；她說 Dr. Reyes is now my primary care physician, so I should contact her office first，所以會請 Dr. Reyes 開轉診。"
+        },
+        {
+          "id": 8,
+          "prompt": "In the plan summary, the phrase \"contingent on\" in paragraph 4 is closest in meaning to",
+          "options": {
+            "A": "limited to",
+            "B": "in addition to",
+            "C": "dependent on",
+            "D": "regardless of"
+          },
+          "answer": "C",
+          "explanation": "contingent on ＝ 視…而定、以…為條件，等於 dependent on；regardless of 是「不論」，意思相反。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Patients who arrive more than 15 minutes late _____ be asked to reschedule their appointments.",
+          "options": {
+            "A": "may",
+            "B": "ought",
+            "C": "have",
+            "D": "are"
+          },
+          "answer": "A",
+          "explanation": "空格後是原形 be，要選情態動詞 may（可能會被要求）；ought 要接 to，have / are 不能直接接 be。（規則 5）"
+        },
+        {
+          "id": 2,
+          "prompt": "You _____ bring your insurance card to every visit if your information has not changed since your last appointment.",
+          "options": {
+            "A": "must not",
+            "B": "need not",
+            "C": "should have",
+            "D": "had better"
+          },
+          "answer": "B",
+          "explanation": "資料沒變就「不必」每次帶卡，用 need not；must not 是「禁止帶」，語意不合；should have 要接 p.p.。（規則 1）"
+        },
+        {
+          "id": 3,
+          "prompt": "Mr. Huang _____ submitted the claim form sooner, as the 90-day deadline passed last week.",
+          "options": {
+            "A": "must",
+            "B": "would rather",
+            "C": "ought",
+            "D": "should have"
+          },
+          "answer": "D",
+          "explanation": "期限已過，表示「早該提交卻沒做」，用 should have + p.p.；must submitted、ought submitted 文法錯誤。（規則 2）"
+        },
+        {
+          "id": 4,
+          "prompt": "All new patients are _____ to complete a medical history form before seeing a physician.",
+          "options": {
+            "A": "necessary",
+            "B": "needed",
+            "C": "required",
+            "D": "obligatory"
+          },
+          "answer": "C",
+          "explanation": "be required to + 原形 表示「被要求」；necessary、obligatory 不能用人當主詞接 to（要說 It is necessary for…）。（規則 3）"
+        },
+        {
+          "id": 5,
+          "prompt": "Under the Silver Plan, the annual deductible _____ before the insurer begins paying for specialist visits.",
+          "options": {
+            "A": "must meet",
+            "B": "must be met",
+            "C": "must have met",
+            "D": "must meeting"
+          },
+          "answer": "B",
+          "explanation": "自付額本身不會去 meet，是「被達到」，用情態被動 must be met。（規則 4）"
+        },
+        {
+          "id": 6,
+          "prompt": "The lab results were sent to Dr. Ito at 8:00 A.M., so she _____ reviewed them by now.",
+          "options": {
+            "A": "must have",
+            "B": "should",
+            "C": "can't",
+            "D": "need"
+          },
+          "answer": "A",
+          "explanation": "早上就送到，推論「現在一定已經看過了」，用 must have + p.p.；should / can't / need 後面不能直接接 p.p.。（規則 2）"
+        },
+        {
+          "id": 7,
+          "prompt": "Policyholders _____ notify the insurer within 48 hours of an emergency hospital admission.",
+          "options": {
+            "A": "suppose",
+            "B": "are supposing",
+            "C": "supposed",
+            "D": "are supposed to"
+          },
+          "answer": "D",
+          "explanation": "be supposed to + 原形 表示「按規定應該」；其他選項都不能直接接原形動詞 notify。（規則 3）"
+        },
+        {
+          "id": 8,
+          "prompt": "Ms. Duval's monthly _____ increased by 6 percent when she renewed her health insurance policy.",
+          "options": {
+            "A": "beneficiary",
+            "B": "referral",
+            "C": "premium",
+            "D": "prescription"
+          },
+          "answer": "C",
+          "explanation": "續約時每月上漲的是「保費」premium；beneficiary 受益人、referral 轉診、prescription 處方都不會「每月漲 6%」。"
+        },
+        {
+          "id": 9,
+          "prompt": "A _____ from your primary care physician is needed before you can make an appointment with a specialist.",
+          "options": {
+            "A": "consent",
+            "B": "referral",
+            "C": "pharmacy",
+            "D": "dependent"
+          },
+          "answer": "B",
+          "explanation": "看專科醫師前需要家醫科醫師的「轉診單」referral；consent 是同意，通常說 consent form。"
+        },
+        {
+          "id": 10,
+          "prompt": "The clinic's _____ policy states that patients who miss appointments without notice will be charged $40.",
+          "options": {
+            "A": "check-up",
+            "B": "outpatient",
+            "C": "coverage",
+            "D": "no-show"
+          },
+          "answer": "D",
+          "explanation": "沒通知就沒來＝no-show（爽約），no-show policy 是爽約收費規定。"
+        },
+        {
+          "id": 11,
+          "prompt": "Premiums for the Gold Plan are about twice as _____ as those for the Silver Plan.",
+          "options": {
+            "A": "high",
+            "B": "higher",
+            "C": "highest",
+            "D": "highly"
+          },
+          "answer": "A",
+          "explanation": "倍數比較 twice as + 原級 + as，中間只能放原級 high（Day 66 規則 1）。"
+        },
+        {
+          "id": 12,
+          "prompt": "Crestview Insurance requires that every claim _____ accompanied by an itemized bill.",
+          "options": {
+            "A": "is",
+            "B": "being",
+            "C": "be",
+            "D": "to be"
+          },
+          "answer": "C",
+          "explanation": "require that + 主詞 + 原形動詞（Day 65），被動就是 be accompanied。"
+        },
+        {
+          "id": 13,
+          "prompt": "The clinic has extended its weekday hours until 8:00 P.M. _____, it will no longer be open on Sundays.",
+          "options": {
+            "A": "Therefore",
+            "B": "Similarly",
+            "C": "For example",
+            "D": "However"
+          },
+          "answer": "D",
+          "explanation": "平日延長、週日卻不開，前後是轉折關係，用 However（Day 64 連接副詞）。"
+        },
+        {
+          "id": 14,
+          "prompt": "Your coverage will remain in effect _____ your premium is paid by the first day of each month.",
+          "options": {
+            "A": "as long as",
+            "B": "so that",
+            "C": "even though",
+            "D": "whereas"
+          },
+          "answer": "A",
+          "explanation": "保費按時繳「只要…就」保障有效，用 as long as（＝provided that）；so that 表目的、even though 表讓步。"
+        },
+        {
+          "id": 15,
+          "prompt": "_____ you need to cancel your appointment, please let us know at least 24 hours in advance.",
+          "options": {
+            "A": "Had",
+            "B": "Should",
+            "C": "Were",
+            "D": "Unless"
+          },
+          "answer": "B",
+          "explanation": "Should + 主詞 + 原形 = If you should need…（萬一）；Had 要接 p.p.、Were 後不能接 you need，Unless 語意不合。（規則 5）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which sentence best fits blank [1]?",
+          "options": {
+            "A": "Our physicians have more than 50 years of combined experience.",
+            "B": "As a result, you will no longer need to call our office during business hours.",
+            "C": "The fee was waived for all patients last year.",
+            "D": "Please arrive 15 minutes early for your vaccination."
+          },
+          "answer": "B",
+          "explanation": "前一句說可以隨時在網路上預約、改期、取消，As a result 接「不必再在上班時間打電話」，因果連貫。其他句子與線上預約無關。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which option best completes blank [2]?",
+          "options": {
+            "A": "charge",
+            "B": "have charged",
+            "C": "will be charged",
+            "D": "charging"
+          },
+          "answer": "C",
+          "explanation": "從 9 月 1 日起的未來規定，且病患是「被收費」，用未來被動 will be charged。"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "should upload",
+            "B": "should have uploaded",
+            "C": "had uploaded",
+            "D": "uploading"
+          },
+          "answer": "A",
+          "explanation": "before your next visit 是對未來的提醒，用 should + 原形 upload；should have uploaded 是對過去的後悔。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which option best completes blank [4]?",
+          "options": {
+            "A": "Similarly",
+            "B": "Nevertheless",
+            "C": "Meanwhile",
+            "D": "Otherwise"
+          },
+          "answer": "D",
+          "explanation": "「請更新保險資料，否則理賠可能被拒」，用 Otherwise（否則）。"
+        }
+      ]
+    },
+    {
+      "id": "day-67-quiz",
+      "title": "Day 67 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The plan pays 80 percent of covered costs once the annual _____ has been met.",
+          "options": {
+            "A": "premium",
+            "B": "beneficiary",
+            "C": "pharmacy",
+            "D": "deductible"
+          },
+          "answer": "D",
+          "explanation": "has been met 搭配 deductible（自付額達到後保險才開始給付）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Before the surgery, the patient must sign a _____ form confirming that the risks have been explained.",
+          "options": {
+            "A": "consent",
+            "B": "referral",
+            "C": "itemized",
+            "D": "outpatient"
+          },
+          "answer": "A",
+          "explanation": "確認已被告知風險而簽的是 consent form（同意書）。"
+        },
+        {
+          "id": 3,
+          "prompt": "Children under the age of 26 can be listed as _____ on a parent's health insurance plan.",
+          "options": {
+            "A": "physicians",
+            "B": "receptionists",
+            "C": "dependents",
+            "D": "specialists"
+          },
+          "answer": "C",
+          "explanation": "列在父母保單上的子女是 dependents（眷屬、受扶養人）。"
+        },
+        {
+          "id": 4,
+          "prompt": "The procedure was performed on an _____ basis, so the patient went home the same day.",
+          "options": {
+            "A": "in-network",
+            "B": "outpatient",
+            "C": "out-of-pocket",
+            "D": "annual"
+          },
+          "answer": "B",
+          "explanation": "當天回家、不用住院＝outpatient（門診）。"
+        },
+        {
+          "id": 5,
+          "prompt": "Some older policies excluded _____ conditions, meaning illnesses diagnosed before the policy began.",
+          "options": {
+            "A": "pre-existing",
+            "B": "confidential",
+            "C": "itemized",
+            "D": "annual"
+          },
+          "answer": "A",
+          "explanation": "投保前就有的疾病＝pre-existing conditions（既往症）。"
+        },
+        {
+          "id": 6,
+          "prompt": "All patient records are kept strictly _____ and are shared only with the patient's consent.",
+          "options": {
+            "A": "deductible",
+            "B": "premium",
+            "C": "prescription",
+            "D": "confidential"
+          },
+          "answer": "D",
+          "explanation": "病歷只有經同意才分享＝confidential（機密的）。"
+        },
+        {
+          "id": 7,
+          "prompt": "You _____ have paid the full amount at the front desk; the clinic was supposed to bill your insurer directly.",
+          "options": {
+            "A": "must",
+            "B": "need not",
+            "C": "ought",
+            "D": "had better"
+          },
+          "answer": "B",
+          "explanation": "「其實不必付（但已經付了）」用 need not have + p.p.；must have paid 是推論，語意不合；ought 要接 to。"
+        },
+        {
+          "id": 8,
+          "prompt": "The pharmacy _____ fill your prescription until your physician confirms the dosage.",
+          "options": {
+            "A": "needs not",
+            "B": "must have",
+            "C": "cannot",
+            "D": "is supposed"
+          },
+          "answer": "C",
+          "explanation": "醫師確認劑量前「不能」配藥，用 cannot + 原形；needs not 文法錯誤（應為 need not）。"
+        },
+        {
+          "id": 9,
+          "prompt": "Out-of-network visits are considerably _____ expensive than in-network visits.",
+          "options": {
+            "A": "more",
+            "B": "most",
+            "C": "much",
+            "D": "very"
+          },
+          "answer": "A",
+          "explanation": "有 than 用比較級 more expensive，considerably 修飾比較級（Day 66 規則 3）。"
+        },
+        {
+          "id": 10,
+          "prompt": "The hospital agreed to _____ the late payment fee because the delay was caused by its own billing error.",
+          "options": {
+            "A": "wave",
+            "B": "weigh",
+            "C": "waver",
+            "D": "waive"
+          },
+          "answer": "D",
+          "explanation": "waive the fee ＝ 免除費用；wave 是揮手，拼字陷阱。"
+        },
+        {
+          "id": 11,
+          "prompt": "A clinic receptionist says, \"You'll need to drop off the signed consent form before your procedure on Monday. Our office closes at noon on Fridays.\" What does she imply?",
+          "options": {
+            "A": "The procedure will have to be rescheduled.",
+            "B": "The listener should bring the form by Friday morning.",
+            "C": "The clinic is open on weekends.",
+            "D": "The form can be e-mailed instead."
+          },
+          "answer": "B",
+          "explanation": "週一前要交表，又提醒週五中午就關門，言外之意是最晚週五上午要送來（Part 4 意圖題）。"
+        },
+        {
+          "id": 12,
+          "prompt": "A plan has a $400 deductible and then pays 70 percent of covered costs. If a patient who has not paid any of the deductible receives a $1,000 bill, how much must the patient pay?",
+          "options": {
+            "A": "$180",
+            "B": "$600",
+            "C": "$580",
+            "D": "$700"
+          },
+          "answer": "C",
+          "explanation": "先自付 $400，剩下 $600 自付 30%＝$180，合計 $400 + $180 = $580。"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "must not 是禁止、need not 是不必，別搞混；對過去用 have + p.p.：should have 早該、must have 一定已經、need not have 其實不必；被要求用 be required to（不能說 are necessary to），主詞是事情就用被動 must be met；正式通知的 Should you need to … 等於 If you should …。Part 4 語音留言先抓四件事：誰打來、為什麼、要你做什麼、期限，圖表題用條件排除（同一位醫師＋下午 → 週三 4:15）。Part 7 給付題先算剩下的自付額，再算比例：$200 + ($330 × 20%) = $266；網內預防保健 100% 給付、不扣自付額。",
+  "nextDay": "辦公室搬遷與不動產／Part 7 三篇時序推論"
+}
