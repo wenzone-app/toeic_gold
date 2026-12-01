@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 68,
+  "title": "辦公室搬遷與不動產、Part 7 三篇時序推論",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 68 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 68 學習概覽",
+      "markdown": "- 辦公室搬遷與不動產 30 字：relocation、lessee / lessor、move-in date、floor space、walk-through、building permit、downtime、forwarding address、key card 等搬遷與租賃高頻字\n- 文法：完成式與時間先後，過去完成式（had + p.p.）、未來完成式（will have + p.p.）、時間子句用現在式代替未來、since / for 與現在完成式、by / until / prior to 與 No sooner / Hardly 倒裝\n- Listening：Part 3 搬家公司確認時程與貨梯問題、Part 4 搬遷公告＋樓層圖表題、Part 4 不動產仲介語音留言的說話者意圖題\n- Part 7：搬遷備忘錄＋物業經理 Email＋改期通知，練習三篇時序推論（哪一天改了、哪個期限沒變、誰先誰後）\n- 完成 50 題後，把錯題分成「時序判讀錯（改期後日期、期限不變、先後順序）」與「時態錯（had p.p. / will have p.p. / 時間子句用 will）」兩類\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| relocation | 搬遷；遷址 | the relocation of our headquarters to Calloway Street |\n| headquarters | 總部 | move the company headquarters downtown |\n| commercial property | 商用不動產 | lease a commercial property near the station |\n| real estate agent | 不動產仲介 | a real estate agent specializing in office space |\n| property manager | 物業經理；大樓管理人 | contact the property manager about elevator access |\n| lessee | 承租人 | the lessee is responsible for interior repairs |\n| lessor | 出租人 | the lessor must approve any structural changes |\n| rent increase | 租金調漲 | a six percent rent increase upon renewal |\n| move-in date | 遷入日期 | confirm the move-in date with the building manager |\n| floor space | 樓地板面積 | 10,000 square feet of floor space |\n| office layout | 辦公室配置 | finalize the office layout before the move |\n| moving company | 搬家公司 | hire a moving company for the weekend |\n| pack up | 打包；收拾 | pack up personal items by Thursday afternoon |\n| storage unit | 倉儲空間 | keep extra furniture in a storage unit |\n| furnishings | 家具陳設 | new furnishings for the reception area |\n| fixtures | 固定裝置（燈具、水槽等） | install lighting fixtures on the seventh floor |\n| walk-through | （交屋前）現場巡檢 | a final walk-through with the property manager |\n| building permit | 建築許可 | the building permit was approved last Tuesday |\n| contractor | 承包商 | the contractor will finish the renovation by May |\n| open-plan | 開放式（無隔間）的 | an open-plan office with shared desks |\n| parking space | 停車位 | each tenant is assigned two parking spaces |\n| proximity | 鄰近 | in close proximity to the subway station |\n| vicinity | 附近地區 | restaurants in the immediate vicinity |\n| occupy | 占用；使用（空間） | the firm has occupied the fifth floor since 2014 |\n| terminate | 終止（合約） | terminate the lease with 90 days' notice |\n| renew | 續約；更新 | renew the lease for another five years |\n| appraisal | （不動產）估價 | an independent appraisal of the building |\n| downtime | 停機時間 | minimize system downtime during the move |\n| forwarding address | 轉寄地址 | provide a forwarding address to the post office |\n| key card | 門禁卡 | new key cards will be issued at reception |"
+    },
+    {
+      "title": "② 今日文法｜完成式與時間先後",
+      "markdown": "主題：**完成式與時間先後：過去完成式、未來完成式、時間子句的現在式、since / for、by / until / prior to 與 No sooner / Hardly 倒裝**\n\n### 規則 1｜過去完成式 had + p.p.：兩件過去的事，比較早的那件\n\n過去有兩個動作時，先發生的用 had + p.p.。最常見的訊號是 By the time + 過去式，主句就用過去完成式；before / after 本身已表示先後，也可以只用過去式，但 by the time 後面接過去式時主句幾乎一定是 had + p.p.。\n\n> By the time the movers arrived, the staff had already packed up all their files.\n\n### 規則 2｜未來完成式 will have + p.p.：到未來某個時間點「已經完成」\n\n看到 by + 未來時間（by the end of next week、by March 31）或 by the time + 現在式，主句用 will have + p.p.。若強調到那時「已經持續多久」，用 will have been + V-ing。\n\n> By the end of next week, the contractors will have installed all the new lighting fixtures.\n\n### 規則 3｜時間與條件子句用現在式（或現在完成式）表示未來\n\nonce、as soon as、after、before、until、when、by the time、if 帶出的副詞子句，即使講未來也不用 will：once the permit is issued、as soon as the inspection has been completed。主句才用 will。\n\n> Once the building permit is approved, work on the new lobby will begin.\n\n### 規則 4｜since + 起點 / for + 一段時間：搭配現在完成式\n\nsince 2014、since last month 是「起點」，for three weeks、for twelve years 是「期間」，兩者都搭配 have + p.p. 或 have been + V-ing。during 只說「在某段期間內」，不能代替 for 表示持續多久。\n\n> The firm has occupied the fifth floor since 2014, and its real estate agent has been looking for a new space for three weeks.\n\n### 規則 5｜by vs. until、prior to / following，以及 No sooner / Hardly 倒裝\n\nby 是「最晚在…之前完成」（pack up by Friday），until 是「一直持續到…」（keep your old key card until Monday）。prior to 等於 before、following 等於 after，後面接名詞或 V-ing。No sooner had + 主詞 + p.p. … than、Hardly had + 主詞 + p.p. … when 表示「一…就…」，句首否定詞要倒裝。\n\n> No sooner had we signed the lease than the lessor announced a rent increase."
+    },
+    {
+      "title": "03 Listening｜Confirming the Moving Schedule",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Darnell. It's Priya Shah from Lockhart Moving. I'm calling to go over the schedule for your office move to the Harmon Building. Man: Thanks, Priya. As you know, our lease at the current location ends on the thirtieth, so everything has to be out by then. Woman: Right. Our crew will pack up the furniture and files on Friday the twenty-fourth, and we'll move everything over the weekend. By the time your staff arrive on Monday morning, the desks will have been set up according to the office layout you sent us. Man: Great. One concern, though. The manager at the Harmon Building told me that the freight elevator is reserved for another tenant on Saturday morning. Woman: Hmm, that would slow us down. Let me call the property manager directly and see if we can book it for Saturday afternoon and Sunday instead. I'll let you know by tomorrow."
+    },
+    {
+      "title": "04 Listening｜Announcement: Moving to the Harmon Building",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Harmon Building — Floor Directory\n\n| Floor | Department |\n|---|---|\n| 3 | Customer Support |\n| 4 | Finance and Accounting |\n| 5 | Marketing |\n| 6 | Executive Offices |\n\n聽力稿：\n\n> Good morning, everyone. This is Fiona Clarke from Facilities with an update on our move to the Harmon Building. First, the good news: the building permit for the renovation work on our new floors was approved last Tuesday, and the contractors have already finished most of the work. By the end of next week, they will have installed all the new lighting fixtures. As you can see on the directory I e-mailed you this morning, each department will have its own floor. However, there's been one change since that directory was prepared. Because the Finance team needs to be close to the executive offices, Finance and Marketing will switch floors. Marketing will move into the larger open-plan area on the fourth floor. And they have been asking for more meeting space. Second, please pack up your personal items by Thursday afternoon. Boxes and labels are available in the supply room. Finally, your new key cards will be handed out at the reception desk on Monday. Until you have received yours, you won't be able to enter the parking garage, so you may want to take the train that day."
+    },
+    {
+      "title": "05 Listening｜Voicemail from a Real Estate Agent",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Hi, Ms. Novak. This is Gareth Lim from Brightway Commercial Realty, following up on the three properties we toured on Wednesday. I've just heard from the owner of the Elm Street property, and unfortunately it was leased to another company yesterday, so that one's off the list. Of the two remaining options, the space in Kingsley Tower has more floor space, but as you pointed out, it's a fifteen-minute walk from the nearest subway station. Well, the city is opening a new station right next to the building in March. That's before your planned move-in date of April first. The other option, on Dunmore Avenue, is cheaper, but the owner told me that the rent will increase by six percent if you renew the lease after the first two years. If you're still interested in Kingsley Tower, I'd suggest submitting an application by Friday, because another firm has scheduled a viewing for next Monday. Give me a call at 555-0192, and I'll send you the forms."
+    },
+    {
+      "title": "⑥ Reading｜Memo, Property Manager's E-mail, and Schedule Change",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Memo\n\n> FAIRHAVEN ANALYTICS — Internal Memo\n>\n> To: All Staff\n> From: Elena Vasquez, Director of Operations\n> Date: February 3\n> Subject: Relocation timeline\n>\n> As announced last month, we have secured a five-year lease on the sixth and seventh floors of 18 Calloway Street. Our current lease expires on Tuesday, March 31, and the relocation will take place in three stages.\n>\n> **Stage 1 — IT systems (Saturday, March 14, to Sunday, March 15):** Servers will be moved over the weekend. All systems, including e-mail, will be unavailable from 8:00 A.M. on Saturday until 6:00 P.M. on Sunday.\n>\n> **Stage 2 — Research team (Saturday, March 21):** The Research team will move first and begin working at the new office the following Monday.\n>\n> **Stage 3 — All other departments (Saturday, March 28)**\n>\n> Employees must pack up their desks by noon on the Friday before their department's moving day. Boxes will be delivered to each floor one week in advance.\n\n用途：參考文件\n\n### E-mail from the Property Manager\n\n> From: Owen Kirkland, Property Manager, 18 Calloway Street\n> To: Elena Vasquez\n> Date: February 20\n> Subject: Freight elevator and seventh-floor kitchen\n>\n> Dear Ms. Vasquez,\n>\n> I am writing to let you know that the freight elevator will be closed all day on Saturday, March 21, for its annual safety inspection. Tenants are not permitted to move furniture in the passenger elevators. The freight elevator is available to you on Sunday, March 22, if that would work for your team.\n>\n> In addition, the contractor has informed me that the fixtures for the seventh-floor kitchen will not be installed until Wednesday, March 25. The rest of your space will be ready as planned.\n>\n> Best regards,\n> Owen Kirkland\n\n用途：參考文件\n\n### E-mail to the Research Team\n\n> From: Elena Vasquez\n> To: Research Team\n> Date: February 23\n> Subject: Change to our moving day\n>\n> Hi everyone,\n>\n> Because of a scheduled elevator inspection, the Research team's move has been rescheduled to the following day. The deadline for packing up your desks remains the same, and you will still start working at Calloway Street on Monday, March 23.\n>\n> Please note that the seventh-floor kitchen will not be usable during your first few days there, so lunch will be catered until it is ready. If you have any dietary requirements, please let me know by March 13.\n>\n> Thank you,\n> Elena\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Our Valued Clients\n> From: Delgado & Wren Accounting\n> Date: April 6\n> Subject: Our new office\n>\n> We are pleased to announce that Delgado & Wren Accounting will be moving to a larger office at 240 Bayview Road on Monday, May 4. Our current office, which we [1] _____ since 2014, can no longer accommodate our growing team.\n>\n> [2] _____ the move, our office will be closed on Friday, May 1. Please send all documents to our new address from April 27 onward. Any mail sent to our old address will be [3] _____ to Bayview Road for six months.\n>\n> The new office is located just two blocks from Bayview Station, and free parking is available for clients in the building's garage. [4] _____"
+    },
+    {
+      "title": "⑨ Day 68 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 65、Day 66、Day 67**，並延伸到今天的辦公室搬遷與不動產主題。\n\n### 複習重點\n- Day 65：require that + 原形動詞；今天小考第 11 題 The lease requires that the lessee notify（不是 notifies）\n- Day 66：比較級強調用 considerably / much / far，不用 very；今天小考第 10 題 considerably larger than\n- Day 67：must not（禁止）≠ need not（不必）；今天小考第 9 題 Tenants must not remove the built-in fixtures\n- 今日文法：by the time + 過去式 → 主句 had + p.p.；by + 未來時間 → will have + p.p.；once / as soon as 子句用現在式；since + 起點、for + 期間配現在完成式；by（期限）≠ until（持續）；No sooner had … than、Hardly had … when\n- Part 4 圖表題：先看圖表，再聽「有沒有改變」：Finance 與 Marketing 對調 → Finance 在 5 樓，不是圖表上的 4 樓\n- Part 4 意圖題：「the city is opening a new station right next to the building」= 回應聽者先前對交通不便的顧慮\n- Part 7 三篇時序推論：原定 3/21（週六）→ 貨梯檢查 → 改到隔天 3/22（週日）；打包期限「搬家日前的週五中午」仍是 3/20；廚房 3/25 才裝好，研究團隊 3/23 上班前兩天沒有廚房；其他部門 3/28 搬，已在廚房完工之後、舊約 3/31 到期之前\n\n### 錯題標籤\n- `G`：Grammar\n- `TENSE`：Perfect Tenses (had p.p. / will have p.p.)\n- `TIME`：Time Clauses (once / as soon as + present)\n- `PREP`：by / until / since / for / prior to\n- `INV`：No sooner / Hardly Inversion\n- `MODAL`：Modal Verbs (must not / need not)\n- `COMP`：Comparatives\n- `L`：Listening\n- `GRAPH`：Graphic Question (changed information)\n- `INTENT`：Speaker's Intent\n- `SEQ`：Timeline / Sequence Inference\n- `I`：Information Integration\n- `PARA`：Paraphrase / Synonym\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，用 lessee、lessor、move-in date、walk-through、downtime、forwarding address 各寫一句辦公室搬遷情境的句子。\n- 完成式造句：By the time + 過去式（主句 had + p.p.）、By the end of next month + will have + p.p.、Once + 現在式、since 與 for 各一句，再寫一句 No sooner had … than。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；把 once the permit will be issued、until Friday at noon（期限）、during three weeks 這類錯誤改正並寫出原因。\n- Part 4 圖表題練習：重聽搬遷公告，寫下「圖表原本寫什麼 → 說話者改了什麼 → 正確答案」三行筆記，說明為什麼 Finance 在 5 樓。\n- Reading 時序表：把三篇文件的日期整理成一條時間軸（2/3、2/20、2/23、3/13、3/14–15、3/20、3/22、3/23、3/25、3/28、3/31），標出哪些日期被改、哪些沒變。\n- Day 68 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 69 媒體公關與新聞稿字彙（press release、spokesperson、media coverage、embargo、launch）與 Part 6 句子插入。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "relocation",
+      "meaning": "搬遷；遷址",
+      "phrase": "the relocation of our headquarters to Calloway Street"
+    },
+    {
+      "id": 2,
+      "word": "headquarters",
+      "meaning": "總部",
+      "phrase": "move the company headquarters downtown"
+    },
+    {
+      "id": 3,
+      "word": "commercial property",
+      "meaning": "商用不動產",
+      "phrase": "lease a commercial property near the station"
+    },
+    {
+      "id": 4,
+      "word": "real estate agent",
+      "meaning": "不動產仲介",
+      "phrase": "a real estate agent specializing in office space"
+    },
+    {
+      "id": 5,
+      "word": "property manager",
+      "meaning": "物業經理；大樓管理人",
+      "phrase": "contact the property manager about elevator access"
+    },
+    {
+      "id": 6,
+      "word": "lessee",
+      "meaning": "承租人",
+      "phrase": "the lessee is responsible for interior repairs"
+    },
+    {
+      "id": 7,
+      "word": "lessor",
+      "meaning": "出租人",
+      "phrase": "the lessor must approve any structural changes"
+    },
+    {
+      "id": 8,
+      "word": "rent increase",
+      "meaning": "租金調漲",
+      "phrase": "a six percent rent increase upon renewal"
+    },
+    {
+      "id": 9,
+      "word": "move-in date",
+      "meaning": "遷入日期",
+      "phrase": "confirm the move-in date with the building manager"
+    },
+    {
+      "id": 10,
+      "word": "floor space",
+      "meaning": "樓地板面積",
+      "phrase": "10,000 square feet of floor space"
+    },
+    {
+      "id": 11,
+      "word": "office layout",
+      "meaning": "辦公室配置",
+      "phrase": "finalize the office layout before the move"
+    },
+    {
+      "id": 12,
+      "word": "moving company",
+      "meaning": "搬家公司",
+      "phrase": "hire a moving company for the weekend"
+    },
+    {
+      "id": 13,
+      "word": "pack up",
+      "meaning": "打包；收拾",
+      "phrase": "pack up personal items by Thursday afternoon"
+    },
+    {
+      "id": 14,
+      "word": "storage unit",
+      "meaning": "倉儲空間",
+      "phrase": "keep extra furniture in a storage unit"
+    },
+    {
+      "id": 15,
+      "word": "furnishings",
+      "meaning": "家具陳設",
+      "phrase": "new furnishings for the reception area"
+    },
+    {
+      "id": 16,
+      "word": "fixtures",
+      "meaning": "固定裝置（燈具、水槽等）",
+      "phrase": "install lighting fixtures on the seventh floor"
+    },
+    {
+      "id": 17,
+      "word": "walk-through",
+      "meaning": "（交屋前）現場巡檢",
+      "phrase": "a final walk-through with the property manager"
+    },
+    {
+      "id": 18,
+      "word": "building permit",
+      "meaning": "建築許可",
+      "phrase": "the building permit was approved last Tuesday"
+    },
+    {
+      "id": 19,
+      "word": "contractor",
+      "meaning": "承包商",
+      "phrase": "the contractor will finish the renovation by May"
+    },
+    {
+      "id": 20,
+      "word": "open-plan",
+      "meaning": "開放式（無隔間）的",
+      "phrase": "an open-plan office with shared desks"
+    },
+    {
+      "id": 21,
+      "word": "parking space",
+      "meaning": "停車位",
+      "phrase": "each tenant is assigned two parking spaces"
+    },
+    {
+      "id": 22,
+      "word": "proximity",
+      "meaning": "鄰近",
+      "phrase": "in close proximity to the subway station"
+    },
+    {
+      "id": 23,
+      "word": "vicinity",
+      "meaning": "附近地區",
+      "phrase": "restaurants in the immediate vicinity"
+    },
+    {
+      "id": 24,
+      "word": "occupy",
+      "meaning": "占用；使用（空間）",
+      "phrase": "the firm has occupied the fifth floor since 2014"
+    },
+    {
+      "id": 25,
+      "word": "terminate",
+      "meaning": "終止（合約）",
+      "phrase": "terminate the lease with 90 days' notice"
+    },
+    {
+      "id": 26,
+      "word": "renew",
+      "meaning": "續約；更新",
+      "phrase": "renew the lease for another five years"
+    },
+    {
+      "id": 27,
+      "word": "appraisal",
+      "meaning": "（不動產）估價",
+      "phrase": "an independent appraisal of the building"
+    },
+    {
+      "id": 28,
+      "word": "downtime",
+      "meaning": "停機時間",
+      "phrase": "minimize system downtime during the move"
+    },
+    {
+      "id": 29,
+      "word": "forwarding address",
+      "meaning": "轉寄地址",
+      "phrase": "provide a forwarding address to the post office"
+    },
+    {
+      "id": 30,
+      "word": "key card",
+      "meaning": "門禁卡",
+      "phrase": "new key cards will be issued at reception"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Confirming the Moving Schedule",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the conversation mainly about?",
+          "options": {
+            "A": "Hiring a new property manager",
+            "B": "The schedule for an office move",
+            "C": "The cost of renting a storage unit",
+            "D": "Renovations to a reception area"
+          },
+          "answer": "B",
+          "explanation": "女子一開頭就說 I'm calling to go over the schedule for your office move，整段在談搬遷時程。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why must the move be completed by the thirtieth?",
+          "options": {
+            "A": "The moving company is fully booked after that date.",
+            "B": "New employees will start work on that day.",
+            "C": "An inspection has been scheduled for that day.",
+            "D": "The company's current lease ends on that date."
+          },
+          "answer": "D",
+          "explanation": "男子說 our lease at the current location ends on the thirtieth, so everything has to be out by then，租約到期是原因。"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman most likely do next?",
+          "options": {
+            "A": "Contact a property manager about an elevator",
+            "B": "Send the man a revised office layout",
+            "C": "Ask her crew to work on Friday night",
+            "D": "Reserve a larger moving truck"
+          },
+          "answer": "A",
+          "explanation": "貨梯週六上午被別的租戶預約，女子說 Let me call the property manager directly and see if we can book it…，下一步是聯絡物業經理訂貨梯。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Announcement: Moving to the Harmon Building",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "According to the speaker, what happened last Tuesday?",
+          "options": {
+            "A": "New key cards were issued.",
+            "B": "A building permit was approved.",
+            "C": "The lighting fixtures were installed.",
+            "D": "A floor directory was printed."
+          },
+          "answer": "B",
+          "explanation": "the building permit for the renovation work … was approved last Tuesday。燈具要到下週末才會裝好（will have installed）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. On which floor will the Finance team work?",
+          "options": {
+            "A": "The third floor",
+            "B": "The fourth floor",
+            "C": "The fifth floor",
+            "D": "The sixth floor"
+          },
+          "answer": "C",
+          "explanation": "圖表上 Finance 在 4 樓、Marketing 在 5 樓，但說話者說 Finance and Marketing will switch floors，Marketing 搬到 4 樓，所以 Finance 在 5 樓，也更靠近 6 樓的主管辦公室。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"And they have been asking for more meeting space\"?",
+          "options": {
+            "A": "To explain why a change will benefit a team",
+            "B": "To apologize for a shortage of meeting rooms",
+            "C": "To ask listeners to submit room requests",
+            "D": "To announce that a meeting has been postponed"
+          },
+          "answer": "A",
+          "explanation": "前一句說 Marketing 會搬到較大的 open-plan 區域，接著說他們一直想要更多開會空間，意思是這個變動對 Marketing 也有好處。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the speaker suggest listeners do on Monday?",
+          "options": {
+            "A": "Arrive earlier than usual",
+            "B": "Pick up boxes from the supply room",
+            "C": "Return their old key cards",
+            "D": "Take public transportation"
+          },
+          "answer": "D",
+          "explanation": "拿到新門禁卡之前不能進停車場，所以 you may want to take the train that day，train 改寫成 public transportation。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Voicemail from a Real Estate Agent",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What does the speaker say about the Elm Street property?",
+          "options": {
+            "A": "Its rent has been reduced.",
+            "B": "It needs major renovations.",
+            "C": "It is close to a subway station.",
+            "D": "It is no longer available."
+          },
+          "answer": "D",
+          "explanation": "it was leased to another company yesterday, so that one's off the list，已經租出去，不再是選項。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the speaker say, \"the city is opening a new station right next to the building in March\"?",
+          "options": {
+            "A": "To explain a delay in the move-in date",
+            "B": "To respond to a concern the listener raised",
+            "C": "To recommend a different neighborhood",
+            "D": "To suggest that rents in the area will rise"
+          },
+          "answer": "B",
+          "explanation": "前一句提到 as you pointed out, it's a fifteen-minute walk from the nearest subway station，說話者接著說三月會有新站，是在回應聽者對交通不便的顧慮。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is mentioned about the Dunmore Avenue property?",
+          "options": {
+            "A": "Its rent will go up if the lease is renewed.",
+            "B": "It has the largest floor space of the three.",
+            "C": "It includes free parking spaces.",
+            "D": "It can be occupied before April 1."
+          },
+          "answer": "A",
+          "explanation": "the rent will increase by six percent if you renew the lease after the first two years，續約時租金會調漲。較大的是 Kingsley Tower。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why does the speaker recommend submitting an application by Friday?",
+          "options": {
+            "A": "The owner is leaving on a business trip.",
+            "B": "The application fee will increase next week.",
+            "C": "Another company may also want the space.",
+            "D": "The city's new station opens on Monday."
+          },
+          "answer": "C",
+          "explanation": "because another firm has scheduled a viewing for next Monday，有別家公司也在看，所以要在週五前送件。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Memo, Property Manager's E-mail, and Schedule Change",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the memo?",
+          "options": {
+            "A": "To explain the stages of a company move",
+            "B": "To announce the signing of a new lease",
+            "C": "To request feedback on an office layout",
+            "D": "To introduce a new property manager"
+          },
+          "answer": "A",
+          "explanation": "標題 Relocation timeline，內文把搬遷分成三個 Stage；新租約是 As announced last month 已經公布過的事。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the memo, what will happen on March 14 and 15?",
+          "options": {
+            "A": "Boxes will be delivered to each floor.",
+            "B": "The Research team will begin working at the new office.",
+            "C": "Employees will be unable to use e-mail for part of the time.",
+            "D": "The current lease will be renewed."
+          },
+          "answer": "C",
+          "explanation": "Stage 1 寫 All systems, including e-mail, will be unavailable from 8:00 A.M. on Saturday until 6:00 P.M. on Sunday。"
+        },
+        {
+          "id": 3,
+          "prompt": "In the memo, the word \"secured\" in paragraph 1 is closest in meaning to",
+          "options": {
+            "A": "protected",
+            "B": "locked",
+            "C": "fastened",
+            "D": "obtained"
+          },
+          "answer": "D",
+          "explanation": "secure a lease 是「取得、談成一份租約」，等於 obtain；protected、locked、fastened 是 secure 的其他意思，放在 lease 前不合。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why did Mr. Kirkland write to Ms. Vasquez?",
+          "options": {
+            "A": "To propose a rent increase",
+            "B": "To report that some equipment will be out of service",
+            "C": "To request payment of a security deposit",
+            "D": "To confirm the delivery of furnishings"
+          },
+          "answer": "B",
+          "explanation": "他通知 the freight elevator will be closed all day on Saturday, March 21, for its annual safety inspection，貨梯（設備）當天不能用；廚房燈具延後也是同類通知。"
+        },
+        {
+          "id": 5,
+          "prompt": "When will the Research team move to Calloway Street?",
+          "options": {
+            "A": "On Saturday, March 21",
+            "B": "On Friday, March 20",
+            "C": "On Sunday, March 22",
+            "D": "On Monday, March 23"
+          },
+          "answer": "C",
+          "explanation": "備忘錄原訂 3/21（週六），員工信說 rescheduled to the following day，配合物業經理提議的 Sunday, March 22。需整合三篇。"
+        },
+        {
+          "id": 6,
+          "prompt": "By what time must members of the Research team pack up their desks?",
+          "options": {
+            "A": "Noon on Friday, March 20",
+            "B": "Noon on Saturday, March 21",
+            "C": "6:00 P.M. on Sunday, March 15",
+            "D": "The end of the day on March 13"
+          },
+          "answer": "A",
+          "explanation": "備忘錄規定 by noon on the Friday before their department's moving day，員工信又說 The deadline … remains the same，搬家日前的週五仍是 3/20。3/13 是回報飲食需求的期限。"
+        },
+        {
+          "id": 7,
+          "prompt": "What is suggested about the Research team's first days at the new office?",
+          "options": {
+            "A": "They will share the floor with another company.",
+            "B": "They will not have access to parking spaces.",
+            "C": "Their e-mail accounts will be unavailable.",
+            "D": "They will not be able to use the seventh-floor kitchen."
+          },
+          "answer": "D",
+          "explanation": "研究團隊 3/23（週一）開始在新辦公室上班，物業經理說廚房燈具 3/25 才裝好，所以頭兩天不能用廚房，因此提供午餐。"
+        },
+        {
+          "id": 8,
+          "prompt": "What can be concluded about the move of the other departments?",
+          "options": {
+            "A": "It has been moved to a Sunday.",
+            "B": "It will take place after the kitchen fixtures are installed.",
+            "C": "It will require the passenger elevators.",
+            "D": "It will happen after the current lease expires."
+          },
+          "answer": "B",
+          "explanation": "其他部門 3/28 搬，晚於廚房完工的 3/25，也早於舊約到期的 3/31；文件沒說他們改期。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "By the time the movers arrived, the staff _____ all of their files into boxes.",
+          "options": {
+            "A": "packing",
+            "B": "had packed",
+            "C": "will pack",
+            "D": "have packed"
+          },
+          "answer": "B",
+          "explanation": "By the time + 過去式（arrived），主句的動作更早完成，用過去完成式 had packed。（規則 1）"
+        },
+        {
+          "id": 2,
+          "prompt": "By the end of next month, the contractor _____ the renovation of the third floor.",
+          "options": {
+            "A": "will have completed",
+            "B": "had completed",
+            "C": "completes",
+            "D": "was completing"
+          },
+          "answer": "A",
+          "explanation": "by + 未來時間點，表示到那時「已經完成」，用未來完成式 will have completed。（規則 2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Once the building permit _____, work on the new lobby will begin immediately.",
+          "options": {
+            "A": "will issue",
+            "B": "will be issued",
+            "C": "issuing",
+            "D": "is issued"
+          },
+          "answer": "D",
+          "explanation": "once 帶出的時間子句用現在式代替未來，permit 是「被核發」，用被動 is issued；will be issued 不能放在時間子句。（規則 3）"
+        },
+        {
+          "id": 4,
+          "prompt": "Mr. Ortega _____ as property manager of the Harmon Building since 2019.",
+          "options": {
+            "A": "served",
+            "B": "is serving",
+            "C": "has served",
+            "D": "will serve"
+          },
+          "answer": "C",
+          "explanation": "since + 起點，搭配現在完成式 has served。（規則 4）"
+        },
+        {
+          "id": 5,
+          "prompt": "No sooner _____ the lease than the lessor announced a rent increase.",
+          "options": {
+            "A": "we had signed",
+            "B": "had we signed",
+            "C": "did we sign",
+            "D": "we signed"
+          },
+          "answer": "B",
+          "explanation": "No sooner 放句首要倒裝，句型是 No sooner had + 主詞 + p.p. … than。（規則 5）"
+        },
+        {
+          "id": 6,
+          "prompt": "Tenants must notify the property manager in writing at least 60 days _____ to the end of the lease term.",
+          "options": {
+            "A": "before",
+            "B": "ahead",
+            "C": "until",
+            "D": "prior"
+          },
+          "answer": "D",
+          "explanation": "空格後有 to，固定搭配 prior to（＝before）；before 後面不接 to。（規則 5）"
+        },
+        {
+          "id": 7,
+          "prompt": "Employees should continue to use their old key cards _____ they receive new ones on Monday.",
+          "options": {
+            "A": "by",
+            "B": "since",
+            "C": "until",
+            "D": "during"
+          },
+          "answer": "C",
+          "explanation": "舊卡要「一直用到」拿到新卡為止，表示持續用 until；by 是期限。（規則 5）"
+        },
+        {
+          "id": 8,
+          "prompt": "All personal items must be removed from the desks _____ noon on Friday.",
+          "options": {
+            "A": "until",
+            "B": "by",
+            "C": "since",
+            "D": "while"
+          },
+          "answer": "B",
+          "explanation": "「最晚在週五中午前」完成移除，表示期限用 by。（規則 5）"
+        },
+        {
+          "id": 9,
+          "prompt": "The new headquarters is in close _____ to the airport, which will benefit employees who travel frequently.",
+          "options": {
+            "A": "proximity",
+            "B": "approach",
+            "C": "access",
+            "D": "distance"
+          },
+          "answer": "A",
+          "explanation": "in close proximity to 是固定搭配「非常接近」；access 要說 easy access to，distance 不和 close 連用成這個意思。"
+        },
+        {
+          "id": 10,
+          "prompt": "Because of the company's rapid growth, management decided to _____ the lease early and move to a larger space.",
+          "options": {
+            "A": "expire",
+            "B": "vacate",
+            "C": "terminate",
+            "D": "evict"
+          },
+          "answer": "C",
+          "explanation": "terminate the lease 是「提前終止租約」；expire 是不及物（the lease expires），vacate 的受詞是空間（vacate the premises），evict 是房東趕走房客。"
+        },
+        {
+          "id": 11,
+          "prompt": "Furniture that does not fit in the new office will be kept in a rented _____ unit until it can be sold.",
+          "options": {
+            "A": "storing",
+            "B": "stored",
+            "C": "store",
+            "D": "storage"
+          },
+          "answer": "D",
+          "explanation": "storage unit 是複合名詞「倉儲空間」。"
+        },
+        {
+          "id": 12,
+          "prompt": "The real estate agent has been showing us commercial properties _____ three weeks.",
+          "options": {
+            "A": "since",
+            "B": "during",
+            "C": "for",
+            "D": "from"
+          },
+          "answer": "C",
+          "explanation": "three weeks 是一段期間，搭配現在完成進行式用 for；since 要接起點。（規則 4）"
+        },
+        {
+          "id": 13,
+          "prompt": "An independent firm estimated the _____ value of the building at $4.2 million.",
+          "options": {
+            "A": "appraised",
+            "B": "appraising",
+            "C": "appraisal",
+            "D": "appraise"
+          },
+          "answer": "A",
+          "explanation": "修飾 value 用過去分詞 appraised（被估定的價值），appraised value 是不動產固定說法。"
+        },
+        {
+          "id": 14,
+          "prompt": "Following the _____ of the safety inspection, tenants will be allowed to use the freight elevator again.",
+          "options": {
+            "A": "complete",
+            "B": "completion",
+            "C": "completing",
+            "D": "completed"
+          },
+          "answer": "B",
+          "explanation": "the + ___ + of 中間要名詞，用 completion；following 在這裡是介系詞（＝after）。（規則 5）"
+        },
+        {
+          "id": 15,
+          "prompt": "Had the movers arrived on time, the IT team _____ the servers by noon.",
+          "options": {
+            "A": "reconnects",
+            "B": "will reconnect",
+            "C": "had reconnected",
+            "D": "would have reconnected"
+          },
+          "answer": "D",
+          "explanation": "Had + 主詞 + p.p. 是與過去事實相反的倒裝條件（＝If the movers had arrived），主句用 would have + p.p.（Day 59 假設語氣延伸）。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which option best completes blank [1]?",
+          "options": {
+            "A": "occupy",
+            "B": "have occupied",
+            "C": "will occupy",
+            "D": "are occupied"
+          },
+          "answer": "B",
+          "explanation": "since 2014 表示從過去持續到現在，用現在完成式 have occupied；are occupied 是被動，主詞 we 不合。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which option best completes blank [2]?",
+          "options": {
+            "A": "Despite",
+            "B": "Instead of",
+            "C": "In preparation for",
+            "D": "Except for"
+          },
+          "answer": "C",
+          "explanation": "因為要搬家，所以 5 月 1 日休息，表示「為了準備」用 In preparation for；Despite 是讓步，語意相反。"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "forwarded",
+            "B": "retained",
+            "C": "declined",
+            "D": "occupied"
+          },
+          "answer": "A",
+          "explanation": "寄到舊地址的郵件會被「轉寄」到新地址，用 forwarded（呼應 forwarding address）。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which sentence best fits blank [4]?",
+          "options": {
+            "A": "Our current lease will be renewed for another five years.",
+            "B": "Please note that the garage is closed to all visitors.",
+            "C": "The building permit was denied by the city last week.",
+            "D": "We look forward to welcoming you to our new office."
+          },
+          "answer": "D",
+          "explanation": "前文介紹新辦公室交通與停車，最後以「期待在新辦公室接待您」作結最自然；A 與搬家矛盾，B 與 free parking 矛盾，C 與準時搬遷不合。"
+        }
+      ]
+    },
+    {
+      "id": "day-68-quiz",
+      "title": "Day 68 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Please provide the post office with a _____ address so that your mail reaches the new office.",
+          "options": {
+            "A": "moving",
+            "B": "returning",
+            "C": "forwarding",
+            "D": "storing"
+          },
+          "answer": "C",
+          "explanation": "forwarding address 是「轉寄地址」，搬家時提供給郵局。"
+        },
+        {
+          "id": 2,
+          "prompt": "Under the agreement, the _____, who owns the building, is responsible for repairs to the roof.",
+          "options": {
+            "A": "lessee",
+            "B": "lessor",
+            "C": "occupant",
+            "D": "contractor"
+          },
+          "answer": "B",
+          "explanation": "擁有建物、把空間租出去的是 lessor（出租人）；lessee 是承租人。"
+        },
+        {
+          "id": 3,
+          "prompt": "The servers will be moved over the weekend in order to minimize _____ for our customers.",
+          "options": {
+            "A": "layout",
+            "B": "proximity",
+            "C": "appraisal",
+            "D": "downtime"
+          },
+          "answer": "D",
+          "explanation": "minimize downtime 是「減少系統停機時間」的固定搭配。"
+        },
+        {
+          "id": 4,
+          "prompt": "The new office has a(n) _____ design with no private cubicles, which encourages teamwork.",
+          "options": {
+            "A": "open-plan",
+            "B": "upfront",
+            "C": "outbound",
+            "D": "overtime"
+          },
+          "answer": "A",
+          "explanation": "沒有隔間、鼓勵合作的辦公室是 open-plan design。"
+        },
+        {
+          "id": 5,
+          "prompt": "Before the keys are returned, the tenant and the property manager will conduct a final _____ of the space.",
+          "options": {
+            "A": "check-in",
+            "B": "walk-through",
+            "C": "turnover",
+            "D": "breakthrough"
+          },
+          "answer": "B",
+          "explanation": "交屋前雙方一起逐一巡檢叫 walk-through；breakthrough 是「突破」。"
+        },
+        {
+          "id": 6,
+          "prompt": "By the time the new lease begins in April, the company _____ in its current location for twelve years.",
+          "options": {
+            "A": "will have been",
+            "B": "has been",
+            "C": "had been",
+            "D": "is"
+          },
+          "answer": "A",
+          "explanation": "by the time + 現在式（begins）指未來時間點，到那時「已經滿 12 年」用未來完成式 will have been。（規則 2）"
+        },
+        {
+          "id": 7,
+          "prompt": "All of the desks _____ before the employees arrived on Monday, so everyone was able to start working immediately.",
+          "options": {
+            "A": "assembled",
+            "B": "have been assembled",
+            "C": "will be assembled",
+            "D": "had been assembled"
+          },
+          "answer": "D",
+          "explanation": "桌子在員工到達（過去）之前就已被組好，用過去完成被動 had been assembled。（規則 1）"
+        },
+        {
+          "id": 8,
+          "prompt": "We will send you the final floor plan as soon as the architect _____ it.",
+          "options": {
+            "A": "will approve",
+            "B": "approved",
+            "C": "approves",
+            "D": "approving"
+          },
+          "answer": "C",
+          "explanation": "as soon as 子句用現在式代替未來，主詞第三人稱單數用 approves。（規則 3）"
+        },
+        {
+          "id": 9,
+          "prompt": "Tenants _____ remove any built-in fixtures, as doing so would violate the terms of the lease.",
+          "options": {
+            "A": "need not",
+            "B": "must not",
+            "C": "should have",
+            "D": "would rather"
+          },
+          "answer": "B",
+          "explanation": "移除會違反租約，是「禁止」，用 must not；need not 是「不必」（Day 67）。"
+        },
+        {
+          "id": 10,
+          "prompt": "The office on Calloway Street is _____ larger than the one the company currently occupies.",
+          "options": {
+            "A": "considerably",
+            "B": "very",
+            "C": "such",
+            "D": "most"
+          },
+          "answer": "A",
+          "explanation": "比較級 larger than 前面用 considerably / much / far 強調，不能用 very（Day 66）。"
+        },
+        {
+          "id": 11,
+          "prompt": "The lease requires that the lessee _____ the property manager before making any alterations.",
+          "options": {
+            "A": "notifies",
+            "B": "notified",
+            "C": "will notify",
+            "D": "notify"
+          },
+          "answer": "D",
+          "explanation": "require that 後面的子句用原形動詞 notify（假設語氣，Day 65）。"
+        },
+        {
+          "id": 12,
+          "prompt": "Hardly _____ into the new office when the fire alarm went off during a scheduled test.",
+          "options": {
+            "A": "had we moved",
+            "B": "we had moved",
+            "C": "did we move",
+            "D": "we moved"
+          },
+          "answer": "A",
+          "explanation": "Hardly 放句首要倒裝，句型 Hardly had + 主詞 + p.p. … when。（規則 5）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "By the time + 過去式 → 主句用 had + p.p.；by + 未來時間（或 by the time + 現在式）→ will have + p.p.；once / as soon as / until 子句講未來也用現在式；since + 起點、for + 期間配現在完成式；by 是期限、until 是持續，prior to 後面接名詞；No sooner had … than、Hardly had … when 要倒裝。Part 4 圖表題要注意說話者「改了什麼」（Finance 與 Marketing 對調 → Finance 在 5 樓）。Part 7 三篇時序推論先畫時間軸：原定 3/21 → 改到隔天 3/22，打包期限仍是 3/20 中午，3/23 上班時廚房（3/25 完工）還不能用。",
+  "nextDay": "媒體公關與新聞稿／Part 6 句子插入"
+}
