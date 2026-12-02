@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 69,
+  "title": "媒體公關與新聞稿、Part 6 句子插入",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 69 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 69 學習概覽",
+      "markdown": "- 媒體公關與新聞稿 30 字：press release、spokesperson、media coverage、embargo、press inquiry、media kit、boilerplate、retract、disclose、off the record 等公關與新聞高頻字\n- 文法：篇章銜接，指示詞 this / these / such + 名詞回指、連接副詞 however / in addition / as a result、the former / the latter 與代名詞單複數、非限定關係子句 , which 與同位語、a / the 首次提及與回指\n- Listening：Part 3 新聞稿售價錯誤與禁發期限、Part 4 記者會前簡報＋採訪時段圖表題、Part 4 記者語音留言的說話者意圖題\n- Part 6 句子插入：先看空格前後一句，找「回指線索」（this / these / also / such / 代名詞）與「邏輯線索」（however / in addition），刪去和上下文主題無關或矛盾的選項\n- 完成 50 題後，把錯題分成「篇章線索錯（回指、連接副詞、句子插入）」與「單字錯（embargo / retract / disclose / circulation 等公關字）」兩類\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| press release | 新聞稿 | issue a press release announcing the merger |\n| spokesperson | 發言人 | a company spokesperson declined to comment |\n| media coverage | 媒體報導 | the launch received extensive media coverage |\n| embargo | （新聞）禁止發布期限；禁運 | the release is under embargo until 9 A.M. Tuesday |\n| launch | 推出；發表 | the launch of a new product line |\n| press conference | 記者會 | hold a press conference at headquarters |\n| journalist | 記者 | journalists from three national newspapers |\n| correspondent | 特派員；通訊記者 | a business correspondent for the Northfield Journal |\n| publicity | 宣傳；曝光度 | generate positive publicity for the brand |\n| public relations | 公共關係（公關） | the public relations department handles all media requests |\n| statement | 聲明 | release an official statement on the recall |\n| headline | 標題；頭條 | the merger made headlines across the country |\n| circulation | 發行量 | a daily circulation of 80,000 copies |\n| publication | 刊物；出版、刊登 | prior to publication of the article |\n| editorial | 社論；編輯的 | the magazine's editorial staff |\n| press inquiry | 媒體詢問 | respond to press inquiries within one business day |\n| media kit | 媒體資料包 | download the media kit from the online press room |\n| exclusive | 獨家的；獨家報導 | an exclusive interview with the CEO |\n| reputation | 聲譽 | protect the company's reputation |\n| endorse | 背書；公開支持 | a well-known athlete endorsed the new shoes |\n| unveil | 揭幕；首度公開 | unveil a new logo at the trade show |\n| retract | 撤回（說法、報導） | the newspaper retracted the story the next day |\n| clarify | 澄清；說明 | clarify the company's position on pricing |\n| disclose | 揭露；公開 | disclose the terms of the agreement |\n| milestone | 里程碑 | reach a milestone of one million users |\n| boilerplate | （新聞稿末的）公司簡介標準段落 | update the boilerplate at the end of each release |\n| testimonial | 推薦文；顧客證言 | customer testimonials on the Web site |\n| publicist | 宣傳人員；公關專員 | hire a publicist for the book tour |\n| newsletter | 電子報；通訊 | subscribe to our monthly newsletter |\n| off the record | 不具名、不公開引用的 | speak to reporters off the record |"
+    },
+    {
+      "title": "② 今日文法｜篇章銜接與回指",
+      "markdown": "主題：**篇章銜接：this / these / such 回指、連接副詞、the former / the latter、非限定關係子句與同位語、a / the 首次提及與回指**\n\n### 規則 1｜this / these / such + 名詞：回指前一句提過的東西\n\nPart 6 句子插入最重要的線索。插入句以 This decision、These changes、Such delays 開頭時，前一句一定要出現「決定」「幾項改變」「延誤」這類內容；單複數也要對得上，this 接單數、these 接複數，such 後接單數可數名詞要用 such a。\n\n> The company will move its launch event to Lisbon. This decision was made after the original venue was double-booked.\n\n### 規則 2｜連接副詞看邏輯，而且不能當連接詞用\n\nhowever / nevertheless（轉折）、in addition / furthermore / also（補充）、therefore / as a result / consequently（因果）、otherwise（否則）、instead（取而代之）、meanwhile（同時）。它們是副詞，連接兩個完整句子時前面要用句號或分號：…; however, …。although / whereas / because 才是連接詞，可以用逗號接子句。\n\n> The press release was sent to 200 outlets; as a result, the launch received extensive media coverage.\n\n### 規則 3｜the former / the latter 與代名詞要和前文數量、性別一致\n\n前文提到兩個對象，the former 指前者、the latter 指後者；後面若再用 she / he / it 也要跟著對應。插入句若用 they / them，前文必須是複數名詞；it 只能指單數。\n\n> We interviewed Mr. Ruiz and Ms. Chen. The latter had worked as a journalist, so she was asked to lead media training.\n\n### 規則 4｜非限定關係子句「, which」可指整句；同位語補充身分\n\n逗號後的 which 可以指前面「整件事」（…, which resulted in extensive coverage），that 不能放在逗號後。人名後用逗號夾住的名詞片語是同位語（Ms. Ortiz, the company's spokesperson, …），或用 , who / , whose 補充說明。\n\n> The CEO answered every question at the press conference, which impressed many of the journalists.\n\n### 規則 5｜a / the：第一次出現用 a，回指用 the\n\n插入句若用 the + 名詞（the event、the survey），表示這東西前文已經提過；若前文沒提，插入句應該用 a / an 引入。這條常用來刪掉句子插入題的錯誤選項：選項說 The survey also found…，前文卻沒有任何調查。\n\n> Finchley Foods conducted a survey of 2,000 customers. The survey found that 78 percent prefer recyclable packaging."
+    },
+    {
+      "title": "03 Listening｜An Error in the Press Release",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Hana, do you have a minute? I just read the press release for the Aira thermostat launch that went out to journalists this morning. Woman: Sure, Tomas. It's under embargo until nine A.M. on Tuesday, so nothing should be published before then. Is something wrong? Man: Yes, the retail price. It says one hundred forty-nine dollars, but the final price that management approved last week is one hundred eighty-nine. The lower figure was from an earlier draft. Woman: Oh no. Good thing you caught it before the embargo lifts. I'll send a corrected version to everyone on our media list right away and ask them to disregard the earlier one. Could you double-check the rest of the product specifications in the meantime? Man: Of course. I'll go through them now."
+    },
+    {
+      "title": "04 Listening｜Briefing Before a Press Conference",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Media Interview Schedule — Dana Whitfield, CEO\n\n| Time | Media Outlet |\n|---|---|\n| 10:00 | Business Daily Radio |\n| 10:30 | The Harbor Tribune |\n| 11:00 | TechWave Online |\n| 11:30 | Channel 8 News |\n\n聽力稿：\n\n> Good morning, everyone. This is Marcus Bell from Public Relations. As you know, our CEO, Dana Whitfield, will hold a press conference at nine o'clock to announce the opening of our new research center in Lisbon. After the conference, she'll give individual interviews to four media outlets, as shown on the schedule I sent you yesterday. There's one change, though. The reporter from TechWave Online has another assignment at eleven, so TechWave and Channel 8 News will switch time slots. Now, the media kits, which include photographs of the Lisbon facility and a one-page fact sheet, are on the table by the entrance. Please hand one to each journalist as they sign in. And a reminder: the research budget for the new center has not been made public yet. If a reporter asks you about it, please don't comment. Simply refer the question to me."
+    },
+    {
+      "title": "05 Listening｜Voicemail from a Business Correspondent",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Hello, Ms. Adeyemi. This is Paul Ferraro, a correspondent with the Northfield Business Journal. I'm writing an article about how regional airlines are expanding their networks, and I'd like to include a comment from Coastline Air. I read your press release from last week, which says the new routes won't be announced until next month. But my deadline is Thursday at noon. If it helps, I wouldn't need the specific destinations, just a general statement about your plans for growth. The article will appear in Saturday's edition, and it'll also be posted on our Web site. You can reach me at 555-0147. Thanks."
+    },
+    {
+      "title": "⑥ Reading｜Press Release, Reporter's E-mail, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Press Release\n\n> EMBARGOED UNTIL 8:00 A.M., MONDAY, JUNE 8\n>\n> **Brightwater Cycles to Open Manufacturing Plant in Oakridge**\n>\n> PORTLAND, June 8 — Brightwater Cycles, a maker of electric bicycles, today announced plans to open a 12,000-square-meter manufacturing plant in Oakridge. The facility will create 250 jobs and is expected to begin production in September.\n>\n> \"Demand for our bicycles has more than doubled over the past two years,\" said CEO Rachel Imani. \"This plant will allow us to shorten delivery times for customers across the region.\"\n>\n> The company worked closely with local officials to secure the site, a former textile mill near the Oakridge rail yard. Renovation work began in March.\n>\n> About Brightwater Cycles: Founded in 2011, Brightwater Cycles designs and builds electric bicycles at its headquarters in Portland. Its products are sold in more than 400 stores nationwide.\n>\n> Media contact: Leo Grant, Communications Manager, press@brightwatercycles.com\n\n用途：參考文件\n\n### Reporter's E-mail\n\n> From: Simone Park, Business Reporter, Oakridge Gazette\n> To: Leo Grant\n> Date: June 8, 10:05 A.M.\n> Subject: Oakridge plant\n>\n> Dear Mr. Grant,\n>\n> I am preparing an article on Brightwater's new plant for Wednesday's edition of the Gazette. I would like to interview Ms. Imani, either in person or by phone, before 5:00 P.M. on Tuesday.\n>\n> I also noticed a discrepancy. Your press release mentions 250 jobs, but a statement issued by the mayor's office this morning puts the number at 300. Could you clarify which figure is correct?\n>\n> Finally, I would appreciate a photo of the site that we could publish with the article.\n>\n> Best regards,\n> Simone Park\n\n用途：參考文件\n\n### Communications Manager's Reply\n\n> From: Leo Grant\n> To: Simone Park\n> Date: June 8, 2:40 P.M.\n> Subject: RE: Oakridge plant\n>\n> Dear Ms. Park,\n>\n> Thank you for your interest in our announcement. Both figures are accurate. The 250 jobs mentioned in our release are full-time positions. In addition, we expect to hire about 50 seasonal workers each year for our busiest months, April through July. The mayor's office included these positions in its total.\n>\n> Ms. Imani is traveling this week, but she can speak with you by phone tomorrow at 11:00 A.M.\n>\n> High-resolution photos of the former mill and of the planned interior are available in the press room section of our Web site. Please note that the interior images are artist's renderings and should be labeled as such.\n>\n> Best regards,\n> Leo Grant\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> FOR IMMEDIATE RELEASE\n>\n> Media contact: Joanna Reyes, press@finchleyfoods.com\n>\n> **Finchley Foods to Switch to Fully Recyclable Packaging**\n>\n> LEEDS, 14 October — Finchley Foods announced today that all of its snack products will be sold in fully recyclable packaging by the end of next year. The change [1] _____ three years of research with packaging engineers at Northgate University.\n>\n> [2] _____ Customers who return empty wrappers to participating supermarkets will earn points through the Finchley Rewards program. [3] _____, the company plans to publish an annual report showing how much packaging has been collected.\n>\n> \"Our customers have told us that sustainability matters to them,\" said CEO Martin Hale. \"This [4] _____ is our response.\""
+    },
+    {
+      "title": "⑨ Day 69 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 66、Day 67、Day 68**，並延伸到今天的媒體公關與新聞稿主題。\n\n### 複習重點\n- Day 65：require that + 原形動詞；今天小考第 11 題 The policy requires that every press release be approved\n- Day 66：比較級強調用 far / much / considerably，不用 very；今天小考第 10 題 far more journalists than\n- Day 67：must not（禁止）≠ need not（不必）；今天小考第 9 題 Employees must not discuss the merger with reporters\n- Day 68：By the time + 過去式 → 主句 had + p.p.（小考第 8 題）；until / once 時間子句用現在式（Part 5 第 3 題 until the embargo lifts）；No sooner had … than（Part 5 第 13 題）\n- 今日文法：this / these / such 回指前句；however / in addition / as a result 是副詞，前面用分號或句號；the former / the latter；逗號後用 which 不用 that；a 首次提及、the 回指\n- Part 6 句子插入：Finchley Foods 文章空格 [2] 後面是「退回包材可累積點數」，插入句必須先引出 collection program；also 表示「除了改包裝，還另外…」\n- Part 4 圖表題：TechWave 與 Channel 8 對調 → TechWave 在 11:30，不是圖表上的 11:00\n- Part 4 意圖題：「But my deadline is Thursday at noon」= 等不到下個月正式公布，需要盡快回應\n- Part 7 三篇整合：250（全職）＋約 50（季節性）≈ 300（市長辦公室數字）；6/8 是週一，「tomorrow 11 A.M.」= 週二上午，趕得上 Park 週二下午 5 點的期限；Park 的 Email 10:05 寄出，在 8:00 解禁之後\n\n### 錯題標籤\n- `G`：Grammar\n- `REF`：Reference Words (this / these / such / the former / the latter)\n- `CONN`：Conjunctive Adverbs (however / in addition / as a result)\n- `REL`：Relative Clauses (, which / , who / whose)\n- `INS`：Sentence Insertion\n- `TENSE`：Perfect Tenses / Time Clauses\n- `MODAL`：Modal Verbs (must not / need not)\n- `COMP`：Comparatives\n- `L`：Listening\n- `GRAPH`：Graphic Question (changed information)\n- `INTENT`：Speaker's Intent\n- `I`：Information Integration\n- `SEQ`：Timeline / Sequence Inference\n- `PARA`：Paraphrase / Synonym\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，用 press release、embargo、spokesperson、press inquiry、retract、disclose、off the record 各寫一句公關情境的句子。\n- 篇章銜接造句：寫兩句一組的短文 4 組，第二句分別以 This decision、These changes、As a result、The latter 開頭，確認回指對象和單複數正確。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；把 …, however we、…, that resulted in、Of the two, the later 這類錯誤改正並寫出原因。\n- Part 6 句子插入練習：把今天 Part 6 文章的 [2] 四個選項逐一放回原文，各寫一句說明「為什麼通順 / 為什麼斷掉」（找出 also、the、代名詞線索）。\n- Reading 整合表：列出 250 / 50 / 300、6/8 08:00、6/8 10:05、6/8 14:40、6/9 11:00、週二 17:00、週三刊出，標出每個數字或時間出自哪一篇。\n- Day 69 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 70 第十週整合，把 Day 64–69 錯題本中各標籤的錯題數統計出來。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "press release",
+      "meaning": "新聞稿",
+      "phrase": "issue a press release announcing the merger"
+    },
+    {
+      "id": 2,
+      "word": "spokesperson",
+      "meaning": "發言人",
+      "phrase": "a company spokesperson declined to comment"
+    },
+    {
+      "id": 3,
+      "word": "media coverage",
+      "meaning": "媒體報導",
+      "phrase": "the launch received extensive media coverage"
+    },
+    {
+      "id": 4,
+      "word": "embargo",
+      "meaning": "（新聞）禁止發布期限；禁運",
+      "phrase": "the release is under embargo until 9 A.M. Tuesday"
+    },
+    {
+      "id": 5,
+      "word": "launch",
+      "meaning": "推出；發表",
+      "phrase": "the launch of a new product line"
+    },
+    {
+      "id": 6,
+      "word": "press conference",
+      "meaning": "記者會",
+      "phrase": "hold a press conference at headquarters"
+    },
+    {
+      "id": 7,
+      "word": "journalist",
+      "meaning": "記者",
+      "phrase": "journalists from three national newspapers"
+    },
+    {
+      "id": 8,
+      "word": "correspondent",
+      "meaning": "特派員；通訊記者",
+      "phrase": "a business correspondent for the Northfield Journal"
+    },
+    {
+      "id": 9,
+      "word": "publicity",
+      "meaning": "宣傳；曝光度",
+      "phrase": "generate positive publicity for the brand"
+    },
+    {
+      "id": 10,
+      "word": "public relations",
+      "meaning": "公共關係（公關）",
+      "phrase": "the public relations department handles all media requests"
+    },
+    {
+      "id": 11,
+      "word": "statement",
+      "meaning": "聲明",
+      "phrase": "release an official statement on the recall"
+    },
+    {
+      "id": 12,
+      "word": "headline",
+      "meaning": "標題；頭條",
+      "phrase": "the merger made headlines across the country"
+    },
+    {
+      "id": 13,
+      "word": "circulation",
+      "meaning": "發行量",
+      "phrase": "a daily circulation of 80,000 copies"
+    },
+    {
+      "id": 14,
+      "word": "publication",
+      "meaning": "刊物；出版、刊登",
+      "phrase": "prior to publication of the article"
+    },
+    {
+      "id": 15,
+      "word": "editorial",
+      "meaning": "社論；編輯的",
+      "phrase": "the magazine's editorial staff"
+    },
+    {
+      "id": 16,
+      "word": "press inquiry",
+      "meaning": "媒體詢問",
+      "phrase": "respond to press inquiries within one business day"
+    },
+    {
+      "id": 17,
+      "word": "media kit",
+      "meaning": "媒體資料包",
+      "phrase": "download the media kit from the online press room"
+    },
+    {
+      "id": 18,
+      "word": "exclusive",
+      "meaning": "獨家的；獨家報導",
+      "phrase": "an exclusive interview with the CEO"
+    },
+    {
+      "id": 19,
+      "word": "reputation",
+      "meaning": "聲譽",
+      "phrase": "protect the company's reputation"
+    },
+    {
+      "id": 20,
+      "word": "endorse",
+      "meaning": "背書；公開支持",
+      "phrase": "a well-known athlete endorsed the new shoes"
+    },
+    {
+      "id": 21,
+      "word": "unveil",
+      "meaning": "揭幕；首度公開",
+      "phrase": "unveil a new logo at the trade show"
+    },
+    {
+      "id": 22,
+      "word": "retract",
+      "meaning": "撤回（說法、報導）",
+      "phrase": "the newspaper retracted the story the next day"
+    },
+    {
+      "id": 23,
+      "word": "clarify",
+      "meaning": "澄清；說明",
+      "phrase": "clarify the company's position on pricing"
+    },
+    {
+      "id": 24,
+      "word": "disclose",
+      "meaning": "揭露；公開",
+      "phrase": "disclose the terms of the agreement"
+    },
+    {
+      "id": 25,
+      "word": "milestone",
+      "meaning": "里程碑",
+      "phrase": "reach a milestone of one million users"
+    },
+    {
+      "id": 26,
+      "word": "boilerplate",
+      "meaning": "（新聞稿末的）公司簡介標準段落",
+      "phrase": "update the boilerplate at the end of each release"
+    },
+    {
+      "id": 27,
+      "word": "testimonial",
+      "meaning": "推薦文；顧客證言",
+      "phrase": "customer testimonials on the Web site"
+    },
+    {
+      "id": 28,
+      "word": "publicist",
+      "meaning": "宣傳人員；公關專員",
+      "phrase": "hire a publicist for the book tour"
+    },
+    {
+      "id": 29,
+      "word": "newsletter",
+      "meaning": "電子報；通訊",
+      "phrase": "subscribe to our monthly newsletter"
+    },
+    {
+      "id": 30,
+      "word": "off the record",
+      "meaning": "不具名、不公開引用的",
+      "phrase": "speak to reporters off the record"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "An Error in the Press Release",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "The results of a customer survey",
+            "B": "An announcement about a new product",
+            "C": "A change to a delivery schedule",
+            "D": "The hiring of a new journalist"
+          },
+          "answer": "B",
+          "explanation": "男子一開頭就提到 the press release for the Aira thermostat launch，整段在談新產品發表的新聞稿。"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "A journalist published a story too early.",
+            "B": "A product failed a safety test.",
+            "C": "A launch event has been canceled.",
+            "D": "A price in a document is incorrect."
+          },
+          "answer": "D",
+          "explanation": "男子說新聞稿寫 149 元，但管理層核准的最終售價是 189 元，149 是舊草稿的數字。記者提早刊登是干擾選項，對話說 embargo 還沒解除。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman say she will do?",
+          "options": {
+            "A": "Send a revised document to journalists",
+            "B": "Postpone the product launch",
+            "C": "Contact management about the price",
+            "D": "Check the product specifications"
+          },
+          "answer": "A",
+          "explanation": "女子說 I'll send a corrected version to everyone on our media list right away；檢查規格是她請男子做的事。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Briefing Before a Press Conference",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the purpose of the press conference?",
+          "options": {
+            "A": "To introduce a new chief executive",
+            "B": "To report quarterly earnings",
+            "C": "To announce the opening of a research center",
+            "D": "To respond to a product recall"
+          },
+          "answer": "C",
+          "explanation": "說話者說 CEO 將召開記者會 to announce the opening of our new research center in Lisbon。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. At what time will Ms. Whitfield be interviewed by TechWave Online?",
+          "options": {
+            "A": "10:00",
+            "B": "10:30",
+            "C": "11:00",
+            "D": "11:30"
+          },
+          "answer": "D",
+          "explanation": "圖表上 TechWave 在 11:00，但說話者說 TechWave and Channel 8 News will switch time slots，所以 TechWave 改到 11:30。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is included in the media kits?",
+          "options": {
+            "A": "Photographs of a facility",
+            "B": "A list of interview questions",
+            "C": "A copy of the research budget",
+            "D": "Product samples"
+          },
+          "answer": "A",
+          "explanation": "the media kits, which include photographs of the Lisbon facility and a one-page fact sheet；研究預算正好是尚未公開、不能評論的內容。"
+        },
+        {
+          "id": 4,
+          "prompt": "What are the listeners asked to do if a reporter asks about the budget?",
+          "options": {
+            "A": "Provide a written answer later",
+            "B": "Refer the question to the speaker",
+            "C": "Give the reporter a fact sheet",
+            "D": "Ask the CEO to respond"
+          },
+          "answer": "B",
+          "explanation": "If a reporter asks you about it, please don't comment. Simply refer the question to me. 即把問題轉給說話者。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Voicemail from a Business Correspondent",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A journalist",
+            "B": "An airline pilot",
+            "C": "A travel agent",
+            "D": "A company spokesperson"
+          },
+          "answer": "A",
+          "explanation": "a correspondent with the Northfield Business Journal，correspondent = 記者；發言人是聽者 Ms. Adeyemi 這一方。"
+        },
+        {
+          "id": 2,
+          "prompt": "What is the speaker's article mainly about?",
+          "options": {
+            "A": "Rising airfares at major airports",
+            "B": "A new airline loyalty program",
+            "C": "The expansion of regional airlines",
+            "D": "Delays caused by bad weather"
+          },
+          "answer": "C",
+          "explanation": "I'm writing an article about how regional airlines are expanding their networks。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"But my deadline is Thursday at noon\"?",
+          "options": {
+            "A": "To request that an interview be rescheduled",
+            "B": "To complain that a press release was late",
+            "C": "To explain why his article will be shorter than usual",
+            "D": "To indicate that he cannot wait for next month's announcement"
+          },
+          "answer": "D",
+          "explanation": "前一句說新航線下個月才公布，接著說 But my deadline is Thursday at noon，表示他等不到正式公布，需要對方盡快給評論。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the speaker say he does not need?",
+          "options": {
+            "A": "A photograph of a new aircraft",
+            "B": "The names of specific destinations",
+            "C": "A copy of last week's press release",
+            "D": "Information about ticket prices"
+          },
+          "answer": "B",
+          "explanation": "I wouldn't need the specific destinations, just a general statement，同義轉換 destinations → names of specific destinations。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Press Release, Reporter's E-mail, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the press release?",
+          "options": {
+            "A": "To report record sales of electric bicycles",
+            "B": "To introduce a newly appointed CEO",
+            "C": "To announce a merger with a textile company",
+            "D": "To announce plans for a new production facility"
+          },
+          "answer": "D",
+          "explanation": "標題 Brightwater Cycles to Open Manufacturing Plant in Oakridge，manufacturing plant = production facility。"
+        },
+        {
+          "id": 2,
+          "prompt": "In the press release, the word \"secure\" in paragraph 3 is closest in meaning to",
+          "options": {
+            "A": "obtain",
+            "B": "protect",
+            "C": "fasten",
+            "D": "promise"
+          },
+          "answer": "A",
+          "explanation": "worked closely with local officials to secure the site 是「取得（廠址）」，secure 在這裡 = obtain，不是保護或固定。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is indicated about Brightwater Cycles?",
+          "options": {
+            "A": "It was founded in Oakridge.",
+            "B": "It recently moved its headquarters.",
+            "C": "Its products are sold in hundreds of stores.",
+            "D": "It used to manufacture textiles."
+          },
+          "answer": "C",
+          "explanation": "公司簡介（boilerplate）寫 sold in more than 400 stores nationwide；總部在 Portland，紡織廠是廠址的前身，不是公司本身。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why did Ms. Park write to Mr. Grant?",
+          "options": {
+            "A": "To correct an error in her published article",
+            "B": "To request an interview and some clarification",
+            "C": "To complain that the embargo was broken",
+            "D": "To invite Ms. Imani to a city event"
+          },
+          "answer": "B",
+          "explanation": "她請求訪問 Ms. Imani，並請對方 clarify 250 與 300 哪個數字正確，還索取照片。"
+        },
+        {
+          "id": 5,
+          "prompt": "What does Mr. Grant explain about the figure in the mayor's office statement?",
+          "options": {
+            "A": "It was based on an earlier plan.",
+            "B": "It contains a typing error.",
+            "C": "It includes seasonal positions.",
+            "D": "It includes jobs at the Portland headquarters."
+          },
+          "answer": "C",
+          "explanation": "跨篇整合：250 個全職＋約 50 個季節性職位 = 300，The mayor's office included these positions in its total。"
+        },
+        {
+          "id": 6,
+          "prompt": "When will Ms. Imani most likely speak with Ms. Park?",
+          "options": {
+            "A": "On Monday afternoon",
+            "B": "On Tuesday morning",
+            "C": "On Tuesday evening",
+            "D": "On Wednesday morning"
+          },
+          "answer": "B",
+          "explanation": "新聞稿顯示 6/8 是週一，回信說 tomorrow at 11:00 A.M.，即週二上午，也在 Park 要求的週二下午 5 點之前。"
+        },
+        {
+          "id": 7,
+          "prompt": "What does Mr. Grant ask Ms. Park to do?",
+          "options": {
+            "A": "Send her questions in advance",
+            "B": "Visit the plant before writing her article",
+            "C": "Postpone her article until September",
+            "D": "Identify certain images as artist's drawings"
+          },
+          "answer": "D",
+          "explanation": "the interior images are artist's renderings and should be labeled as such，要求標示為示意圖，renderings ≈ drawings。"
+        },
+        {
+          "id": 8,
+          "prompt": "What is suggested about Ms. Park's e-mail?",
+          "options": {
+            "A": "It was sent after the embargo had been lifted.",
+            "B": "It was sent before the press release was issued.",
+            "C": "It was forwarded to the mayor's office.",
+            "D": "It was answered the following day."
+          },
+          "answer": "A",
+          "explanation": "新聞稿禁發到 6/8 上午 8:00，Park 的信是 6/8 上午 10:05 寄出，已在解禁之後；回信同一天 2:40 P.M.，不是隔天。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The company issued a brief statement on Monday; _____, it declined to answer questions about the merger.",
+          "options": {
+            "A": "although",
+            "B": "however",
+            "C": "despite",
+            "D": "whereas"
+          },
+          "answer": "B",
+          "explanation": "分號後接完整句子，需要連接副詞；前後是轉折（發了聲明，但不回答問題），用 however。although / whereas 是連接詞，despite 是介系詞。（規則 2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Ms. Ortiz, _____ has served as the company's spokesperson since 2019, will lead the press conference.",
+          "options": {
+            "A": "which",
+            "B": "whom",
+            "C": "who",
+            "D": "whose"
+          },
+          "answer": "C",
+          "explanation": "先行詞是人，子句缺主詞，用 who；whom 是受格，whose 後面要接名詞。（規則 4）"
+        },
+        {
+          "id": 3,
+          "prompt": "The details of the agreement will remain confidential until the embargo _____ at 9 A.M. tomorrow.",
+          "options": {
+            "A": "lifts",
+            "B": "will lift",
+            "C": "lifted",
+            "D": "has been lifting"
+          },
+          "answer": "A",
+          "explanation": "until 帶出的時間子句講未來也用現在式，不用 will。（Day 68 規則 3）"
+        },
+        {
+          "id": 4,
+          "prompt": "Several journalists asked for copies of the survey results, and _____ requests were handled by the PR department within an hour.",
+          "options": {
+            "A": "this",
+            "B": "that",
+            "C": "such a",
+            "D": "these"
+          },
+          "answer": "D",
+          "explanation": "requests 是複數，回指前文記者們的索取要求，用 these；this / that / such a 都接單數。（規則 1）"
+        },
+        {
+          "id": 5,
+          "prompt": "The press release was distributed to more than 200 media outlets, _____ resulted in extensive coverage.",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "that",
+            "D": "who"
+          },
+          "answer": "A",
+          "explanation": "逗號後的非限定關係子句指前面整件事，用 which；that 不能放在逗號後，what 不需要先行詞。（規則 4）"
+        },
+        {
+          "id": 6,
+          "prompt": "The product launch generated more _____ than any other campaign in the company's history.",
+          "options": {
+            "A": "publicize",
+            "B": "publicly",
+            "C": "publicity",
+            "D": "publicized"
+          },
+          "answer": "C",
+          "explanation": "generate more + 名詞，publicity（宣傳、曝光度）是名詞；publicize 是動詞，publicly 是副詞。"
+        },
+        {
+          "id": 7,
+          "prompt": "Mr. Grant was asked to _____ the company's position on the price increase in a brief statement.",
+          "options": {
+            "A": "clarity",
+            "B": "clarify",
+            "C": "clearly",
+            "D": "clarification"
+          },
+          "answer": "B",
+          "explanation": "to 後接原形動詞，clarify the position = 說明立場。"
+        },
+        {
+          "id": 8,
+          "prompt": "Of the two proposals, the board preferred _____, as it required a smaller budget.",
+          "options": {
+            "A": "the later",
+            "B": "lately",
+            "C": "late",
+            "D": "the latter"
+          },
+          "answer": "D",
+          "explanation": "兩者中的「後者」是 the latter；the later 是「較晚的」，指時間。（規則 3）"
+        },
+        {
+          "id": 9,
+          "prompt": "The magazine has a monthly _____ of approximately 120,000 copies.",
+          "options": {
+            "A": "attendance",
+            "B": "circulation",
+            "C": "enrollment",
+            "D": "occupancy"
+          },
+          "answer": "B",
+          "explanation": "刊物的發行量是 circulation，copies 是關鍵字；attendance 是出席人數。"
+        },
+        {
+          "id": 10,
+          "prompt": "The newspaper agreed to _____ the article after the company showed that several figures in it were inaccurate.",
+          "options": {
+            "A": "retract",
+            "B": "retire",
+            "C": "refrain",
+            "D": "restrict"
+          },
+          "answer": "A",
+          "explanation": "數字有誤 → 報社撤回報導，retract the article；refrain 要接 from，不能直接接受詞。"
+        },
+        {
+          "id": 11,
+          "prompt": "All inquiries from the media should be directed to our _____, Ms. Laila Haddad.",
+          "options": {
+            "A": "subscriber",
+            "B": "audience",
+            "C": "spokesperson",
+            "D": "broadcast"
+          },
+          "answer": "C",
+          "explanation": "媒體詢問應轉給公司發言人 spokesperson，後面人名是同位語。"
+        },
+        {
+          "id": 12,
+          "prompt": "The company will not _____ the terms of the settlement, citing a confidentiality agreement.",
+          "options": {
+            "A": "discover",
+            "B": "dispose",
+            "C": "disrupt",
+            "D": "disclose"
+          },
+          "answer": "D",
+          "explanation": "因保密協議而不「公開」和解條款，disclose = make known。"
+        },
+        {
+          "id": 13,
+          "prompt": "No sooner _____ the article been published than the company's phone lines were flooded with calls.",
+          "options": {
+            "A": "had",
+            "B": "has",
+            "C": "was",
+            "D": "did"
+          },
+          "answer": "A",
+          "explanation": "No sooner had + 主詞 + p.p. … than，句首否定倒裝且主句是過去式，用 had。（Day 68 規則 5）"
+        },
+        {
+          "id": 14,
+          "prompt": "The CEO's remarks were quoted _____ in three national newspapers.",
+          "options": {
+            "A": "extensive",
+            "B": "extensively",
+            "C": "extension",
+            "D": "extend"
+          },
+          "answer": "B",
+          "explanation": "修飾被動動詞 were quoted 要用副詞 extensively。"
+        },
+        {
+          "id": 15,
+          "prompt": "Customer _____ posted on the new Web site describe how the software has saved them time.",
+          "options": {
+            "A": "testifies",
+            "B": "testified",
+            "C": "testimonials",
+            "D": "testify"
+          },
+          "answer": "C",
+          "explanation": "主詞需要複數名詞（動詞是 describe），customer testimonials = 顧客推薦文。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which option best completes blank [1]?",
+          "options": {
+            "A": "precedes",
+            "B": "prevents",
+            "C": "proceeds",
+            "D": "follows"
+          },
+          "answer": "D",
+          "explanation": "這項改變是在三年研究「之後」做出的，follow = 接在…之後；precede 方向相反，proceed 是不及物動詞。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "Northgate University was founded more than a century ago.",
+            "B": "The company is also introducing a program to encourage recycling.",
+            "C": "The survey also found that snack sales had declined.",
+            "D": "These products will therefore be discontinued next year."
+          },
+          "answer": "B",
+          "explanation": "空格後說明「退回包材可累積點數」，正是回收獎勵計畫的內容，also 表示換包裝之外的另一項措施。大學歷史離題；The survey 前文沒提過（規則 5）；停產與全文矛盾。（Part 6 句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "In addition",
+            "B": "However",
+            "C": "Otherwise",
+            "D": "Instead"
+          },
+          "answer": "A",
+          "explanation": "前句是點數計畫，後句再補充「發布年度回收報告」，屬於補充關係，用 In addition。（規則 2）"
+        },
+        {
+          "id": 4,
+          "prompt": "Which option best completes blank [4]?",
+          "options": {
+            "A": "initiate",
+            "B": "initiated",
+            "C": "initiative",
+            "D": "initiating"
+          },
+          "answer": "C",
+          "explanation": "This + 名詞回指前面的包裝與回收措施，需要名詞 initiative（計畫、措施）。（規則 1）"
+        }
+      ]
+    },
+    {
+      "id": "day-69-quiz",
+      "title": "Day 69 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The press conference was postponed because the _____ on the announcement had not yet been lifted.",
+          "options": {
+            "A": "embargo",
+            "B": "embassy",
+            "C": "embrace",
+            "D": "embark"
+          },
+          "answer": "A",
+          "explanation": "新聞的禁發限制是 embargo，lift the embargo = 解禁。"
+        },
+        {
+          "id": 2,
+          "prompt": "The editor changed the _____ of the article to make it more appealing to readers.",
+          "options": {
+            "A": "deadline",
+            "B": "guideline",
+            "C": "timeline",
+            "D": "headline"
+          },
+          "answer": "D",
+          "explanation": "為了吸引讀者而修改的是文章標題 headline。"
+        },
+        {
+          "id": 3,
+          "prompt": "Most press releases end with a short paragraph of _____ text that describes the company.",
+          "options": {
+            "A": "blueprint",
+            "B": "benchmark",
+            "C": "boilerplate",
+            "D": "bookmark"
+          },
+          "answer": "C",
+          "explanation": "新聞稿最後固定的公司簡介段落稱為 boilerplate。"
+        },
+        {
+          "id": 4,
+          "prompt": "The new smartphone was _____ at the trade show in Berlin last week.",
+          "options": {
+            "A": "undertaken",
+            "B": "unveiled",
+            "C": "unfolded",
+            "D": "unloaded"
+          },
+          "answer": "B",
+          "explanation": "新產品在展覽「首度公開」用 unveil；undertake 是承擔（任務）。"
+        },
+        {
+          "id": 5,
+          "prompt": "The firm's sales rose by 12 percent last quarter. _____, its share price fell.",
+          "options": {
+            "A": "Therefore",
+            "B": "Furthermore",
+            "C": "Similarly",
+            "D": "Nevertheless"
+          },
+          "answer": "D",
+          "explanation": "銷售上升但股價下跌，前後轉折，用 Nevertheless。（規則 2）"
+        },
+        {
+          "id": 6,
+          "prompt": "Two candidates were interviewed for the publicist position, Mr. Ruiz and Ms. Chen. _____ had worked as a journalist, so she was hired.",
+          "options": {
+            "A": "The latter",
+            "B": "The former",
+            "C": "Neither",
+            "D": "Both"
+          },
+          "answer": "A",
+          "explanation": "後面用 she，指的是後提到的 Ms. Chen，用 The latter。（規則 3）"
+        },
+        {
+          "id": 7,
+          "prompt": "The magazine has reduced its print run. _____ Readers can now access every issue on their phones.",
+          "options": {
+            "A": "Its office will relocate next spring.",
+            "B": "Advertising rates have also been lowered.",
+            "C": "Instead, it has launched a subscription app.",
+            "D": "Printing costs have doubled since last year."
+          },
+          "answer": "C",
+          "explanation": "下一句「讀者能用手機看每一期」需要先提到 app；Instead 也對應前句的減少印刷。（句子插入）"
+        },
+        {
+          "id": 8,
+          "prompt": "By the time the reporter called back, the spokesperson _____ a statement.",
+          "options": {
+            "A": "has already issued",
+            "B": "had already issued",
+            "C": "will issue",
+            "D": "issues"
+          },
+          "answer": "B",
+          "explanation": "By the time + 過去式（called），主句用過去完成式。（Day 68）"
+        },
+        {
+          "id": 9,
+          "prompt": "Employees _____ discuss the merger with reporters; all inquiries must go to the PR office.",
+          "options": {
+            "A": "must not",
+            "B": "need not",
+            "C": "would rather",
+            "D": "ought"
+          },
+          "answer": "A",
+          "explanation": "後句說所有詢問都要交給公關室，表示「禁止」員工自己談，用 must not；need not 只是「不必」。（Day 67）"
+        },
+        {
+          "id": 10,
+          "prompt": "The second press conference attracted _____ more journalists than the first.",
+          "options": {
+            "A": "very",
+            "B": "so",
+            "C": "far",
+            "D": "too"
+          },
+          "answer": "C",
+          "explanation": "比較級前的強調用 far / much，不用 very。（Day 66）"
+        },
+        {
+          "id": 11,
+          "prompt": "The policy requires that every press release _____ approved by the legal department before distribution.",
+          "options": {
+            "A": "is",
+            "B": "was",
+            "C": "being",
+            "D": "be"
+          },
+          "answer": "D",
+          "explanation": "require that + 主詞 + 原形動詞，被動用 be + p.p.。（Day 65）"
+        },
+        {
+          "id": 12,
+          "prompt": "Ms. Patel, _____ article on the merger won a national award, will join the panel discussion.",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "which",
+            "D": "whom"
+          },
+          "answer": "B",
+          "explanation": "後面直接接名詞 article，表示「她的文章」，用所有格 whose。（規則 4）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 6 句子插入先看空格前後各一句：this / these / such + 名詞要能回指前文、單複數一致；the + 名詞表示前文已提過；also / in addition 是補充，however / nevertheless 是轉折，連接副詞前面用句號或分號。逗號後用 which 不用 that，兩者中的後者是 the latter。Part 4 圖表題注意對調：TechWave 改到 11:30。Part 7 三篇整合把數字拆開：250 全職＋50 季節性 = 300；6/8 是週一，tomorrow 11 A.M. = 週二上午，Park 的信在 8:00 解禁之後寄出。",
+  "nextDay": "第十週整合：Day 64–69 綜合複習＋易錯點總整理"
+}
