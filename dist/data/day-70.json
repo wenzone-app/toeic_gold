@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 70,
+  "title": "第十週整合：Day 64–69 綜合複習＋易錯點總整理",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 70 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 70 學習概覽",
+      "markdown": "- 整合 Day 64–69 主題：公司合併、永續法規、零售退換貨、保險醫療行政、辦公室搬遷、媒體公關，並補上 30 個跨主題的合約、搬遷、退款與公關字彙\n- 總整理五大易錯文法：連接副詞 vs 連接詞與回指、require that + 原形與法規句型、比較結構、情態動詞 must not / need not / should have、完成式與時間子句\n- Listening 混合練習：Part 3 合併後搬遷的說話者意圖題、Part 4 退貨政策公告＋更正圖表題、Part 4 保險理賠語音留言\n- Part 7 三篇整合：辦公室整併備忘錄 → 員工 Email → 回覆，判斷搬遷日期、停車登記期限與交通津貼總額\n- 完成 50 題後把 Day 64–70 錯題依標籤統計，找出錯最多的兩類，列為 Day 71 起「題型集訓週」的優先重點\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| integration | 整合；合併 | the integration of the two sales teams |\n| overhaul | 全面檢修；徹底改革 | overhaul the company's billing system |\n| oversight | 監督；疏忽 | regulatory oversight of the banking industry |\n| accountable | 負有責任的 | hold department heads accountable for results |\n| liability | （法律）責任；負債 | limit the company's liability for damages |\n| waiver | 棄權聲明；豁免書 | sign a liability waiver before the tour |\n| addendum | （合約）附錄；補充條款 | an addendum to the original lease |\n| provision | 條款；規定 | a provision in the contract allows early termination |\n| jurisdiction | 管轄權；管轄區域 | fall under the city's jurisdiction |\n| adjacent | 鄰近的；毗連的 | the parking lot adjacent to the warehouse |\n| tenant | 租戶；房客 | notify all tenants of the scheduled inspection |\n| vacate | 搬離；騰出 | vacate the premises by the end of the month |\n| premises | （營業）場所；房屋及土地 | smoking is prohibited on the premises |\n| refurbish | 翻新；整修 | refurbish the lobby and meeting rooms |\n| liquidate | 清算；出清（存貨） | liquidate excess inventory before the merger |\n| rebate | 退款；部分退還 | a $50 mail-in rebate on selected models |\n| handling fee | 手續費；處理費 | a handling fee for oversized items |\n| dispatch | 發送；派遣 | dispatch orders within 24 hours |\n| courier | 快遞（公司或人員） | send the signed contract by courier |\n| eligibility | 資格 | check your eligibility for the allowance |\n| claimant | 索賠人；申請人 | the claimant must submit all receipts |\n| verify | 核實；確認 | verify the policy number before processing |\n| authorize | 授權；核准 | authorize payment of the invoice |\n| discontinue | 停產；停止提供 | discontinue the older model next quarter |\n| commentary | 評論；解說 | expert commentary on the merger |\n| rumor | 傳聞；謠言 | deny rumors of further layoffs |\n| takeover | 收購；接管 | a takeover bid from a larger rival |\n| spin off | 分拆（成獨立公司） | spin off the software division |\n| backlash | 強烈反彈 | face a backlash from customers over the new fees |\n| pending | 待決的；在…之前（介系詞） | pending regulatory approval |"
+    },
+    {
+      "title": "② 今日文法｜Day 64–69 易錯點總整理",
+      "markdown": "主題：**Day 64–69 易錯點總整理：連接副詞 vs 連接詞與回指、require that + 原形與法規句型、比較結構、情態動詞、完成式與時間子句**\n\n### 規則 1｜連接副詞不能連接子句；回指要對上前文（Day 64、69）\n\nhowever / therefore / in addition / as a result 是副詞，接兩個完整句子要用句號或分號：…; therefore, …。although / because / unless / once 才是連接詞。this / these / such + 名詞回指前一句，單複數要一致；the former / the latter 指兩者中的前者、後者；逗號後用 which，不用 that。\n\n> The merger was approved in May; as a result, the two sales teams will be combined in July.\n\n### 規則 2｜require / recommend that + 原形；be exempt from、provided that（Day 65）\n\nrequire / insist / recommend / request that + 主詞 + 原形動詞（被動用 be + p.p.）；be required to + 原形、be exempt from + 名詞、be subject to + 名詞。provided that / as long as 是「只要」，unless 是「除非」，都是真實條件，不用 will。\n\n> The lease requires that the tenant return the keys on the final day.\n\n### 規則 3｜比較結構：倍數、強調、比較對象一致（Day 66）\n\n倍數放在 as … as 前面（three times as large as），as 中間只放原級；比較級強調用 much / far / considerably，不用 very；than 後面用 that of / those of 讓比較對象一致（單數用 that，複數用 those）；the + 比較級, the + 比較級 兩邊都要比較級。\n\n> Return rates for online orders are far higher than those for in-store purchases.\n\n### 規則 4｜情態動詞：must not ≠ need not；should have + p.p. 是「早該」（Day 67）\n\nmust not 是禁止，need not / don't have to 是不必；should have + p.p. 表示過去該做卻沒做，must have + p.p. 是對過去的肯定推論，need not have + p.p. 是「其實不必做（卻做了）」。正式通知的 Should you need …＝If you should need …。\n\n> We should have verified the address before the check was mailed.\n\n### 規則 5｜完成式與時間子句（Day 68）\n\nBy the time + 過去式 → 主句 had + p.p.；by + 未來時間 → will have + p.p.；once / until / as soon as / before 子句講未來也用現在式；since + 起點、for + 期間配現在完成式；No sooner had … than、Hardly had … when 要倒裝。\n\n> By the time the movers arrived, the staff had already packed up their desks."
+    },
+    {
+      "title": "03 Listening｜Moving a Team After a Merger",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Kenji, now that the merger with Delmont is final, we need to move the Delmont team into our building by the end of the month. Man: Right. I got a quote from Swift Movers, but they're fully booked until the twenty-eighth. Woman: That's cutting it close. Delmont's lease expires on the thirtieth, and they have to vacate the premises by then. Man: There's another option. Harbor Relocation is available next week, but their rate is about fifteen percent higher. Woman: I'd rather pay a little more than risk a penalty from the landlord. Go ahead and book Harbor. And could you let the Delmont staff know that they need to pack up their desks by Friday? Man: Sure. I'll send everyone an e-mail this afternoon."
+    },
+    {
+      "title": "04 Listening｜Updated Return Policy Announcement",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Return Periods — Effective Monday\n\n| Product Category | Return Period |\n|---|---|\n| Electronics | 14 days |\n| Furniture | 30 days |\n| Clothing | 45 days |\n| Kitchenware | 60 days |\n\n聽力稿：\n\n> Good morning, everyone. As you know, since Corwin Home completed its acquisition of our stores last month, we've been bringing our policies in line with theirs. Starting Monday, the new return periods shown on the chart next to each register will take effect. There's one correction, though. The chart lists furniture at thirty days, but furniture will actually have the same return period as clothing. New signs will be printed by Wednesday. Also, customers who bought something before Monday may still return it under our old ninety-day policy, provided that they have a receipt. Finally, beginning next month, a restocking fee will apply to opened electronics, so please make sure to mention that to customers at checkout."
+    },
+    {
+      "title": "05 Listening｜Voicemail About an Insurance Claim",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Hello, Ms. Lindqvist. This is Arjun Mehta from Crestline Insurance. I'm calling about the claim you filed for the conference table and two monitors that were damaged during your office move on the twelfth. I've reviewed the photos, and the damage is covered under your policy. However, before we can process the payment, I'll need an itemized invoice from the moving company. The receipt you sent only shows the total amount. Also, I noticed that your claim form still lists your old address on Pine Street. If the check should go to your new office, please update the address in our online portal, or the payment may be delayed. I'm in the office until five today, but I'll be out tomorrow. My direct line is 555-0193. Thank you."
+    },
+    {
+      "title": "⑥ Reading｜Office Consolidation Memo, E-mail, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Memo\n\n> To: All Riverside Office Staff\n> From: Helen Ortega, Director of Operations\n> Date: March 2\n> Subject: Consolidation of the Riverside office\n>\n> Following the completion of our merger with Delmont Analytics, the Riverside office will close on April 30, and its 40 employees will move to our headquarters at 18 Harbor Plaza.\n>\n> The move will take place in two phases. The finance and legal teams will move on April 10, and all remaining teams will move on April 24. Please have your workstation packed by 3:00 P.M. on the day before your team's move.\n>\n> To help with the longer commute, employees transferring from Riverside are eligible for a monthly transportation allowance for their first six months at Harbor Plaza. The allowance covers actual commuting costs up to $120 per month, provided that a transit receipt or parking statement is submitted each month.\n>\n> Employees who will need a parking space at Harbor Plaza must register with the building's property manager by March 20. Spaces are limited and will be assigned in the order that requests are received.\n\n用途：參考文件\n\n### E-mail\n\n> From: Daniel Cho\n> To: Helen Ortega\n> Date: March 23\n> Subject: Move to Harbor Plaza\n>\n> Dear Ms. Ortega,\n>\n> I am a marketing analyst at the Riverside office. Unfortunately, I was on a business trip last week and did not register for a parking space in time. Is it still possible to get one? If not, I will take the train, which costs $95 a month.\n>\n> Also, the marketing team was originally scheduled to move in the second phase, but my manager mentioned that we might move earlier. Could you confirm my moving date?\n>\n> Thank you,\n> Daniel Cho\n\n用途：參考文件\n\n### Reply\n\n> From: Helen Ortega\n> To: Daniel Cho\n> Date: March 24\n> Subject: RE: Move to Harbor Plaza\n>\n> Dear Mr. Cho,\n>\n> Unfortunately, all of the parking spaces at Harbor Plaza have already been assigned. The property manager has added your name to the waiting list, and you will be notified if a space becomes available. In the meantime, your monthly train pass will be covered under the transportation allowance.\n>\n> As for your moving date, additional desks have become available on the third floor, so the marketing team will now move together with the finance and legal teams.\n>\n> Best regards,\n> Helen Ortega\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> Dear Valued Customer,\n>\n> We are pleased to announce that Larkfield Outdoor has joined the Corwin Home family. Beginning June 1, all Larkfield stores [1] _____ under the Corwin Home name.\n>\n> [2] _____ Your existing loyalty points will be transferred automatically, and you will not need to create a new account. [3] _____, members will gain access to Corwin Home's free expedited shipping on orders over $50.\n>\n> Should you have any questions, please contact our customer service center, [4] _____ is open 24 hours a day.\n>\n> Sincerely,\n> The Larkfield Outdoor Team"
+    },
+    {
+      "title": "⑨ Day 70 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 67、Day 68、Day 69**，並串連 **Day 64–66**。\n\n### 複習重點\n- Day 64：合併公告的時態看「生效日」：Beginning June 1 還沒到 → will operate（今天 Part 6 第 1 題）；however 不能連接兩個子句（Part 5 第 1 題）\n- Day 65：require that + 原形（Part 5 第 2 題 requires that the tenant return）；provided that 是真實條件（Part 5 第 10 題、Part 4 退貨公告 provided that they have a receipt）\n- Day 66：倍數放 as … as 前（Part 5 第 3 題）；than 後用 those of 對應複數（Part 5 第 6 題）；the + 比較級 …, the + 比較級（小考第 9 題）\n- Day 67：need not = 不必（Part 5 第 5 題）；should have + p.p. = 早該做（小考第 8 題）；保險語音留言先抓「誰打來、要你做什麼、期限」\n- Day 68：By the time + 過去式 → had been V-ing / had + p.p.（Part 5 第 4 題）；Hardly had … when 倒裝（Part 5 第 14 題）\n- Day 69：逗號後 whose + 名詞（Part 5 第 7 題）、which 不用 that（Part 6 第 4 題）；句子插入題先找回指線索（Part 6 第 2 題）；the former / the latter（小考第 12 題）\n- Part 4 圖表題：說話者更正「furniture 與 clothing 相同」→ 45 天，不是圖表上的 30 天\n- Part 7 三篇整合：行銷部改為第一階段 → 4/10 搬遷 → 4/9 下午 3 點前打包；交通津貼實報實銷、上限 $120 → 每月 $95 × 6 個月 = $570\n\n### 錯題標籤\n- `G`：Grammar\n- `CONN`：Conjunctive Adverbs vs Conjunctions\n- `REF`：Reference Words (this / these / the former / the latter)\n- `REL`：Relative Clauses (, which / whose)\n- `SUBJ`：require that + Base Form / Conditions\n- `COMP`：Comparatives\n- `MODAL`：Modal Verbs (must not / need not / should have)\n- `TENSE`：Perfect Tenses / Time Clauses\n- `INS`：Sentence Insertion\n- `L`：Listening\n- `GRAPH`：Graphic Question (corrected information)\n- `INTENT`：Speaker's Intent\n- `I`：Information Integration\n- `CALC`：Calculation\n- `V`：Vocabulary"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，挑 12 個寫成「合併整併、辦公室搬遷、退款理賠」三種情境的句子，每個情境至少 4 句。\n- 把 Day 64–70 所有錯題依錯題標籤分類，統計每類錯幾題，圈出最弱的兩類，寫下各自的判斷線索字（例如 however 前面的標點、than 後的 those of）。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分 30 秒；每題標出它屬於規則 1–5 的哪一類，或是單字題。\n- Reading 整合表：列出 3/2、3/20、3/23、3/24、4/9 15:00、4/10、4/24、4/30，標出每個日期出自哪一篇；寫出 $95 × 6 = $570 的算式，並說明為什麼不是 $120 × 6 = $720。\n- Listening 三組各練兩次，第二輪使用 TTS 1.1x 且不看逐字稿；第一組寫下 28th、30th、15 percent、Friday，第二組在圖表上把 furniture 改成 45 days，第三組寫下說話者要的兩件事（itemized invoice、更新地址）。\n- Day 70 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 71 Part 5 詞彙題集訓，整理 10 組自己常混淆的近義字（如 retract / retire、vacate / vacant）。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "integration",
+      "meaning": "整合；合併",
+      "phrase": "the integration of the two sales teams"
+    },
+    {
+      "id": 2,
+      "word": "overhaul",
+      "meaning": "全面檢修；徹底改革",
+      "phrase": "overhaul the company's billing system"
+    },
+    {
+      "id": 3,
+      "word": "oversight",
+      "meaning": "監督；疏忽",
+      "phrase": "regulatory oversight of the banking industry"
+    },
+    {
+      "id": 4,
+      "word": "accountable",
+      "meaning": "負有責任的",
+      "phrase": "hold department heads accountable for results"
+    },
+    {
+      "id": 5,
+      "word": "liability",
+      "meaning": "（法律）責任；負債",
+      "phrase": "limit the company's liability for damages"
+    },
+    {
+      "id": 6,
+      "word": "waiver",
+      "meaning": "棄權聲明；豁免書",
+      "phrase": "sign a liability waiver before the tour"
+    },
+    {
+      "id": 7,
+      "word": "addendum",
+      "meaning": "（合約）附錄；補充條款",
+      "phrase": "an addendum to the original lease"
+    },
+    {
+      "id": 8,
+      "word": "provision",
+      "meaning": "條款；規定",
+      "phrase": "a provision in the contract allows early termination"
+    },
+    {
+      "id": 9,
+      "word": "jurisdiction",
+      "meaning": "管轄權；管轄區域",
+      "phrase": "fall under the city's jurisdiction"
+    },
+    {
+      "id": 10,
+      "word": "adjacent",
+      "meaning": "鄰近的；毗連的",
+      "phrase": "the parking lot adjacent to the warehouse"
+    },
+    {
+      "id": 11,
+      "word": "tenant",
+      "meaning": "租戶；房客",
+      "phrase": "notify all tenants of the scheduled inspection"
+    },
+    {
+      "id": 12,
+      "word": "vacate",
+      "meaning": "搬離；騰出",
+      "phrase": "vacate the premises by the end of the month"
+    },
+    {
+      "id": 13,
+      "word": "premises",
+      "meaning": "（營業）場所；房屋及土地",
+      "phrase": "smoking is prohibited on the premises"
+    },
+    {
+      "id": 14,
+      "word": "refurbish",
+      "meaning": "翻新；整修",
+      "phrase": "refurbish the lobby and meeting rooms"
+    },
+    {
+      "id": 15,
+      "word": "liquidate",
+      "meaning": "清算；出清（存貨）",
+      "phrase": "liquidate excess inventory before the merger"
+    },
+    {
+      "id": 16,
+      "word": "rebate",
+      "meaning": "退款；部分退還",
+      "phrase": "a $50 mail-in rebate on selected models"
+    },
+    {
+      "id": 17,
+      "word": "handling fee",
+      "meaning": "手續費；處理費",
+      "phrase": "a handling fee for oversized items"
+    },
+    {
+      "id": 18,
+      "word": "dispatch",
+      "meaning": "發送；派遣",
+      "phrase": "dispatch orders within 24 hours"
+    },
+    {
+      "id": 19,
+      "word": "courier",
+      "meaning": "快遞（公司或人員）",
+      "phrase": "send the signed contract by courier"
+    },
+    {
+      "id": 20,
+      "word": "eligibility",
+      "meaning": "資格",
+      "phrase": "check your eligibility for the allowance"
+    },
+    {
+      "id": 21,
+      "word": "claimant",
+      "meaning": "索賠人；申請人",
+      "phrase": "the claimant must submit all receipts"
+    },
+    {
+      "id": 22,
+      "word": "verify",
+      "meaning": "核實；確認",
+      "phrase": "verify the policy number before processing"
+    },
+    {
+      "id": 23,
+      "word": "authorize",
+      "meaning": "授權；核准",
+      "phrase": "authorize payment of the invoice"
+    },
+    {
+      "id": 24,
+      "word": "discontinue",
+      "meaning": "停產；停止提供",
+      "phrase": "discontinue the older model next quarter"
+    },
+    {
+      "id": 25,
+      "word": "commentary",
+      "meaning": "評論；解說",
+      "phrase": "expert commentary on the merger"
+    },
+    {
+      "id": 26,
+      "word": "rumor",
+      "meaning": "傳聞；謠言",
+      "phrase": "deny rumors of further layoffs"
+    },
+    {
+      "id": 27,
+      "word": "takeover",
+      "meaning": "收購；接管",
+      "phrase": "a takeover bid from a larger rival"
+    },
+    {
+      "id": 28,
+      "word": "spin off",
+      "meaning": "分拆（成獨立公司）",
+      "phrase": "spin off the software division"
+    },
+    {
+      "id": 29,
+      "word": "backlash",
+      "meaning": "強烈反彈",
+      "phrase": "face a backlash from customers over the new fees"
+    },
+    {
+      "id": 30,
+      "word": "pending",
+      "meaning": "待決的；在…之前（介系詞）",
+      "phrase": "pending regulatory approval"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Moving a Team After a Merger",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Hiring new staff for a merged company",
+            "B": "Negotiating a new lease with a landlord",
+            "C": "Moving employees into their building",
+            "D": "Choosing a location for a new office"
+          },
+          "answer": "C",
+          "explanation": "女子說 we need to move the Delmont team into our building，整段在討論合併後把 Delmont 團隊搬進來，以及要找哪家搬家公司。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"That's cutting it close\"?",
+          "options": {
+            "A": "She is worried that there is little time before a deadline.",
+            "B": "She thinks the moving company charges too much.",
+            "C": "She wants to close the Delmont office earlier.",
+            "D": "She believes the quote contains an error."
+          },
+          "answer": "A",
+          "explanation": "Swift Movers 最快 28 號，而租約 30 號到期、必須在那之前搬離，只剩兩天緩衝，所以她擔心時間太趕。價格較高的是 Harbor Relocation。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman ask the man to do?",
+          "options": {
+            "A": "Request a discount from Harbor Relocation",
+            "B": "Contact the landlord about a penalty",
+            "C": "Cancel a booking with Swift Movers",
+            "D": "Tell some employees about a packing deadline"
+          },
+          "answer": "D",
+          "explanation": "could you let the Delmont staff know that they need to pack up their desks by Friday? 即通知員工打包期限。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Updated Return Policy Announcement",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What recently happened to the stores?",
+          "options": {
+            "A": "They moved to a new location.",
+            "B": "They were acquired by another company.",
+            "C": "They reduced their business hours.",
+            "D": "They began selling furniture."
+          },
+          "answer": "B",
+          "explanation": "since Corwin Home completed its acquisition of our stores last month，acquisition = 被收購。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. How long will customers have to return furniture?",
+          "options": {
+            "A": "14 days",
+            "B": "30 days",
+            "C": "45 days",
+            "D": "60 days"
+          },
+          "answer": "C",
+          "explanation": "圖表寫 30 天，但說話者更正 furniture will actually have the same return period as clothing，clothing 是 45 天。"
+        },
+        {
+          "id": 3,
+          "prompt": "What condition applies to items purchased before Monday?",
+          "options": {
+            "A": "They must be unopened.",
+            "B": "They can be exchanged only for store credit.",
+            "C": "They are subject to a restocking fee.",
+            "D": "Customers must have proof of purchase."
+          },
+          "answer": "D",
+          "explanation": "may still return it under our old ninety-day policy, provided that they have a receipt，receipt → proof of purchase。restocking fee 是下個月起針對已拆封電子產品。"
+        },
+        {
+          "id": 4,
+          "prompt": "What are the listeners asked to do?",
+          "options": {
+            "A": "Tell customers about a new fee",
+            "B": "Print new signs by Wednesday",
+            "C": "Check the receipts of all returns",
+            "D": "Update the prices of electronics"
+          },
+          "answer": "A",
+          "explanation": "please make sure to mention that to customers at checkout，that 指 restocking fee。新標示是公司會印，不是要聽者做。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Voicemail About an Insurance Claim",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To follow up on an insurance claim",
+            "B": "To schedule a moving date",
+            "C": "To sell a new insurance policy",
+            "D": "To report damage to his own office"
+          },
+          "answer": "A",
+          "explanation": "I'm calling about the claim you filed…，說話者是保險公司人員，打來處理理賠。"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the speaker need from the listener?",
+          "options": {
+            "A": "Photos of the damaged items",
+            "B": "A detailed bill from a moving company",
+            "C": "A copy of her insurance card",
+            "D": "The serial numbers of the monitors"
+          },
+          "answer": "B",
+          "explanation": "I'll need an itemized invoice from the moving company，itemized invoice → detailed bill。照片他已經看過了。"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker mention Pine Street?",
+          "options": {
+            "A": "To give directions to his office",
+            "B": "To explain where some damage occurred",
+            "C": "To recommend a moving company",
+            "D": "To point out that an address is out of date"
+          },
+          "answer": "D",
+          "explanation": "your claim form still lists your old address on Pine Street，表示表單上的地址是舊的，需要更新，否則付款會延誤。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why does the speaker say, \"but I'll be out tomorrow\"?",
+          "options": {
+            "A": "To apologize for a delayed payment",
+            "B": "To explain why a claim was denied",
+            "C": "To suggest that the listener call back today",
+            "D": "To ask the listener to visit his office"
+          },
+          "answer": "C",
+          "explanation": "前半句 I'm in the office until five today，接著說明天不在，暗示對方最好今天五點前回電。（說話者意圖題）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Office Consolidation Memo, E-mail, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the memo?",
+          "options": {
+            "A": "To announce a merger with another company",
+            "B": "To explain arrangements for closing an office",
+            "C": "To introduce a new director of operations",
+            "D": "To request feedback on a parking policy"
+          },
+          "answer": "B",
+          "explanation": "備忘錄說明 Riverside 辦公室關閉後的搬遷階段、打包時間、交通津貼與停車登記，合併已經完成，不是在宣布合併。"
+        },
+        {
+          "id": 2,
+          "prompt": "In the memo, the word \"phases\" in paragraph 2 is closest in meaning to",
+          "options": {
+            "A": "aspects",
+            "B": "appearances",
+            "C": "stages",
+            "D": "positions"
+          },
+          "answer": "C",
+          "explanation": "take place in two phases 是分兩個「階段」進行，phase = stage。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is indicated about the Riverside office?",
+          "options": {
+            "A": "It will close at the end of April.",
+            "B": "It currently has more than 50 employees.",
+            "C": "It is located at 18 Harbor Plaza.",
+            "D": "It will be refurbished next year."
+          },
+          "answer": "A",
+          "explanation": "the Riverside office will close on April 30。員工 40 人；18 Harbor Plaza 是總部；文中沒有提到整修計畫。"
+        },
+        {
+          "id": 4,
+          "prompt": "Why did Mr. Cho write to Ms. Ortega?",
+          "options": {
+            "A": "To complain about the cost of train tickets",
+            "B": "To request a transfer to the finance team",
+            "C": "To report a problem with his workstation",
+            "D": "To ask about parking and confirm a date"
+          },
+          "answer": "D",
+          "explanation": "他問還能不能申請停車位，並請對方確認搬遷日期。"
+        },
+        {
+          "id": 5,
+          "prompt": "What is suggested about Mr. Cho's parking request?",
+          "options": {
+            "A": "It was approved by the property manager.",
+            "B": "It was made after the registration deadline.",
+            "C": "It was submitted together with a parking statement.",
+            "D": "It was sent directly to the finance team."
+          },
+          "answer": "B",
+          "explanation": "跨篇整合：停車登記截止 3/20，Mr. Cho 3/23 才來信說錯過了登記，最後被列入候補名單。"
+        },
+        {
+          "id": 6,
+          "prompt": "When will Mr. Cho most likely move to Harbor Plaza?",
+          "options": {
+            "A": "On March 20",
+            "B": "On April 10",
+            "C": "On April 24",
+            "D": "On April 30"
+          },
+          "answer": "B",
+          "explanation": "原本行銷部在第二階段（4/24），但回信說行銷部 will now move together with the finance and legal teams，對應備忘錄的 4/10。"
+        },
+        {
+          "id": 7,
+          "prompt": "How much will Mr. Cho most likely receive in total from the transportation allowance?",
+          "options": {
+            "A": "$95",
+            "B": "$480",
+            "C": "$570",
+            "D": "$720"
+          },
+          "answer": "C",
+          "explanation": "津貼實報實銷、每月上限 $120；他的火車月票 $95 低於上限，可全額給付：$95 × 6 個月 = $570。$720 是上限 $120 × 6 的陷阱。（CALC）"
+        },
+        {
+          "id": 8,
+          "prompt": "By when should Mr. Cho have his workstation packed?",
+          "options": {
+            "A": "3:00 P.M. on April 23",
+            "B": "3:00 P.M. on April 24",
+            "C": "3:00 P.M. on April 10",
+            "D": "3:00 P.M. on April 9"
+          },
+          "answer": "D",
+          "explanation": "備忘錄規定搬遷前一天下午 3 點前打包，他改為 4/10 搬遷，所以是 4/9 下午 3 點。4/23 是原本第二階段的打包日。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The merger has received regulatory approval; _____, the two companies will operate as a single entity starting in July.",
+          "options": {
+            "A": "although",
+            "B": "because",
+            "C": "therefore",
+            "D": "unless"
+          },
+          "answer": "C",
+          "explanation": "分號後接完整句子要用連接副詞，前後是因果（核准了 → 合併營運），用 therefore；其他三個是連接詞。（規則 1）"
+        },
+        {
+          "id": 2,
+          "prompt": "The lease agreement requires that the tenant _____ the premises in their original condition.",
+          "options": {
+            "A": "leaves",
+            "B": "leave",
+            "C": "left",
+            "D": "leaving"
+          },
+          "answer": "B",
+          "explanation": "require that + 主詞 + 原形動詞，不論主詞單複數都用 leave。（規則 2）"
+        },
+        {
+          "id": 3,
+          "prompt": "The new headquarters is nearly three times _____ the old Riverside office.",
+          "options": {
+            "A": "as large as",
+            "B": "larger as",
+            "C": "as larger than",
+            "D": "largest than"
+          },
+          "answer": "A",
+          "explanation": "倍數 + as + 原級 + as；as 中間不能放比較級。（規則 3）"
+        },
+        {
+          "id": 4,
+          "prompt": "By the time the regulators approved the deal, the two firms _____ for over a year.",
+          "options": {
+            "A": "negotiate",
+            "B": "have negotiated",
+            "C": "had been negotiating",
+            "D": "will negotiate"
+          },
+          "answer": "C",
+          "explanation": "By the time + 過去式（approved），主句用過去完成（進行）式，for over a year 表示持續到那時。（規則 5）"
+        },
+        {
+          "id": 5,
+          "prompt": "Employees _____ submit receipts for purchases under $25; a signed expense form is sufficient.",
+          "options": {
+            "A": "must not",
+            "B": "need not",
+            "C": "should have",
+            "D": "are required"
+          },
+          "answer": "B",
+          "explanation": "後句說簽名的費用單就夠了，表示「不必」交收據，用 need not；must not 是禁止。are required 少了 to。（規則 4）"
+        },
+        {
+          "id": 6,
+          "prompt": "Customer satisfaction scores for our online store are higher than _____ for our physical locations.",
+          "options": {
+            "A": "that",
+            "B": "those",
+            "C": "it",
+            "D": "them"
+          },
+          "answer": "B",
+          "explanation": "比較對象是複數 scores，用 those 代替，讓比較對象一致。（規則 3）"
+        },
+        {
+          "id": 7,
+          "prompt": "The spokesperson, _____ statement was quoted in every major newspaper, will retire next month.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "which",
+            "D": "whose"
+          },
+          "answer": "D",
+          "explanation": "後面直接接名詞 statement，表示「他的聲明」，用所有格 whose。（規則 1／Day 69）"
+        },
+        {
+          "id": 8,
+          "prompt": "The firm plans to _____ its consumer electronics division as an independent company next year.",
+          "options": {
+            "A": "spin off",
+            "B": "take over",
+            "C": "pack up",
+            "D": "call off"
+          },
+          "answer": "A",
+          "explanation": "把事業部分拆成獨立公司是 spin off；take over 是接管，call off 是取消。"
+        },
+        {
+          "id": 9,
+          "prompt": "All visitors must sign a liability _____ before touring the construction site.",
+          "options": {
+            "A": "waive",
+            "B": "waver",
+            "C": "wager",
+            "D": "waiver"
+          },
+          "answer": "D",
+          "explanation": "sign a liability waiver = 簽署免責聲明，需要名詞 waiver；waive 是動詞，waver 是猶豫，wager 是賭注。"
+        },
+        {
+          "id": 10,
+          "prompt": "_____ the renovation is completed on schedule, the store will reopen on May 1.",
+          "options": {
+            "A": "Unless",
+            "B": "Provided that",
+            "C": "Even though",
+            "D": "Whereas"
+          },
+          "answer": "B",
+          "explanation": "「只要」整修如期完成就會重新開幕，用 provided that；unless 語意相反，even though / whereas 是讓步、對比。（規則 2）"
+        },
+        {
+          "id": 11,
+          "prompt": "The board will postpone its final decision _____ the results of the independent audit.",
+          "options": {
+            "A": "pending",
+            "B": "pended",
+            "C": "to pend",
+            "D": "pendant"
+          },
+          "answer": "A",
+          "explanation": "pending 當介系詞 = 在…之前、等待…，後接名詞 the results。"
+        },
+        {
+          "id": 12,
+          "prompt": "Tenants are reminded that smoking is prohibited anywhere on the _____.",
+          "options": {
+            "A": "premise",
+            "B": "promises",
+            "C": "premises",
+            "D": "premiums"
+          },
+          "answer": "C",
+          "explanation": "「場所、房屋及土地」是 premises，固定用複數形；premise 單數是「前提」。"
+        },
+        {
+          "id": 13,
+          "prompt": "The online retailer guarantees that all orders will be _____ within 24 hours of payment.",
+          "options": {
+            "A": "dispatch",
+            "B": "dispatching",
+            "C": "dispatches",
+            "D": "dispatched"
+          },
+          "answer": "D",
+          "explanation": "will be + p.p. 被動，訂單「被寄出」，用 dispatched。"
+        },
+        {
+          "id": 14,
+          "prompt": "Hardly _____ the announcement been made when rumors of further layoffs began to spread.",
+          "options": {
+            "A": "has",
+            "B": "had",
+            "C": "did",
+            "D": "was"
+          },
+          "answer": "B",
+          "explanation": "Hardly had + 主詞 + p.p. … when，句首否定倒裝，主句是過去式，用 had。（規則 5）"
+        },
+        {
+          "id": 15,
+          "prompt": "In light of customer feedback, the company has decided to completely _____ its checkout process.",
+          "options": {
+            "A": "overhaul",
+            "B": "overhauled",
+            "C": "overhauling",
+            "D": "overhauls"
+          },
+          "answer": "A",
+          "explanation": "to 後接原形動詞，overhaul = 徹底改革、全面翻修。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which option best completes blank [1]?",
+          "options": {
+            "A": "operated",
+            "B": "have operated",
+            "C": "had operated",
+            "D": "will operate"
+          },
+          "answer": "D",
+          "explanation": "Beginning June 1 是尚未到來的生效日，用未來式 will operate。（Day 64 規則 4：時態看生效日）"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The survey results will be published next month.",
+            "B": "These stores will therefore close permanently.",
+            "C": "We understand that you may have questions about your membership.",
+            "D": "Unfortunately, the event has been canceled due to weather."
+          },
+          "answer": "C",
+          "explanation": "空格後談會員點數自動轉移、不需重新註冊，插入句要先引出 membership。The survey、the event 前文都沒提過（the 回指錯誤）；永久關閉與全文矛盾。（句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which option best completes blank [3]?",
+          "options": {
+            "A": "In addition",
+            "B": "However",
+            "C": "Otherwise",
+            "D": "Instead"
+          },
+          "answer": "A",
+          "explanation": "前句是點數自動轉移，後句再補充一項好處（免運），屬於補充關係，用 In addition。（規則 1）"
+        },
+        {
+          "id": 4,
+          "prompt": "Which option best completes blank [4]?",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "which",
+            "D": "where"
+          },
+          "answer": "C",
+          "explanation": "逗號後的非限定關係子句，先行詞是 center（物），子句缺主詞，用 which；that 不能放逗號後，where 後面要接完整子句。（規則 1）"
+        }
+      ]
+    },
+    {
+      "id": "day-70-quiz",
+      "title": "Day 70 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Before the building is demolished, all tenants must _____ their units.",
+          "options": {
+            "A": "vacant",
+            "B": "vacate",
+            "C": "vacation",
+            "D": "vacancy"
+          },
+          "answer": "B",
+          "explanation": "must 後接原形動詞，vacate their units = 搬離住處；vacant 是形容詞。"
+        },
+        {
+          "id": 2,
+          "prompt": "The contract includes a _____ that allows either party to terminate it with 60 days' notice.",
+          "options": {
+            "A": "provision",
+            "B": "provider",
+            "C": "province",
+            "D": "proposal"
+          },
+          "answer": "A",
+          "explanation": "合約中的「條款」是 provision。"
+        },
+        {
+          "id": 3,
+          "prompt": "Customers who mail in the form will receive a $30 _____ within six weeks.",
+          "options": {
+            "A": "debate",
+            "B": "relate",
+            "C": "rebuttal",
+            "D": "rebate"
+          },
+          "answer": "D",
+          "explanation": "寄回表格可拿到部分退款，mail-in rebate。"
+        },
+        {
+          "id": 4,
+          "prompt": "A _____ of $5 will be added to orders that require special packaging.",
+          "options": {
+            "A": "handout",
+            "B": "handover",
+            "C": "handling fee",
+            "D": "hand truck"
+          },
+          "answer": "C",
+          "explanation": "需要特殊包裝的訂單加收的是 handling fee（處理費）。"
+        },
+        {
+          "id": 5,
+          "prompt": "The company issued a statement to deny _____ that it would close its Boston plant.",
+          "options": {
+            "A": "rumors",
+            "B": "rebates",
+            "C": "waivers",
+            "D": "tenants"
+          },
+          "answer": "A",
+          "explanation": "deny rumors = 否認傳聞。"
+        },
+        {
+          "id": 6,
+          "prompt": "The manufacturer will _____ the older model once the new version is released.",
+          "options": {
+            "A": "discount",
+            "B": "discourage",
+            "C": "disconnect",
+            "D": "discontinue"
+          },
+          "answer": "D",
+          "explanation": "新版推出後舊型號「停產」，discontinue；once 子句用現在式 is released。"
+        },
+        {
+          "id": 7,
+          "prompt": "By the time the merger was announced, the quarterly report _____.",
+          "options": {
+            "A": "has already been released",
+            "B": "had already been released",
+            "C": "is already released",
+            "D": "will already be released"
+          },
+          "answer": "B",
+          "explanation": "By the time + 過去式（was announced），主句用過去完成式，報告是被發布用被動 had been released。（規則 5）"
+        },
+        {
+          "id": 8,
+          "prompt": "The marketing team _____ the press release more carefully; it contained two errors.",
+          "options": {
+            "A": "must proofread",
+            "B": "need not have proofread",
+            "C": "should have proofread",
+            "D": "would proofread"
+          },
+          "answer": "C",
+          "explanation": "後句說新聞稿有兩個錯誤，表示過去「早該」仔細校對卻沒有，should have + p.p.；need not have 是「其實不必」。（規則 4）"
+        },
+        {
+          "id": 9,
+          "prompt": "The longer the approval process takes, _____ it becomes to meet the launch date.",
+          "options": {
+            "A": "the harder",
+            "B": "harder",
+            "C": "the hardest",
+            "D": "hard"
+          },
+          "answer": "A",
+          "explanation": "the + 比較級, the + 比較級 兩邊都要比較級，用 the harder。（規則 3）"
+        },
+        {
+          "id": 10,
+          "prompt": "All staff members are required _____ the new compliance training by June 30.",
+          "options": {
+            "A": "completing",
+            "B": "complete",
+            "C": "completed",
+            "D": "to complete"
+          },
+          "answer": "D",
+          "explanation": "be required to + 原形動詞。（規則 2）"
+        },
+        {
+          "id": 11,
+          "prompt": "The renovation finished two weeks ahead of schedule. _____, the store was able to reopen early.",
+          "options": {
+            "A": "However",
+            "B": "As a result",
+            "C": "Otherwise",
+            "D": "Instead"
+          },
+          "answer": "B",
+          "explanation": "提早完工 → 得以提早開幕，前後是因果，用 As a result。（規則 1）"
+        },
+        {
+          "id": 12,
+          "prompt": "Mr. Okafor and Ms. Brandt both applied for the position. _____ was chosen because of his experience with mergers.",
+          "options": {
+            "A": "The latter",
+            "B": "Each",
+            "C": "The former",
+            "D": "Either"
+          },
+          "answer": "C",
+          "explanation": "後面用 his，指的是先提到的 Mr. Okafor，用 The former。（規則 1）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "第十週整合的關鍵是「先找線索字，再套規則」：however / therefore 是副詞，前面用分號或句號，逗號後用 which、接名詞用 whose；require that + 原形、be required to + 原形、provided that 是真實條件；倍數放 as … as 前，than 後用 that of / those of，the + 比較級兩邊對稱；need not 是不必、must not 是禁止、should have + p.p. 是早該；By the time + 過去式 → had + p.p.，Hardly had … when 要倒裝。Part 4 圖表題注意更正：furniture 與 clothing 相同 → 45 天。Part 7 三篇整合：行銷部改到 4/10 → 4/9 下午 3 點前打包；津貼實報實銷，$95 × 6 = $570，不是上限 $120 × 6。",
+  "nextDay": "Part 5 詞彙題集訓：近義詞與搭配辨析"
+}
