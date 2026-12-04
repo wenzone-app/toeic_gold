@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 71,
+  "title": "Part 5 詞彙題集訓：近義詞與搭配辨析",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 71 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 71 學習概覽",
+      "markdown": "- Day 71 起進入「題型集訓週」：今天專攻 Part 5 詞彙題，學會不靠翻譯、用「介系詞搭配、受詞類型、修飾對象、形近字」四條線索快速刪選項\n- 30 個 Part 5 高頻近義與形近字：adhere to / comply with / conform to、comprise / constitute、complimentary / complementary、substantial / considerable、tentative / preliminary\n- Listening 也練詞彙辨識：Part 3 急件訂單的說話者意圖題、Part 4 研習會場地更動圖表題、Part 4 財經新聞的同義轉換（attribute、incur、assume the role）\n- Part 7 三篇整合：會議中心方案網頁 → 訂位 Email → 回覆，計算團體折扣後的總價、訂金與付款期限\n- 完成 50 題後，把錯的詞彙題分成「搭配錯、詞義錯、形近字錯、詞性錯」四類，建立自己的近義字辨析表\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| adhere | 遵守；堅持（adhere to） | adhere to the safety guidelines |\n| comply | 遵守；依從（comply with） | comply with local building codes |\n| conform | 符合；遵照（conform to） | conform to industry standards |\n| impose | 強制實施；課徵（impose A on B） | impose a fee on late payments |\n| enforce | 執行（法規）；強制實施 | strictly enforce the new dress code |\n| implement | 實施；執行（計畫、制度） | implement a new filing system |\n| undertake | 承擔；著手進行 | undertake a major renovation project |\n| assume | 承擔（責任）；就任（職位） | assume responsibility for the Seoul office |\n| attribute | 把…歸因於（attribute A to B） | attribute the increase to strong demand |\n| allocate | 分配；撥出（allocate A to B） | allocate funds to the training program |\n| designate | 指定；指派 | the designated smoking area |\n| accommodate | 容納；配合（需求） | accommodate up to 200 guests |\n| comprise | 由…組成；包含 | the committee comprises five members |\n| constitute | 構成；組成 | women constitute half of the workforce |\n| anticipate | 預期；預料 | anticipate a rise in demand |\n| expedite | 加快；促進（流程） | expedite the shipping process |\n| facilitate | 促進；使便利 | facilitate communication between departments |\n| incur | 招致；產生（費用、損失） | incur additional charges |\n| exceed | 超過；超出 | exceed the budget by ten percent |\n| substantial | 大量的；可觀的 | a substantial increase in sales |\n| considerable | 相當大的；可觀的 | considerable effort and expense |\n| tentative | 暫定的；試探性的 | a tentative schedule for the trip |\n| preliminary | 初步的；預備的 | preliminary results of the survey |\n| comprehensive | 全面的；綜合的 | a comprehensive review of the budget |\n| extensive | 廣泛的；大量的 | extensive experience in procurement |\n| complimentary | 免費贈送的；讚美的 | a complimentary breakfast buffet |\n| complementary | 互補的 | complementary skills and experience |\n| contingent | 視…而定的（contingent on） | contingent on board approval |\n| readily | 容易地；樂意地 | readily available at most stores |\n| markedly | 明顯地；顯著地 | markedly improved customer satisfaction |"
+    },
+    {
+      "title": "② 今日文法｜Part 5 詞彙題五大判斷法",
+      "markdown": "主題：**Part 5 詞彙題五大判斷法：介系詞搭配、受詞與句型、形容詞＋名詞搭配、形近字、副詞＋動詞／形容詞搭配**\n\n### 規則 1｜先看空格後的介系詞：近義動詞靠介系詞區分\n\nadhere to、conform to、comply with、consist of、attribute A to B、impose A on B、be contingent on。選項意思都像「遵守」時，空格後是 with 就選 comply，是 to 就選 adhere / conform。comprise 是及物動詞，直接接受詞（The board comprises seven members），被動才用 be comprised of；consist 一定要加 of。\n\n> All contractors must comply with the safety regulations, and their equipment must conform to national standards.\n\n### 規則 2｜再看受詞和句型：動詞要接得上後面的結構\n\naccommodate + 人數／需求（容納、配合）；allocate / assign + 東西 + to + 對象；incur + 費用、損失、債務；undertake + 工作、計畫；assume + 責任、職位；facilitate / expedite + 流程、溝通。participate、collaborate、cooperate 是不及物動詞，要加 in / with 才能接受詞，不能直接放在及物位置。\n\n> The ballroom can accommodate 300 guests, and the company has allocated $5,000 to the reception.\n\n### 規則 3｜形容詞＋名詞的固定搭配：近義形容詞看後面的名詞\n\nsubstantial / considerable + increase、amount、effort；extensive + experience、research、damage；comprehensive + review、coverage、list；tentative + schedule、date、agreement（暫定、可能再改）；preliminary + results、findings、round（最終版之前的初步階段）。看到 may be revised / subject to change 選 tentative 或 preliminary，看到 years of 選 extensive。\n\n> The preliminary findings will be followed by a comprehensive report in June.\n\n### 規則 4｜形近字陷阱：字長得像，意思完全不同\n\ncomplimentary（免費的）vs complementary（互補的）；respectively（分別地，按前面順序對應）vs respectfully（恭敬地）；considerable（可觀的）vs considerate（體貼的）；economic（經濟上的）vs economical（節省的）；incur（招致）vs occur（發生，不及物）；assume / resume / presume / consume。考場上看到四個選項字根相同，先確認詞性，再用語意刪去。\n\n> Guests receive a complimentary shuttle, and the two partners bring complementary skills to the firm.\n\n### 規則 5｜副詞搭配：副詞看它修飾的動詞或形容詞\n\nreadily available、markedly improved、strictly prohibited、highly recommended、temporarily unavailable、sharply increase / decline、widely used、fully refundable。hardly、nearly、lately 等副詞會改變句意（hardly＝幾乎不），選前務必對照前後文的方向。\n\n> Spare parts are readily available, and the new model is highly recommended by reviewers."
+    },
+    {
+      "title": "03 Listening｜Rushing a Client's Order",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Priya, Halvorsen Foods just called. They want us to expedite their order of packaging labels so that it arrives on the ninth instead of the sixteenth. Woman: The ninth? Our printing line is booked solid through next week. Man: I know, but they're our biggest client, and they said they'd cover any rush fees we incur. Woman: Well, money isn't really the issue. If we move their job up, we'll miss our deadline for Brennan Pharmacy. Man: What if we outsource part of the order to Corley Print? They've helped us out before. Woman: That could work. Let me call Corley to see if they can take on twenty thousand labels. In the meantime, can you check with Halvorsen whether a partial delivery on the ninth would be acceptable? Man: Sure. I'll call them right now."
+    },
+    {
+      "title": "04 Listening｜Compliance Workshop Update",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Workshop Rooms — Thursday\n\n| Room | Capacity | Equipment |\n|---|---|---|\n| Aspen | 30 | Projector |\n| Birch | 50 | Projector, microphones |\n| Cedar | 60 | Video conferencing |\n| Dogwood | 80 | Projector, microphones |\n\n聽力稿：\n\n> Hi, everyone. This is Lucia from Human Resources with an update about Thursday's compliance workshop. Registration closed yesterday, and forty-two employees have signed up, which is considerably more than we anticipated. That means the session can no longer be held in the room we originally booked, which seats only thirty. Instead, I've reserved the smallest room that can accommodate everyone. Please note, however, that the microphones in that room are currently being repaired, so presenters should either plan to speak without one or borrow a portable speaker from the IT help desk. Also, because the workshop is mandatory under our new policy, anyone who is unable to attend must complete the online version by the end of the month. Finally, lunch will be complimentary, so please let me know about any dietary restrictions by Tuesday."
+    },
+    {
+      "title": "05 Listening｜Business News Report",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> And now for today's business news. Talbridge Motors released its preliminary third-quarter results this morning. Revenue rose eighteen percent compared with the same period last year, a gain the company attributes largely to strong demand for its compact electric van. However, Talbridge also warned that it may incur higher costs next year, as stricter emissions standards take effect in January. To comply with the new standards, the company plans to upgrade two of its assembly plants, a project it expects to complete by next summer. In a related announcement, Talbridge said that its chief financial officer, Dana Whitfield, will assume the role of chief executive when the current CEO retires in March. Final quarterly results will be released on November fifth. Stay with us for the weather forecast after this short break."
+    },
+    {
+      "title": "⑥ Reading｜Conference Package Web Page, E-mail, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Web Page\n\n> Brightwater Conference Center — Meeting Packages\n>\n> Standard Package — $45 per person: meeting room, projector and screen, and two coffee breaks.\n>\n> Executive Package — $70 per person: everything in the Standard Package, plus a complimentary lunch buffet and video-conferencing equipment.\n>\n> Room capacities: Lakeview Room (40 guests), Garden Suite (60 guests), Summit Hall (120 guests).\n>\n> Groups of 50 or more receive a 10 percent discount on either package. To confirm a booking, a deposit of 20 percent of the total is due no later than 14 days before the event. Bookings made less than 14 days in advance require full payment at the time of booking.\n\n用途：參考文件\n\n### E-mail\n\n> From: Marcus Hale\n> To: Brightwater Events Team\n> Date: May 6\n> Subject: Client seminar on May 28\n>\n> Dear Brightwater Events Team,\n>\n> Orrin Consulting is planning a one-day client seminar on May 28, and we expect about 45 attendees. Since two of our presenters will be joining from our Singapore office, we would like the Executive Package. If possible, we would prefer the Lakeview Room, as several colleagues have praised its view of the lake.\n>\n> Could you send me a tentative quote? I would also like to know whether we may bring our own banner and brochures.\n>\n> Best regards,\n> Marcus Hale\n> Event Coordinator, Orrin Consulting\n\n用途：參考文件\n\n### Reply\n\n> From: Elena Ruiz\n> To: Marcus Hale\n> Date: May 7\n> Subject: RE: Client seminar on May 28\n>\n> Dear Mr. Hale,\n>\n> Thank you for calling this morning to let me know that registration for your seminar has risen to 52. Unfortunately, the Lakeview Room cannot accommodate a group of that size, so I have tentatively reserved the Garden Suite for May 28. It also overlooks the lake, so your guests will still enjoy the view.\n>\n> Because your group now exceeds 50 people, the group discount will apply. Your total for the Executive Package comes to $3,276. To confirm the reservation, please pay the deposit by the deadline stated on our Web site.\n>\n> You are welcome to bring your own banner and brochures. Please send me your final attendee list by May 21 so that our kitchen can prepare the lunch buffet.\n>\n> Best regards,\n> Elena Ruiz\n> Events Manager, Brightwater Conference Center\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Employees\n> From: Finance Department\n> Subject: New expense reporting procedure\n>\n> Starting April 1, all travel and entertainment expenses must be submitted through the new ExpensePro system. The system is designed to [1] _____ the approval process, so most claims will be reimbursed within five business days instead of three weeks.\n>\n> To use the system, simply photograph your receipts with the ExpensePro mobile app. [2] _____ Paper receipts will no longer be accepted after May 31.\n>\n> Please note that all claims must [3] _____ with the updated travel policy, which is available on the company intranet. Expenses that exceed the daily limits will not be reimbursed unless they have been approved in advance by a department head.\n>\n> A [4] _____ training session covering every feature of the system will be held on March 25. Attendance is optional but strongly recommended."
+    },
+    {
+      "title": "⑨ Day 71 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 68、Day 69、Day 70**，並串連 Day 64–67 的單字。\n\n### 複習重點\n- Day 68：辦公室搬遷字彙 occupy / terminate / renew 都是及物動詞，直接接受詞；proximity to、in the vicinity of 介系詞搭配要背整組\n- Day 69：clarify（澄清）vs classify（分類）是形近字（小考第 11 題）；retract a statement、disclose details、unveil a product 動詞＋受詞成套記\n- Day 70：provision（條款）vs provisional（暫定的）詞性不同（小考第 10 題）；vacate the premises、liquidate inventory、authorize payment\n- 今日規則 1：comply with / adhere to / conform to（Part 5 第 1 題、Part 6 第 3 題、小考第 8 題）；comprise 不加 of（Part 5 第 4 題）\n- 今日規則 2：accommodate + 人數（Part 5 第 3 題）、allocate A to B（小考第 1 題）、incur + 費用（Part 5 第 8 題）、assume responsibility（Part 5 第 15 題）\n- 今日規則 3、4：preliminary / tentative（Part 5 第 9 題、小考第 9 題）；complimentary vs complementary（Part 5 第 5 題、小考第 5 題）；respectively（Part 5 第 6 題）\n- Part 4 圖表題：42 人 → 能容納全體的「最小」房間 → Birch（50 人），不是最大的 Dogwood\n- Part 7 三篇整合：人數改為 52 → 超過 50 享九折：$70 × 52 × 0.9 = $3,276；訂金 20% = $655.20；期限是活動前 14 天 → 5 月 14 日\n\n### 錯題標籤\n- `V`：Vocabulary\n- `COLL`：Collocation（動詞＋介系詞、形容詞＋名詞）\n- `SYN`：Near-synonyms（意思相近、用法不同）\n- `LOOK`：Look-alike Words（形近字）\n- `POS`：Part of Speech（詞性）\n- `ADV`：Adverb Collocation\n- `INS`：Sentence Insertion\n- `L`：Listening\n- `GRAPH`：Graphic Question\n- `INTENT`：Speaker's Intent\n- `PARA`：Paraphrase（同義轉換）\n- `I`：Information Integration\n- `CALC`：Calculation"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 adhere / comply / conform、comprise / constitute、substantial / considerable / extensive、tentative / preliminary 各寫一組對照例句，標出搭配的介系詞或名詞。\n- 建立「近義字辨析表」：欄位為單字｜搭配｜例句｜易混字，先填今天 10 組，之後每天補 3 組，Day 88 總整理時直接使用。\n- Part 5 15 題首次限時 4 分鐘，第二輪 3 分鐘；每題寫下你用的判斷線索（介系詞、受詞、修飾名詞、形近字、副詞方向），目標每題 15 秒內。\n- Reading 計算：寫出 $70 × 52 = $3,640、× 0.9 = $3,276、× 0.2 = $655.20 的完整算式，並說明為什麼不是 $70 × 45 或 $3,640 × 0.2；把 5/6、5/7、5/14、5/21、5/28 標上出處。\n- Listening 三組各練兩次，第二輪使用 TTS 1.1x 且不看逐字稿；第一組寫下 ninth / sixteenth / 20,000，第二組寫下 42 人與 smallest room，第三組寫下 attributes … to、incur、comply with、assume the role 的同義轉換選項。\n- Day 71 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 72 Part 2 全題型速度訓練，整理 5 種常見間接回答（反問、推給別人、提供替代方案、還不知道、已經處理）。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "adhere",
+      "meaning": "遵守；堅持（adhere to）",
+      "phrase": "adhere to the safety guidelines"
+    },
+    {
+      "id": 2,
+      "word": "comply",
+      "meaning": "遵守；依從（comply with）",
+      "phrase": "comply with local building codes"
+    },
+    {
+      "id": 3,
+      "word": "conform",
+      "meaning": "符合；遵照（conform to）",
+      "phrase": "conform to industry standards"
+    },
+    {
+      "id": 4,
+      "word": "impose",
+      "meaning": "強制實施；課徵（impose A on B）",
+      "phrase": "impose a fee on late payments"
+    },
+    {
+      "id": 5,
+      "word": "enforce",
+      "meaning": "執行（法規）；強制實施",
+      "phrase": "strictly enforce the new dress code"
+    },
+    {
+      "id": 6,
+      "word": "implement",
+      "meaning": "實施；執行（計畫、制度）",
+      "phrase": "implement a new filing system"
+    },
+    {
+      "id": 7,
+      "word": "undertake",
+      "meaning": "承擔；著手進行",
+      "phrase": "undertake a major renovation project"
+    },
+    {
+      "id": 8,
+      "word": "assume",
+      "meaning": "承擔（責任）；就任（職位）",
+      "phrase": "assume responsibility for the Seoul office"
+    },
+    {
+      "id": 9,
+      "word": "attribute",
+      "meaning": "把…歸因於（attribute A to B）",
+      "phrase": "attribute the increase to strong demand"
+    },
+    {
+      "id": 10,
+      "word": "allocate",
+      "meaning": "分配；撥出（allocate A to B）",
+      "phrase": "allocate funds to the training program"
+    },
+    {
+      "id": 11,
+      "word": "designate",
+      "meaning": "指定；指派",
+      "phrase": "the designated smoking area"
+    },
+    {
+      "id": 12,
+      "word": "accommodate",
+      "meaning": "容納；配合（需求）",
+      "phrase": "accommodate up to 200 guests"
+    },
+    {
+      "id": 13,
+      "word": "comprise",
+      "meaning": "由…組成；包含",
+      "phrase": "the committee comprises five members"
+    },
+    {
+      "id": 14,
+      "word": "constitute",
+      "meaning": "構成；組成",
+      "phrase": "women constitute half of the workforce"
+    },
+    {
+      "id": 15,
+      "word": "anticipate",
+      "meaning": "預期；預料",
+      "phrase": "anticipate a rise in demand"
+    },
+    {
+      "id": 16,
+      "word": "expedite",
+      "meaning": "加快；促進（流程）",
+      "phrase": "expedite the shipping process"
+    },
+    {
+      "id": 17,
+      "word": "facilitate",
+      "meaning": "促進；使便利",
+      "phrase": "facilitate communication between departments"
+    },
+    {
+      "id": 18,
+      "word": "incur",
+      "meaning": "招致；產生（費用、損失）",
+      "phrase": "incur additional charges"
+    },
+    {
+      "id": 19,
+      "word": "exceed",
+      "meaning": "超過；超出",
+      "phrase": "exceed the budget by ten percent"
+    },
+    {
+      "id": 20,
+      "word": "substantial",
+      "meaning": "大量的；可觀的",
+      "phrase": "a substantial increase in sales"
+    },
+    {
+      "id": 21,
+      "word": "considerable",
+      "meaning": "相當大的；可觀的",
+      "phrase": "considerable effort and expense"
+    },
+    {
+      "id": 22,
+      "word": "tentative",
+      "meaning": "暫定的；試探性的",
+      "phrase": "a tentative schedule for the trip"
+    },
+    {
+      "id": 23,
+      "word": "preliminary",
+      "meaning": "初步的；預備的",
+      "phrase": "preliminary results of the survey"
+    },
+    {
+      "id": 24,
+      "word": "comprehensive",
+      "meaning": "全面的；綜合的",
+      "phrase": "a comprehensive review of the budget"
+    },
+    {
+      "id": 25,
+      "word": "extensive",
+      "meaning": "廣泛的；大量的",
+      "phrase": "extensive experience in procurement"
+    },
+    {
+      "id": 26,
+      "word": "complimentary",
+      "meaning": "免費贈送的；讚美的",
+      "phrase": "a complimentary breakfast buffet"
+    },
+    {
+      "id": 27,
+      "word": "complementary",
+      "meaning": "互補的",
+      "phrase": "complementary skills and experience"
+    },
+    {
+      "id": 28,
+      "word": "contingent",
+      "meaning": "視…而定的（contingent on）",
+      "phrase": "contingent on board approval"
+    },
+    {
+      "id": 29,
+      "word": "readily",
+      "meaning": "容易地；樂意地",
+      "phrase": "readily available at most stores"
+    },
+    {
+      "id": 30,
+      "word": "markedly",
+      "meaning": "明顯地；顯著地",
+      "phrase": "markedly improved customer satisfaction"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Rushing a Client's Order",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What does the client want?",
+          "options": {
+            "A": "To lower the price of an order",
+            "B": "To change the design of some labels",
+            "C": "To cancel part of an order",
+            "D": "To receive an order earlier than planned"
+          },
+          "answer": "D",
+          "explanation": "They want us to expedite their order … arrives on the ninth instead of the sixteenth，expedite＝加快，對應 earlier than planned。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"money isn't really the issue\"?",
+          "options": {
+            "A": "The main problem is the production schedule.",
+            "B": "The client has a large budget for the project.",
+            "C": "She thinks the rush fees are too low.",
+            "D": "The payment has already been received."
+          },
+          "answer": "A",
+          "explanation": "男子說客戶願意付急件費，女子回應錢不是問題，接著說若提前就會錯過 Brennan Pharmacy 的期限，可見真正的問題是產能與排程。（說話者意圖）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next?",
+          "options": {
+            "A": "Contact another printing company",
+            "B": "Revise a deadline for Brennan Pharmacy",
+            "C": "Send an invoice for rush fees",
+            "D": "Ask the client about a partial delivery"
+          },
+          "answer": "D",
+          "explanation": "女子請他 check with Halvorsen whether a partial delivery … would be acceptable，他說 I'll call them right now。聯絡 Corley Print 的是女子。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Compliance Workshop Update",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the announcement?",
+          "options": {
+            "A": "To announce a new hiring policy",
+            "B": "To give an update about a training session",
+            "C": "To introduce a new HR manager",
+            "D": "To request help with registration"
+          },
+          "answer": "B",
+          "explanation": "開頭 This is Lucia … with an update about Thursday's compliance workshop，workshop 改寫為 training session。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. In which room will the workshop most likely be held?",
+          "options": {
+            "A": "Birch",
+            "B": "Aspen",
+            "C": "Cedar",
+            "D": "Dogwood"
+          },
+          "answer": "A",
+          "explanation": "報名 42 人，原本 30 人的 Aspen 不夠；她訂了 the smallest room that can accommodate everyone → 50 人的 Birch。Cedar、Dogwood 雖然也夠大但不是最小。（圖表題）"
+        },
+        {
+          "id": 3,
+          "prompt": "What problem does the speaker mention?",
+          "options": {
+            "A": "A presenter has canceled.",
+            "B": "Some equipment is being repaired.",
+            "C": "The workshop has been postponed.",
+            "D": "The online version is not working."
+          },
+          "answer": "B",
+          "explanation": "the microphones in that room are currently being repaired，microphones 改寫為 equipment。"
+        },
+        {
+          "id": 4,
+          "prompt": "What are listeners asked to do by Tuesday?",
+          "options": {
+            "A": "Report any dietary restrictions",
+            "B": "Register for the workshop",
+            "C": "Complete an online course",
+            "D": "Borrow a portable speaker"
+          },
+          "answer": "A",
+          "explanation": "lunch will be complimentary, so please let me know about any dietary restrictions by Tuesday。線上課程期限是月底，報名已截止。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Business News Report",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "According to the report, what caused the increase in revenue?",
+          "options": {
+            "A": "Lower production costs",
+            "B": "The opening of a new plant",
+            "C": "A rise in vehicle prices",
+            "D": "Strong sales of a particular vehicle"
+          },
+          "answer": "D",
+          "explanation": "a gain the company attributes largely to strong demand for its compact electric van，attribute A to B＝把 A 歸因於 B。（同義轉換）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why might Talbridge Motors face higher costs next year?",
+          "options": {
+            "A": "Its suppliers will raise their prices.",
+            "B": "It will hire more factory workers.",
+            "C": "New environmental regulations will take effect.",
+            "D": "It plans to open a new headquarters."
+          },
+          "answer": "C",
+          "explanation": "may incur higher costs next year, as stricter emissions standards take effect in January，emissions standards 改寫為 environmental regulations。"
+        },
+        {
+          "id": 3,
+          "prompt": "What will happen in March?",
+          "options": {
+            "A": "An assembly plant will be upgraded.",
+            "B": "The final quarterly results will be released.",
+            "C": "A company executive will take on a new role.",
+            "D": "A new van model will be launched."
+          },
+          "answer": "C",
+          "explanation": "CFO Dana Whitfield will assume the role of chief executive when the current CEO retires in March，assume the role＝take on a new role。工廠升級預計明年夏天完成。"
+        },
+        {
+          "id": 4,
+          "prompt": "What will be released on November 5?",
+          "options": {
+            "A": "Preliminary third-quarter figures",
+            "B": "A list of new emissions standards",
+            "C": "Final quarterly results",
+            "D": "Details of a plant upgrade"
+          },
+          "answer": "C",
+          "explanation": "Final quarterly results will be released on November fifth。初步數據今天早上已發布（preliminary vs final）。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Conference Package Web Page, E-mail, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "According to the Web page, what is included only in the Executive Package?",
+          "options": {
+            "A": "A projector and screen",
+            "B": "Two coffee breaks",
+            "C": "A discount for large groups",
+            "D": "A meal at no additional cost"
+          },
+          "answer": "D",
+          "explanation": "Executive Package 多了 a complimentary lunch buffet（免費午餐）與視訊設備；投影機、咖啡時間兩種方案都有，團體折扣適用 either package。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does Mr. Hale request the Executive Package?",
+          "options": {
+            "A": "Some presenters will participate from another location.",
+            "B": "He wants to provide lunch for his clients.",
+            "C": "His group qualifies for a discount.",
+            "D": "The package includes the Lakeview Room."
+          },
+          "answer": "A",
+          "explanation": "Since two of our presenters will be joining from our Singapore office → 需要視訊設備，所以選 Executive Package。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does Mr. Hale ask about in his e-mail?",
+          "options": {
+            "A": "Whether the center offers catering",
+            "B": "Whether the seminar date can be changed",
+            "C": "Whether his company may bring its own materials",
+            "D": "Whether the deposit can be refunded"
+          },
+          "answer": "C",
+          "explanation": "whether we may bring our own banner and brochures，banner and brochures 改寫為 its own materials。"
+        },
+        {
+          "id": 4,
+          "prompt": "In the reply, the word \"accommodate\" in paragraph 1 is closest in meaning to",
+          "options": {
+            "A": "hold",
+            "B": "adapt",
+            "C": "please",
+            "D": "supply"
+          },
+          "answer": "A",
+          "explanation": "the Lakeview Room cannot accommodate a group of that size：容納不下 52 人，accommodate＝hold（容納）。"
+        },
+        {
+          "id": 5,
+          "prompt": "Why did Ms. Ruiz reserve the Garden Suite?",
+          "options": {
+            "A": "Mr. Hale asked for a room with a better view.",
+            "B": "The number of attendees has exceeded the capacity of another room.",
+            "C": "The Lakeview Room is being renovated.",
+            "D": "The Garden Suite includes free equipment."
+          },
+          "answer": "B",
+          "explanation": "人數增至 52，Lakeview Room 只能容納 40 人（網頁），所以改訂可容納 60 人的 Garden Suite。（兩篇整合）"
+        },
+        {
+          "id": 6,
+          "prompt": "How much is the deposit that Mr. Hale must pay?",
+          "options": {
+            "A": "$655.20",
+            "B": "$630.00",
+            "C": "$728.00",
+            "D": "$3,276.00"
+          },
+          "answer": "A",
+          "explanation": "總價 $70 × 52 = $3,640，九折後 $3,276（回覆）；訂金是總價的 20%（網頁）：$3,276 × 0.2 = $655.20。$728 是沒打折的 20%，$630 是用 45 人計算。（計算）"
+        },
+        {
+          "id": 7,
+          "prompt": "By what date must Mr. Hale pay the deposit?",
+          "options": {
+            "A": "May 7",
+            "B": "May 14",
+            "C": "May 21",
+            "D": "May 28"
+          },
+          "answer": "B",
+          "explanation": "回覆說依網站規定的期限付訂金；網頁規定活動前 14 天，5 月 28 日 − 14 天 = 5 月 14 日。5 月 21 日是交出席名單的期限。（三篇整合）"
+        },
+        {
+          "id": 8,
+          "prompt": "What is true about the Garden Suite?",
+          "options": {
+            "A": "It is the largest room at the center.",
+            "B": "It does not have a view of the lake.",
+            "C": "It is not available on May 28.",
+            "D": "It can hold more people than the Lakeview Room."
+          },
+          "answer": "D",
+          "explanation": "網頁：Garden Suite 60 人、Lakeview Room 40 人；最大的是 Summit Hall（120 人）；回覆說 It also overlooks the lake，且已暫訂 5 月 28 日。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "All warehouse employees are expected to _____ to the safety guidelines posted near the entrance.",
+          "options": {
+            "A": "comply",
+            "B": "obey",
+            "C": "follow",
+            "D": "adhere"
+          },
+          "answer": "D",
+          "explanation": "空格後是 to：adhere to＝遵守。comply 要接 with，obey / follow 是及物動詞，直接接受詞不加 to。（規則 1）"
+        },
+        {
+          "id": 2,
+          "prompt": "The new project management software will _____ communication between the regional offices.",
+          "options": {
+            "A": "participate",
+            "B": "collaborate",
+            "C": "facilitate",
+            "D": "cooperate"
+          },
+          "answer": "C",
+          "explanation": "空格後直接接受詞 communication，需要及物動詞；facilitate＝促進。participate / collaborate / cooperate 都是不及物，需加 in / with。（規則 2）"
+        },
+        {
+          "id": 3,
+          "prompt": "The hotel's main ballroom can _____ up to 300 guests for banquets and receptions.",
+          "options": {
+            "A": "adapt",
+            "B": "assemble",
+            "C": "attend",
+            "D": "accommodate"
+          },
+          "answer": "D",
+          "explanation": "accommodate + 人數＝容納。adapt 是調整，assemble 是集合／組裝，attend 是出席（主詞要是人）。（規則 2）"
+        },
+        {
+          "id": 4,
+          "prompt": "The board of directors _____ seven members, three of whom are independent of the company.",
+          "options": {
+            "A": "consists",
+            "B": "comprises",
+            "C": "is composed",
+            "D": "constitutes"
+          },
+          "answer": "B",
+          "explanation": "comprise 是及物動詞，直接接受詞；consists 要加 of、is composed 也要加 of；constitutes 是「構成」，主客顛倒（成員構成董事會）。（規則 1）"
+        },
+        {
+          "id": 5,
+          "prompt": "Guests staying in our executive suites receive a _____ breakfast each morning in the rooftop lounge.",
+          "options": {
+            "A": "complimentary",
+            "B": "complementary",
+            "C": "compliant",
+            "D": "completed"
+          },
+          "answer": "A",
+          "explanation": "complimentary＝免費贈送的；complementary 是互補的，compliant 是符合規定的，completed 是已完成的。（規則 4）"
+        },
+        {
+          "id": 6,
+          "prompt": "Ms. Okada and Mr. Ferris were promoted to sales director and regional manager, _____.",
+          "options": {
+            "A": "respectively",
+            "B": "respectfully",
+            "C": "respective",
+            "D": "respectable"
+          },
+          "answer": "A",
+          "explanation": "句尾修飾整句需要副詞，respectively＝分別地（依序對應兩人兩職位）；respectfully 是恭敬地，respective / respectable 是形容詞。（規則 4）"
+        },
+        {
+          "id": 7,
+          "prompt": "The company _____ the sharp rise in profits to its successful expansion into Asian markets.",
+          "options": {
+            "A": "contributes",
+            "B": "distributes",
+            "C": "attributes",
+            "D": "estimates"
+          },
+          "answer": "C",
+          "explanation": "attribute A to B＝把 A 歸因於 B。contribute A to B 是把 A 貢獻給 B，distribute 是分發，estimate 是估計，句意都不通。（規則 1）"
+        },
+        {
+          "id": 8,
+          "prompt": "Passengers who cancel within 24 hours of departure may _____ a fee of up to 50 percent of the fare.",
+          "options": {
+            "A": "occur",
+            "B": "recur",
+            "C": "incur",
+            "D": "concur"
+          },
+          "answer": "C",
+          "explanation": "incur + 費用＝招致、產生。occur、recur、concur 都是不及物動詞，不能接受詞 a fee。（規則 4）"
+        },
+        {
+          "id": 9,
+          "prompt": "Because the sales figures are only _____, they may be revised once all regional reports have been received.",
+          "options": {
+            "A": "primary",
+            "B": "premature",
+            "C": "previous",
+            "D": "preliminary"
+          },
+          "answer": "D",
+          "explanation": "may be revised 表示還不是最終數據 → preliminary＝初步的。primary 是主要的，premature 是過早的，previous 是先前的。（規則 3）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Duarte has _____ experience in contract negotiation, having worked in procurement for fifteen years.",
+          "options": {
+            "A": "extensive",
+            "B": "expansive",
+            "C": "expensive",
+            "D": "extended"
+          },
+          "answer": "A",
+          "explanation": "extensive experience＝豐富的經驗，是固定搭配；expansive 是遼闊的，expensive 是昂貴的，extended 是延長的（extended stay / warranty）。（規則 3）"
+        },
+        {
+          "id": 11,
+          "prompt": "Funding for the second phase of the project is _____ on the results of the pilot study.",
+          "options": {
+            "A": "relevant",
+            "B": "contingent",
+            "C": "consistent",
+            "D": "subject"
+          },
+          "answer": "B",
+          "explanation": "be contingent on＝視…而定。relevant to、consistent with、subject to 介系詞都對不上 on。（規則 1）"
+        },
+        {
+          "id": 12,
+          "prompt": "Sales of the redesigned model have _____ improved since the price was lowered, rising nearly 40 percent in two months.",
+          "options": {
+            "A": "mostly",
+            "B": "markedly",
+            "C": "hardly",
+            "D": "lately"
+          },
+          "answer": "B",
+          "explanation": "後面說兩個月成長近 40%，表示「明顯」改善 → markedly。hardly＝幾乎不，與後文矛盾；mostly、lately 語意不合。（規則 5）"
+        },
+        {
+          "id": 13,
+          "prompt": "Replacement cartridges for this printer are _____ available at most office supply stores.",
+          "options": {
+            "A": "readily",
+            "B": "eagerly",
+            "C": "closely",
+            "D": "lately"
+          },
+          "answer": "A",
+          "explanation": "readily available＝隨處可得，是固定搭配。eagerly 是熱切地，closely 是密切地，lately 是最近（配完成式）。（規則 5）"
+        },
+        {
+          "id": 14,
+          "prompt": "The city council plans to _____ stricter penalties on drivers who park illegally in loading zones.",
+          "options": {
+            "A": "suppose",
+            "B": "expose",
+            "C": "impose",
+            "D": "oppose"
+          },
+          "answer": "C",
+          "explanation": "impose A on B＝對 B 施加 A（罰則、稅、費用）。suppose 是假設，expose 是使暴露，oppose 是反對，都不搭配 on。（規則 1）"
+        },
+        {
+          "id": 15,
+          "prompt": "Mr. Lin has agreed to _____ responsibility for the Seoul office until a permanent manager is hired.",
+          "options": {
+            "A": "resume",
+            "B": "consume",
+            "C": "assume",
+            "D": "presume"
+          },
+          "answer": "C",
+          "explanation": "assume responsibility＝承擔責任。resume 是恢復，consume 是消耗，presume 是推測。（規則 4）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which word best fits blank [1]?",
+          "options": {
+            "A": "delay",
+            "B": "expedite",
+            "C": "extend",
+            "D": "prolong"
+          },
+          "answer": "B",
+          "explanation": "後面說報銷從三週縮短到五個工作天 → 系統用來「加快」審核流程，expedite。delay / extend / prolong 都是拖長。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The new travel policy was approved by the board last year.",
+            "B": "The images will then be uploaded and matched to your claim automatically.",
+            "C": "Please return your company credit card by Friday.",
+            "D": "Our office will be closed on April 1 for the holiday."
+          },
+          "answer": "B",
+          "explanation": "前一句叫你用 app 拍收據，插入句用 The images 回指照片，再說自動上傳比對，最後接紙本收據不再受理，邏輯連貫。其他三句與上下文無關。（句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which word best fits blank [3]?",
+          "options": {
+            "A": "adhere",
+            "B": "comply",
+            "C": "conform",
+            "D": "observe"
+          },
+          "answer": "B",
+          "explanation": "空格後是 with：comply with＝遵守。adhere / conform 要接 to，observe 是及物動詞直接接受詞。（規則 1）"
+        },
+        {
+          "id": 4,
+          "prompt": "Which word best fits blank [4]?",
+          "options": {
+            "A": "comprehensible",
+            "B": "comprehending",
+            "C": "comprehensive",
+            "D": "compressed"
+          },
+          "answer": "C",
+          "explanation": "covering every feature of the system → 全面的訓練課程，comprehensive。comprehensible 是可理解的，comprehending 是正在理解，compressed 是壓縮的。（規則 3、4）"
+        }
+      ]
+    },
+    {
+      "id": "day-71-quiz",
+      "title": "Day 71 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The firm _____ a substantial portion of its annual budget to research and development.",
+          "options": {
+            "A": "admits",
+            "B": "allocates",
+            "C": "attracts",
+            "D": "affords"
+          },
+          "answer": "B",
+          "explanation": "allocate A to B＝把 A 分配給 B。admit 是承認，attract 是吸引，afford 是負擔得起，都不接 to + 用途。（規則 2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Ms. Ibsen has been _____ as the team's point of contact for all vendor inquiries.",
+          "options": {
+            "A": "designated",
+            "B": "dedicated",
+            "C": "delegated",
+            "D": "deliberated"
+          },
+          "answer": "A",
+          "explanation": "be designated as＝被指定為。dedicated to 是致力於，delegated 是把任務「交辦」出去（delegate a task to someone），deliberated 是仔細考慮。"
+        },
+        {
+          "id": 3,
+          "prompt": "Retailers _____ a sharp increase in orders during the holiday season, so many are hiring temporary staff.",
+          "options": {
+            "A": "participate",
+            "B": "associate",
+            "C": "anticipate",
+            "D": "accumulate"
+          },
+          "answer": "C",
+          "explanation": "後面說因此雇用臨時員工 → 「預期」訂單增加，anticipate。participate 不及物，associate A with B 是聯想，accumulate 是累積。"
+        },
+        {
+          "id": 4,
+          "prompt": "Despite _____ effort by both negotiating teams, the two companies failed to reach an agreement.",
+          "options": {
+            "A": "considerate",
+            "B": "considering",
+            "C": "consideration",
+            "D": "considerable"
+          },
+          "answer": "D",
+          "explanation": "修飾名詞 effort 用形容詞，considerable＝可觀的；considerate 是體貼的（形近字），considering、consideration 詞性不對。（規則 3、4）"
+        },
+        {
+          "id": 5,
+          "prompt": "The marketing and engineering teams have _____ strengths, which is why they work so well together.",
+          "options": {
+            "A": "complimentary",
+            "B": "competent",
+            "C": "complied",
+            "D": "complementary"
+          },
+          "answer": "D",
+          "explanation": "which is why they work so well together → 彼此「互補」的長處，complementary。complimentary 是免費的／讚美的。（規則 4）"
+        },
+        {
+          "id": 6,
+          "prompt": "Total operating costs for the year must not _____ the amount approved in the annual budget.",
+          "options": {
+            "A": "excel",
+            "B": "exclude",
+            "C": "expire",
+            "D": "exceed"
+          },
+          "answer": "D",
+          "explanation": "exceed the amount＝超過金額。excel 是擅長（excel at），exclude 是排除，expire 是到期（不及物）。"
+        },
+        {
+          "id": 7,
+          "prompt": "The renovation is a major project that the company will _____ only after securing additional financing.",
+          "options": {
+            "A": "undertake",
+            "B": "undergo",
+            "C": "understate",
+            "D": "underline"
+          },
+          "answer": "A",
+          "explanation": "undertake a project＝著手進行專案（主詞是執行者）。undergo 是「經歷、接受」（The building will undergo renovation），主詞要是被改造的對象。（規則 2）"
+        },
+        {
+          "id": 8,
+          "prompt": "All suppliers are required to _____ to the quality standards outlined in Section 4 of the contract.",
+          "options": {
+            "A": "confirm",
+            "B": "conform",
+            "C": "conduct",
+            "D": "contain"
+          },
+          "answer": "B",
+          "explanation": "conform to＝符合、遵照。confirm 是確認，conduct 是執行，contain 是包含，都不接 to。（規則 1）"
+        },
+        {
+          "id": 9,
+          "prompt": "The meeting date is _____ and may change depending on the CEO's travel schedule.",
+          "options": {
+            "A": "tentatively",
+            "B": "tension",
+            "C": "tenant",
+            "D": "tentative"
+          },
+          "answer": "D",
+          "explanation": "be 動詞後需要形容詞，且 may change 表示暫定 → tentative。tentatively 是副詞，tension、tenant 是名詞。（規則 3）"
+        },
+        {
+          "id": 10,
+          "prompt": "The lease contains a _____ that allows either party to terminate the agreement with 60 days' notice.",
+          "options": {
+            "A": "provision",
+            "B": "provider",
+            "C": "provisional",
+            "D": "province"
+          },
+          "answer": "A",
+          "explanation": "a 後需要名詞，且是合約中的「條款」→ provision（Day 70 單字）。provisional 是形容詞（暫時的），provider 是供應者。"
+        },
+        {
+          "id": 11,
+          "prompt": "The company issued a press release to _____ its position on the proposed merger.",
+          "options": {
+            "A": "classify",
+            "B": "clarify",
+            "C": "clearance",
+            "D": "clarity"
+          },
+          "answer": "B",
+          "explanation": "to 後接原形動詞，clarify its position＝澄清立場（Day 69 單字）。classify 是分類，clearance、clarity 是名詞。"
+        },
+        {
+          "id": 12,
+          "prompt": "Women now _____ more than half of the company's senior management team.",
+          "options": {
+            "A": "consist",
+            "B": "institute",
+            "C": "constitute",
+            "D": "substitute"
+          },
+          "answer": "C",
+          "explanation": "constitute＝構成，直接接受詞（構成一半以上）。consist 要加 of 且主詞是整體，institute 是設立，substitute 是替代。（規則 1）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 5 詞彙題不要靠翻譯，先找線索：空格後的介系詞（comply with、adhere to、conform to、attribute A to B、impose A on B、contingent on）、受詞類型（accommodate + 人數、incur + 費用、assume responsibility、undertake a project）、搭配名詞（preliminary results、tentative schedule、extensive experience、comprehensive review）、形近字（complimentary 免費 vs complementary 互補、respectively vs respectfully、considerable vs considerate）、副詞方向（readily available、markedly improved，hardly 會反轉句意）。comprise 不加 of、consist 一定加 of。Part 7 計算：52 人超過 50 享九折，$70 × 52 × 0.9 = $3,276，訂金 20% = $655.20，期限活動前 14 天 = 5/14。",
+  "nextDay": "Part 2 全題型速度訓練與陷阱"
+}
