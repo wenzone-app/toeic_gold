@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 72,
+  "title": "Part 2 全題型速度訓練與陷阱",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 72 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 72 學習概覽",
+      "markdown": "- 題型集訓週第二天：Part 2（應答問題）25 題要在每題約 5 秒內決定答案，今天把七大題型（Who / When / Where、Why / How、Yes/No、否定疑問、附加問句、選擇問句、直述句與提議）的「第一個字反射」練起來\n- 拆解三大陷阱：近音字（contract / contact、fill in / fill out）、重複字（題目出現的字在選項再出現）、聯想字（shipment → courier、branch → head office）\n- 練熟五種高分間接回應：反問、推給別人、還不知道、已經處理、提供替代方案，正確答案常常完全不出現 Yes / No\n- Listening：兩組 Part 2 速度訓練（WH 問句 3 題、Yes/No／否定／附加／選擇問句 4 題）＋一段 Part 3 對話專抓間接回應的說話者意圖；Part 7 三篇整合計算會員折扣＋團體折扣與退費期限\n- 30 個 Part 2 高頻辦公室片語：fill in for、on back order、run late、make it、on short notice、in person、be supposed to\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| reschedule | 重新安排時間；改期 | reschedule the meeting for Thursday |\n| postpone | 延後；延期 | postpone the product launch until May |\n| reimbursement | 報銷；償還（費用） | submit a request for reimbursement |\n| handout | 講義；書面資料 | distribute the handouts before the talk |\n| agenda | 議程；待議事項 | add an item to the agenda |\n| minutes | 會議記錄 | take the minutes of the board meeting |\n| outstanding | 未付的；未解決的；傑出的 | pay the outstanding balance |\n| invoice | 請款單；發票 | send an invoice to the client |\n| receipt | 收據；收到 | keep the original receipts |\n| conference call | 電話會議 | set up a conference call with the vendor |\n| headquarters | 總部（單複數同形） | relocate to the company headquarters |\n| branch | 分公司；分店 | open a new branch in Leeds |\n| shipment | 貨運；一批貨物 | track the shipment online |\n| supply cabinet | 文具／用品櫃 | restock the supply cabinet |\n| maintenance | 維修；保養 | call maintenance about the printer |\n| out of stock | 缺貨的 | the item is currently out of stock |\n| on back order | 延期交貨中（已訂但缺貨） | the toner is on back order until the 15th |\n| fill in for | 代替（某人）工作；代班 | fill in for Ms. Navarro at the trade show |\n| sign up for | 報名參加 | sign up for the leadership seminar |\n| drop off | 放下；送交（東西） | drop off the files at the print shop |\n| run late | 遲到；進度落後 | the train is running late |\n| figure out | 弄清楚；想出（辦法） | figure out what caused the delay |\n| in person | 親自；當面 | meet the client in person |\n| on short notice | 臨時；在短時間通知下 | cover a shift on short notice |\n| itinerary | 行程表 | e-mail the itinerary to all delegates |\n| renovation | 整修；翻新 | the lobby renovation will take two weeks |\n| attendance | 出席；出席人數 | attendance is mandatory for new staff |\n| prior to | 在…之前（＝before） | prior to the board meeting |\n| be supposed to | 應該；預定要 | the report is supposed to be ready by noon |\n| make it | 趕上；能出席；成功做到 | I'm afraid I can't make it to the dinner |"
+    },
+    {
+      "title": "② 今日文法｜Part 2 七大題型與三大陷阱",
+      "markdown": "主題：**Part 2 七大題型與三大陷阱：疑問詞反射、Yes/No 與否定／附加問句、間接回應、選擇問句、直述句與提議請求**\n\n### 規則 1｜WH 問句：只要聽清第一個字，就能刪掉一半選項\n\nWho → 人名、職稱、部門（Gordon from sales、the Accounting team）；When → 時間點（next Monday、not until May）；Where → 地點或「人」（Ask Ms. Lee、On your desk）；Why → because / to V / 間接說明；How long / How often / How much / How many 各要對應時長、頻率、金額、數量。WH 問句的選項只要以 Yes / No 開頭，一律刪除。最常見陷阱是 When 與 Where 混淆，以及答非所問的聯想字。\n\n> Q: When is the revised agenda supposed to be ready? — A: Ms. Tanaka is still making changes to it.\n\n### 規則 2｜Yes/No、否定疑問句、附加問句：當成同一題處理\n\nDidn't you…? / Shouldn't we…? / …, isn't it? 不要在腦中翻譯否定，只問自己「事實是不是這樣」：是就 Yes，不是就 No。正確答案常省略 Yes / No，直接給事實（It's been pushed back to Monday）。注意 Yes 後面的內容要跟 Yes 一致，Yes, but… 也常是正解。\n\n> Q: The quarterly report is due this Friday, isn't it? — A: It's been pushed back to next Monday.\n\n### 規則 3｜五種間接回應：900 分考生的得分關鍵\n\n(1) 反問：Didn't you get the e-mail? (2) 推給別人：Ask the receptionist. / Ms. Pierce is handling that. (3) 還不知道：It hasn't been decided yet. / I'll let you know. (4) 已經處理：I already sent it this morning. (5) 替代方案：How about using the print shop instead? 這些回答表面上「沒回答」，但都和問題的核心有關，往往就是正確答案；反而字面上最像的選項常是陷阱。\n\n> Q: Why was the shipment delayed? — A: Didn't you read the e-mail from the warehouse?\n\n### 規則 4｜選擇問句 A or B：不能用 Yes / No 回答\n\n正解類型：選其一（The boardroom, please.）、兩者皆可／皆不（Either is fine. / Neither, actually.）、交給對方（Whichever works better for you.）、第三選項（Let's meet on Friday instead.）。以 Yes / No 開頭、或只重複其中一個選項字的句子，大多是陷阱。\n\n> Q: Would you rather meet in person or set up a conference call? — A: Whichever works better for her schedule.\n\n### 規則 5｜直述句與提議／請求：先判斷說話者「想要什麼」\n\nWhy don't we / Why don't you…? 是提議，不是問原因，不能用 Because 回答；Would you mind…? 同意要答 Not at all / Of course not / Sure, no problem；Could you…? / Can you…? 答 Sure 或 Sorry, I… 加理由。直述句（The printer is jammed again.）沒有問號，最佳回應是提出解法、表達反應或補充資訊（I'll call maintenance.）。\n\n> Q: Why don't we ask Raymond to fill in for Hiro? — A: He's on vacation that week."
+    },
+    {
+      "title": "03 Listening｜Part 2 Speed Drill A: WH Questions",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Question 1. Who's going to fill in for Ms. Navarro while she's at the trade show? (A) She'll be back on Thursday. (B) Gordon from the sales team. (C) At the convention center. (D) Yes, I'll fill out the form. Question 2. When is the revised agenda supposed to be ready? (A) In the small conference room. (B) Yes, it's ready to go. (C) Two items were added to it. (D) Ms. Tanaka is still making changes to it. Question 3. Why was the shipment from Dalton Supplies delayed? (A) Didn't you read the e-mail from the warehouse? (B) By express courier. (C) About two hundred boxes. (D) It's on the top shelf of the supply cabinet."
+    },
+    {
+      "title": "04 Listening｜Part 2 Speed Drill B: Yes/No, Negative, Tag, and Choice Questions",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Question 1. Have you sent the invoice to the Rexford Hotel yet? (A) A two-night stay. (B) Yes, I received it this morning. (C) I'm still waiting for the final figures from accounting. (D) The hotel near the station. Question 2. Shouldn't we order more toner before the weekend? (A) It's on back order until the fifteenth. (B) No, I ordered the fish. (C) Over the weekend. (D) Yes, it's a short order. Question 3. The quarterly report is due this Friday, isn't it? (A) Yes, it was a good quarter. (B) A four-page report. (C) Every Friday at nine. (D) It's been pushed back to next Monday. Question 4. Would you rather meet the client in person or set up a conference call? (A) Yes, I'd like that. (B) Whichever works better for her schedule. (C) Call me after the meeting. (D) I met her in person last year."
+    },
+    {
+      "title": "05 Listening｜Preparing for a Client Visit",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Ingrid, are the handouts for tomorrow's client visit ready? Woman: The printer on our floor has been down since this morning. Man: Oh, I didn't know that. Has anyone called maintenance? Woman: They're supposed to send someone at three, but I'm not sure they'll make it. They're short-staffed this week. Man: Well, the clients from Ostrava arrive at nine tomorrow. Why don't we use the print shop across the street? Woman: Haven't you seen their prices? Man: I know, but we can't present without handouts, and the finance office will reimburse us. Woman: All right. I'll drop off the files on my way home and pick up the copies first thing in the morning. Could you let reception know the visitors' names? Man: I'll do it now. Oh, and should we use Room 4 or the boardroom? Woman: Whichever one has the larger screen. We'll be showing a lot of charts."
+    },
+    {
+      "title": "⑥ Reading｜Workshop Web Page, E-mail, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n### Web Page\n\n> Lindqvist Business Institute — Spring Workshops (Seoul Campus)\n>\n> Presenting with Confidence — April 12 — $240\n>\n> Negotiation Essentials — April 19 — $260. Because this workshop is built around small-group role-play exercises, it is offered in person only.\n>\n> Effective Business Writing — April 26 — $220. Also available as a live online session.\n>\n> Members of the institute receive 15 percent off all workshop fees. Organizations that register three or more employees for the same workshop receive an additional $25 off each registration, applied after any member discount.\n>\n> Cancellations made at least 10 days before a workshop receive a full refund minus a $30 processing fee. No refunds are given for later cancellations.\n\n用途：參考文件\n\n### E-mail\n\n> From: Hyun-woo Park\n> To: Registration Office, Lindqvist Business Institute\n> Date: March 28\n> Subject: Group registration\n>\n> Dear Registration Office,\n>\n> I would like to register four employees of Tellmark Logistics for Negotiation Essentials on April 19: Ji-soo Abara, Erik Lindgren, Min-ji Cho, and Thomas Dorsey. Our membership number is TL-2281. All fees will be covered by our training department, so please send the invoice directly to me.\n>\n> Mr. Dorsey works at our Busan office and would find it difficult to travel to Seoul that week. Would it be possible for him to join the session online?\n>\n> Thank you,\n> Hyun-woo Park\n> Training Coordinator, Tellmark Logistics\n\n用途：參考文件\n\n### Reply\n\n> From: Gabriela Ortega\n> To: Hyun-woo Park\n> Date: April 1\n> Subject: RE: Group registration\n>\n> Dear Mr. Park,\n>\n> Thank you for your registration request. I'm sorry to say that Negotiation Essentials cannot be attended remotely. If Mr. Dorsey would still like to receive training this spring, he may wish to sign up for Effective Business Writing, which he could join online from Busan.\n>\n> In the meantime, I have registered Ms. Abara, Mr. Lindgren, and Ms. Cho for April 19, and your group discount has been applied. If Mr. Dorsey decides to make the trip after all, simply reply by April 9 and I will add him to your group. The invoice will be sent to you this week.\n>\n> Best regards,\n> Gabriela Ortega\n> Registration Office, Lindqvist Business Institute\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Facilities Department\n> Subject: Lobby renovation\n>\n> The renovation of the main lobby will begin on Monday, June 3, and is expected to last two weeks. [1] _____ this period, the reception desk will be temporarily moved to the second floor, next to the mail room.\n>\n> Visitors will still be able to enter through the main doors. [2] _____ Staff who are expecting guests should notify reception at least one day in advance so that visitor badges can be prepared.\n>\n> Deliveries will also be handled differently. Couriers [3] _____ to drop off packages at the loading dock on Elm Street rather than at the front desk.\n>\n> The work is scheduled to be completed by June 14. [4] _____, any questions about the project should be directed to Paulo Reyes in Facilities at extension 4410."
+    },
+    {
+      "title": "⑨ Day 72 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 69、Day 70、Day 71**，並串連 Day 52 的 Part 2 反問與間接回應。\n\n### 複習重點\n- Day 69：新聞稿字彙 unveil a product、disclose details、clarify a statement；Part 6 句子插入看代名詞回指（今天 Part 6 第 2 題的 they、However）\n- Day 70：pending（待決的）vs outstanding（未付的）；vacate the premises、authorize payment 動詞＋受詞成套記\n- Day 71：Part 5 詞彙題四條線索（介系詞、受詞、搭配名詞、形近字）今天繼續用：interfere with vs disrupt（Part 5 第 7 題）、receipts / recipes / recipients（小考第 7 題）、invoice / invoke（小考第 11 題）\n- 今日規則 1（WH 首字）：Listening A 三題、小考第 1 題（Where → 推給別人）；Yes 開頭直接刪\n- 今日規則 2（否定／附加問句）：Listening B 第 2、3 題；規則 4（選擇問句）：Listening B 第 4 題、Part 3 第 4 題、小考第 3 題\n- 今日規則 5（提議／請求）：小考第 2 題 Why don't we… 不能答 Because；小考第 4 題 Would you mind… → Not at all\n- 三大陷阱實例：近音 contract / contact、fill in / fill out、call / two → twice；重複字 order、weekend、report；聯想字 shipment → courier、branch → head office\n- Part 7 三篇整合：Dorsey 未加入 → 3 人；$260 × 0.85 = $221，− $25 = $196，× 3 = $588；4/19 前 10 天 = 4/9，4/12 取消不退款\n\n### 錯題標籤\n- `WH`：Question-Word Mismatch（疑問詞對錯答案類型）\n- `YN`：Yes/No on WH or Choice Question\n- `IND`：Indirect Response（間接回應沒認出）\n- `SND`：Similar Sound Trap（近音字）\n- `REP`：Repeated Word Trap（重複字）\n- `ASSOC`：Association Trap（聯想字）\n- `SUG`：Suggestion / Request（提議與請求）\n- `L`：Listening\n- `INTENT`：Speaker's Intent\n- `PARA`：Paraphrase（同義轉換）\n- `COLL`：Collocation\n- `LOOK`：Look-alike Words\n- `I`：Information Integration\n- `CALC`：Calculation"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 fill in for、on back order、run late、make it、on short notice、be supposed to 各造一句 Part 2 風格的問答（一問一答）。\n- Part 2 首字反射表：寫下 Who / When / Where / Why / How long / How often / How much 各 3 個正確答案類型，再各寫 1 個「答非所問」的陷阱選項。\n- 間接回應五型：每型各寫 2 句（反問、推給別人、還不知道、已經處理、替代方案），共 10 句，大聲唸出來並錄音。\n- Listening A、B 兩組各練兩次：第一輪看題目，第二輪使用 TTS 1.1x 只聽不看，每題在 5 秒內選答；把選錯的選項標上 SND / REP / ASSOC 陷阱類型。\n- Reading 計算：寫出 $260 × 0.85 = $221、− $25 = $196、× 3 = $588 的完整算式，說明為什麼不是 $784（4 人）、$663（漏團體折扣）；再算若 Dorsey 4/9 前加入後的新總額（4 × $196 = $784）。\n- Day 72 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 73 Part 7 單篇速讀與同義轉換集訓，整理 10 組常見同義轉換（例：postpone → push back、reimburse → pay back）。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "reschedule",
+      "meaning": "重新安排時間；改期",
+      "phrase": "reschedule the meeting for Thursday"
+    },
+    {
+      "id": 2,
+      "word": "postpone",
+      "meaning": "延後；延期",
+      "phrase": "postpone the product launch until May"
+    },
+    {
+      "id": 3,
+      "word": "reimbursement",
+      "meaning": "報銷；償還（費用）",
+      "phrase": "submit a request for reimbursement"
+    },
+    {
+      "id": 4,
+      "word": "handout",
+      "meaning": "講義；書面資料",
+      "phrase": "distribute the handouts before the talk"
+    },
+    {
+      "id": 5,
+      "word": "agenda",
+      "meaning": "議程；待議事項",
+      "phrase": "add an item to the agenda"
+    },
+    {
+      "id": 6,
+      "word": "minutes",
+      "meaning": "會議記錄",
+      "phrase": "take the minutes of the board meeting"
+    },
+    {
+      "id": 7,
+      "word": "outstanding",
+      "meaning": "未付的；未解決的；傑出的",
+      "phrase": "pay the outstanding balance"
+    },
+    {
+      "id": 8,
+      "word": "invoice",
+      "meaning": "請款單；發票",
+      "phrase": "send an invoice to the client"
+    },
+    {
+      "id": 9,
+      "word": "receipt",
+      "meaning": "收據；收到",
+      "phrase": "keep the original receipts"
+    },
+    {
+      "id": 10,
+      "word": "conference call",
+      "meaning": "電話會議",
+      "phrase": "set up a conference call with the vendor"
+    },
+    {
+      "id": 11,
+      "word": "headquarters",
+      "meaning": "總部（單複數同形）",
+      "phrase": "relocate to the company headquarters"
+    },
+    {
+      "id": 12,
+      "word": "branch",
+      "meaning": "分公司；分店",
+      "phrase": "open a new branch in Leeds"
+    },
+    {
+      "id": 13,
+      "word": "shipment",
+      "meaning": "貨運；一批貨物",
+      "phrase": "track the shipment online"
+    },
+    {
+      "id": 14,
+      "word": "supply cabinet",
+      "meaning": "文具／用品櫃",
+      "phrase": "restock the supply cabinet"
+    },
+    {
+      "id": 15,
+      "word": "maintenance",
+      "meaning": "維修；保養",
+      "phrase": "call maintenance about the printer"
+    },
+    {
+      "id": 16,
+      "word": "out of stock",
+      "meaning": "缺貨的",
+      "phrase": "the item is currently out of stock"
+    },
+    {
+      "id": 17,
+      "word": "on back order",
+      "meaning": "延期交貨中（已訂但缺貨）",
+      "phrase": "the toner is on back order until the 15th"
+    },
+    {
+      "id": 18,
+      "word": "fill in for",
+      "meaning": "代替（某人）工作；代班",
+      "phrase": "fill in for Ms. Navarro at the trade show"
+    },
+    {
+      "id": 19,
+      "word": "sign up for",
+      "meaning": "報名參加",
+      "phrase": "sign up for the leadership seminar"
+    },
+    {
+      "id": 20,
+      "word": "drop off",
+      "meaning": "放下；送交（東西）",
+      "phrase": "drop off the files at the print shop"
+    },
+    {
+      "id": 21,
+      "word": "run late",
+      "meaning": "遲到；進度落後",
+      "phrase": "the train is running late"
+    },
+    {
+      "id": 22,
+      "word": "figure out",
+      "meaning": "弄清楚；想出（辦法）",
+      "phrase": "figure out what caused the delay"
+    },
+    {
+      "id": 23,
+      "word": "in person",
+      "meaning": "親自；當面",
+      "phrase": "meet the client in person"
+    },
+    {
+      "id": 24,
+      "word": "on short notice",
+      "meaning": "臨時；在短時間通知下",
+      "phrase": "cover a shift on short notice"
+    },
+    {
+      "id": 25,
+      "word": "itinerary",
+      "meaning": "行程表",
+      "phrase": "e-mail the itinerary to all delegates"
+    },
+    {
+      "id": 26,
+      "word": "renovation",
+      "meaning": "整修；翻新",
+      "phrase": "the lobby renovation will take two weeks"
+    },
+    {
+      "id": 27,
+      "word": "attendance",
+      "meaning": "出席；出席人數",
+      "phrase": "attendance is mandatory for new staff"
+    },
+    {
+      "id": 28,
+      "word": "prior to",
+      "meaning": "在…之前（＝before）",
+      "phrase": "prior to the board meeting"
+    },
+    {
+      "id": 29,
+      "word": "be supposed to",
+      "meaning": "應該；預定要",
+      "phrase": "the report is supposed to be ready by noon"
+    },
+    {
+      "id": 30,
+      "word": "make it",
+      "meaning": "趕上；能出席；成功做到",
+      "phrase": "I'm afraid I can't make it to the dinner"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Part 2 Speed Drill A: WH Questions",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Question 1: Choose the best response.",
+          "options": {
+            "A": "She'll be back on Thursday.",
+            "B": "Gordon from the sales team.",
+            "C": "At the convention center.",
+            "D": "Yes, I'll fill out the form."
+          },
+          "answer": "B",
+          "explanation": "Who 問「人」→ 人名／部門。A 答的是時間（When 陷阱），C 答地點（聯想 trade show → convention center），D 用 Yes 回答 WH 問句，且 fill out 是 fill in 的近音陷阱。"
+        },
+        {
+          "id": 2,
+          "prompt": "Question 2: Choose the best response.",
+          "options": {
+            "A": "In the small conference room.",
+            "B": "Yes, it's ready to go.",
+            "C": "Two items were added to it.",
+            "D": "Ms. Tanaka is still making changes to it."
+          },
+          "answer": "D",
+          "explanation": "When 問時間，最佳答案是間接回應「還在改」→ 表示還沒好、時間未定。A 答 Where，B 用 Yes 回答 WH 問句並重複 ready，C 重複 agenda 的聯想（加議題）但沒回答時間。"
+        },
+        {
+          "id": 3,
+          "prompt": "Question 3: Choose the best response.",
+          "options": {
+            "A": "Didn't you read the e-mail from the warehouse?",
+            "B": "By express courier.",
+            "C": "About two hundred boxes.",
+            "D": "It's on the top shelf of the supply cabinet."
+          },
+          "answer": "A",
+          "explanation": "Why 問原因，反問式間接回應「倉庫的 Email 沒看嗎？」→ 原因已在信裡說明。B 答 How（運送方式），C 答 How many，D 答 Where，都是 shipment 的聯想陷阱。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Part 2 Speed Drill B: Yes/No, Negative, Tag, and Choice Questions",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Question 1: Choose the best response.",
+          "options": {
+            "A": "A two-night stay.",
+            "B": "Yes, I received it this morning.",
+            "C": "I'm still waiting for the final figures from accounting.",
+            "D": "The hotel near the station."
+          },
+          "answer": "C",
+          "explanation": "Yes/No 問句不一定要答 Yes/No：「還在等會計部的最終數字」＝還沒寄。B 主詞動作錯（問 sent，答 received），A、D 是 hotel 的聯想陷阱。"
+        },
+        {
+          "id": 2,
+          "prompt": "Question 2: Choose the best response.",
+          "options": {
+            "A": "It's on back order until the fifteenth.",
+            "B": "No, I ordered the fish.",
+            "C": "Over the weekend.",
+            "D": "Yes, it's a short order."
+          },
+          "answer": "A",
+          "explanation": "否定疑問句 Shouldn't we…? 當一般提議處理。回應「碳粉延期交貨到 15 號」→ 現在訂也拿不到。B、D 重複 order（點餐、short order 是快餐），C 重複 weekend。"
+        },
+        {
+          "id": 3,
+          "prompt": "Question 3: Choose the best response.",
+          "options": {
+            "A": "Yes, it was a good quarter.",
+            "B": "A four-page report.",
+            "C": "Every Friday at nine.",
+            "D": "It's been pushed back to next Monday."
+          },
+          "answer": "D",
+          "explanation": "附加問句在確認截止日，回應「已延到下週一」＝不是週五。A 用 quarter 混淆 quarterly，B 重複 report，C 重複 Friday 但答的是頻率。"
+        },
+        {
+          "id": 4,
+          "prompt": "Question 4: Choose the best response.",
+          "options": {
+            "A": "Yes, I'd like that.",
+            "B": "Whichever works better for her schedule.",
+            "C": "Call me after the meeting.",
+            "D": "I met her in person last year."
+          },
+          "answer": "B",
+          "explanation": "A or B 選擇問句不能用 Yes/No 回答（排除 A）；Whichever… 把選擇權交給對方行程，是典型第三種回答。C 重複 call / meet，D 重複 in person 但答的是過去的事。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Preparing for a Client Visit",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the woman mention?",
+          "options": {
+            "A": "A client has canceled a visit.",
+            "B": "Some handouts contain errors.",
+            "C": "The print shop is closed.",
+            "D": "A piece of equipment is not working."
+          },
+          "answer": "D",
+          "explanation": "男子問講義好了沒，女子間接回答 The printer on our floor has been down since this morning，printer 改寫為 a piece of equipment，down＝not working。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"Haven't you seen their prices?\"",
+          "options": {
+            "A": "To recommend a cheaper print shop",
+            "B": "To express concern about the cost",
+            "C": "To ask the man to compare quotes",
+            "D": "To point out a pricing error"
+          },
+          "answer": "B",
+          "explanation": "男子提議用對面的印刷店，女子用反問表達「他們很貴」，男子接著說 finance office will reimburse us 來化解費用顧慮。（說話者意圖）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman do on her way home?",
+          "options": {
+            "A": "Visit a client's office",
+            "B": "Call the maintenance department",
+            "C": "Take some files to a business",
+            "D": "Buy some printer supplies"
+          },
+          "answer": "C",
+          "explanation": "I'll drop off the files on my way home，drop off＝送交，print shop 改寫為 a business。通知櫃台的是男子。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the woman say about the meeting room?",
+          "options": {
+            "A": "The one with the bigger screen should be used.",
+            "B": "The boardroom has already been booked.",
+            "C": "Room 4 is too small for the group.",
+            "D": "The clients prefer a room with a view."
+          },
+          "answer": "A",
+          "explanation": "選擇問句 Room 4 or the boardroom? 她回答 Whichever one has the larger screen，因為要放很多圖表。這正是 Part 2 選擇問句的「第三種回答」。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Workshop Web Page, E-mail, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated about Effective Business Writing?",
+          "options": {
+            "A": "It is the most expensive workshop.",
+            "B": "It is open only to members.",
+            "C": "It can be attended remotely.",
+            "D": "It takes place on April 19."
+          },
+          "answer": "C",
+          "explanation": "網頁：Also available as a live online session → can be attended remotely。最貴的是 $260 的 Negotiation Essentials，4/19 也是它的日期。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why did Mr. Park write the e-mail?",
+          "options": {
+            "A": "To register employees for a workshop",
+            "B": "To request a refund",
+            "C": "To apply for membership",
+            "D": "To propose a new workshop topic"
+          },
+          "answer": "A",
+          "explanation": "I would like to register four employees … for Negotiation Essentials。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is suggested about Tellmark Logistics?",
+          "options": {
+            "A": "It has offices in only one city.",
+            "B": "It has hosted workshops before.",
+            "C": "It recently hired four employees.",
+            "D": "It is a member of the institute."
+          },
+          "answer": "D",
+          "explanation": "Email 提供 Our membership number is TL-2281，可推知是會員，可享 15% 折扣。Mr. Dorsey 在 Busan office，所以不只一個城市。"
+        },
+        {
+          "id": 4,
+          "prompt": "In the e-mail, the word \"covered\" in paragraph 1 is closest in meaning to",
+          "options": {
+            "A": "protected",
+            "B": "paid for",
+            "C": "reported",
+            "D": "hidden"
+          },
+          "answer": "B",
+          "explanation": "All fees will be covered by our training department＝費用由訓練部門支付，cover a cost＝pay for。（同義字題看搭配：cover + fees）"
+        },
+        {
+          "id": 5,
+          "prompt": "Why is Mr. Dorsey unable to take Negotiation Essentials online?",
+          "options": {
+            "A": "It includes activities that require participants to be present.",
+            "B": "Online registration has already closed.",
+            "C": "He is not a member of the institute.",
+            "D": "The online session is fully booked."
+          },
+          "answer": "A",
+          "explanation": "網頁：built around small-group role-play exercises, it is offered in person only；回覆信也說 cannot be attended remotely。兩篇整合。"
+        },
+        {
+          "id": 6,
+          "prompt": "What does Ms. Ortega suggest Mr. Dorsey do?",
+          "options": {
+            "A": "Contact a different institute",
+            "B": "Pay a processing fee",
+            "C": "Join a different workshop online",
+            "D": "Transfer to the Seoul office"
+          },
+          "answer": "C",
+          "explanation": "he may wish to sign up for Effective Business Writing, which he could join online from Busan。"
+        },
+        {
+          "id": 7,
+          "prompt": "How much will Tellmark Logistics most likely be charged for the current registrations?",
+          "options": {
+            "A": "$663",
+            "B": "$784",
+            "C": "$780",
+            "D": "$588"
+          },
+          "answer": "D",
+          "explanation": "目前只登記 3 人（Dorsey 未加入）。會員 15% off：$260 × 0.85 = $221；3 人以上同一課程再每人折 $25（在會員折扣後）：$221 − $25 = $196；× 3 = $588。$663 漏了團體折扣，$784 算成 4 人，$780 沒有任何折扣。"
+        },
+        {
+          "id": 8,
+          "prompt": "If one of the registered employees cancels on April 12, how much will be refunded for that registration?",
+          "options": {
+            "A": "$196",
+            "B": "Nothing",
+            "C": "$166",
+            "D": "$98"
+          },
+          "answer": "B",
+          "explanation": "退費規定：活動前至少 10 天取消（4/19 前 10 天 = 4/9）才退款並扣 $30；4/12 只剩 7 天，No refunds are given for later cancellations。$166 = $196 − $30 是 4/9 前取消的金額。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Ms. Okoye asked whether the client meeting could be _____ for next Wednesday because of a scheduling conflict.",
+          "options": {
+            "A": "rescheduled",
+            "B": "rescheduling",
+            "C": "reschedule",
+            "D": "reschedules"
+          },
+          "answer": "A",
+          "explanation": "could be + 過去分詞（被動）：the meeting could be rescheduled＝會議被改期。（詞性）"
+        },
+        {
+          "id": 2,
+          "prompt": "Employees who wish to attend the leadership seminar must sign up _____ Friday at noon.",
+          "options": {
+            "A": "since",
+            "B": "within",
+            "C": "by",
+            "D": "during"
+          },
+          "answer": "C",
+          "explanation": "by + 時間點＝在…之前（截止）。since 用於完成式，within 接一段期間（within two days），during 接一段期間或活動名詞。"
+        },
+        {
+          "id": 3,
+          "prompt": "Because the replacement parts are currently on back _____, the repair will not be completed until next month.",
+          "options": {
+            "A": "orders",
+            "B": "order",
+            "C": "ordering",
+            "D": "ordered"
+          },
+          "answer": "B",
+          "explanation": "on back order 是固定片語（延期交貨中），order 用單數、不加 -s 或 -ing。"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ to the board meeting, all directors should review the minutes from the previous session.",
+          "options": {
+            "A": "Ahead",
+            "B": "Earlier",
+            "C": "Advance",
+            "D": "Prior"
+          },
+          "answer": "D",
+          "explanation": "prior to＝before。ahead 要接 of（ahead of），earlier 不接 to，advance 作名詞要說 in advance of。"
+        },
+        {
+          "id": 5,
+          "prompt": "Mr. Feld could not attend the training in person, so he participated _____ video link.",
+          "options": {
+            "A": "at",
+            "B": "of",
+            "C": "via",
+            "D": "for"
+          },
+          "answer": "C",
+          "explanation": "via＝透過（某管道），via video link／via e-mail。其他介系詞不能表示「經由某媒介」。"
+        },
+        {
+          "id": 6,
+          "prompt": "All travel expenses must be submitted with original receipts in order to qualify for _____.",
+          "options": {
+            "A": "reimbursement",
+            "B": "reimburse",
+            "C": "reimbursed",
+            "D": "reimburses"
+          },
+          "answer": "A",
+          "explanation": "介系詞 for 後接名詞：qualify for reimbursement＝有資格報銷。"
+        },
+        {
+          "id": 7,
+          "prompt": "The maintenance crew will work over the weekend so that the renovation does not _____ regular business hours.",
+          "options": {
+            "A": "interfere",
+            "B": "intervene",
+            "C": "interact",
+            "D": "disrupt"
+          },
+          "answer": "D",
+          "explanation": "空格後直接接受詞 regular business hours，要及物動詞 disrupt（打斷、干擾）。interfere 要加 with，intervene、interact 不及物且語意不合。"
+        },
+        {
+          "id": 8,
+          "prompt": "Neither the agenda _____ the handouts have been sent to the participants yet.",
+          "options": {
+            "A": "or",
+            "B": "nor",
+            "C": "and",
+            "D": "but"
+          },
+          "answer": "B",
+          "explanation": "neither A nor B 固定相關連接詞；動詞與較近的 the handouts 一致，所以用 have。"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Hasegawa was asked to take over the project _____ short notice after the team leader resigned.",
+          "options": {
+            "A": "on",
+            "B": "by",
+            "C": "in",
+            "D": "with"
+          },
+          "answer": "A",
+          "explanation": "on short notice＝臨時、在倉促通知下（英式也說 at short notice）。by、in、with 都不能和 short notice 搭配。"
+        },
+        {
+          "id": 10,
+          "prompt": "Please let the receptionist know _____ you will need parking passes for your visitors.",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "whether",
+            "D": "unless"
+          },
+          "answer": "C",
+          "explanation": "let someone know + whether 子句＝告知是否…。後面是完整子句，不能用 what / which（需缺成分）；unless 是副詞子句，不能當 know 的受詞。"
+        },
+        {
+          "id": 11,
+          "prompt": "The quarterly figures were not available at the time of the meeting, so the discussion was _____ until next week.",
+          "options": {
+            "A": "proceeded",
+            "B": "advanced",
+            "C": "attended",
+            "D": "postponed"
+          },
+          "answer": "D",
+          "explanation": "be postponed until＝延期到。proceed 不及物不能被動，advanced 是提前（與 until next week 矛盾），attended 是出席。"
+        },
+        {
+          "id": 12,
+          "prompt": "Mr. Allen called to say that he is running _____ and will arrive at the client meeting around ten.",
+          "options": {
+            "A": "lately",
+            "B": "late",
+            "C": "later",
+            "D": "latest"
+          },
+          "answer": "B",
+          "explanation": "run late＝遲到、進度落後，late 當副詞。lately 是「最近」，形近字陷阱。"
+        },
+        {
+          "id": 13,
+          "prompt": "Attendance at the safety briefing is _____ for all new employees, regardless of their department.",
+          "options": {
+            "A": "voluntary",
+            "B": "mandatory",
+            "C": "eligible",
+            "D": "tentative"
+          },
+          "answer": "B",
+          "explanation": "regardless of their department（不論部門）暗示「人人都必須」→ mandatory。voluntary 相反，eligible 要接 for / to，tentative 是暫定的。"
+        },
+        {
+          "id": 14,
+          "prompt": "Mr. Diaz will be in charge _____ the itinerary for the overseas delegation.",
+          "options": {
+            "A": "of",
+            "B": "for",
+            "C": "with",
+            "D": "to"
+          },
+          "answer": "A",
+          "explanation": "be in charge of＝負責。（介系詞搭配要整組記）"
+        },
+        {
+          "id": 15,
+          "prompt": "Customers whose invoices remain _____ after 30 days will be charged a late fee.",
+          "options": {
+            "A": "remarkable",
+            "B": "prominent",
+            "C": "outstanding",
+            "D": "exceptional"
+          },
+          "answer": "C",
+          "explanation": "outstanding 在帳務語境＝未付的（outstanding invoice / balance）。四個字都可表「傑出、顯著」，只有 outstanding 有「未付」的意思，與 late fee 呼應。"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which word best fits blank [1]?",
+          "options": {
+            "A": "Until",
+            "B": "Prior",
+            "C": "Upon",
+            "D": "During"
+          },
+          "answer": "D",
+          "explanation": "During this period＝在整修這段期間。Until 表「直到」語意不合；Prior 要接 to；Upon 接動作或事件（upon arrival）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The reception desk was installed in 1998.",
+            "B": "However, they will need to take the elevator to the second floor to sign in.",
+            "C": "The renovation has been canceled because of budget cuts.",
+            "D": "Please submit your expense reports by Friday."
+          },
+          "answer": "B",
+          "explanation": "前句說訪客仍從正門進，插入句用 However 轉折：但要搭電梯到二樓報到（因為櫃台搬到二樓），再接下一句「預先通知櫃台」。C 與全文矛盾，A、D 無關。（句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which word or phrase best fits blank [3]?",
+          "options": {
+            "A": "will be asked",
+            "B": "asking",
+            "C": "had asked",
+            "D": "to ask"
+          },
+          "answer": "A",
+          "explanation": "主詞 Couriers 是「被要求」的一方，且整修尚未開始 → 未來被動 will be asked to drop off。had asked 時態錯，asking / to ask 不能當主要動詞。"
+        },
+        {
+          "id": 4,
+          "prompt": "Which word or phrase best fits blank [4]?",
+          "options": {
+            "A": "Consequently",
+            "B": "Instead",
+            "C": "In the meantime",
+            "D": "Even so"
+          },
+          "answer": "C",
+          "explanation": "完工前這段期間有問題找 Paulo Reyes → In the meantime（在此期間）。Consequently 表因果、Instead 表取代、Even so 表讓步，都接不上。"
+        }
+      ]
+    },
+    {
+      "id": "day-72-quiz",
+      "title": "Day 72 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Where should I drop off these signed contracts?\"",
+          "options": {
+            "A": "By the end of the day.",
+            "B": "Yes, I signed them yesterday.",
+            "C": "Ms. Pierce's assistant is collecting them.",
+            "D": "They're contacting the client now."
+          },
+          "answer": "C",
+          "explanation": "Where 問地點，回答「交給 Pierce 的助理」＝推給別人型間接回應。A 答 When，B 用 Yes 回答 WH 問句，D 用 contacting 混淆 contracts（近音陷阱）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Why don't we ask Raymond to fill in for Hiro at the trade fair?\"",
+          "options": {
+            "A": "He's on vacation that week.",
+            "B": "Because the fair was crowded.",
+            "C": "Fill in the blanks on page two.",
+            "D": "Yes, Hiro did."
+          },
+          "answer": "A",
+          "explanation": "Why don't we…? 是提議，不是問原因；回應「他那週休假」＝婉拒並給理由。B 用 Because 落入 Why 陷阱，C 重複 fill in，D 重複 Hiro。"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Is the conference call at two or at three?\"",
+          "options": {
+            "A": "Yes, it's at the conference center.",
+            "B": "Didn't Ellen send out a revised schedule?",
+            "C": "About thirty minutes.",
+            "D": "I called him twice."
+          },
+          "answer": "B",
+          "explanation": "選擇問句不能答 Yes（A 也重複 conference）；反問「Ellen 不是寄了新的時間表嗎？」＝去看時間表，屬間接回應。C 答 How long，D 用 called、twice 混淆 call、two。"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Would you mind reviewing the minutes from yesterday's meeting?\"",
+          "options": {
+            "A": "Yes, it was a long meeting.",
+            "B": "Every few minutes.",
+            "C": "I mind the store on weekends.",
+            "D": "Not at all. I'll do it after lunch."
+          },
+          "answer": "D",
+          "explanation": "Would you mind…? 答 Not at all＝不介意（同意）。B 把 minutes 當「分鐘」，C 把 mind 當「照看」，A 重複 meeting。"
+        },
+        {
+          "id": 5,
+          "prompt": "Choose the best response: \"The new branch in Leeds is opening ahead of schedule.\"",
+          "options": {
+            "A": "At the head office.",
+            "B": "That's great news for the sales team.",
+            "C": "Please open the window.",
+            "D": "A schedule for the trainees."
+          },
+          "answer": "B",
+          "explanation": "直述句的最佳回應常是表達反應或接話：提前開幕對業務團隊是好消息。C 重複 open，D 重複 schedule，A 是 branch 的聯想（總公司）。"
+        },
+        {
+          "id": 6,
+          "prompt": "Ms. Reyes has not yet _____ out why attendance at the spring seminar was lower than expected.",
+          "options": {
+            "A": "carried",
+            "B": "solved",
+            "C": "looked",
+            "D": "figured"
+          },
+          "answer": "D",
+          "explanation": "figure out＝弄清楚，後接 why 子句。carry out 是執行（接計畫、調查等名詞），solve 不加 out，look out 是小心。"
+        },
+        {
+          "id": 7,
+          "prompt": "Employees must keep the original _____ for any purchase they wish to have reimbursed.",
+          "options": {
+            "A": "receipts",
+            "B": "recipes",
+            "C": "receptions",
+            "D": "recipients"
+          },
+          "answer": "A",
+          "explanation": "報銷需要的是收據 receipts。recipes（食譜）、receptions（接待處；歡迎會）、recipients（收件人）都是形近字陷阱。"
+        },
+        {
+          "id": 8,
+          "prompt": "The sporting goods store has been out of _____ of the popular running shoe since its advertising campaign began.",
+          "options": {
+            "A": "store",
+            "B": "supply",
+            "C": "stock",
+            "D": "shelf"
+          },
+          "answer": "C",
+          "explanation": "out of stock＝缺貨，固定片語。out of supply、out of shelf 不是慣用說法。"
+        },
+        {
+          "id": 9,
+          "prompt": "Participants are _____ to arrive at least fifteen minutes before the session begins.",
+          "options": {
+            "A": "supposing",
+            "B": "supposition",
+            "C": "supposedly",
+            "D": "supposed"
+          },
+          "answer": "D",
+          "explanation": "be supposed to + V＝應該、預定要。其他是現在分詞、名詞與副詞。"
+        },
+        {
+          "id": 10,
+          "prompt": "Mr. Chen was unable to _____ it to the client dinner because his flight was canceled.",
+          "options": {
+            "A": "take",
+            "B": "make",
+            "C": "get",
+            "D": "do"
+          },
+          "answer": "B",
+          "explanation": "make it (to + 地點／活動)＝及時趕到、能出席。Part 2 常見回答 I can't make it＝我去不了。"
+        },
+        {
+          "id": 11,
+          "prompt": "The new accounting software will automatically generate an _____ for each completed order.",
+          "options": {
+            "A": "invoice",
+            "B": "invoke",
+            "C": "involve",
+            "D": "invite"
+          },
+          "answer": "A",
+          "explanation": "冠詞 an 後要名詞，且語意是「請款單」→ invoice。invoke（援引）、involve（涉及）是動詞，invite 是動詞（名詞為 invitation）。"
+        },
+        {
+          "id": 12,
+          "prompt": "Ms. Park will meet the safety inspectors _____ person rather than by video conference.",
+          "options": {
+            "A": "by",
+            "B": "on",
+            "C": "in",
+            "D": "at"
+          },
+          "answer": "C",
+          "explanation": "in person＝親自、當面，與 by video conference 對比。"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 2 先抓第一個字：Who 答人、When 答時間、Where 答地點或人，WH 問句和選擇問句看到 Yes / No 開頭直接刪。否定疑問句與附加問句不要翻譯否定，只判斷事實。正確答案常是間接回應：反問、推給別人、還不知道、已經處理、替代方案。避開三大陷阱：近音字（contract / contact、fill in / fill out）、重複字、聯想字。Why don't we… 是提議不能答 Because，Would you mind… 同意答 Not at all。Part 7 計算：3 人 × ($260 × 0.85 − $25) = $588，4/9 後取消不退款。",
+  "nextDay": "Part 7 單篇速讀與同義轉換集訓"
+}
