@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 73,
+  "title": "Part 7 單篇速讀與同義轉換集訓",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 73 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 73 學習概覽",
+      "markdown": "- 題型集訓週第三天：Part 7 單篇閱讀（約 29 題，佔閱讀 100 題中的近三成）是整份考卷時間管理的關鍵，今天練「先題後文 → 關鍵字掃描 → 一題一證據」的速讀流程，一篇控制在 2–3 分鐘\n- 同義轉換是 Part 7 正解的核心：正確選項幾乎不會照抄原文，練熟同義動詞（commence → begin）、詞性轉換（relocate → a move）、上位詞（filtration system → equipment）、數字日期改寫四種模式\n- 五大題型定位：主旨目的（標題、第一段、I am writing to…）、細節、NOT／true（逐項刪去）、推論（要有文中證據）、字義題（看上下文，不選最常見字義）\n- Listening：博物館公告、庫存過剩對話、商業廣播三段，每題都練「聽到原文 → 選改寫選項」；Reading：公告、報導、Email 三篇獨立單篇限時 10 分鐘，含一題折扣計算\n- 30 個 Part 7 高頻同義轉換字：commence、defer、procure、retain、amend、obsolete、in close proximity to、until further notice、in accordance with\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| commence | 開始；著手（＝begin） | construction will commence in August |\n| terminate | 終止；結束（合約等） | terminate the lease early |\n| defer | 延後；推遲（＝put off） | defer the decision until next quarter |\n| procure | 取得；採購（＝obtain） | procure new laptops for the sales team |\n| retain | 保留；留住（＝keep） | retain receipts for six months |\n| amend | 修改；修訂（＝revise） | remit the amended amount |\n| notify | 通知（notify + 人 + of 事） | notify participants of the new dates |\n| remit | 匯款；寄送（款項） | remit payment by October 20 |\n| discard | 丟棄（＝throw away） | discard unused cartridges |\n| streamline | 精簡；使（流程）更有效率 | streamline the approval process |\n| relocate | 遷移；搬遷（＝move） | relocate the research center to Tilburg |\n| consult | 查閱；諮詢（＝refer to） | consult the user manual |\n| subsequent | 隨後的；後來的（＝later） | in subsequent meetings |\n| preceding | 先前的；前面的 | the preceding paragraph |\n| mandatory | 強制的；必須的（＝required） | attendance is mandatory for new hires |\n| optional | 可選擇的；非強制的 | the software update is optional |\n| obsolete | 過時的；淘汰的（＝outdated） | the old cartridges are now obsolete |\n| surplus | 過剩；剩餘 | a surplus of toner cartridges |\n| shortage | 短缺；不足 | a shortage of skilled workers |\n| prospective | 潛在的；未來的 | prospective clients and employees |\n| consecutive | 連續的 | for the third consecutive year |\n| renowned | 知名的（＝well-known） | a renowned manufacturer of robots |\n| accessible | 可到達的；可使用的 | fully accessible to wheelchair users |\n| approximately | 大約（＝about, roughly） | approximately 150 new positions |\n| solely | 僅僅；唯一地（＝only） | refunds are issued solely to cardholders |\n| primarily | 主要地（＝mainly） | primarily in engineering |\n| patron | 顧客；常客；贊助者 | thank our patrons for their support |\n| proximity | 鄰近；接近 | in close proximity to the convention center |\n| until further notice | 直到另行通知 | closed until further notice |\n| in accordance with | 依照；按照 | in accordance with the new policy |"
+    },
+    {
+      "title": "② 今日文法｜Part 7 單篇速讀五步驟與同義轉換",
+      "markdown": "主題：**Part 7 單篇速讀五步驟：先題後文、主旨題定位、同義轉換四模式、NOT 題刪去、推論與字義題**\n\n### 規則 1｜先看文件類型與題目，再讀文章\n\n先看題組說明（Questions 147-149 refer to the following notice）判斷文件類型：notice 看「什麼改變、何時、誰受影響」，article 看「誰做了什麼、為什麼」，e-mail 看「寫信目的、要求對方做什麼」。接著掃題目畫關鍵字（人名、日期、數字、專有名詞），帶著問題回文章找證據。單篇 2–4 題，一篇控制在 2–3 分鐘。\n\n> Q: When will the construction of the new facility begin? → 回文章只掃 construction 與月份：Construction … will commence in August.\n\n### 規則 2｜主旨／目的題：看標題、第一段，以及 I am writing to…\n\nWhat is the purpose of the notice? / Why was the e-mail written? / What is the article mainly about? 答案多在標題與前兩句。注意 I am writing to…、We are pleased to announce…、This is to inform you that…；若第一句是寒暄（Thank you for your recent order），真正目的常在第二段。\n\n> 原文：Thank you for your recent order… Our records show that the invoice … did not reflect the discount. → 目的：To correct a billing error\n\n### 規則 3｜細節題：正確答案是「改寫」，照抄原文的選項要提高警覺\n\n四種同義轉換模式：(1) 同義動詞：commence → begin、defer → put off / postpone、procure → obtain、retain → keep；(2) 詞性轉換：relocate → a move、notify → send a notice；(3) 上位詞：toner cartridges → supplies、climate control system → equipment、hotel → property；(4) 數字日期改寫：approximately three weeks → about 21 days、not until September → no earlier than September。選項只是抄了原文的字，意思卻不對，就是陷阱。\n\n> 原文：The indoor pool will be closed … while the filtration system is replaced. → 正解：Some equipment is being replaced.\n\n### 規則 4｜NOT／true 題：逐一對照刪去\n\nWhat is NOT mentioned / NOT indicated…? 三個選項在文中都找得到（常分散在不同段落），剩下的那個就是答案，所以要逐項找證據，不要憑印象。What is indicated / true about…? 則刪掉與原文矛盾或過度推論的選項，選項出現 all、always、only、never 時特別小心。\n\n> 原文：The registration fee covers lunch, parking, and a printed workbook. → NOT included：transportation from the station\n\n### 規則 5｜推論題與字義題：證據在文中、意思看上下文\n\nWhat is suggested / most likely true…? 答案必須能在文中找到依據，不可以只靠常識。字義題 the word \"…\" is closest in meaning to：把選項代回原句，選最符合語境的意思，而不是最常見的字義：retain its sales office → keep（不是 remember）；terms of the agreement → conditions；address the complaint → deal with；assume the role → take on（不是 suppose）。\n\n> 原文：Corvell will retain its sales office in Antwerp. → retain 最接近 keep"
+    },
+    {
+      "title": "03 Listening｜Announcement: Museum Wing Closure",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good afternoon, visitors, and welcome to the Halvorsen Museum of Science. Please note that our East Wing, which houses the space exploration exhibit, is closed until further notice while we replace its climate control system. In the meantime, several of the most popular items from that exhibit, including the lunar rover model, have been relocated to the main hall on the ground floor. Visitors who purchased a combined ticket for today's planetarium show may exchange it at the information desk for a voucher valid for a free return visit within the next six months. Finally, please be aware that the museum café will close one hour earlier than usual today, at four o'clock, because of a private event. Thank you, and enjoy your visit."
+    },
+    {
+      "title": "04 Listening｜Discussing a Supply Surplus",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Kenji, I just finished the quarterly inventory count. We have a surplus of almost two hundred toner cartridges in the storeroom. Man: Two hundred? That's more than we use in a year. How did that happen? Woman: It looks like the automatic reorder setting wasn't turned off after we switched to the new printers in March. Man: And the old cartridges won't fit the new machines, right? Woman: Exactly. They're basically obsolete for us. Man: Well, let's not just discard them. The supplier's policy says unopened items can be returned within ninety days for store credit. Woman: Most of them were delivered in the last two months, so that should work. Man: Great. Could you contact the supplier this afternoon and ask how to arrange a pickup? I'll make sure the reorder setting is disabled so this doesn't happen again."
+    },
+    {
+      "title": "05 Listening｜Radio Business Report: Hotel Opening Delayed",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> This is Business Minute on Radio KTLV. The Marlowe Hotel Group announced today that it will defer the opening of its new waterfront hotel in Port Easton from April to September. According to a company spokesperson, the delay is primarily the result of a shortage of skilled construction workers in the region. The 220-room hotel, which is in close proximity to the city's convention center, is expected to attract business travelers attending trade shows. To make up for the delay, Marlowe says it will offer guests who book a stay before the end of the year a twenty percent discount on their first visit. Bookings can be made on the company's Web site starting next Monday. Coming up after the break: a look at this week's housing market."
+    },
+    {
+      "title": "⑥ Reading｜Three Single Passages: Notice, Article, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的三篇是**各自獨立的單篇**（不需要跨篇整合），每篇先看題目再讀文章，一篇控制在 3 分鐘內。\n\n### Notice\n\n> Lakeside Fitness Center — Notice to Members\n>\n> Beginning on Monday, July 8, the indoor pool will be closed for approximately three weeks while the filtration system is replaced. During this period, members may use the pool at our Grantham Road location at no additional charge by presenting their membership card.\n>\n> Please note that all group swimming lessons scheduled during the closure have been deferred, not canceled. Participants will be notified of the new dates by e-mail. The sauna and locker rooms will remain open as usual.\n>\n> We apologize for the inconvenience and appreciate your patience.\n\n用途：參考文件\n\n### Article\n\n> Corvell Robotics to Expand Operations in Tilburg\n>\n> TILBURG (June 14) — Corvell Robotics, a renowned manufacturer of warehouse automation equipment, announced yesterday that it will relocate its European research center from Antwerp to Tilburg next spring. The move is expected to create approximately 150 new positions, primarily in engineering and software development.\n>\n> Chief Executive Officer Anouk Vermeer said the decision was based mainly on Tilburg's proximity to several major logistics hubs. \"Our engineers need to test products in real distribution centers, and Tilburg puts dozens of them within an hour's drive,\" she said.\n>\n> Corvell will retain its sales office in Antwerp, where about 40 employees currently work. Construction of the new 12,000-square-meter facility will commence in August.\n\n用途：參考文件\n\n### E-mail\n\n> From: Priya Raman, Accounts Department, Fenwick Office Interiors\n> To: Daniel Okafor\n> Date: October 2\n> Subject: Invoice 4471\n>\n> Dear Mr. Okafor,\n>\n> Thank you for your recent order of 12 ergonomic chairs at $185 each. In accordance with our agreement, your company receives a 10 percent volume discount on orders of ten or more chairs, and delivery is free for orders over $1,500.\n>\n> Our records show that the invoice issued on September 20 did not reflect the discount. A corrected invoice is attached. Please remit the amended amount by October 20. If you have already paid the original amount, the difference will be credited to your account.\n>\n> Sincerely,\n> Priya Raman\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Members of Carrow Public Library\n> From: Library Services\n> Subject: Changes to our borrowing policy\n>\n> Starting on September 1, Carrow Public Library will introduce several changes designed to [1] _____ the borrowing process. Members will be able to renew items online up to three times, and late fees on children's books will be eliminated.\n>\n> [2] _____ In the past, members had to visit a branch in person to request extra time, which often led to long lines at the front desk.\n>\n> In addition, the library will extend its weekend hours. [3] _____ September, all branches will be open until 8:00 P.M. on Saturdays.\n>\n> We are grateful for the continued support of our [4] _____. Questions may be directed to any member of staff."
+    },
+    {
+      "title": "⑨ Day 73 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 70、Day 71、Day 72**，並串連 Day 65 的「Part 7 單篇長文同義轉換」。\n\n### 複習重點\n- Day 70：pending / outstanding、vacate the premises、discontinue 等改寫字；今天 Reading 的 deferred, not canceled 和 Day 70 的 pending 都是「還沒結束」的狀態，不等於取消\n- Day 71：Part 5 詞彙題四條線索（介系詞、受詞、搭配名詞、形近字）今天繼續用：retain / remain / restrain（Part 5 第 2 題）、defer / deter / differ（第 3 題）、in accordance with、close proximity to\n- Day 72：Part 2 的「間接回應」和 Part 7 的同義轉換是同一種能力：正解不重複原字，重複原字的選項常是陷阱（今天 Reading 第 3 題的 canceled）\n- 今日規則 1、2（先題後文、主旨題）：Reading 第 1、4、7 題；小考第 6 題（I am writing to follow up…）\n- 今日規則 3（四種改寫）：Listening 全部 11 題；小考第 1、2、12 題（procure → obtain、laptops → computers）\n- 今日規則 4（NOT 題）：小考第 5 題逐項刪去；規則 5（推論、字義）：Reading 第 6 題 retain → keep、小考第 3、4、7 題\n- Part 7 計算：12 × $185 = $2,220，× 0.9 = $1,998，超過 $1,500 免運費；不要被 $2,220（漏折扣）或 $1,776（誤用 20%）騙到\n\n### 錯題標籤\n- `PARA`：Paraphrase（同義轉換沒認出）\n- `HYPER`：Hypernym（上位詞改寫，例：printer → equipment）\n- `MAIN`：Main Idea / Purpose（主旨目的）\n- `NOT`：NOT / True Question\n- `INFER`：Inference（推論過度或沒有證據）\n- `VOC-CTX`：Word in Context（字義題選了常見字義）\n- `COPY`：Copied-Word Trap（選了照抄原文的錯誤選項）\n- `TIME`：Time Management（單篇超過 3 分鐘）\n- `L`：Listening\n- `COLL`：Collocation\n- `LOOK`：Look-alike Words\n- `G`：Grammar\n- `CALC`：Calculation"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，替每個字寫出 1 個 Part 7 常見的同義改寫（例：commence → begin、retain → keep、in close proximity to → near），做成「原文 → 選項」對照卡。\n- 四種改寫模式各找 3 個例子（同義動詞、詞性轉換、上位詞、數字日期改寫），共 12 組，標出今天在 Listening / Reading 出現的位置。\n- Reading 三篇重做一次：每篇先看題目再讀文章，用碼表記錄每篇耗時，目標各 3 分鐘內；寫下每題的「證據句」與「改寫對應」。\n- Reading 計算：寫出 12 × $185 = $2,220、× 0.9 = $1,998 的完整算式，並說明如果只訂 9 張（無折扣、$1,665 超過 $1,500 仍免運）要付多少。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看；每題寫下原文說法與正解改寫（例：bookings → reservations）。\n- Day 73 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 74 Part 3/4 圖表與意圖題集訓：複習 Day 53、55 的圖表題，整理「說話者意圖」題常見的 5 種功能（拒絕、提醒、鼓勵、表達驚訝、提出擔憂）。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "commence",
+      "meaning": "開始；著手（＝begin）",
+      "phrase": "construction will commence in August"
+    },
+    {
+      "id": 2,
+      "word": "terminate",
+      "meaning": "終止；結束（合約等）",
+      "phrase": "terminate the lease early"
+    },
+    {
+      "id": 3,
+      "word": "defer",
+      "meaning": "延後；推遲（＝put off）",
+      "phrase": "defer the decision until next quarter"
+    },
+    {
+      "id": 4,
+      "word": "procure",
+      "meaning": "取得；採購（＝obtain）",
+      "phrase": "procure new laptops for the sales team"
+    },
+    {
+      "id": 5,
+      "word": "retain",
+      "meaning": "保留；留住（＝keep）",
+      "phrase": "retain receipts for six months"
+    },
+    {
+      "id": 6,
+      "word": "amend",
+      "meaning": "修改；修訂（＝revise）",
+      "phrase": "remit the amended amount"
+    },
+    {
+      "id": 7,
+      "word": "notify",
+      "meaning": "通知（notify + 人 + of 事）",
+      "phrase": "notify participants of the new dates"
+    },
+    {
+      "id": 8,
+      "word": "remit",
+      "meaning": "匯款；寄送（款項）",
+      "phrase": "remit payment by October 20"
+    },
+    {
+      "id": 9,
+      "word": "discard",
+      "meaning": "丟棄（＝throw away）",
+      "phrase": "discard unused cartridges"
+    },
+    {
+      "id": 10,
+      "word": "streamline",
+      "meaning": "精簡；使（流程）更有效率",
+      "phrase": "streamline the approval process"
+    },
+    {
+      "id": 11,
+      "word": "relocate",
+      "meaning": "遷移；搬遷（＝move）",
+      "phrase": "relocate the research center to Tilburg"
+    },
+    {
+      "id": 12,
+      "word": "consult",
+      "meaning": "查閱；諮詢（＝refer to）",
+      "phrase": "consult the user manual"
+    },
+    {
+      "id": 13,
+      "word": "subsequent",
+      "meaning": "隨後的；後來的（＝later）",
+      "phrase": "in subsequent meetings"
+    },
+    {
+      "id": 14,
+      "word": "preceding",
+      "meaning": "先前的；前面的",
+      "phrase": "the preceding paragraph"
+    },
+    {
+      "id": 15,
+      "word": "mandatory",
+      "meaning": "強制的；必須的（＝required）",
+      "phrase": "attendance is mandatory for new hires"
+    },
+    {
+      "id": 16,
+      "word": "optional",
+      "meaning": "可選擇的；非強制的",
+      "phrase": "the software update is optional"
+    },
+    {
+      "id": 17,
+      "word": "obsolete",
+      "meaning": "過時的；淘汰的（＝outdated）",
+      "phrase": "the old cartridges are now obsolete"
+    },
+    {
+      "id": 18,
+      "word": "surplus",
+      "meaning": "過剩；剩餘",
+      "phrase": "a surplus of toner cartridges"
+    },
+    {
+      "id": 19,
+      "word": "shortage",
+      "meaning": "短缺；不足",
+      "phrase": "a shortage of skilled workers"
+    },
+    {
+      "id": 20,
+      "word": "prospective",
+      "meaning": "潛在的；未來的",
+      "phrase": "prospective clients and employees"
+    },
+    {
+      "id": 21,
+      "word": "consecutive",
+      "meaning": "連續的",
+      "phrase": "for the third consecutive year"
+    },
+    {
+      "id": 22,
+      "word": "renowned",
+      "meaning": "知名的（＝well-known）",
+      "phrase": "a renowned manufacturer of robots"
+    },
+    {
+      "id": 23,
+      "word": "accessible",
+      "meaning": "可到達的；可使用的",
+      "phrase": "fully accessible to wheelchair users"
+    },
+    {
+      "id": 24,
+      "word": "approximately",
+      "meaning": "大約（＝about, roughly）",
+      "phrase": "approximately 150 new positions"
+    },
+    {
+      "id": 25,
+      "word": "solely",
+      "meaning": "僅僅；唯一地（＝only）",
+      "phrase": "refunds are issued solely to cardholders"
+    },
+    {
+      "id": 26,
+      "word": "primarily",
+      "meaning": "主要地（＝mainly）",
+      "phrase": "primarily in engineering"
+    },
+    {
+      "id": 27,
+      "word": "patron",
+      "meaning": "顧客；常客；贊助者",
+      "phrase": "thank our patrons for their support"
+    },
+    {
+      "id": 28,
+      "word": "proximity",
+      "meaning": "鄰近；接近",
+      "phrase": "in close proximity to the convention center"
+    },
+    {
+      "id": 29,
+      "word": "until further notice",
+      "meaning": "直到另行通知",
+      "phrase": "closed until further notice"
+    },
+    {
+      "id": 30,
+      "word": "in accordance with",
+      "meaning": "依照；按照",
+      "phrase": "in accordance with the new policy"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Announcement: Museum Wing Closure",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the East Wing closed?",
+          "options": {
+            "A": "An exhibit is being redesigned.",
+            "B": "A private event is being held there.",
+            "C": "The area is being cleaned.",
+            "D": "Some equipment is being replaced."
+          },
+          "answer": "D",
+          "explanation": "原文 while we replace its climate control system → 正解把 climate control system 改寫為上位詞 equipment。private event 是咖啡廳提早關門的原因，不是東翼關閉的原因。（同義轉換：上位詞）"
+        },
+        {
+          "id": 2,
+          "prompt": "What can visitors with a combined ticket do?",
+          "options": {
+            "A": "Receive a full refund",
+            "B": "Watch a show in the main hall",
+            "C": "Obtain a pass for a future visit",
+            "D": "Join a guided tour of the East Wing"
+          },
+          "answer": "C",
+          "explanation": "原文 exchange it … for a voucher valid for a free return visit → voucher 改寫為 pass，return visit 改寫為 future visit。沒有提到退款或導覽。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker say about the café?",
+          "options": {
+            "A": "It has been moved to the main hall.",
+            "B": "It will close earlier than usual today.",
+            "C": "It is offering a discount today.",
+            "D": "It is closed for renovations."
+          },
+          "answer": "B",
+          "explanation": "原文 the museum café will close one hour earlier than usual today, at four o'clock, because of a private event。搬到 main hall 的是太空展品，不是咖啡廳。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Discussing a Supply Surplus",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What did the woman recently do?",
+          "options": {
+            "A": "She installed new printers.",
+            "B": "She placed a large order.",
+            "C": "She visited a supplier.",
+            "D": "She completed a stock check."
+          },
+          "answer": "D",
+          "explanation": "原文 I just finished the quarterly inventory count → inventory count 改寫為 stock check。換新印表機是三月的事，不是她剛做的。"
+        },
+        {
+          "id": 2,
+          "prompt": "What caused the problem?",
+          "options": {
+            "A": "A setting was not changed.",
+            "B": "A supplier sent the wrong product.",
+            "C": "A printer was damaged.",
+            "D": "An order form contained an error."
+          },
+          "answer": "A",
+          "explanation": "原文 the automatic reorder setting wasn't turned off → 正解用 was not changed 改寫 wasn't turned off，是自動補貨設定沒關造成庫存過剩。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man say about the supplier's policy?",
+          "options": {
+            "A": "Returns must be made in person.",
+            "B": "Pickups require an extra fee.",
+            "C": "Unused items can be exchanged for credit.",
+            "D": "Refunds are issued only in cash."
+          },
+          "answer": "C",
+          "explanation": "原文 unopened items can be returned within ninety days for store credit → unopened 改寫為 unused，returned for store credit 改寫為 exchanged for credit。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the man ask the woman to do?",
+          "options": {
+            "A": "Disable an automatic setting",
+            "B": "Get in touch with a vendor",
+            "C": "Move some boxes to the storeroom",
+            "D": "Update an inventory list"
+          },
+          "answer": "B",
+          "explanation": "原文 Could you contact the supplier this afternoon…? → contact the supplier 改寫為 get in touch with a vendor。關閉設定是男子自己要做的事。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Radio Business Report: Hotel Opening Delayed",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the report mainly about?",
+          "options": {
+            "A": "The sale of a hotel chain",
+            "B": "The construction of a convention center",
+            "C": "The postponement of a hotel opening",
+            "D": "A change in hotel management"
+          },
+          "answer": "C",
+          "explanation": "原文 it will defer the opening of its new waterfront hotel … from April to September → defer 改寫為名詞 postponement（詞性轉換）。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the report, what is the main reason for the delay?",
+          "options": {
+            "A": "The weather has been unusually bad.",
+            "B": "Material costs have risen.",
+            "C": "A building permit has not been approved.",
+            "D": "Not enough workers are available."
+          },
+          "answer": "D",
+          "explanation": "原文 the delay is primarily the result of a shortage of skilled construction workers → primarily＝main reason，shortage of workers 改寫為 not enough workers。"
+        },
+        {
+          "id": 3,
+          "prompt": "What is mentioned about the hotel's location?",
+          "options": {
+            "A": "It is near a convention center.",
+            "B": "It is next to an airport.",
+            "C": "It is outside the city limits.",
+            "D": "It overlooks a public park."
+          },
+          "answer": "A",
+          "explanation": "原文 in close proximity to the city's convention center → in close proximity to 改寫為 near。"
+        },
+        {
+          "id": 4,
+          "prompt": "What will begin next Monday?",
+          "options": {
+            "A": "Construction work will resume.",
+            "B": "Reservations will be accepted online.",
+            "C": "A special discount will expire.",
+            "D": "The hotel will offer public tours."
+          },
+          "answer": "B",
+          "explanation": "原文 Bookings can be made on the company's Web site starting next Monday → bookings 改寫為 reservations，Web site 改寫為 online。折扣是年底前訂房才有，不是下週一到期。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Three Single Passages: Notice, Article, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Notice] What is the purpose of the notice?",
+          "options": {
+            "A": "To announce the temporary closure of a facility",
+            "B": "To introduce a new swimming instructor",
+            "C": "To advertise a membership discount",
+            "D": "To explain new locker room rules"
+          },
+          "answer": "A",
+          "explanation": "第一句就是主旨：the indoor pool will be closed for approximately three weeks → temporary closure of a facility（pool 改寫為上位詞 facility）。（主旨題看第一段）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Notice] According to the notice, what can members do during the closure?",
+          "options": {
+            "A": "Swim at another location for free",
+            "B": "Receive a partial refund of their fees",
+            "C": "Take swimming lessons online",
+            "D": "Use the sauna at a reduced rate"
+          },
+          "answer": "A",
+          "explanation": "members may use the pool at our Grantham Road location at no additional charge → at no additional charge 改寫為 for free，Grantham Road location 改寫為 another location。"
+        },
+        {
+          "id": 3,
+          "prompt": "[Notice] What is indicated about the group swimming lessons?",
+          "options": {
+            "A": "They have been canceled.",
+            "B": "They will be moved to Grantham Road.",
+            "C": "They are open only to new members.",
+            "D": "They will take place at a later date."
+          },
+          "answer": "D",
+          "explanation": "lessons … have been deferred, not canceled → deferred 改寫為 take place at a later date。canceled 是原文出現的字，但被 not 否定，照抄原文字就掉入陷阱。"
+        },
+        {
+          "id": 4,
+          "prompt": "[Article] What is the article mainly about?",
+          "options": {
+            "A": "A company's plan to move part of its operations",
+            "B": "The opening of a new distribution center",
+            "C": "A merger between two robotics firms",
+            "D": "The appointment of a new chief executive"
+          },
+          "answer": "A",
+          "explanation": "標題與第一句：will relocate its European research center from Antwerp to Tilburg → relocate 改寫為 move，research center 改寫為 part of its operations。"
+        },
+        {
+          "id": 5,
+          "prompt": "[Article] According to Ms. Vermeer, why was Tilburg chosen?",
+          "options": {
+            "A": "Its construction costs are relatively low.",
+            "B": "The local government offered tax benefits.",
+            "C": "It is close to places where products can be tested.",
+            "D": "Many engineers already live in the area."
+          },
+          "answer": "C",
+          "explanation": "the decision was based mainly on Tilburg's proximity to several major logistics hubs，並說工程師需要在 distribution centers 測試產品 → proximity 改寫為 close to。"
+        },
+        {
+          "id": 6,
+          "prompt": "[Article] The word \"retain\" in paragraph 3 is closest in meaning to",
+          "options": {
+            "A": "hire",
+            "B": "keep",
+            "C": "remember",
+            "D": "repair"
+          },
+          "answer": "B",
+          "explanation": "Corvell will retain its sales office in Antwerp＝保留安特衛普的業務辦公室，retain＝keep。remember 是 retain 在「記住資訊」時的意思，放回原句不通。（字義題看上下文）"
+        },
+        {
+          "id": 7,
+          "prompt": "[E-mail] Why did Ms. Raman write to Mr. Okafor?",
+          "options": {
+            "A": "To correct a billing error",
+            "B": "To confirm a delivery date",
+            "C": "To request payment of a late fee",
+            "D": "To introduce a new product line"
+          },
+          "answer": "A",
+          "explanation": "第一句是寒暄，真正目的在第二段：the invoice … did not reflect the discount. A corrected invoice is attached. → correct a billing error。（目的題：寒暄後的第二段）"
+        },
+        {
+          "id": 8,
+          "prompt": "[E-mail] According to the corrected invoice, how much does Mr. Okafor's company owe?",
+          "options": {
+            "A": "$2,220",
+            "B": "$1,776",
+            "C": "$1,998",
+            "D": "$2,442"
+          },
+          "answer": "C",
+          "explanation": "12 × $185 = $2,220；訂購 10 張以上享 10% 折扣：$2,220 × 0.9 = $1,998；金額超過 $1,500 免運費，不必加運費。$2,220 是原本漏掉折扣的金額，$1,776 誤用 20% 折扣。（CALC）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Construction of the new parking garage is scheduled to _____ on March 2 and finish by the end of the year.",
+          "options": {
+            "A": "commencement",
+            "B": "commenced",
+            "C": "commencing",
+            "D": "commence"
+          },
+          "answer": "D",
+          "explanation": "be scheduled to + 原形動詞，且與 finish 對稱：to commence … and finish。commencement 是名詞。（詞性）"
+        },
+        {
+          "id": 2,
+          "prompt": "All employees are required to _____ receipts for at least six months in case of an audit.",
+          "options": {
+            "A": "remain",
+            "B": "retain",
+            "C": "restrain",
+            "D": "retire"
+          },
+          "answer": "B",
+          "explanation": "retain receipts＝保留收據（及物動詞）。remain 是不及物動詞，restrain＝克制，retire＝退休。（形近字）"
+        },
+        {
+          "id": 3,
+          "prompt": "The board decided to _____ its final decision on the merger until the audit results are available.",
+          "options": {
+            "A": "deter",
+            "B": "defer",
+            "C": "differ",
+            "D": "defy"
+          },
+          "answer": "B",
+          "explanation": "defer A until B＝把 A 延到 B。deter＝阻止，differ＝不同（不及物），defy＝違抗。（形近字＋搭配 until）"
+        },
+        {
+          "id": 4,
+          "prompt": "Please _____ the human resources department at least two weeks before taking extended leave.",
+          "options": {
+            "A": "notify",
+            "B": "notice",
+            "C": "notification",
+            "D": "notifiable"
+          },
+          "answer": "A",
+          "explanation": "notify + 人＝通知某人。notice 當動詞是「注意到」，notification 是名詞，notifiable 是形容詞。（詞性＋語意）"
+        },
+        {
+          "id": 5,
+          "prompt": "The East Wing of the museum will remain closed _____ further notice.",
+          "options": {
+            "A": "by",
+            "B": "since",
+            "C": "within",
+            "D": "until"
+          },
+          "answer": "D",
+          "explanation": "until further notice＝直到另行通知，固定用法。by 表期限，since 用於完成式，within 接一段期間。（固定搭配）"
+        },
+        {
+          "id": 6,
+          "prompt": "_____ with the new security policy, all visitors must sign in at the front desk.",
+          "options": {
+            "A": "According",
+            "B": "Accordingly",
+            "C": "Accordance",
+            "D": "In accordance"
+          },
+          "answer": "D",
+          "explanation": "in accordance with＝依照；According 要接 to（according to），Accordingly 是副詞「因此」，Accordance 前面缺 in。（固定搭配）"
+        },
+        {
+          "id": 7,
+          "prompt": "The software update is _____ for most users but strongly recommended for those who handle client data.",
+          "options": {
+            "A": "optional",
+            "B": "optionally",
+            "C": "option",
+            "D": "opted"
+          },
+          "answer": "A",
+          "explanation": "be 動詞後接形容詞：is optional＝可選的，與 strongly recommended 形成對比。（詞性）"
+        },
+        {
+          "id": 8,
+          "prompt": "Sales of the printer have declined sharply since it became _____ following the release of a faster model.",
+          "options": {
+            "A": "obscure",
+            "B": "obsolete",
+            "C": "obligated",
+            "D": "observant"
+          },
+          "answer": "B",
+          "explanation": "更快的新機型推出後，舊機型「過時」→ obsolete。obscure＝不明顯的，obligated＝有義務的，observant＝觀察力敏銳的。（詞彙）"
+        },
+        {
+          "id": 9,
+          "prompt": "The hotel is popular with business travelers because of its close _____ to the convention center.",
+          "options": {
+            "A": "proximity",
+            "B": "proximate",
+            "C": "approximately",
+            "D": "approximation"
+          },
+          "answer": "A",
+          "explanation": "形容詞 close 後接名詞：close proximity to＝非常靠近。approximation＝近似值，語意不合。（詞性＋搭配）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Liang has won the regional sales award for the third _____ year.",
+          "options": {
+            "A": "continual",
+            "B": "consequent",
+            "C": "consecutive",
+            "D": "constant"
+          },
+          "answer": "C",
+          "explanation": "the third consecutive year＝連續第三年，固定搭配。continual＝反覆不斷的，consequent＝隨之而來的，constant＝持續不變的。（搭配）"
+        },
+        {
+          "id": 11,
+          "prompt": "Admission to the gallery is free, and the building is fully _____ to visitors who use wheelchairs.",
+          "options": {
+            "A": "access",
+            "B": "accessing",
+            "C": "accessible",
+            "D": "accessibly"
+          },
+          "answer": "C",
+          "explanation": "be + 副詞 fully + 形容詞：fully accessible to＝對…完全無障礙。（詞性）"
+        },
+        {
+          "id": 12,
+          "prompt": "The drop in profits was due _____ to rising shipping costs rather than to lower sales.",
+          "options": {
+            "A": "primary",
+            "B": "primarily",
+            "C": "prime",
+            "D": "primacy"
+          },
+          "answer": "B",
+          "explanation": "修飾 due to 片語要用副詞：due primarily to＝主要由於。（詞性）"
+        },
+        {
+          "id": 13,
+          "prompt": "Had the automatic reorder setting been turned off in March, we _____ such a large surplus of toner.",
+          "options": {
+            "A": "would not have had",
+            "B": "will not have",
+            "C": "had not had",
+            "D": "do not have"
+          },
+          "answer": "A",
+          "explanation": "倒裝的過去假設：Had + S + p.p.＝If S had p.p.（三月時如果有關掉），主要子句用 would (not) have + p.p.：would not have had＝當時就不會有。will not have、do not have 時態不合；had not had 缺少 would。（假設語氣倒裝）"
+        },
+        {
+          "id": 14,
+          "prompt": "Applicants _____ résumés arrive after the March 15 deadline will not be considered.",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "whom",
+            "D": "which"
+          },
+          "answer": "B",
+          "explanation": "空格後是名詞 résumés，表示「申請者的履歷」→ 所有格關係代名詞 whose。（關係代名詞）"
+        },
+        {
+          "id": 15,
+          "prompt": "The purchasing procedure was _____ last year to reduce the number of approvals needed for small orders.",
+          "options": {
+            "A": "streamlining",
+            "B": "streamline",
+            "C": "streamlines",
+            "D": "streamlined"
+          },
+          "answer": "D",
+          "explanation": "程序是「被精簡」→ was + 過去分詞（被動）。（語態）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Which word best fits blank [1]?",
+          "options": {
+            "A": "complicate",
+            "B": "prolong",
+            "C": "simplify",
+            "D": "question"
+          },
+          "answer": "C",
+          "explanation": "後文說可以線上續借、取消童書逾期費，都是讓借書流程更簡便 → designed to simplify。complicate、prolong 方向相反。（語意）"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The library was founded more than a century ago.",
+            "B": "The online renewal option is expected to be especially popular.",
+            "C": "Children's books are located on the second floor.",
+            "D": "Late fees will therefore increase next year."
+          },
+          "answer": "B",
+          "explanation": "下一句 In the past, members had to visit a branch in person to request extra time 是在對比「以前要親自到館續借」，所以前一句應該談線上續借。Late fees will increase 與「取消逾期費」矛盾。（句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which word or phrase best fits blank [3]?",
+          "options": {
+            "A": "Since",
+            "B": "Until",
+            "C": "Beginning in",
+            "D": "By the time"
+          },
+          "answer": "C",
+          "explanation": "Beginning in September＝從九月開始，句子用 will be open（未來）。Since 要配完成式，Until 表「直到九月」語意相反，By the time 後要接子句。（介系詞／連接詞）"
+        },
+        {
+          "id": 4,
+          "prompt": "Which word best fits blank [4]?",
+          "options": {
+            "A": "patronage",
+            "B": "patrons",
+            "C": "patronize",
+            "D": "patronizing"
+          },
+          "answer": "B",
+          "explanation": "our + 名詞，指「支持我們的讀者」要用人：patrons。patronage 是「惠顧」（抽象名詞），support of our patronage 語意重複不通；patronize 是動詞。（詞性）"
+        }
+      ]
+    },
+    {
+      "id": "day-73-quiz",
+      "title": "Day 73 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Original: \"The workshop has been deferred until next quarter.\" Which statement has the same meaning?",
+          "options": {
+            "A": "The workshop has been canceled.",
+            "B": "The workshop will be shortened.",
+            "C": "The workshop was held last quarter.",
+            "D": "The workshop will take place later than planned."
+          },
+          "answer": "D",
+          "explanation": "defer＝延後 → take place later than planned。延後不等於取消，這是 Part 7 最常見的改寫陷阱。"
+        },
+        {
+          "id": 2,
+          "prompt": "Original: \"Attendance is mandatory for all new hires.\" Which statement has the same meaning?",
+          "options": {
+            "A": "All newly hired employees are required to attend.",
+            "B": "New employees may attend if they wish.",
+            "C": "Attendance has been lower than expected.",
+            "D": "Only managers are allowed to attend."
+          },
+          "answer": "A",
+          "explanation": "mandatory＝required；new hires 改寫為 newly hired employees。may attend if they wish 是 optional 的意思，正好相反。"
+        },
+        {
+          "id": 3,
+          "prompt": "In the sentence \"The firm will address the customer's complaint promptly,\" the word \"address\" is closest in meaning to",
+          "options": {
+            "A": "deal with",
+            "B": "write on",
+            "C": "deliver",
+            "D": "locate"
+          },
+          "answer": "A",
+          "explanation": "address a complaint / an issue＝處理問題。write on 是在信封上寫地址的意思，放回原句不通。（字義題看上下文）"
+        },
+        {
+          "id": 4,
+          "prompt": "In the sentence \"Please review the terms of the agreement before signing,\" the word \"terms\" is closest in meaning to",
+          "options": {
+            "A": "periods",
+            "B": "semesters",
+            "C": "conditions",
+            "D": "names"
+          },
+          "answer": "C",
+          "explanation": "terms of the agreement＝合約條款＝conditions。periods、semesters 是 term「期間、學期」的意思，不合語境。"
+        },
+        {
+          "id": 5,
+          "prompt": "Text: \"The registration fee of $90 covers lunch, parking, and a printed workbook. Shuttle service from the train station is available for an additional $10.\" What is NOT included in the registration fee?",
+          "options": {
+            "A": "Transportation from the station",
+            "B": "A meal",
+            "C": "Parking",
+            "D": "Course materials"
+          },
+          "answer": "A",
+          "explanation": "lunch → a meal、parking、printed workbook → course materials 都包含；接駁車要另付 $10，所以沒有包含。（NOT 題逐項刪去）"
+        },
+        {
+          "id": 6,
+          "prompt": "Text: \"Dear Mr. Adler, I am writing to follow up on the order I placed on May 3, which has not yet arrived.\" What is the main purpose of the message?",
+          "options": {
+            "A": "To place a new order",
+            "B": "To cancel a subscription",
+            "C": "To complain about a damaged item",
+            "D": "To check on the status of a purchase"
+          },
+          "answer": "D",
+          "explanation": "I am writing to follow up on the order … which has not yet arrived → 追查訂單進度。沒有提到商品損壞。（目的題）"
+        },
+        {
+          "id": 7,
+          "prompt": "Text: \"Ms. Ruiz, who joined our Lima office as a junior analyst in 2016, will assume the role of regional director on June 1.\" What is suggested about Ms. Ruiz?",
+          "options": {
+            "A": "She will transfer to the Lima office.",
+            "B": "She is new to the company.",
+            "C": "She has been promoted within the company.",
+            "D": "She plans to retire in June."
+          },
+          "answer": "C",
+          "explanation": "2016 年以初級分析師身分加入，6/1 將擔任區域總監 → 公司內部升遷。她早就在 Lima 辦公室，也不是新進員工。（推論題要有文中證據）"
+        },
+        {
+          "id": 8,
+          "prompt": "Customers are reminded that refunds are issued _____ to those who present the original receipt.",
+          "options": {
+            "A": "sole",
+            "B": "solely",
+            "C": "solitary",
+            "D": "solid"
+          },
+          "answer": "B",
+          "explanation": "修飾 to those…（介系詞片語）用副詞 solely＝only。sole、solitary、solid 都是形容詞。（詞性）"
+        },
+        {
+          "id": 9,
+          "prompt": "The new branch is expected to employ _____ 80 people when it opens next year.",
+          "options": {
+            "A": "approximate",
+            "B": "approximation",
+            "C": "approximated",
+            "D": "approximately"
+          },
+          "answer": "D",
+          "explanation": "修飾數字 80 用副詞 approximately＝about。（詞性）"
+        },
+        {
+          "id": 10,
+          "prompt": "Because of a _____ of qualified technicians, repairs may take longer than usual.",
+          "options": {
+            "A": "shortly",
+            "B": "shortage",
+            "C": "shorten",
+            "D": "shortened"
+          },
+          "answer": "B",
+          "explanation": "a + 名詞 + of：a shortage of＝…的短缺。shortly 是副詞，shorten 是動詞。（詞性）"
+        },
+        {
+          "id": 11,
+          "prompt": "The lease will be _____ if the tenant fails to pay rent for two consecutive months.",
+          "options": {
+            "A": "terminal",
+            "B": "terminating",
+            "C": "terminated",
+            "D": "termination"
+          },
+          "answer": "C",
+          "explanation": "租約是「被終止」→ will be + 過去分詞。（語態）"
+        },
+        {
+          "id": 12,
+          "prompt": "Original: \"The company will procure new laptops for the sales team.\" Which statement has the same meaning?",
+          "options": {
+            "A": "The company will repair the sales team's laptops.",
+            "B": "The company will sell its old laptops.",
+            "C": "The company will recycle unused computers.",
+            "D": "The company will obtain new computers for its sales staff."
+          },
+          "answer": "D",
+          "explanation": "procure＝obtain（取得、採購），laptops 改寫為上位詞 computers，team 改寫為 staff。三種改寫同時出現。"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 7 單篇先看文件類型與題目，帶著關鍵字回文章找證據，一篇 2–3 分鐘。正確答案幾乎都是改寫：同義動詞（commence → begin、defer → put off、procure → obtain、retain → keep）、詞性轉換（relocate → a move）、上位詞（filtration system → equipment、laptops → computers）、數字日期改寫；照抄原文字的選項要小心（deferred, not canceled）。主旨題看標題與第一段，寒暄後的第二段常才是目的；NOT 題逐項刪去；推論題要有文中證據；字義題把選項代回原句（retain its office → keep、terms → conditions、address → deal with）。Part 7 計算：12 × $185 = $2,220，享 10% 折扣 = $1,998，超過 $1,500 免運費。",
+  "nextDay": "Part 3/4 圖表與意圖題集訓"
+}
