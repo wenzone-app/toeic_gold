@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 74,
+  "title": "Part 3/4 圖表與意圖題集訓",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 74 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 74 學習概覽",
+      "markdown": "- 題型集訓週第四天：Part 3/4 的圖表題（Look at the graphic）與說話者意圖題（What does the man mean when he says…?）每份考卷各約 5–8 題，是 860 分以上最容易拉開差距的題型，今天集中練「先看圖、聽另一欄」與「引號句回推前一句」兩套方法\n- 圖表題核心：選項只會列出圖表的某一欄（房間名、價格、時間），對話卻講另一欄（人數、設備、條件），先看圖預測線索，再用排除法刪掉被否定的選項\n- 意圖題核心：引號句的字面意思幾乎不是答案，要看它回應了什麼，判斷功能：拒絕、提醒、建議、安撫、表達擔憂或驚訝\n- Listening：訓練教室改訂（圖表＋意圖）、導覽行程改序（Part 4 圖表＋意圖）、三人討論外燴供應商（三人對話＋兩題意圖）；Reading：場地價目表、Email、回饋表三篇整合，含非營利折扣計算\n- 30 個圖表與意圖題高頻字：fluctuate、plummet、plateau、respondent、breakdown、capacity、tier、reluctant、concede、swamped、turn down、on hand\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| fluctuate | 波動；起伏不定 | sales fluctuate from season to season |\n| plummet | 暴跌；驟降 | profits plummeted in the second quarter |\n| surge | 激增；急遽上升 | a surge in online orders |\n| peak | 達到高峰；高峰 | demand peaks in December |\n| plateau | 持平；停滯（不再成長） | sales plateaued after the first month |\n| decline | 下降；減少 | a sharp decline in attendance |\n| respondent | 受訪者；填答者 | 40 percent of respondents |\n| breakdown | 明細；細目分類 | a breakdown of expenses by department |\n| projection | 預估；預測值 | revenue projections for next year |\n| figure | 數字；數據 | the sales figures for March |\n| floor plan | 樓層平面圖 | refer to the floor plan on the handout |\n| directory | （樓層）指南；名錄 | check the building directory in the lobby |\n| timetable | 時刻表；時間表 | the revised train timetable |\n| redeem | 兌換（優惠券、點數） | redeem a voucher at checkout |\n| venue | （活動）場地 | book a venue for the awards banquet |\n| capacity | 容量；可容納人數 | a seating capacity of 200 |\n| tier | 級別；（價格）等級 | the premium pricing tier |\n| rate | 費率；價格 | the weekday rental rate |\n| deposit | 訂金；押金 | a nonrefundable deposit of 20 percent |\n| reluctant | 不情願的；勉強的 | be reluctant to change suppliers |\n| hesitant | 猶豫的；遲疑的 | hesitant to commit to a date |\n| reassure | 使安心；向…保證 | reassure customers about delivery times |\n| concede | （勉強）承認；讓步 | concede that the deadline was unrealistic |\n| imply | 暗示；言下之意是 | What does the man imply when he says…? |\n| overbooked | 超額預訂的；行程排太滿的 | the 6 P.M. flight is overbooked |\n| swamped | 忙得不可開交的 | I'm swamped with year-end reports |\n| take on | 承擔；接下（工作） | take on an extra project |\n| turn down | 拒絕（提議、邀請） | turn down the job offer |\n| look into | 調查；研究（問題） | look into the billing error |\n| on hand | 現有的；手邊有的 | keep enough stock on hand |"
+    },
+    {
+      "title": "② 今日文法｜Part 3/4 圖表題與意圖題五大解題法",
+      "markdown": "主題：**Part 3/4 圖表題與意圖題五大解題法：看另一欄、排除法、引號句回推、功能判斷、三人對話定位**\n\n### 規則 1｜圖表題：選項是 A 欄，線索在 B 欄\n\nLook at the graphic 題的選項只列出圖表中的一欄，例如房間名稱；說話者幾乎不會直接說出答案，而是講另一欄的條件：「我們有 22 個人」「需要投影機」。所以在聽之前先看圖：選項是哪一欄 → 對話會講哪一欄 → 在圖上標出對應關係。\n\n> 選項：Maple / Cedar / Birch / Willow（房間名）→ 聽：Twenty-two people signed up… we need a projector → 對圖表 Seats 與 Equipment 兩欄 → Birch\n\n### 規則 2｜圖表題常用排除法，注意「變更」與「排名」\n\n圖表題常見圖型：時刻表、價目表、樓層指南、長條圖／圓餅圖、天氣預報、優惠級距。對話常先否定 2–3 個選項（too small、over our budget、already booked），剩下的就是答案。另外兩個高頻陷阱：(1) 計畫變更：原本排 3:45 的地點「改成先去」；(2) 排名：the second most popular、the least expensive，要看清楚是第幾名、最高還是最低。\n\n> It's over our budget. … The newspaper's reach is pretty limited. … Then let's go with the remaining option. → 刪去法留下最後一項\n\n### 規則 3｜意圖題：引號句的字面意思通常不是答案\n\nWhat does the woman mean / imply when she says, \"…\"? 與 Why does the man say, \"…\"? 問的是「這句話在對話裡的功能」。I'm flying to Denver tonight 的字面是行程，功能是「拒絕」（我明天早上不能帶客戶會議）；There's one by the elevators 的功能是「建議替代方案」。選項中把引號句字面改寫的，多半是陷阱。\n\n> Could you lead the client call tomorrow? — I'm flying to Denver tonight. → 正解：He is unable to do it.\n\n### 規則 4｜回推前一句，判斷六種功能\n\n意圖題的答案在引號句「前面那一句」：它回應的是請求、提議、壞消息還是問題？常見六種功能：拒絕（decline）、提醒（remind）、建議（suggest an alternative）、安撫（reassure）、表達擔憂／懷疑（express doubt）、表達驚訝（express surprise）。先在題目上畫出引號句，聽到它時立刻回想前一句，再對應功能。\n\n> The contract runs until the end of June.（前一句：Should we switch vendors now?）→ 功能：表示還有時間先試用別家\n\n### 規則 5｜三人對話與 Part 4 獨白：用結構定位三題\n\n三人對話（Part 3 每份約 2 組）題目會直接點名（What does Raj imply…?），注意誰說了哪句，男聲有兩位時靠名字區分。Part 4 獨白通常照「身分／場合 → 目的或問題 → 細節變更 → 請聽眾做什麼」展開，三題大致對應前、中、後段；最後一題常問 What are listeners asked to do? 答案在最後兩句。\n\n> Hi everyone, I'm Lena, your guide…（身分）→ the museum is closed…（問題）→ we'll go to … first（變更）→ please be back by…（要求）"
+    },
+    {
+      "title": "03 Listening｜Rebooking a Training Room",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Meeting Rooms — Third Floor\n\n| Room | Seats | Equipment |\n|---|---|---|\n| Maple | 12 | Whiteboard |\n| Cedar | 20 | Projector |\n| Birch | 30 | Projector, video conferencing |\n| Willow | 40 | Whiteboard |\n\n聽力稿：\n\n> Woman: Tom, do you have a minute? I reserved the Maple Room for Thursday's training session for the new sales staff, but it's not going to work. Twenty-two people have signed up, and we were only expecting ten. Man: Twenty-two? Then the Cedar Room won't be big enough either. What about Willow? It's the largest one on the floor. Woman: I thought about that, but I'll be showing slides the whole afternoon, and Willow doesn't have a projector. Facilities told me all the portable ones are already reserved this week. Man: Then Birch is the only option. Let me check the booking system. Hmm, the finance team has it until noon on Thursday. Woman: The session starts at one. Man: Perfect. I'll change your reservation right now. Woman: Thanks so much. I'll update the room on the invitation and let everyone know."
+    },
+    {
+      "title": "04 Listening｜Tour Guide Announcement: Schedule Change",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Harbor City Tour — Afternoon Schedule\n\n| Time | Stop |\n|---|---|\n| 1:00 P.M. | Maritime Museum |\n| 2:30 P.M. | Old Town Market |\n| 3:45 P.M. | Lighthouse Park |\n| 5:00 P.M. | Return to hotel |\n\n聽力稿：\n\n> Hi, everyone. Welcome back from lunch. Before we get on the bus, I need to let you know about a change to this afternoon's schedule. I just received a call from the Maritime Museum. A power outage has affected the whole block, so the museum won't be open this afternoon. Don't worry. I've arranged for us to visit it tomorrow morning before the farewell breakfast, and your tickets will still be valid. Now, the forecast says it will start raining around three o'clock, and Lighthouse Park has almost no shelter. So instead of waiting until the end of the day, we'll head to the park first, while the sun is still out. After that, we'll go to the Old Town Market as planned, and we should still be back at the hotel by five. One last thing: the path up to the lighthouse is fairly steep, so please make sure you're wearing comfortable shoes. The bus leaves in ten minutes."
+    },
+    {
+      "title": "05 Listening｜Three Colleagues Discuss a Catering Vendor",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man 1: Mei, Oscar, thanks for joining me. Hartley Catering just informed us that they're raising the price of our weekly staff lunches by fifteen percent. Woman: Fifteen percent? That's a big jump. Should we start looking for another caterer, Raj? Man 1: I've already called around. Most of the companies in this area charge even more than Hartley's new price. Man 2: What about Greenleaf Kitchen? Their prices are quite reasonable. Man 1: Greenleaf? I remember their food arriving forty minutes late to our product launch last year. Man 2: That's true, but I heard they've hired a new operations manager since then, and the reviews have been much better. Woman: Well, our contract with Hartley runs until the end of June. Man 1: Good point. Oscar, could you set up a trial lunch with Greenleaf for one of our team meetings next month? Man 2: Sure. I'll give them a call this afternoon."
+    },
+    {
+      "title": "⑥ Reading｜Rental Rates, E-mail, and Feedback Form",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：先看價目表的欄位（容量、平日價、週末價、附註），再到 Email 與回饋表找條件，計算題要套用附註裡的折扣規則。\n\n### Web Page\n\nRivermont Conference Center — Room Rental Rates (per day)\n\n| Room | Capacity | Weekday Rate | Weekend Rate |\n|---|---|---|---|\n| Terrace Room | 25 | $350 | $450 |\n| Aster Room | 40 | $600 | $750 |\n| Summit Suite | 80 | $1,000 | $1,250 |\n| Lindell Hall | 120 | $1,400 | $1,800 |\n\nAll rentals include Wi-Fi, a projector, and a screen. An audio-visual technician is available for $75 per hour. Registered nonprofit organizations receive a 15 percent discount on weekday rates. A deposit of 20 percent of the room fee is required to confirm a booking.\n\n用途：參考文件\n\n### E-mail\n\n> From: Hannah Ortiz, Program Coordinator, Brightwell Literacy Foundation\n> To: Events Office, Rivermont Conference Center\n> Date: April 2\n> Subject: Workshop on May 14\n>\n> Dear Events Office,\n>\n> Brightwell Literacy Foundation, a registered nonprofit organization, is planning a one-day training workshop for volunteer tutors on Thursday, May 14. We expect approximately 70 participants. Since we would like to keep costs down, please reserve the smallest room that can hold our group.\n>\n> We will also need a technician for four hours in the morning, when our guest speakers will be presenting online. Finally, could you tell me whether the deposit can be paid by credit card? We would like to secure the date as soon as possible.\n>\n> Best regards,\n> Hannah Ortiz\n\n用途：參考文件\n\n### Feedback Form\n\n> Rivermont Conference Center — Client Feedback\n> Organization: Brightwell Literacy Foundation\n> Event date: May 14\n> Number of attendees: 76\n>\n> Comments: Overall, the event went very smoothly. Shortly before our first speaker was due to begin, the microphone stopped working, but your technician, Carlos, had it fixed within five minutes. The only issue was that the room became a little warm in the afternoon. We were so pleased that we plan to hold our annual conference for about 110 people at Rivermont on Saturday, October 17. I will contact your office next week to make the booking.\n>\n> — Hannah Ortiz\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Employees\n> From: Facilities Management\n> Subject: North parking garage closure\n>\n> From October 5 to October 16, the north parking garage will be closed while its ramps are [1] _____. During this period, employees may park in the overflow lot on Elm Street at no charge.\n>\n> [2] _____ Shuttles will operate from 7:00 A.M. to 7:00 P.M. on weekdays. Employees who expect to work [3] _____ these hours should contact the security desk in advance to arrange a parking pass for the visitor lot.\n>\n> Please note that the work depends on the weather, so the reopening date may [4] _____. Updates will be posted on the intranet."
+    },
+    {
+      "title": "⑨ Day 74 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 71、Day 72、Day 73**，並串連 Day 53、Day 55 的圖表題。\n\n### 複習重點\n- Day 71：Part 5 詞彙題判斷法今天繼續用：accounts for（Part 5 第 12 題）、at all times（第 14 題）、unavailable（第 7 題）都是搭配題，先看前後介系詞與名詞\n- Day 72：Part 2 的間接回應就是 Part 3 意圖題的縮小版：I'm flying to Denver tonight＝拒絕、There's one by the elevators＝建議替代方案（小考第 1、2 題）\n- Day 73：同義轉換在聽力一樣重要：power outage → lost electricity、more people signed up → more people registered than expected、book a trial → contact a company（Listening 各題）\n- Day 53、55：圖表題的「排除法」與「看另一欄」今天再練一次：Listening 1 第 2 題刪去 Maple／Cedar／Willow、Reading 第 3 題用容量 70 人選出 Summit Suite\n- 今日規則 1、2（圖表題）：Listening 1 第 2 題、Listening 2 第 3 題；小考第 5、6、7、12 題\n- 今日規則 3、4（意圖題）：Listening 1 第 3 題、Listening 2 第 4 題、Listening 3 第 2、3 題；小考第 1–4、8、10、11 題\n- Reading 計算：Summit Suite 平日 $1,000 × 0.85 = $850，加技術人員 4 × $75 = $300，共 $1,150；10 月 17 日是週六，非營利折扣只適用平日，Lindell Hall 週末價 $1,800 不打折\n\n### 錯題標籤\n- `GRAPH`：Graphic Question（沒有對照另一欄）\n- `ELIM`：Elimination（排除法漏刪或刪錯）\n- `INTENT`：Speaker Intent（選了引號句的字面意思）\n- `FUNC`：Function（拒絕／建議／安撫／擔憂判斷錯）\n- `WHO`：Speaker Identification（三人對話搞錯說話者）\n- `CHANGE`：Schedule Change（沒注意計畫變更）\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `COND`：Condition（漏看附註條件，如平日限定）\n- `L`：Listening\n- `G`：Grammar\n- `COLL`：Collocation"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把描述圖表趨勢的字（fluctuate、plummet、surge、peak、plateau、decline）各造一句看圖說明的句子，例如 Sales plateaued in May after surging in April.\n- 圖表題練習：把 Listening 1、2 的圖表各遮住一欄，寫出「選項欄 → 線索欄」對應，並說明每個錯誤選項是被哪一句話刪掉的。\n- 意圖題練習：Listening 與小考裡共 9 題意圖題，每題寫下「前一句 → 引號句 → 功能」三欄表格，功能限用拒絕、提醒、建議、安撫、擔憂、驚訝六種。\n- Reading 計算：寫出 $1,000 × 0.85 = $850、4 × $75 = $300、合計 $1,150 的算式，並算出 20% 訂金是多少（$170），以及若改租 Lindell Hall 平日要付多少（$1,400 × 0.85 = $1,190）。\n- Listening 三段各練兩次：第一輪看圖表與題目，第二輪用 TTS 1.1x 只聽不看，三人對話那段標出每句是誰說的。\n- Day 74 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 75 Part 6 句子插入與篇章邏輯集訓：複習 Day 64、69 的篇章邏輯與句子插入，整理指示詞（this、these、such）與連接副詞（however、as a result、in addition）的前後文線索。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "fluctuate",
+      "meaning": "波動；起伏不定",
+      "phrase": "sales fluctuate from season to season"
+    },
+    {
+      "id": 2,
+      "word": "plummet",
+      "meaning": "暴跌；驟降",
+      "phrase": "profits plummeted in the second quarter"
+    },
+    {
+      "id": 3,
+      "word": "surge",
+      "meaning": "激增；急遽上升",
+      "phrase": "a surge in online orders"
+    },
+    {
+      "id": 4,
+      "word": "peak",
+      "meaning": "達到高峰；高峰",
+      "phrase": "demand peaks in December"
+    },
+    {
+      "id": 5,
+      "word": "plateau",
+      "meaning": "持平；停滯（不再成長）",
+      "phrase": "sales plateaued after the first month"
+    },
+    {
+      "id": 6,
+      "word": "decline",
+      "meaning": "下降；減少",
+      "phrase": "a sharp decline in attendance"
+    },
+    {
+      "id": 7,
+      "word": "respondent",
+      "meaning": "受訪者；填答者",
+      "phrase": "40 percent of respondents"
+    },
+    {
+      "id": 8,
+      "word": "breakdown",
+      "meaning": "明細；細目分類",
+      "phrase": "a breakdown of expenses by department"
+    },
+    {
+      "id": 9,
+      "word": "projection",
+      "meaning": "預估；預測值",
+      "phrase": "revenue projections for next year"
+    },
+    {
+      "id": 10,
+      "word": "figure",
+      "meaning": "數字；數據",
+      "phrase": "the sales figures for March"
+    },
+    {
+      "id": 11,
+      "word": "floor plan",
+      "meaning": "樓層平面圖",
+      "phrase": "refer to the floor plan on the handout"
+    },
+    {
+      "id": 12,
+      "word": "directory",
+      "meaning": "（樓層）指南；名錄",
+      "phrase": "check the building directory in the lobby"
+    },
+    {
+      "id": 13,
+      "word": "timetable",
+      "meaning": "時刻表；時間表",
+      "phrase": "the revised train timetable"
+    },
+    {
+      "id": 14,
+      "word": "redeem",
+      "meaning": "兌換（優惠券、點數）",
+      "phrase": "redeem a voucher at checkout"
+    },
+    {
+      "id": 15,
+      "word": "venue",
+      "meaning": "（活動）場地",
+      "phrase": "book a venue for the awards banquet"
+    },
+    {
+      "id": 16,
+      "word": "capacity",
+      "meaning": "容量；可容納人數",
+      "phrase": "a seating capacity of 200"
+    },
+    {
+      "id": 17,
+      "word": "tier",
+      "meaning": "級別；（價格）等級",
+      "phrase": "the premium pricing tier"
+    },
+    {
+      "id": 18,
+      "word": "rate",
+      "meaning": "費率；價格",
+      "phrase": "the weekday rental rate"
+    },
+    {
+      "id": 19,
+      "word": "deposit",
+      "meaning": "訂金；押金",
+      "phrase": "a nonrefundable deposit of 20 percent"
+    },
+    {
+      "id": 20,
+      "word": "reluctant",
+      "meaning": "不情願的；勉強的",
+      "phrase": "be reluctant to change suppliers"
+    },
+    {
+      "id": 21,
+      "word": "hesitant",
+      "meaning": "猶豫的；遲疑的",
+      "phrase": "hesitant to commit to a date"
+    },
+    {
+      "id": 22,
+      "word": "reassure",
+      "meaning": "使安心；向…保證",
+      "phrase": "reassure customers about delivery times"
+    },
+    {
+      "id": 23,
+      "word": "concede",
+      "meaning": "（勉強）承認；讓步",
+      "phrase": "concede that the deadline was unrealistic"
+    },
+    {
+      "id": 24,
+      "word": "imply",
+      "meaning": "暗示；言下之意是",
+      "phrase": "What does the man imply when he says…?"
+    },
+    {
+      "id": 25,
+      "word": "overbooked",
+      "meaning": "超額預訂的；行程排太滿的",
+      "phrase": "the 6 P.M. flight is overbooked"
+    },
+    {
+      "id": 26,
+      "word": "swamped",
+      "meaning": "忙得不可開交的",
+      "phrase": "I'm swamped with year-end reports"
+    },
+    {
+      "id": 27,
+      "word": "take on",
+      "meaning": "承擔；接下（工作）",
+      "phrase": "take on an extra project"
+    },
+    {
+      "id": 28,
+      "word": "turn down",
+      "meaning": "拒絕（提議、邀請）",
+      "phrase": "turn down the job offer"
+    },
+    {
+      "id": 29,
+      "word": "look into",
+      "meaning": "調查；研究（問題）",
+      "phrase": "look into the billing error"
+    },
+    {
+      "id": 30,
+      "word": "on hand",
+      "meaning": "現有的；手邊有的",
+      "phrase": "keep enough stock on hand"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Rebooking a Training Room",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why does the woman need a different room?",
+          "options": {
+            "A": "The original room has a broken projector.",
+            "B": "More people registered than she expected.",
+            "C": "Her session has been moved to another day.",
+            "D": "The finance team requested the Maple Room."
+          },
+          "answer": "B",
+          "explanation": "原文 Twenty-two people have signed up, and we were only expecting ten → 改寫為 More people registered than she expected。投影機問題是針對 Willow，不是原本的 Maple。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Which room will the training session most likely be held in?",
+          "options": {
+            "A": "Maple",
+            "B": "Cedar",
+            "C": "Willow",
+            "D": "Birch"
+          },
+          "answer": "D",
+          "explanation": "選項是房間名，線索在另一欄：22 人刪掉 Maple（12）與 Cedar（20）；需要投影機刪掉 Willow（Whiteboard only），剩下 Birch（30 人、有投影機）。男子也說 Then Birch is the only option。（圖表題：看另一欄＋排除法）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman imply when she says, \"The session starts at one\"?",
+          "options": {
+            "A": "She is worried she will be late.",
+            "B": "She would like to start the session earlier.",
+            "C": "The room will be available in time.",
+            "D": "The finance team should finish quickly."
+          },
+          "answer": "C",
+          "explanation": "前一句是 the finance team has it until noon on Thursday，她回答課程一點才開始，意思是房間中午就空出來，時間來得及；男子接著說 Perfect 也印證。（意圖題：回推前一句）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Tour Guide Announcement: Schedule Change",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A museum curator",
+            "B": "A tour guide",
+            "C": "A bus driver",
+            "D": "A hotel receptionist"
+          },
+          "answer": "B",
+          "explanation": "開頭 Before we get on the bus, I need to let you know about a change to this afternoon's schedule，並安排參觀、門票、集合時間，是導遊。bus 是陷阱字，她沒有說自己開車。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why is the Maritime Museum closed this afternoon?",
+          "options": {
+            "A": "The building has lost electricity.",
+            "B": "An exhibit is being installed.",
+            "C": "It is reserved for a private event.",
+            "D": "Its staff are attending a training session."
+          },
+          "answer": "A",
+          "explanation": "原文 A power outage has affected the whole block → 改寫為 lost electricity。（同義轉換）"
+        },
+        {
+          "id": 3,
+          "prompt": "Look at the graphic. What time was the group's first stop originally scheduled for?",
+          "options": {
+            "A": "1:00 P.M.",
+            "B": "2:30 P.M.",
+            "C": "5:00 P.M.",
+            "D": "3:45 P.M."
+          },
+          "answer": "D",
+          "explanation": "博物館延到明天，第一站改成 Lighthouse Park（we'll head to the park first）。題目問的是這個地點原本排定的時間，對圖表是 3:45 P.M.。1:00 P.M. 是博物館原本的時間。（圖表題：計畫變更）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why does the speaker say, \"Lighthouse Park has almost no shelter\"?",
+          "options": {
+            "A": "To recommend that listeners bring umbrellas",
+            "B": "To complain about the park's facilities",
+            "C": "To explain why the order of the stops has changed",
+            "D": "To suggest that the park visit be canceled"
+          },
+          "answer": "C",
+          "explanation": "前一句是 it will start raining around three o'clock，後一句是 So instead of waiting until the end of the day, we'll head to the park first：說公園沒有遮蔽處，是在解釋為什麼要把公園改到第一站。（意圖題：功能＝說明理由）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Three Colleagues Discuss a Catering Vendor",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem are the speakers discussing?",
+          "options": {
+            "A": "A supplier is increasing its prices.",
+            "B": "A product launch has been postponed.",
+            "C": "A team meeting was poorly attended.",
+            "D": "A delivery was sent to the wrong address."
+          },
+          "answer": "A",
+          "explanation": "原文 they're raising the price of our weekly staff lunches by fifteen percent → A supplier is increasing its prices（caterer 改寫為上位詞 supplier）。"
+        },
+        {
+          "id": 2,
+          "prompt": "What does Raj imply when he says, \"I remember their food arriving forty minutes late to our product launch last year\"?",
+          "options": {
+            "A": "He is impressed by the company's improvement.",
+            "B": "He doubts that the company is reliable.",
+            "C": "He wants to request a refund from the company.",
+            "D": "He was responsible for organizing the launch."
+          },
+          "answer": "B",
+          "explanation": "Oscar 推薦 Greenleaf，Raj 回想對方上次遲到 40 分鐘，功能是表達懷疑（express doubt）。改善是 Oscar 接著說的，不是 Raj 的意思。（意圖題：擔憂／懷疑）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does Mei say, \"our contract with Hartley runs until the end of June\"?",
+          "options": {
+            "A": "To point out that there is time to test another caterer",
+            "B": "To suggest renewing the current contract",
+            "C": "To complain that the contract is too long",
+            "D": "To correct a date that Raj mentioned"
+          },
+          "answer": "A",
+          "explanation": "討論的是要不要換 Greenleaf，Mei 提到合約到六月底，表示還有時間先試；Raj 回 Good point，並請 Oscar 安排試吃。（意圖題：回推前後句）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will Oscar most likely do this afternoon?",
+          "options": {
+            "A": "Write a review of a restaurant",
+            "B": "Prepare a budget report",
+            "C": "Contact a catering company",
+            "D": "Meet with Hartley Catering"
+          },
+          "answer": "C",
+          "explanation": "Raj 請 Oscar set up a trial lunch with Greenleaf，Oscar 回答 I'll give them a call this afternoon → 聯絡外燴公司。Hartley 是目前的廠商，不是他要聯絡的對象。（下一步題答案在最後兩句）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Rental Rates, E-mail, and Feedback Form",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Web Page] What is included in every room rental?",
+          "options": {
+            "A": "The services of a technician",
+            "B": "Presentation equipment",
+            "C": "A catered lunch",
+            "D": "Free parking"
+          },
+          "answer": "B",
+          "explanation": "All rentals include Wi-Fi, a projector, and a screen → 改寫為上位詞 presentation equipment。技術人員要另外付每小時 $75。"
+        },
+        {
+          "id": 2,
+          "prompt": "[E-mail] Why did Ms. Ortiz write the e-mail?",
+          "options": {
+            "A": "To request a room reservation",
+            "B": "To confirm a payment she made",
+            "C": "To recruit volunteer tutors",
+            "D": "To invite speakers to a workshop"
+          },
+          "answer": "A",
+          "explanation": "please reserve the smallest room that can hold our group，並詢問訂金付款方式：目的是預約場地。"
+        },
+        {
+          "id": 3,
+          "prompt": "[Web Page + E-mail] Which room will most likely be reserved for the workshop?",
+          "options": {
+            "A": "The Terrace Room",
+            "B": "The Aster Room",
+            "C": "Lindell Hall",
+            "D": "The Summit Suite"
+          },
+          "answer": "D",
+          "explanation": "約 70 人，又要 the smallest room that can hold our group：Terrace（25）、Aster（40）太小，Lindell Hall（120）不是最小，答案是 Summit Suite（80）。（圖表題排除法）"
+        },
+        {
+          "id": 4,
+          "prompt": "[Web Page + E-mail] How much will Brightwell Literacy Foundation be charged for the room and the technician on May 14?",
+          "options": {
+            "A": "$1,300",
+            "B": "$1,150",
+            "C": "$1,490",
+            "D": "$850"
+          },
+          "answer": "B",
+          "explanation": "5 月 14 日是週四（平日），非營利團體平日打 85 折：$1,000 × 0.85 = $850；技術人員 4 小時 × $75 = $300；合計 $1,150。$1,300 是漏了折扣，$1,490 是誤用 Lindell Hall（$1,190 + $300），$850 漏算技術人員。（計算）"
+        },
+        {
+          "id": 5,
+          "prompt": "[E-mail] In the e-mail, the word \"secure\" in paragraph 2, line 3, is closest in meaning to",
+          "options": {
+            "A": "protect",
+            "B": "fasten",
+            "C": "obtain",
+            "D": "defend"
+          },
+          "answer": "C",
+          "explanation": "secure the date＝確保、取得這個日期的場地，等於 obtain / reserve。protect、defend 是 secure 的另一個常見意思，但代回原句不通。（字義題：代回原句）"
+        },
+        {
+          "id": 6,
+          "prompt": "[E-mail + Feedback Form] What is indicated about the workshop?",
+          "options": {
+            "A": "It was attended by more people than expected.",
+            "B": "It was moved to a larger room.",
+            "C": "It ended earlier than scheduled.",
+            "D": "It was held on a weekend."
+          },
+          "answer": "A",
+          "explanation": "Email 預估 approximately 70 participants，回饋表 Number of attendees: 76 → 出席人數比預期多。5 月 14 日是週四，不是週末。"
+        },
+        {
+          "id": 7,
+          "prompt": "[Feedback Form] What does Ms. Ortiz praise?",
+          "options": {
+            "A": "The temperature of the room",
+            "B": "The variety of the meals",
+            "C": "The quick response of an employee",
+            "D": "The quality of the guest speakers"
+          },
+          "answer": "C",
+          "explanation": "your technician, Carlos, had it fixed within five minutes → 員工反應迅速。room became a little warm 是她唯一的抱怨。"
+        },
+        {
+          "id": 8,
+          "prompt": "[Web Page + Feedback Form] What will most likely be the daily room fee for the October 17 conference?",
+          "options": {
+            "A": "$1,530",
+            "B": "$1,190",
+            "C": "$1,800",
+            "D": "$1,400"
+          },
+          "answer": "C",
+          "explanation": "約 110 人 → 只有 Lindell Hall（120）容納得下；10 月 17 日是週六（Saturday），非營利折扣只適用 weekday rates，所以付週末全額 $1,800。$1,530 是誤把週末價打 85 折。（多文件條件推論）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Sales in the northern region rose _____ in the third quarter, exceeding the target by nearly 12 percent.",
+          "options": {
+            "A": "sharp",
+            "B": "sharply",
+            "C": "sharpen",
+            "D": "sharpness"
+          },
+          "answer": "B",
+          "explanation": "修飾不及物動詞 rose 要用副詞 sharply（急遽地）。（詞性）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the chart, the number of online orders was _____ than the number of in-store purchases for the first time last month.",
+          "options": {
+            "A": "high",
+            "B": "highest",
+            "C": "highly",
+            "D": "higher"
+          },
+          "answer": "D",
+          "explanation": "看到 than 要用比較級 higher。highly 是副詞（高度地），highest 是最高級。注意主詞是 the number（單數），描述數量高低用 high / higher。（比較結構）"
+        },
+        {
+          "id": 3,
+          "prompt": "_____ the new booking system was introduced, the average wait time for appointments has dropped by half.",
+          "options": {
+            "A": "During",
+            "B": "Since",
+            "C": "Despite",
+            "D": "Until"
+          },
+          "answer": "B",
+          "explanation": "主要子句是現在完成式 has dropped，搭配 since + 過去時間點的子句。During、Despite 後接名詞，不能接子句。（時態搭配）"
+        },
+        {
+          "id": 4,
+          "prompt": "The figures shown on the slide _____ only to full-time staff; part-time employees are listed separately.",
+          "options": {
+            "A": "apply",
+            "B": "applies",
+            "C": "applying",
+            "D": "application"
+          },
+          "answer": "A",
+          "explanation": "主詞是複數 figures（shown on the slide 是分詞修飾），動詞用 apply。apply to＝適用於。（主詞動詞一致）"
+        },
+        {
+          "id": 5,
+          "prompt": "Ms. Tanaka has requested that the revised budget _____ to all department heads by Friday.",
+          "options": {
+            "A": "is sent",
+            "B": "was sent",
+            "C": "be sent",
+            "D": "sending"
+          },
+          "answer": "C",
+          "explanation": "request / ask / insist that + 主詞 + (should) 原形動詞，被動語態為 be sent。（假設語氣：要求類動詞）"
+        },
+        {
+          "id": 6,
+          "prompt": "Of the four proposals the committee received, the one from Kendrick Design was by far the _____ expensive.",
+          "options": {
+            "A": "less",
+            "B": "least",
+            "C": "fewer",
+            "D": "little"
+          },
+          "answer": "B",
+          "explanation": "by far the + 最高級，四個提案中最便宜：the least expensive。less 是比較級，fewer 修飾可數名詞。（最高級）"
+        },
+        {
+          "id": 7,
+          "prompt": "The conference room on the third floor is _____ for the rest of the week, so the meeting will be held in the lobby lounge.",
+          "options": {
+            "A": "unanimous",
+            "B": "unaware",
+            "C": "unaffordable",
+            "D": "unavailable"
+          },
+          "answer": "D",
+          "explanation": "因為會議改到大廳，會議室是「無法使用」unavailable。unanimous 全體一致的、unaware 不知道的、unaffordable 負擔不起的。（詞彙）"
+        },
+        {
+          "id": 8,
+          "prompt": "Attendance at the spring trade fair declined slightly, _____ the number of exhibitors reached a record high.",
+          "options": {
+            "A": "whereas",
+            "B": "because",
+            "C": "so that",
+            "D": "unless"
+          },
+          "answer": "A",
+          "explanation": "前後對比（參觀人數下降 vs. 參展商創新高），用 whereas（然而、相對地）。（連接詞）"
+        },
+        {
+          "id": 9,
+          "prompt": "Please refer to the attached graph, _____ shows monthly energy consumption at each of our plants.",
+          "options": {
+            "A": "what",
+            "B": "where",
+            "C": "which",
+            "D": "who"
+          },
+          "answer": "C",
+          "explanation": "逗號後的非限定關係子句，先行詞 graph 是物，作主詞用 which。what 不能有先行詞，非限定子句也不用 that。（關係代名詞）"
+        },
+        {
+          "id": 10,
+          "prompt": "Hardly _____ the presentation begun when the projector stopped working.",
+          "options": {
+            "A": "has",
+            "B": "had",
+            "C": "did",
+            "D": "was"
+          },
+          "answer": "B",
+          "explanation": "Hardly had + 主詞 + p.p. … when + 過去式：「才剛…就…」。begun 是過去分詞，要搭配 had。（否定副詞倒裝）"
+        },
+        {
+          "id": 11,
+          "prompt": "The workshop will be canceled if fewer than ten employees _____ by Monday.",
+          "options": {
+            "A": "register",
+            "B": "will register",
+            "C": "registered",
+            "D": "registering"
+          },
+          "answer": "A",
+          "explanation": "條件子句（if）用現在式表未來，主要子句用 will。（時態：條件子句）"
+        },
+        {
+          "id": 12,
+          "prompt": "Revenue from the subscription service now accounts _____ nearly 40 percent of the company's total income.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "by",
+            "D": "for"
+          },
+          "answer": "D",
+          "explanation": "account for＝佔（比例），圖表題與 Part 7 圖表常用。（搭配）"
+        },
+        {
+          "id": 13,
+          "prompt": "The keynote speaker's flight was delayed; _____, the opening session will begin 30 minutes late.",
+          "options": {
+            "A": "nevertheless",
+            "B": "otherwise",
+            "C": "consequently",
+            "D": "instead"
+          },
+          "answer": "C",
+          "explanation": "前因（班機延誤）後果（開幕延後），用 consequently（因此）。nevertheless 表讓步，otherwise 表「否則」。（連接副詞）"
+        },
+        {
+          "id": 14,
+          "prompt": "All visitors are required to wear their badges _____ times while they are inside the building.",
+          "options": {
+            "A": "at all",
+            "B": "in all",
+            "C": "for all",
+            "D": "on all"
+          },
+          "answer": "A",
+          "explanation": "固定片語 at all times＝隨時、始終。（搭配）"
+        },
+        {
+          "id": 15,
+          "prompt": "Given his experience with similar acquisitions, Mr. Alvarez is the most _____ candidate to lead the merger negotiations.",
+          "options": {
+            "A": "qualify",
+            "B": "qualification",
+            "C": "qualifying",
+            "D": "qualified"
+          },
+          "answer": "D",
+          "explanation": "the most + 形容詞 + 名詞，表「最有資格的」用 qualified。qualifying 是「資格賽的、取得資格用的」。（詞性）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "resurfacing",
+            "B": "resurfaced",
+            "C": "resurface",
+            "D": "resurfaces"
+          },
+          "answer": "B",
+          "explanation": "ramps 是被重新鋪面的對象，while its ramps are resurfaced 為被動語態（be + p.p.）。（被動語態）"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The north garage was built more than twenty years ago.",
+            "B": "Parking fees will increase slightly next year.",
+            "C": "A shuttle bus will run between the lot and the main entrance every ten minutes.",
+            "D": "Visitors are asked to use public transportation whenever possible."
+          },
+          "answer": "C",
+          "explanation": "下一句 Shuttles will operate from 7:00 A.M. to 7:00 P.M. 用了 Shuttles，前一句必須先介紹接駁車。（句子插入：看後一句的指涉）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "within",
+            "B": "among",
+            "C": "between",
+            "D": "beyond"
+          },
+          "answer": "D",
+          "explanation": "接駁車只到晚上七點，需要聯絡警衛另外申請停車證的是工作「超過」這段時間的人：beyond these hours。within 意思相反。（介系詞＋文意）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "remain",
+            "B": "change",
+            "C": "attend",
+            "D": "expire"
+          },
+          "answer": "B",
+          "explanation": "the work depends on the weather，所以重新開放的日期「可能會變動」：may change；下一句 Updates will be posted 也印證。（篇章邏輯）"
+        }
+      ]
+    },
+    {
+      "id": "day-74-quiz",
+      "title": "Day 74 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Woman: \"Could you lead the client call tomorrow morning?\" Man: \"I'm flying to Denver tonight.\" What does the man most likely mean?",
+          "options": {
+            "A": "He will join the call from Denver.",
+            "B": "He has a meeting with a client in Denver.",
+            "C": "He would like to change his flight.",
+            "D": "He is unable to lead the call."
+          },
+          "answer": "D",
+          "explanation": "字面是行程，功能是拒絕：今晚飛丹佛，明天早上無法主持電話會議。選項 A、B 只是重複 Denver 的字面陷阱。（意圖：拒絕）"
+        },
+        {
+          "id": 2,
+          "prompt": "Man: \"The printer on our floor is jammed again.\" Woman: \"There's one by the elevators.\" Why does the woman say this?",
+          "options": {
+            "A": "To suggest using another machine",
+            "B": "To explain where the repair technician is",
+            "C": "To complain about the office layout",
+            "D": "To ask the man to move the printer"
+          },
+          "answer": "A",
+          "explanation": "回應印表機卡紙的問題，告訴他電梯旁還有一台：建議替代方案。（意圖：建議）"
+        },
+        {
+          "id": 3,
+          "prompt": "Man: \"Should we spend more on advertising for the concert?\" Woman: \"We've already sold 900 of the 1,000 tickets.\" What does the woman imply?",
+          "options": {
+            "A": "The concert should be moved to a larger venue.",
+            "B": "More advertising is probably unnecessary.",
+            "C": "Ticket prices should be lowered.",
+            "D": "The ticket sales figures are incorrect."
+          },
+          "answer": "B",
+          "explanation": "已賣出九成門票，言下之意是不需要再加碼廣告。（意圖：委婉否定）"
+        },
+        {
+          "id": 4,
+          "prompt": "Man: \"Let's grab a coffee downstairs before the meeting starts.\" Woman: \"Did you see the line at the café?\" What does the woman imply?",
+          "options": {
+            "A": "She has never been to the café.",
+            "B": "She would prefer tea.",
+            "C": "They may not have enough time.",
+            "D": "The café has just opened."
+          },
+          "answer": "C",
+          "explanation": "反問句回應提議：咖啡店排隊很長，暗示會議前來不及。（意圖：擔憂）"
+        },
+        {
+          "id": 5,
+          "prompt": "Shipping options — Standard (5–7 business days) $8; Express (2–3 business days) $15; Overnight (next business day) $28; Same-day (local addresses only) $35. It is Monday morning. A package must reach a client in another city by Thursday at the lowest possible cost. Which option should be chosen?",
+          "options": {
+            "A": "Standard",
+            "B": "Express",
+            "C": "Overnight",
+            "D": "Same-day"
+          },
+          "answer": "B",
+          "explanation": "週一寄、週四前送達：Standard 5–7 天來不及；Same-day 只限本地；Overnight 與 Express 都來得及，但要最便宜，所以選 Express（最遲週四送達，$15）。（圖表題：條件排除）"
+        },
+        {
+          "id": 6,
+          "prompt": "Printing price list — 1–99 copies: $2.00 each; 100–249: $1.60 each; 250–499: $1.20 each; 500 or more: $0.90 each. A speaker says, \"We originally planned to print 200 brochures, but the director wants 300.\" What price per copy will apply?",
+          "options": {
+            "A": "$0.90",
+            "B": "$1.20",
+            "C": "$1.60",
+            "D": "$2.00"
+          },
+          "answer": "B",
+          "explanation": "最後的數量是 300 份，落在 250–499 的級距 → 每份 $1.20。$1.60 是原本 200 份的價格（計畫變更陷阱）。（圖表題：級距）"
+        },
+        {
+          "id": 7,
+          "prompt": "Based on the price list in Question 6, what will be the total cost of printing the brochures?",
+          "options": {
+            "A": "$270",
+            "B": "$320",
+            "C": "$480",
+            "D": "$360"
+          },
+          "answer": "D",
+          "explanation": "300 × $1.20 = $360。$320 是 200 × $1.60（原計畫），$480 是 300 × $1.60（用錯級距），$270 是 300 × $0.90（500 份以上的價格）。（計算）"
+        },
+        {
+          "id": 8,
+          "prompt": "In a voice-mail message, a designer says, \"I know the deadline is Friday, but the client just changed the layout again.\" Why does the designer say this?",
+          "options": {
+            "A": "To request a copy of the new layout",
+            "B": "To explain why the work may be delayed",
+            "C": "To thank the listener for an extension",
+            "D": "To confirm that the work is finished"
+          },
+          "answer": "B",
+          "explanation": "but 後面才是重點：客戶又改版面，暗示週五可能趕不上。（意圖：說明理由／預告延誤）"
+        },
+        {
+          "id": 9,
+          "prompt": "In a \"Look at the graphic\" question, the answer options are the names of four meeting rooms. What will the speakers most likely mention?",
+          "options": {
+            "A": "The name of the correct room",
+            "B": "The rooms' locations in the city",
+            "C": "The number of people or the equipment needed",
+            "D": "The names of the people who booked the rooms"
+          },
+          "answer": "C",
+          "explanation": "圖表題的選項是一欄（房間名），說話者會講另一欄的條件（人數、設備），讓考生對照圖表推出答案；直接說出房間名的情況很少。（今日規則 1）"
+        },
+        {
+          "id": 10,
+          "prompt": "Woman: \"Is Mr. Park presenting at the board meeting on Friday?\" Man: \"Haven't you heard? He transferred to the Singapore office last week.\" What does the man imply?",
+          "options": {
+            "A": "Mr. Park will not give the presentation.",
+            "B": "The board meeting has been postponed.",
+            "C": "Mr. Park will present by video from Singapore.",
+            "D": "The woman should call the Singapore office."
+          },
+          "answer": "A",
+          "explanation": "Haven't you heard? 表示驚訝對方不知道，答案重點是 Mr. Park 已調職，所以不會在會議上報告。（意圖：間接否定）"
+        },
+        {
+          "id": 11,
+          "prompt": "A manager says, \"We've had three complaints about late deliveries this week. That's three more than all of last month.\" Why does the manager say, \"That's three more than all of last month\"?",
+          "options": {
+            "A": "To show that customers are satisfied",
+            "B": "To correct an error in a report",
+            "C": "To praise the delivery team",
+            "D": "To stress that the problem is new and growing"
+          },
+          "answer": "D",
+          "explanation": "上個月 0 件、這週 3 件：強調問題突然出現而且在增加。（意圖：強調問題）"
+        },
+        {
+          "id": 12,
+          "prompt": "Weather forecast — Monday: rain; Tuesday: sunny; Wednesday: rain; Thursday: cloudy; Friday: sunny. A speaker says, \"The park is booked on Tuesday, so let's hold the company picnic on the first dry day after that.\" On which day will the picnic most likely be held?",
+          "options": {
+            "A": "Tuesday",
+            "B": "Wednesday",
+            "C": "Thursday",
+            "D": "Friday"
+          },
+          "answer": "C",
+          "explanation": "週二場地已被訂走，之後第一個沒下雨的日子：週三下雨，週四多雲（沒有雨）→ 週四。Friday 是晴天但不是「第一個」。（圖表題：條件＋排序）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "圖表題：選項只列一欄，說話者講的是另一欄（人數、設備、價格、時間），先看圖預測，再用排除法刪掉被否定的選項，並注意計畫變更與排名陷阱（Birch、Lighthouse Park 原訂 3:45）。意圖題：引號句的字面意思幾乎不是答案，回推前一句判斷功能：拒絕（I'm flying to Denver tonight）、建議（There's one by the elevators）、懷疑（food arriving forty minutes late）、說明理由（no shelter）、表示還有時間（contract runs until June）。三人對話靠名字分辨說話者。計算：$1,000 × 0.85 + 4 × $75 = $1,150；非營利折扣只適用平日，週六 Lindell Hall 付 $1,800。",
+  "nextDay": "Part 6 句子插入與篇章邏輯集訓"
+}
