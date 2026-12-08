@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 75,
+  "title": "Part 6 句子插入與篇章邏輯集訓",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 75 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 75 學習概覽",
+      "markdown": "- 題型集訓週第五天：Part 6 每篇 4 題，通常是 1 題句子插入、1–2 題連接副詞或時態、1 題詞彙／詞性，全部 16 題都要「讀上下文」才能答，是 Part 5 速度型思考最容易失分的地方\n- 句子插入核心：正確句要「前承後啟」，前面接得上、後面能被 this / these / it / during this time 回指；刪去離題、重複、矛盾、指涉不明四種選項\n- 篇章邏輯核心：連接副詞先判斷前後句關係（因果、轉折、補充、對比、時間、目的），時態題看全文時間線而不是只看空格句\n- Listening：修改客戶通知（邏輯不通的 As a result）、圖書館分階段整修廣播、新聞稿文章的段落與指示詞修正；Reading：電梯更新公告＋兩封 Email，含租金抵免與 48 小時預約計算\n- 30 個篇章邏輯高頻字：consequently、nevertheless、conversely、thereby、to that end、in the meantime、aforementioned、respective、interim、supersede\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| consequently | 因此；結果 | Prices rose; consequently, demand fell. |\n| nevertheless | 儘管如此；然而 | sales were weak; nevertheless, profits grew |\n| furthermore | 此外；而且 | Furthermore, the plan reduces costs. |\n| meanwhile | （在此）同時；在此期間 | Meanwhile, please use the side entrance. |\n| likewise | 同樣地 | Likewise, all visitors must sign in. |\n| accordingly | 因此；相應地 | adjust the schedule accordingly |\n| thereby | 藉此；因而 | thereby reducing shipping costs |\n| conversely | 相反地 | Conversely, online sales increased. |\n| to that end | 為此；為了這個目的 | To that end, we have hired two more agents. |\n| in particular | 特別是；尤其 | in particular, the Asian markets |\n| aforementioned | 上述的；前面提到的 | the aforementioned changes |\n| respective | 各自的 | return to their respective departments |\n| undertake | 著手進行；承擔 | undertake a major renovation |\n| implement | 實施；執行 | implement a new security policy |\n| phase | 階段；分階段實施 | the first phase of the project |\n| interim | 暫時的；過渡期的 | an interim manager / an interim report |\n| disruption | 中斷；干擾 | minimize disruption to customers |\n| inconvenience | 不便 | We apologize for any inconvenience. |\n| cooperation | 合作；配合 | Thank you for your cooperation. |\n| resume | 恢復；重新開始 | Service will resume on Monday. |\n| enhancement | 提升；改善 | enhancements to the mobile app |\n| temporarily | 暫時地 | be temporarily unavailable |\n| commend | 表揚；稱讚 | be commended for outstanding service |\n| acknowledge | 確認收到；承認 | acknowledge receipt of your payment |\n| enclose | 隨函附上 | Please find enclosed the signed contract. |\n| forthcoming | 即將到來的；即將發布的 | the forthcoming annual report |\n| pertaining to | 與…有關的 | documents pertaining to the merger |\n| outline | 概述；列出要點 | outline the terms of the agreement |\n| in the meantime | 在這段期間；與此同時 | In the meantime, orders can be placed by phone. |\n| supersede | 取代（舊規定、舊版本） | This version supersedes all previous ones. |"
+    },
+    {
+      "title": "② 今日文法｜Part 6 句子插入與篇章邏輯五大解題法",
+      "markdown": "主題：**Part 6 句子插入與篇章邏輯五大解題法：先讀全文、指示詞回指、連接副詞六種關係、時間線、四種錯誤選項**\n\n### 規則 1｜先讀全文段落結構，不要只看空格句\n\nPart 6 和 Part 5 最大的差別是：答案常常在空格的「前一句或後一句」，甚至在下一段。建議做法：先用 15 秒掃過標題、寄件人、日期與每段第一句，抓出文章目的與時間線，再依序作答。每篇控制在 2 分鐘以內，句子插入題可以留到最後做。\n\n> Subject: Cafeteria renovation → Beginning Monday, July 7… → 全文講「未來」的工程，時態題就用未來式\n\n### 規則 2｜指示詞與代名詞必須有前文可以回指\n\nthis、these、such、it、they、the + 名詞、during this time、the aforementioned… 都在指前文出現過的東西。插入句或空格後的句子出現這些字時，先找它指的是什麼：找得到就是線索，找不到就是陷阱。\n\n> [2] _____ During this time, a coffee cart will be set up… → 空格句必須提供一段「期間」：The work is expected to last approximately six weeks.\n\n### 規則 3｜連接副詞：先判斷前後兩句的關係\n\n六種關係：因果（consequently、as a result、accordingly、therefore）、轉折讓步（however、nevertheless、even so）、補充（furthermore、in addition、moreover）、對比（conversely、in contrast）、時間（meanwhile、in the meantime、subsequently）、目的（to that end）。注意：這些是副詞，不能直接連接兩個子句，要用句點或分號隔開；because、although、until 才是連接詞。\n\n> Our supplier raised its prices; consequently, we are reviewing other quotes.（因果）\n> The figures were disappointing. Nevertheless, the board approved the plan.（讓步）\n\n### 規則 4｜時態一致：看全文時間線，不是只看空格句\n\nPart 6 時態題的單句常常每個時態都「文法正確」，只能靠全文判斷：Email 日期、Beginning next month、last week、so far、as of now。公告類通常是「已發生的原因（過去式／現在完成式）＋即將發生的安排（未來式）」。\n\n> So far this month, more than 300 employees have signed up.（so far → 現在完成式）\n\n### 規則 5｜句子插入的四種錯誤選項\n\n(1) 離題：有出現相關字（cafeteria、restaurant）但和段落目的無關；(2) 重複：只是換句話說前一句；(3) 矛盾：與前後文事實相反（已取消、已停產）；(4) 指涉不明：出現 these speakers、the survey 等前文沒提過的東西。正確句通常同時和前一句、後一句都有連結（前承後啟）。\n\n> Bexley will launch new earbuds on October 1. [___] Customers who preorder… → Preorders are now being accepted…（前承上市、後啟預購優惠）"
+    },
+    {
+      "title": "03 Listening｜Drafting a Customer Notice",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Kevin, I've just finished the e-mail telling our customers about Saturday night's system maintenance. Could you look it over before I send it? Man: Sure. Hmm, the first paragraph is fine, but there's a problem in the second one. You say the customer portal will be unavailable from midnight to six A.M., and the next sentence begins, \"As a result, we are offering fifteen percent off all annual plans.\" Woman: Oh, I see. The discount has nothing to do with the maintenance. Man: Exactly. It sounds like we're giving a discount because of the outage. I'd move it to the last paragraph and start it with \"In addition.\" Woman: Good idea. Anything else? Man: Yes. The IT team told me this morning that the work should be finished by five, an hour earlier than planned. Woman: Great, I'll change the time. And I'll add our support line number in case anyone needs help during the maintenance."
+    },
+    {
+      "title": "04 Listening｜Library Renovation Update",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> This is the Community Update on WKRB Radio. The Riverside Public Library will begin the second phase of its renovation on Monday, June 3. During the first phase, which was completed last month, the library installed new heating and cooling systems. This phase focuses on the children's wing and the second-floor study rooms, which will be closed until mid-August. In the meantime, story time for young children will be held at the Elm Street Community Center every Tuesday and Thursday morning. The main reading room and the computer lab will remain open; however, the library will open at ten instead of nine on weekdays. Library director Hana Mori says the renovation is being funded largely by a grant from the Calloway Foundation, so local property taxes will not increase. Residents who would like to see the plans can view them on the library's website, where they can also sign up for e-mail updates."
+    },
+    {
+      "title": "05 Listening｜Editing a Newsletter Article",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Paulo, I've read your article on the new mentoring program for the company newsletter. The content is great, but the order of the paragraphs is a bit confusing. You give the sign-up deadline before you even explain what the program is. Man: That's a good point. So I should describe the program first, then the benefits, and finish with how to sign up? Woman: Exactly. There's one more thing. In the third paragraph, you wrote, \"These sessions will be held once a month,\" but no sessions are mentioned before that. Readers won't know what you're referring to. Man: Oh, I took out the sentence about the lunch workshops when I was trying to cut the word count. I'll put it back in. Woman: Thanks. The newsletter goes out on Friday, so I'll need the final version by noon on Wednesday. Man: No problem. By the way, would it be all right to include a short quote from someone who took part in the pilot program last year? Woman: Sure, just keep it under fifty words. We're short on space this issue."
+    },
+    {
+      "title": "⑥ Reading｜Notice and E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：公告的表格要看「Floors served」那一欄，再到兩封 Email 找樓層、租金與送貨時間，計算題要套用公告第三段的抵免規則。\n\n### Notice\n\n> Halvorsen Tower — Notice to All Tenants\n> Elevator Modernization Project\n>\n> This spring, Halvorsen Tower's four passenger elevators will be modernized. The work will replace the control systems and motors, which have been in service since 1998. To limit disruption, the project will be carried out in two phases, and at least two passenger elevators will remain in service at all times.\n>\n> | Phase | Dates | Elevators out of service | Floors served by these elevators |\n> |---|---|---|---|\n> | Phase 1 | March 2 – March 27 | A and B | Lobby–12 |\n> | Phase 2 | March 30 – April 24 | C and D | Lobby, 12–24 |\n>\n> While a pair of elevators is out of service, the freight elevator will also carry passengers. Deliveries will therefore be accepted only between 2:00 and 5:00 P.M. Tenants who need the freight elevator for deliveries must reserve it at least 48 hours in advance through the tenant portal.\n>\n> In recognition of the inconvenience, each tenant will receive a credit of 5 percent of one month's base rent for each phase that affects the elevators serving its floor. Credits will be applied to the June invoice.\n\n用途：參考文件\n\n### E-mail 1\n\n> From: Daniel Okafor, Office Manager, Pellston Analytics\n> To: Rachel Lindqvist, Property Manager, Halvorsen Tower\n> Date: March 18\n> Subject: Delivery and rent credit\n>\n> Dear Ms. Lindqvist,\n>\n> Thank you for the notice about the elevator project. Our office occupies Suite 1205, and we are expecting a delivery of twenty new workstations on Wednesday, April 8. The supplier has told us that the truck will arrive at around 11:00 A.M. Could you let me know whether the freight elevator will be available then?\n>\n> I would also like to confirm the amount of our credit. Our monthly base rent is $8,400, so I assume we will receive $420. Finally, several of our employees have mentioned that the temporary signs in the lobby are hard to read. Perhaps larger signs could be posted.\n>\n> Regards,\n> Daniel Okafor\n\n用途：參考文件\n\n### E-mail 2\n\n> From: Rachel Lindqvist, Property Manager, Halvorsen Tower\n> To: Daniel Okafor, Office Manager, Pellston Analytics\n> Date: March 19\n> Subject: RE: Delivery and rent credit\n>\n> Dear Mr. Okafor,\n>\n> Thank you for your message. Your delivery will take place during Phase 2, which, because replacement parts arrived late, will now end on May 1 instead of April 24. As stated in our notice, deliveries during the project are accepted only in the afternoon, so your supplier will need to change its arrival time. Please also remember to book the freight elevator through the tenant portal.\n>\n> Regarding the credit, please note that your floor is served by both pairs of elevators, so the amount you mentioned is not correct. Thank you as well for your suggestion about the lobby signs. Larger ones will be installed this week.\n>\n> Sincerely,\n> Rachel Lindqvist\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Building Services\n> Date: June 20\n> Subject: Cafeteria renovation\n>\n> Beginning Monday, July 7, the third-floor cafeteria will be closed for renovation. The project [1] _____ new seating, a larger salad bar, and energy-efficient kitchen equipment.\n>\n> [2] _____ During this time, a temporary coffee cart will be set up in the main lobby from 7:30 A.M. to 2:00 P.M. [3] _____, employees may order lunch from three local restaurants that have agreed to deliver to the building at a discounted price. A list of these restaurants is attached.\n>\n> We apologize for any inconvenience and appreciate your [4] _____ while the work is under way."
+    },
+    {
+      "title": "⑨ Day 75 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 72、Day 73、Day 74**，並串連 Day 64、Day 69 的篇章邏輯與句子插入。\n\n### 複習重點\n- Day 72：Part 2 判斷「這句話的功能」的習慣，今天用在連接副詞：先判斷後句對前句是原因、結果、補充還是轉折（Part 5 第 2、4、12 題；小考第 1 題）\n- Day 73：同義轉換今天繼續出現：recognition → acknowledgment（Reading 第 3 題）、end on May 1 instead of April 24 → finish later than originally announced（Reading 第 7 題）、cut the word count → shorten（Listening 3 第 3 題）\n- Day 74：表格看另一欄：Reading 第 6 題從「Floors served」欄看出 12 樓兩個階段都受影響；計畫變更陷阱：Listening 1 第 3 題原訂 6 點、提前到 5 點\n- Day 64、69：篇章邏輯與句子插入今天集中練：Part 6 第 2 題、小考第 2、6、9、12 題\n- 今日規則 2（指示詞回指）：Listening 3 第 2 題 These sessions、Part 6 第 2 題 During this time、小考第 2、5、9 題\n- 今日規則 3（連接副詞）：Listening 1 第 2 題、Part 5 第 2、4、11、12、13 題、Part 6 第 3 題、小考第 1、4、7、11 題\n- 今日規則 4（時態）：Part 6 第 1 題、小考第 3、10 題\n- Reading 計算：每階段 $8,400 × 5% = $420，12 樓兩階段都受影響 = $840；4 月 8 日下午 2 點送貨，往前推 48 小時 = 4 月 6 日下午 2 點前預約\n\n### 錯題標籤\n- `INSERT`：Sentence Insertion（句子插入選錯）\n- `REF`：Reference（this / these / it 回指錯誤）\n- `CONJ`：Conjunctive Adverb（連接副詞關係判斷錯）\n- `TENSE`：Tense（沒看全文時間線）\n- `LOGIC`：Discourse Logic（段落順序或前後矛盾）\n- `WF`：Word Form（詞性）\n- `COLL`：Collocation\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `COND`：Condition（漏看公告條件，如 48 小時、樓層）\n- `L`：Listening\n- `G`：Grammar"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 12 個連接副詞（consequently、nevertheless、furthermore、meanwhile、likewise、accordingly、thereby、conversely、to that end、in particular、in the meantime 加上 however）依「因果／轉折／補充／對比／時間／目的」分類，各造一個兩句的小段落。\n- 句子插入練習：把 Part 6 第 2 題與小考第 2、6、9、12 題的每個錯誤選項標上「離題／重複／矛盾／指涉不明」，並寫出正確句「前承」與「後啟」各是哪個字。\n- 指示詞練習：從 Reading 三篇文件中找出 5 個回指用語（these elevators、its floor、the amount you mentioned、then…），各寫出它指的是前文哪個名詞。\n- Reading 計算：寫出 $8,400 × 5% = $420、× 2 = $840 的算式，並算出若 Pellston Analytics 在 20 樓（只受 Phase 2 影響）、月租 $9,600 時可抵免多少（$480）。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 As a result、In the meantime、however 時停下來說出前後句的關係。\n- Day 75 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 76 Part 7 三篇閱讀時間管理：複習 Day 68、74 的三篇整合題，練習「先看題目分類（單篇題／兩篇整合／三篇整合）再決定讀哪一篇」。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "consequently",
+      "meaning": "因此；結果",
+      "phrase": "Prices rose; consequently, demand fell."
+    },
+    {
+      "id": 2,
+      "word": "nevertheless",
+      "meaning": "儘管如此；然而",
+      "phrase": "sales were weak; nevertheless, profits grew"
+    },
+    {
+      "id": 3,
+      "word": "furthermore",
+      "meaning": "此外；而且",
+      "phrase": "Furthermore, the plan reduces costs."
+    },
+    {
+      "id": 4,
+      "word": "meanwhile",
+      "meaning": "（在此）同時；在此期間",
+      "phrase": "Meanwhile, please use the side entrance."
+    },
+    {
+      "id": 5,
+      "word": "likewise",
+      "meaning": "同樣地",
+      "phrase": "Likewise, all visitors must sign in."
+    },
+    {
+      "id": 6,
+      "word": "accordingly",
+      "meaning": "因此；相應地",
+      "phrase": "adjust the schedule accordingly"
+    },
+    {
+      "id": 7,
+      "word": "thereby",
+      "meaning": "藉此；因而",
+      "phrase": "thereby reducing shipping costs"
+    },
+    {
+      "id": 8,
+      "word": "conversely",
+      "meaning": "相反地",
+      "phrase": "Conversely, online sales increased."
+    },
+    {
+      "id": 9,
+      "word": "to that end",
+      "meaning": "為此；為了這個目的",
+      "phrase": "To that end, we have hired two more agents."
+    },
+    {
+      "id": 10,
+      "word": "in particular",
+      "meaning": "特別是；尤其",
+      "phrase": "in particular, the Asian markets"
+    },
+    {
+      "id": 11,
+      "word": "aforementioned",
+      "meaning": "上述的；前面提到的",
+      "phrase": "the aforementioned changes"
+    },
+    {
+      "id": 12,
+      "word": "respective",
+      "meaning": "各自的",
+      "phrase": "return to their respective departments"
+    },
+    {
+      "id": 13,
+      "word": "undertake",
+      "meaning": "著手進行；承擔",
+      "phrase": "undertake a major renovation"
+    },
+    {
+      "id": 14,
+      "word": "implement",
+      "meaning": "實施；執行",
+      "phrase": "implement a new security policy"
+    },
+    {
+      "id": 15,
+      "word": "phase",
+      "meaning": "階段；分階段實施",
+      "phrase": "the first phase of the project"
+    },
+    {
+      "id": 16,
+      "word": "interim",
+      "meaning": "暫時的；過渡期的",
+      "phrase": "an interim manager / an interim report"
+    },
+    {
+      "id": 17,
+      "word": "disruption",
+      "meaning": "中斷；干擾",
+      "phrase": "minimize disruption to customers"
+    },
+    {
+      "id": 18,
+      "word": "inconvenience",
+      "meaning": "不便",
+      "phrase": "We apologize for any inconvenience."
+    },
+    {
+      "id": 19,
+      "word": "cooperation",
+      "meaning": "合作；配合",
+      "phrase": "Thank you for your cooperation."
+    },
+    {
+      "id": 20,
+      "word": "resume",
+      "meaning": "恢復；重新開始",
+      "phrase": "Service will resume on Monday."
+    },
+    {
+      "id": 21,
+      "word": "enhancement",
+      "meaning": "提升；改善",
+      "phrase": "enhancements to the mobile app"
+    },
+    {
+      "id": 22,
+      "word": "temporarily",
+      "meaning": "暫時地",
+      "phrase": "be temporarily unavailable"
+    },
+    {
+      "id": 23,
+      "word": "commend",
+      "meaning": "表揚；稱讚",
+      "phrase": "be commended for outstanding service"
+    },
+    {
+      "id": 24,
+      "word": "acknowledge",
+      "meaning": "確認收到；承認",
+      "phrase": "acknowledge receipt of your payment"
+    },
+    {
+      "id": 25,
+      "word": "enclose",
+      "meaning": "隨函附上",
+      "phrase": "Please find enclosed the signed contract."
+    },
+    {
+      "id": 26,
+      "word": "forthcoming",
+      "meaning": "即將到來的；即將發布的",
+      "phrase": "the forthcoming annual report"
+    },
+    {
+      "id": 27,
+      "word": "pertaining to",
+      "meaning": "與…有關的",
+      "phrase": "documents pertaining to the merger"
+    },
+    {
+      "id": 28,
+      "word": "outline",
+      "meaning": "概述；列出要點",
+      "phrase": "outline the terms of the agreement"
+    },
+    {
+      "id": 29,
+      "word": "in the meantime",
+      "meaning": "在這段期間；與此同時",
+      "phrase": "In the meantime, orders can be placed by phone."
+    },
+    {
+      "id": 30,
+      "word": "supersede",
+      "meaning": "取代（舊規定、舊版本）",
+      "phrase": "This version supersedes all previous ones."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Drafting a Customer Notice",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Planning a product launch",
+            "B": "Choosing a new software vendor",
+            "C": "Repairing the customer portal",
+            "D": "Revising a message to customers"
+          },
+          "answer": "D",
+          "explanation": "女子一開始就說 I've just finished the e-mail telling our customers… Could you look it over，之後兩人都在修改這封 Email → Revising a message to customers。維修是 IT 團隊的事，不是他們在做的。"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the man point out?",
+          "options": {
+            "A": "Two sentences are not logically connected.",
+            "B": "The maintenance date is wrong.",
+            "C": "The e-mail is too long.",
+            "D": "The discount amount is incorrect."
+          },
+          "answer": "A",
+          "explanation": "男子指出 As a result, we are offering fifteen percent off… 接在停機時間後面，聽起來像「因為停機所以打折」，女子也說 The discount has nothing to do with the maintenance。這正是 Part 6 連接副詞題的邏輯錯誤，所以改到最後一段並用 In addition。（規則 3）"
+        },
+        {
+          "id": 3,
+          "prompt": "When will the customer portal most likely be available again?",
+          "options": {
+            "A": "At midnight",
+            "B": "At 4 A.M.",
+            "C": "At 6 A.M.",
+            "D": "At 5 A.M."
+          },
+          "answer": "D",
+          "explanation": "原訂 midnight to six A.M.，但男子說 the work should be finished by five, an hour earlier than planned，所以五點恢復。6 A.M. 是「計畫變更」陷阱。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Library Renovation Update",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What was done during the first phase of the renovation?",
+          "options": {
+            "A": "The building's climate control was upgraded.",
+            "B": "A computer lab was added.",
+            "C": "The study rooms were repainted.",
+            "D": "The children's wing was expanded."
+          },
+          "answer": "A",
+          "explanation": "During the first phase… the library installed new heating and cooling systems → 改寫為 climate control was upgraded（同義轉換：heating and cooling → climate control）。兒童區是第二階段的工程。"
+        },
+        {
+          "id": 2,
+          "prompt": "Where will story time be held during the second phase?",
+          "options": {
+            "A": "At an elementary school",
+            "B": "In the main reading room",
+            "C": "At a community center",
+            "D": "In the computer lab"
+          },
+          "answer": "C",
+          "explanation": "In the meantime, story time… will be held at the Elm Street Community Center。In the meantime 就是今天的時間連接詞，表示「工程期間」。"
+        },
+        {
+          "id": 3,
+          "prompt": "What change is mentioned about the library's hours?",
+          "options": {
+            "A": "It will stay open until nine.",
+            "B": "It will open an hour later on weekdays.",
+            "C": "It will close earlier on weekends.",
+            "D": "It will be closed on Tuesdays."
+          },
+          "answer": "B",
+          "explanation": "The library will open at ten instead of nine on weekdays → 平日晚一小時開門。however 前面說主閱覽室照常開放，後面才是轉折的壞消息，聽到 however 要特別注意。"
+        },
+        {
+          "id": 4,
+          "prompt": "What can listeners do on the library's website?",
+          "options": {
+            "A": "Apply for a grant",
+            "B": "Reserve a study room",
+            "C": "Register for story time",
+            "D": "Sign up to receive updates"
+          },
+          "answer": "D",
+          "explanation": "最後一句 view them on the library's website, where they can also sign up for e-mail updates。grant 是經費來源，不是聽眾能申請的東西。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Editing a Newsletter Article",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the man's article about?",
+          "options": {
+            "A": "A new cafeteria menu",
+            "B": "A change in the newsletter's schedule",
+            "C": "A recent industry award",
+            "D": "An employee mentoring program"
+          },
+          "answer": "D",
+          "explanation": "your article on the new mentoring program for the company newsletter → 員工導師計畫。lunch workshops 只是計畫內容的一部分。"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman say about the phrase \"These sessions\"?",
+          "options": {
+            "A": "It repeats information from the title.",
+            "B": "It contains a spelling error.",
+            "C": "It refers to something that has not been mentioned.",
+            "D": "It should appear in the first paragraph."
+          },
+          "answer": "C",
+          "explanation": "no sessions are mentioned before that. Readers won't know what you're referring to → 指示詞 these 沒有前文可以回指。Part 6 句子插入的「指涉不明」選項就是這樣被刪掉的。（規則 2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why did the man remove a sentence from the article?",
+          "options": {
+            "A": "Because his manager asked him to",
+            "B": "To make room for a photograph",
+            "C": "To shorten the article",
+            "D": "Because the information was inaccurate"
+          },
+          "answer": "C",
+          "explanation": "I took out the sentence about the lunch workshops when I was trying to cut the word count → 為了縮短字數（cut the word count → shorten）。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the man ask about?",
+          "options": {
+            "A": "Extending the deadline",
+            "B": "Including a comment from a previous participant",
+            "C": "Changing the publication date",
+            "D": "Adding photographs"
+          },
+          "answer": "B",
+          "explanation": "would it be all right to include a short quote from someone who took part in the pilot program last year? → quote 改寫為 comment，took part in → participant。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Notice and E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Notice] What is the main purpose of the notice?",
+          "options": {
+            "A": "To announce an increase in rent",
+            "B": "To explain how an equipment upgrade will be scheduled",
+            "C": "To introduce a new property manager",
+            "D": "To ask tenants for feedback on lobby signs"
+          },
+          "answer": "B",
+          "explanation": "公告標題 Elevator Modernization Project，內容是兩階段時程、哪幾部電梯停用、送貨時段 → 說明設備更新如何安排。modernize the elevators → equipment upgrade（上位詞改寫）。"
+        },
+        {
+          "id": 2,
+          "prompt": "[Notice] What is NOT mentioned as part of the project arrangements?",
+          "options": {
+            "A": "Work will be carried out only on weekends.",
+            "B": "Deliveries will be limited to certain hours.",
+            "C": "The freight elevator will also carry passengers.",
+            "D": "Two passenger elevators will remain in operation."
+          },
+          "answer": "A",
+          "explanation": "NOT 題逐項刪：at least two passenger elevators will remain in service（有）、the freight elevator will also carry passengers（有）、Deliveries will be accepted only between 2:00 and 5:00 P.M.（有）。公告沒有提到只在週末施工。"
+        },
+        {
+          "id": 3,
+          "prompt": "[Notice] In the notice, the word \"recognition\" in paragraph 3, line 2, is closest in meaning to",
+          "options": {
+            "A": "familiarity",
+            "B": "identification",
+            "C": "acknowledgment",
+            "D": "reputation"
+          },
+          "answer": "C",
+          "explanation": "In recognition of the inconvenience＝為了表示「體認到」造成不便 → acknowledgment。identification 是「辨認出」，用在 recognize a face 的意思，代回原句不通。（字義題：代回原句）"
+        },
+        {
+          "id": 4,
+          "prompt": "[E-mail] What does Mr. Okafor suggest?",
+          "options": {
+            "A": "Lowering the monthly rent",
+            "B": "Opening the freight elevator earlier",
+            "C": "Delaying the second phase",
+            "D": "Posting larger signs in the lobby"
+          },
+          "answer": "D",
+          "explanation": "the temporary signs in the lobby are hard to read. Perhaps larger signs could be posted → 建議換大一點的告示。"
+        },
+        {
+          "id": 5,
+          "prompt": "[Notice + E-mail] What problem is there with the delivery that Mr. Okafor describes?",
+          "options": {
+            "A": "It has not been paid for in advance.",
+            "B": "It will arrive after Phase 2 has ended.",
+            "C": "It is scheduled outside the permitted delivery hours.",
+            "D": "It requires more space than the elevator has."
+          },
+          "answer": "C",
+          "explanation": "Email 說卡車 around 11:00 A.M. 抵達；公告規定電梯停用期間 Deliveries will be accepted only between 2:00 and 5:00 P.M. → 送貨時間不在允許時段內。4 月 8 日仍在 Phase 2 期間，不是結束之後。（兩篇整合：條件）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Notice + E-mail + E-mail] How much credit will Pellston Analytics most likely receive?",
+          "options": {
+            "A": "$840",
+            "B": "$420",
+            "C": "$1,680",
+            "D": "$84"
+          },
+          "answer": "A",
+          "explanation": "公告：每個影響該樓層電梯的階段，抵免一個月基本租金的 5%。Suite 1205 在 12 樓，表格中 A/B 服務 Lobby–12、C/D 服務 Lobby, 12–24，兩個階段都受影響。$8,400 × 5% = $420，× 2 = $840。Mr. Okafor 以為是 $420，回信也說 the amount you mentioned is not correct。（三篇整合計算）"
+        },
+        {
+          "id": 7,
+          "prompt": "[E-mail 2] What does Ms. Lindqvist indicate about Phase 2?",
+          "options": {
+            "A": "It will finish later than originally announced.",
+            "B": "It will affect only the freight elevator.",
+            "C": "It has been canceled because of a lack of parts.",
+            "D": "It will begin earlier than planned."
+          },
+          "answer": "A",
+          "explanation": "Phase 2 will now end on May 1 instead of April 24, because replacement parts arrived late → 比原訂晚完工（同義轉換：end on May 1 instead of April 24 → finish later than originally announced）。延後不等於取消。"
+        },
+        {
+          "id": 8,
+          "prompt": "[Notice + E-mail 2] If the supplier agrees to arrive at 2:00 P.M. on April 8, by when must the freight elevator be reserved?",
+          "options": {
+            "A": "9:00 A.M. on March 30",
+            "B": "2:00 P.M. on April 6",
+            "C": "2:00 P.M. on April 7",
+            "D": "11:00 A.M. on April 8"
+          },
+          "answer": "B",
+          "explanation": "公告：must reserve it at least 48 hours in advance through the tenant portal。4 月 8 日下午 2 點往前推 48 小時 = 4 月 6 日下午 2 點。April 7 只提前 24 小時。（時間計算）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The new invoicing software will be introduced in two _____, the first of which begins on March 1.",
+          "options": {
+            "A": "phase",
+            "B": "phased",
+            "C": "phases",
+            "D": "phasing"
+          },
+          "answer": "C",
+          "explanation": "two 後面要接複數名詞 phases（階段）；the first of which 也指出有好幾個階段。（詞性＋單複數）"
+        },
+        {
+          "id": 2,
+          "prompt": "Our main supplier has raised its prices by 12 percent; _____, we are reviewing quotes from other vendors.",
+          "options": {
+            "A": "conversely",
+            "B": "nevertheless",
+            "C": "likewise",
+            "D": "consequently"
+          },
+          "answer": "D",
+          "explanation": "前句漲價是原因，後句找其他廠商報價是結果 → 因果關係用 consequently。分號後接連接副詞再加逗號是標準寫法。（規則 3）"
+        },
+        {
+          "id": 3,
+          "prompt": "_____ the elevator work may cause delays, tenants are asked to allow extra time to reach their offices.",
+          "options": {
+            "A": "Therefore",
+            "B": "Because",
+            "C": "Despite",
+            "D": "Due to"
+          },
+          "answer": "B",
+          "explanation": "空格後是完整子句（the elevator work may cause delays），要用連接詞 Because。Despite、Due to 是介系詞接名詞；Therefore 是副詞，不能連接兩個子句。（連接詞 vs. 介系詞 vs. 副詞）"
+        },
+        {
+          "id": 4,
+          "prompt": "The quarterly figures were disappointing. _____, the board approved the expansion plan.",
+          "options": {
+            "A": "Nevertheless",
+            "B": "Furthermore",
+            "C": "Consequently",
+            "D": "Accordingly"
+          },
+          "answer": "A",
+          "explanation": "業績不好卻仍通過擴張計畫 → 讓步轉折，用 Nevertheless（儘管如此）。Consequently、Accordingly 表因果，Furthermore 表補充，都不合邏輯。（規則 3）"
+        },
+        {
+          "id": 5,
+          "prompt": "All requests _____ to the annual budget must be submitted to Ms. Tanaka by Friday.",
+          "options": {
+            "A": "pertains",
+            "B": "pertained",
+            "C": "pertaining",
+            "D": "pertain"
+          },
+          "answer": "C",
+          "explanation": "句子主要動詞是 must be submitted，空格是修飾 requests 的分詞片語：requests pertaining to = requests that pertain to（與…有關的請求）。（分詞修飾）"
+        },
+        {
+          "id": 6,
+          "prompt": "The revised travel policy _____ all guidelines that were issued before 2025.",
+          "options": {
+            "A": "supplies",
+            "B": "supersedes",
+            "C": "supposes",
+            "D": "supervises"
+          },
+          "answer": "B",
+          "explanation": "supersede ＝取代（舊規定、舊版本），常見於公告：This policy supersedes all previous versions。其他三字字形相近但意思不合。（字形相近詞彙）"
+        },
+        {
+          "id": 7,
+          "prompt": "Ms. Alvarez was _____ by the regional director for her careful handling of the product recall.",
+          "options": {
+            "A": "commented",
+            "B": "commenced",
+            "C": "commended",
+            "D": "commanded"
+          },
+          "answer": "C",
+          "explanation": "commend ＝表揚、稱讚，be commended for… 是固定用法。commenced（開始）是 Day 73 單字，commented 要接 on。（近形詞）"
+        },
+        {
+          "id": 8,
+          "prompt": "Please find _____ a copy of the signed agreement for your records.",
+          "options": {
+            "A": "enclosed",
+            "B": "encloses",
+            "C": "enclose",
+            "D": "enclosing"
+          },
+          "answer": "A",
+          "explanation": "Please find enclosed… ＝隨函附上…，enclosed 是過去分詞當補語（find + 受詞 + enclosed，倒裝成 find enclosed + 長受詞）。（書信慣用語）"
+        },
+        {
+          "id": 9,
+          "prompt": "The marketing and design teams presented their _____ proposals at Monday's meeting.",
+          "options": {
+            "A": "respectful",
+            "B": "respective",
+            "C": "respected",
+            "D": "respectable"
+          },
+          "answer": "B",
+          "explanation": "兩個團隊各自提出的提案 → respective（各自的）。respectful 有禮貌的、respected 受尊敬的、respectable 體面的。（近形形容詞辨析）"
+        },
+        {
+          "id": 10,
+          "prompt": "The interim manager will oversee daily operations _____ a permanent replacement is hired.",
+          "options": {
+            "A": "until",
+            "B": "during",
+            "C": "by",
+            "D": "within"
+          },
+          "answer": "A",
+          "explanation": "空格後是完整子句，要用連接詞 until（直到）。by、during、within 是介系詞，不能接子句。interim manager 正好與 permanent replacement 對照。"
+        },
+        {
+          "id": 11,
+          "prompt": "The road repairs will continue through Friday. _____, drivers are advised to use Route 9.",
+          "options": {
+            "A": "Even so",
+            "B": "In particular",
+            "C": "On the contrary",
+            "D": "In the meantime"
+          },
+          "answer": "D",
+          "explanation": "工程持續到週五，「在這段期間」改走 9 號公路 → In the meantime。Even so 是讓步、On the contrary 是反駁前句、In particular 是舉例強調。（規則 3：時間）"
+        },
+        {
+          "id": 12,
+          "prompt": "Sales of the compact model rose by 20 percent last quarter; _____, sales of the premium model fell slightly.",
+          "options": {
+            "A": "conversely",
+            "B": "therefore",
+            "C": "similarly",
+            "D": "in addition"
+          },
+          "answer": "A",
+          "explanation": "一個上升、一個下降 → 對比關係用 conversely（相反地）。similarly 表示相同、in addition 表示補充同方向資訊、therefore 表示因果。（規則 3：對比）"
+        },
+        {
+          "id": 13,
+          "prompt": "We have simplified the approval process, _____ reducing the average processing time by three days.",
+          "options": {
+            "A": "whereas",
+            "B": "thereby",
+            "C": "whereby",
+            "D": "thereafter"
+          },
+          "answer": "B",
+          "explanation": "thereby + V-ing ＝藉此（達成某結果），說明前面動作帶來的結果。whereby 要接子句（藉以…的），whereas 是對比連接詞，thereafter 是「此後」。（結果副詞）"
+        },
+        {
+          "id": 14,
+          "prompt": "A software update caused a brief _____ to the online ordering system on Tuesday evening.",
+          "options": {
+            "A": "disruption",
+            "B": "disrupt",
+            "C": "disruptive",
+            "D": "disruptively"
+          },
+          "answer": "A",
+          "explanation": "a brief + 名詞，需要 disruption（中斷）；cause a disruption to… 是常見搭配。（詞性）"
+        },
+        {
+          "id": 15,
+          "prompt": "Thank you for your application. We _____ receipt of your documents and will contact you within ten business days.",
+          "options": {
+            "A": "acquire",
+            "B": "admit",
+            "C": "accept",
+            "D": "acknowledge"
+          },
+          "answer": "D",
+          "explanation": "acknowledge receipt of… ＝確認收到…，是商業書信固定搭配。accept 是「接受」，不與 receipt of 連用；acquire 取得、admit 承認（錯誤）。（固定搭配）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "was including",
+            "B": "will include",
+            "C": "had included",
+            "D": "included"
+          },
+          "answer": "B",
+          "explanation": "Email 的時間線：Beginning Monday, July 7 是未來才開始的工程，所以工程內容用未來式 will include。只看空格句會以為過去式也可以，要看全文時間線。（規則 4：時態一致）"
+        },
+        {
+          "id": 2,
+          "prompt": "Which sentence best fits blank [2]?",
+          "options": {
+            "A": "The cafeteria first opened in 2009.",
+            "B": "Thank you for completing our survey on the new menu.",
+            "C": "These restaurants have received excellent reviews.",
+            "D": "The work is expected to last approximately six weeks."
+          },
+          "answer": "D",
+          "explanation": "空格後 During this time 需要回指一段「期間」，只有 six weeks 能被它指涉，前承工程、後啟臨時安排。開幕年份離題；問卷前文沒提過；These restaurants 在後文才出現，此時指涉不明。（規則 2、5：句子插入）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "In addition",
+            "B": "Otherwise",
+            "C": "As a result",
+            "D": "However"
+          },
+          "answer": "A",
+          "explanation": "前句是臨時咖啡車，後句再提供「外送午餐優惠」，兩者都是替代方案 → 補充關係用 In addition。（規則 3）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "cooperative",
+            "B": "cooperatively",
+            "C": "cooperation",
+            "D": "cooperate"
+          },
+          "answer": "C",
+          "explanation": "appreciate your + 名詞 → cooperation（合作、配合）。appreciate your cooperation / patience / understanding 是公告結尾的固定說法。（詞性）"
+        }
+      ]
+    },
+    {
+      "id": "day-75-quiz",
+      "title": "Day 75 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Our Busan office will move to the harbor district next month. _____, the phone numbers of all staff members will remain the same.",
+          "options": {
+            "A": "Therefore",
+            "B": "For example",
+            "C": "However",
+            "D": "Similarly"
+          },
+          "answer": "C",
+          "explanation": "搬家通常會讓人以為電話會換，後句說「不變」→ 與預期相反，用 However。Therefore 會變成「因為搬家所以電話不變」，邏輯不通。（規則 3）"
+        },
+        {
+          "id": 2,
+          "prompt": "Thank you for registering for the Data Analytics Summit. _____ It includes a map of the venue and a list of nearby hotels.\n\nWhich sentence best fits the blank?",
+          "options": {
+            "A": "Please find the attendee guide attached to this e-mail.",
+            "B": "These speakers are experts in their fields.",
+            "C": "Registration fees are nonrefundable.",
+            "D": "The summit was first held ten years ago."
+          },
+          "answer": "A",
+          "explanation": "後句 It includes a map… 的 It 必須回指一份文件，只有 attendee guide 符合。These speakers 前文沒有提過講者，指涉不明。（規則 2：代名詞回指）"
+        },
+        {
+          "id": 3,
+          "prompt": "The board approved the budget on Monday. The new hiring plan _____ effect at the start of next quarter.",
+          "options": {
+            "A": "has taken",
+            "B": "had taken",
+            "C": "will take",
+            "D": "took"
+          },
+          "answer": "C",
+          "explanation": "at the start of next quarter 是未來時間，用 will take effect（生效）。前句的 Monday 是過去，但兩件事的時間點不同，要看各自的時間副詞。（規則 4）"
+        },
+        {
+          "id": 4,
+          "prompt": "We want every customer to receive orders within two days. _____, we have opened a second distribution center in Lyon.",
+          "options": {
+            "A": "Otherwise",
+            "B": "Conversely",
+            "C": "To that end",
+            "D": "Even so"
+          },
+          "answer": "C",
+          "explanation": "前句是目標，後句是為了達成目標採取的行動 → To that end（為此）。（規則 3：目的）"
+        },
+        {
+          "id": 5,
+          "prompt": "The two finalists both impressed the hiring committee. _____ has been invited to a second interview with the CEO.",
+          "options": {
+            "A": "They",
+            "B": "Each",
+            "C": "Both",
+            "D": "Either"
+          },
+          "answer": "B",
+          "explanation": "動詞是單數 has been invited，所以主詞要用單數的 Each。Both、They 要接 have；Either 是「兩者之一」，意思不合（兩人都被邀請）。（主詞動詞一致＋指涉）"
+        },
+        {
+          "id": 6,
+          "prompt": "Our technicians will upgrade the office network this weekend. _____ As a result, employees should save their work before leaving on Friday.\n\nWhich sentence best fits the blank?",
+          "options": {
+            "A": "The current network was installed five years ago.",
+            "B": "Employees have enjoyed the new cafeteria menu.",
+            "C": "However, the upgrade has been canceled.",
+            "D": "All computers will be restarted automatically during the upgrade."
+          },
+          "answer": "D",
+          "explanation": "As a result 要求前一句是「原因」：電腦會被自動重開 → 所以要先存檔。網路安裝年份離題、餐廳離題；取消升級與前句矛盾。（規則 5：前承後啟）"
+        },
+        {
+          "id": 7,
+          "prompt": "Last year's conference was held in a hotel ballroom. This year's event, _____, will take place at the new convention center.",
+          "options": {
+            "A": "instead of",
+            "B": "therefore",
+            "C": "otherwise",
+            "D": "however"
+          },
+          "answer": "D",
+          "explanation": "去年飯店、今年會議中心 → 對比，however 可以插在主詞後面，用逗號隔開。instead of 是介系詞，後面要接名詞，不能單獨插入。（規則 3：連接副詞位置）"
+        },
+        {
+          "id": 8,
+          "prompt": "The aforementioned changes to the leave policy _____ to all employees hired after January 1.",
+          "options": {
+            "A": "to apply",
+            "B": "apply",
+            "C": "applying",
+            "D": "applies"
+          },
+          "answer": "B",
+          "explanation": "主詞是複數 changes（to the leave policy 只是修飾），動詞用 apply。aforementioned ＝上述的，Part 6 常用它回指前文。（主詞動詞一致）"
+        },
+        {
+          "id": 9,
+          "prompt": "We are pleased to offer you the position of research analyst, starting on May 4. _____ Please sign it and return it to us by April 20.\n\nWhich sentence best fits the blank?",
+          "options": {
+            "A": "Enclosed is a contract outlining the terms of your employment.",
+            "B": "Thank you for your recent purchase.",
+            "C": "We received many applications for the position.",
+            "D": "Our company was founded in 1985."
+          },
+          "answer": "A",
+          "explanation": "後句 Please sign it 的 it 必須是一份要簽的文件 → contract。Enclosed is… 是倒裝的書信用法（隨函附上）。applications 是複數，也不是要對方簽的東西。（規則 2）"
+        },
+        {
+          "id": 10,
+          "prompt": "So far this month, more than 300 employees _____ up for the new wellness program.",
+          "options": {
+            "A": "had signed",
+            "B": "sign",
+            "C": "will sign",
+            "D": "have signed"
+          },
+          "answer": "D",
+          "explanation": "So far（到目前為止）要用現在完成式 have signed up。had signed 是過去完成式，要有過去的時間基準點；will sign 是未來，與 so far 矛盾。（規則 4：時間副詞）"
+        },
+        {
+          "id": 11,
+          "prompt": "The Westfield Library will be closed for repairs until May 12. _____, books may be returned to the drop box at the community center.",
+          "options": {
+            "A": "Nonetheless",
+            "B": "Meanwhile",
+            "C": "Likewise",
+            "D": "Conversely"
+          },
+          "answer": "B",
+          "explanation": "圖書館關閉「這段期間」書可以還到社區中心 → Meanwhile（在此期間）。Likewise 同樣地、Conversely 相反地、Nonetheless 儘管如此都不合。（規則 3：時間）"
+        },
+        {
+          "id": 12,
+          "prompt": "Bexley Electronics will launch its new wireless earbuds on October 1. _____ Customers who preorder before September 15 will receive a free charging case.\n\nWhich sentence best fits the blank?",
+          "options": {
+            "A": "The earbuds were discontinued because of low demand.",
+            "B": "Preorders are now being accepted on the company's website.",
+            "C": "This model won a design award last year.",
+            "D": "Bexley also manufactures televisions and laptops."
+          },
+          "answer": "B",
+          "explanation": "後句談預購優惠，前面要先引出「現在開放預購」才能銜接。停產與上市矛盾；新產品不可能去年得獎（This model 指涉矛盾）；電視筆電離題。（規則 5）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 6 每題都要讀上下文：先掃標題、日期與每段第一句抓目的與時間線。句子插入要「前承後啟」，用 this / these / it / during this time 回指找線索，刪掉離題、重複、矛盾、指涉不明四種選項。連接副詞先判斷前後句關係：因果 consequently、轉折 nevertheless、補充 in addition、對比 conversely、時間 in the meantime、目的 to that end，且副詞不能直接連接兩個子句。時態題看全文時間線（Beginning July 7 → will include；so far → have signed up）。計算：$8,400 × 5% = $420，12 樓兩階段都受影響共 $840；4 月 8 日下午 2 點送貨須在 4 月 6 日下午 2 點前預約。",
+  "nextDay": "Part 7 三篇閱讀時間管理"
+}
