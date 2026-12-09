@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 76,
+  "title": "Part 7 三篇閱讀時間管理",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 76 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 76 學習概覽",
+      "markdown": "- 題型集訓週第六天：Part 7 三篇閱讀共 3 組 15 題，放在考卷最後，時間不夠時最常被放棄；今天練的是「一組 5 分鐘」的節奏，不是讀得更仔細\n- 時間預算：閱讀 75 分鐘＝Part 5 約 10 分＋Part 6 約 8 分＋Part 7 約 57 分；三篇 3 組合計 15 分鐘，其餘 42 分鐘給單篇與雙篇\n- 解題順序：先看 5 題、把每題分成「單篇題／整合題」，再到指定文件掃讀；表格的欄位與附註（截止日、折扣條件、改期）幾乎就是整合題的答案\n- Listening：趕報告的工作分配、「Managing Your Workday」研習講座、飯店團體訂房減量；Reading：研習課程表＋報名 Email＋發票，含 10 天報名截止、團體 85 折與取消規則計算\n- 30 個時間管理高頻字：prioritize、skim、scan、allot、time frame、no later than、as of、fall behind、ahead of schedule、allow for\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| prioritize | 優先處理；排定優先順序 | prioritize urgent requests |\n| skim | 略讀（快速抓大意） | skim the report before the meeting |\n| scan | 掃讀（快速找特定資訊） | scan the table for the correct date |\n| allot | 分配（時間、資源） | allot ten minutes for questions |\n| time frame | 時間範圍；期限 | within a reasonable time frame |\n| workload | 工作量 | a heavy workload at the end of the quarter |\n| registrant | 報名者；登記者 | Registrants will receive a confirmation e-mail. |\n| interval | 間隔 | Shuttles depart at 20-minute intervals. |\n| half-day | 半天的 | a half-day workshop |\n| non-refundable | 不可退款的 | a non-refundable deposit |\n| no later than | 不晚於；最遲在 | submit the form no later than May 1 |\n| on behalf of | 代表… | sign the contract on behalf of the company |\n| be entitled to | 有權享有；有資格獲得 | be entitled to a full refund |\n| excerpt | 摘錄；節錄 | an excerpt from the annual report |\n| as of | 自…起；截至… | As of June 1, the office will open at 8:30. |\n| up to | 最多；高達 | accommodate up to 120 guests |\n| substitution | （人員或物品的）替換 | Substitutions may be made at no charge. |\n| first-come, first-served | 先到先得 | Seats are available on a first-come, first-served basis. |\n| quota | 配額；定額 | meet a monthly sales quota |\n| set aside | 撥出；預留 | set aside time for training |\n| fall behind | 落後（進度） | fall behind schedule |\n| ahead of schedule | 比預定提前 | be completed two weeks ahead of schedule |\n| keep track of | 追蹤；記錄 | keep track of expenses |\n| allow for | 預留（時間、空間）；考慮到 | allow for possible delays |\n| applicable | 適用的；相關的 | applicable taxes and fees |\n| in full | 全額地；完整地 | be paid in full by the due date |\n| tuition | 學費；課程費用 | tuition reimbursement for employees |\n| instructor | 講師；教師 | a certified instructor |\n| module | （課程）單元；模組 | complete the online safety module |\n| certificate | 證書；證明 | receive a certificate of completion |"
+    },
+    {
+      "title": "② 今日文法｜Part 7 三篇閱讀時間管理五大策略",
+      "markdown": "主題：**Part 7 三篇閱讀時間管理五大策略：時間預算、先分類題目、先看表格與附註、找整合訊號、90 秒停損**\n\n### 規則 1｜先算好時間預算，三篇一組 5 分鐘\n\n閱讀測驗 75 分鐘、100 題。Part 5（30 題）控制在 10 分鐘、Part 6（16 題）8 分鐘，Part 7（54 題）就有 57 分鐘。三篇閱讀 3 組 15 題，每組 5 分鐘、共 15 分鐘；剩下 42 分鐘給單篇（29 題）與雙篇（10 題）。每做完一組看一次錶，落後就在下一組追回，不要等到最後才發現。\n\n> 75 − 10 − 8 = 57 分鐘；57 − 3 × 5 = 42 分鐘\n\n### 規則 2｜先看 5 題，把題目分成單篇題與整合題\n\n三篇一組 5 題，題目常會直接指出文件：According to the e-mail…、In the invoice…、What is indicated about the workshop? 指名文件的就是單篇題，只讀那一篇；問金額、地點、能否報名、會收到什麼的，多半是整合題。一般順序是前 1–2 題單篇、中間 2–3 題整合、最後常有同義字題。\n\n> [E-mail] What is one purpose of the e-mail? → 只讀 Email，30 秒內完成\n\n### 規則 3｜文件先掃「框架」：類型、人名、日期、表格欄位、附註\n\n不要逐字讀。先掃文件類型（web page / e-mail / invoice）、寄件人與收件人、日期，表格只看欄名，再看表格下方的小字或 Notes。整合題的條件幾乎都藏在附註：截止日（10 days before）、折扣門檻（five or more）、取消規則（more than seven days）。\n\n> Registration closes 10 days before each workshop. ← 這一句就是「為什麼沒報到名」的答案\n\n### 規則 4｜整合題的訊號：一篇給規則，一篇給事實，一篇給變更\n\n三篇的分工通常是：規則（價目表、政策）＋事實（Email 裡的人數、日期、需求）＋結果或變更（發票、改期、換場地）。看到 most likely、suggested、Where will… be held 這類題目，就要準備把兩篇的資訊對在一起；Email 寫「如果還有名額」、發票寫「無法為他報名」，原因就要回到第一篇找。\n\n> 發票：held in the room used for Advanced Excel → 課程表：Advanced Excel = Room 3\n\n### 規則 5｜90 秒停損，最後 3 分鐘全部填滿\n\n一題超過 90 秒還找不到證據，就選最可能的答案、做記號、往下做。NOT 題與需要逐項比對的題目可以留到該組最後。TOEIC 答錯不倒扣，最後 3 分鐘無論如何把所有空格填滿；把時間留給後面還沒讀的題目，通常比死守一題更能拿分。\n\n> 卡在第 3 篇的細節題 2 分鐘 → 先猜 → 標記 → 做下一組，最後有時間再回來"
+    },
+    {
+      "title": "03 Listening｜Planning a Client Report",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Priya, the quarterly report for Holloway Foods is due on Thursday, and we still have three sections to finish. I'm not sure where to start. Woman: Let's do the sales analysis first. The finance department needs those figures by tomorrow afternoon for its budget meeting. Man: OK. What about the customer survey section? I thought that one would take the longest. Woman: Actually, Jun already made the charts for it yesterday, so we just need to write a short summary. Man: That's a relief. And the appendix? There are about forty pages of data tables. Woman: Honestly, I don't think we can do a careful job on that by Thursday. I'll call Ms. Ortiz at Holloway right now and ask whether we can send the appendix on Monday instead. Man: Good idea. I'll start pulling the sales numbers together."
+    },
+    {
+      "title": "04 Listening｜Managing Your Workday Seminar",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good morning, and welcome back to the second session of Managing Your Workday. I'm Tom Reyes. Before the break, we looked at how to plan your week. This session focuses on e-mail. A study by our institute found that office workers spend about twenty-eight percent of their working hours reading and answering messages. For most of you, that's more than two hours a day. The first technique I recommend is simple: instead of reacting to every new message, check your inbox at three set times, for example at nine, at one, and at four. The second technique is to deal with each message as soon as you open it. If you can answer it in under two minutes, do it immediately. If not, either schedule a time for it or pass it to the right colleague. In a moment, I'll hand out tablets with a sample inbox of fifty messages, and you'll have fifteen minutes to sort them. And don't forget to pick up a copy of today's slides from the table by the door on your way out this afternoon."
+    },
+    {
+      "title": "05 Listening｜Changing a Hotel Room Block",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, this is Grace Liu from Corwin Engineering. We have a block of forty rooms reserved at your hotel for our staff retreat from October fifteenth to the seventeenth, and I need to reduce it to thirty-two. Man: Let me pull up your reservation, Ms. Liu. Yes, I see it here. Unfortunately, our policy allows free changes only up to fourteen days before arrival, and your group arrives in ten days. Normally, there's a charge of one night's rate for each room that's canceled. Woman: Oh, I didn't realize that. Eight of our engineers have to stay behind to finish a project for a client. Man: I understand. Here's what I can do. If you book one of our meeting rooms for your opening session, I can waive the cancellation charge completely. Woman: That might actually work. We were planning to hold the opening session at our office, but having it at the hotel would be more convenient. I'll need to check with my manager first, though. Can I call you back by three o'clock? Man: Of course. I'll keep the reservation as it is until then."
+    },
+    {
+      "title": "⑥ Reading｜Web Page, E-mail, and Invoice",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**，請用今天的方法計時 5 分鐘：先看 8 題並標出單篇題與整合題，再掃課程表的欄位與下方規則，最後到 Email 與發票找人數、日期與變更。\n\n### Web Page\n\nArdent Professional Learning — Spring Workshop Schedule\n\n| Workshop | Date | Room | Format | Fee per participant |\n|---|---|---|---|---|\n| Advanced Excel for Finance | Thursday, April 9 | Room 3 | Full day | $280 |\n| Negotiation Skills | Thursday, April 16 | Room 1 | Full day | $320 |\n| Business Writing | Thursday, April 23 | Room 3 | Half day (9:00 A.M.–12:30 P.M.) | $250 |\n| Project Scheduling | Thursday, April 30 | Room 2 | Full day | $300 |\n\nRegistration for each workshop closes ten days before the workshop date. When five or more participants from the same organization register for the same workshop, a 15 percent discount is applied to the fees for that workshop. Lunch is provided at all full-day workshops. Cancellations made more than seven days before a workshop receive a full refund; later cancellations receive a credit of 50 percent of the fee toward a future workshop. Substitutions may be made at any time at no charge.\n\n用途：參考文件\n\n### E-mail\n\n> From: Mina Takeda, Training Coordinator, Lorne Logistics\n> To: Registration Office, Ardent Professional Learning\n> Date: April 2\n> Subject: Registration for April workshops\n>\n> Hello,\n>\n> I would like to register six of our new account managers for Negotiation Skills on April 16 and two members of our marketing team for Business Writing on April 23. Their names are listed in the attached file. I would also like to enroll our assistant controller, Oscar Bell, in Advanced Excel for Finance on April 9 if a place is still available.\n>\n> Our two marketing employees will be staying at your center after the Business Writing workshop for an afternoon meeting with a client. Does the fee cover lunch for them? If not, please let me know how we could arrange a meal.\n>\n> Please send the invoice directly to me.\n>\n> Best regards,\n> Mina Takeda\n\n用途：參考文件\n\n### Invoice\n\n> Ardent Professional Learning — Invoice No. 4471\n> Bill to: Mina Takeda, Lorne Logistics\n> Invoice date: April 3　Payment due: April 13\n>\n> | Item | Quantity | Unit price | Amount |\n> |---|---|---|---|\n> | Negotiation Skills (April 16) | 6 | $320 | $1,920 |\n> | Group discount (15%) | | | –$288 |\n> | Business Writing (April 23) | 2 | $250 | $500 |\n> | Box lunch (April 23) | 2 | $18 | $36 |\n> | **Total due** | | | **$2,168** |\n>\n> Notes: We were unable to register Mr. Bell for the April 9 workshop because your request arrived after registration had closed. We would be glad to reserve a place for him in our next Advanced Excel for Finance workshop, which is scheduled for June 4. Because of high enrollment, the Negotiation Skills workshop will be held in the larger room used for Advanced Excel for Finance. Box lunches will be delivered to the lobby at 12:30 P.M.\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Customer Service Representatives\n> From: Leah Brandt, Training Coordinator\n> Date: September 8\n> Subject: Product training modules\n>\n> As part of the launch of our new Vantis X headphone line, all customer service representatives [1] _____ to complete three online training modules by Friday, September 26. Each module takes approximately 40 minutes.\n>\n> [2] _____ We therefore recommend completing one module per week rather than trying to finish all three at the end of the month. [3] _____, representatives who finish all three modules by September 19 will receive a $50 gift card.\n>\n> Your progress will be [4] _____ automatically in the training portal, so there is no need to report your completion to me."
+    },
+    {
+      "title": "⑨ Day 76 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 73、Day 74、Day 75**，並串連 Day 68、Day 74 的三篇整合題。\n\n### 複習重點\n- Day 73：單篇速讀的同義轉換今天用在三篇：reserve a place → hold（Reading 第 4 題）、send the appendix on Monday instead → request more time（Listening 1 第 3 題）、check your inbox at three set times → at fixed times（Listening 2 第 3 題）\n- Day 74：表格看另一欄：Reading 第 5 題要從課程表的 Room 欄找出 Advanced Excel 用的是 Room 3；計畫變更陷阱：Listening 3 原訂在公司辦開幕會議、改為在飯店\n- Day 75：篇章邏輯與指示詞：Part 6 第 2 題用 therefore 回推原因、第 3 題 In addition；小考第 9 題非限定關係子句\n- Day 68、74：三篇整合題的「規則＋事實＋變更」分工：Reading 第 3、5、7、8 題\n- 今日規則 1（時間預算）：小考第 1、2 題\n- 今日規則 2、4（題目分類與整合訊號）：小考第 3、4 題；Reading 第 1、2、4、6 題是單篇題，第 3、5、7、8 題是整合題\n- 今日規則 5（停損）：小考第 12 題\n- Reading 計算：6 × $320 = $1,920，15% 折扣 $288 → $1,632；加上 2 × $250 = $500 與 2 × $18 = $36，總計 $2,168；4 月 2 日報名 4 月 9 日的課只差 7 天（需 10 天）；4 月 12 日取消 4 月 16 日的課只剩 4 天（7 天內）→ 50% 抵用額度\n\n### 錯題標籤\n- `TIME`：Time Management（單題或單組花太久）\n- `XREF`：Cross-reference（沒把兩篇資訊對起來）\n- `TABLE`：Table（看錯欄或漏看表格）\n- `NOTE`：Note / Condition（漏看附註條件，如截止日、人數門檻）\n- `CHANGE`：Change of Plan（沒注意改期、換場地）\n- `PARA`：Paraphrase\n- `VOC`：Vocabulary-in-context（同義字題）\n- `CALC`：Calculation\n- `CONJ`：Conjunctive Adverb\n- `WF`：Word Form（詞性）\n- `L`：Listening\n- `G`：Grammar"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 no later than、as of、up to、on behalf of、be entitled to、allow for、keep track of、set aside 各造一個與「報名、截止、預算」有關的句子。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，並寫出每一題整合題用到哪兩篇文件的哪一句。\n- Reading 計算：寫出 6 × $320 = $1,920、× 15% = $288、$1,920 − $288 + $500 + $36 = $2,168 的算式；再算出若 Business Writing 也有 5 人報名時的費用（5 × $250 × 0.85 = $1,062.50）。\n- 時間預算練習：用手機計時做一組 Day 68 或 Day 74 的三篇閱讀，目標 5 分鐘內完成；記錄「讀題、掃文件、作答」各花幾分鐘。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 instead、actually、unfortunately、though 時停下來說出計畫怎麼改變。\n- Day 76 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 77 第十一週整合＋模考 III：整理 Day 71–76 錯題本中出現最多的三個錯題標籤。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "prioritize",
+      "meaning": "優先處理；排定優先順序",
+      "phrase": "prioritize urgent requests"
+    },
+    {
+      "id": 2,
+      "word": "skim",
+      "meaning": "略讀（快速抓大意）",
+      "phrase": "skim the report before the meeting"
+    },
+    {
+      "id": 3,
+      "word": "scan",
+      "meaning": "掃讀（快速找特定資訊）",
+      "phrase": "scan the table for the correct date"
+    },
+    {
+      "id": 4,
+      "word": "allot",
+      "meaning": "分配（時間、資源）",
+      "phrase": "allot ten minutes for questions"
+    },
+    {
+      "id": 5,
+      "word": "time frame",
+      "meaning": "時間範圍；期限",
+      "phrase": "within a reasonable time frame"
+    },
+    {
+      "id": 6,
+      "word": "workload",
+      "meaning": "工作量",
+      "phrase": "a heavy workload at the end of the quarter"
+    },
+    {
+      "id": 7,
+      "word": "registrant",
+      "meaning": "報名者；登記者",
+      "phrase": "Registrants will receive a confirmation e-mail."
+    },
+    {
+      "id": 8,
+      "word": "interval",
+      "meaning": "間隔",
+      "phrase": "Shuttles depart at 20-minute intervals."
+    },
+    {
+      "id": 9,
+      "word": "half-day",
+      "meaning": "半天的",
+      "phrase": "a half-day workshop"
+    },
+    {
+      "id": 10,
+      "word": "non-refundable",
+      "meaning": "不可退款的",
+      "phrase": "a non-refundable deposit"
+    },
+    {
+      "id": 11,
+      "word": "no later than",
+      "meaning": "不晚於；最遲在",
+      "phrase": "submit the form no later than May 1"
+    },
+    {
+      "id": 12,
+      "word": "on behalf of",
+      "meaning": "代表…",
+      "phrase": "sign the contract on behalf of the company"
+    },
+    {
+      "id": 13,
+      "word": "be entitled to",
+      "meaning": "有權享有；有資格獲得",
+      "phrase": "be entitled to a full refund"
+    },
+    {
+      "id": 14,
+      "word": "excerpt",
+      "meaning": "摘錄；節錄",
+      "phrase": "an excerpt from the annual report"
+    },
+    {
+      "id": 15,
+      "word": "as of",
+      "meaning": "自…起；截至…",
+      "phrase": "As of June 1, the office will open at 8:30."
+    },
+    {
+      "id": 16,
+      "word": "up to",
+      "meaning": "最多；高達",
+      "phrase": "accommodate up to 120 guests"
+    },
+    {
+      "id": 17,
+      "word": "substitution",
+      "meaning": "（人員或物品的）替換",
+      "phrase": "Substitutions may be made at no charge."
+    },
+    {
+      "id": 18,
+      "word": "first-come, first-served",
+      "meaning": "先到先得",
+      "phrase": "Seats are available on a first-come, first-served basis."
+    },
+    {
+      "id": 19,
+      "word": "quota",
+      "meaning": "配額；定額",
+      "phrase": "meet a monthly sales quota"
+    },
+    {
+      "id": 20,
+      "word": "set aside",
+      "meaning": "撥出；預留",
+      "phrase": "set aside time for training"
+    },
+    {
+      "id": 21,
+      "word": "fall behind",
+      "meaning": "落後（進度）",
+      "phrase": "fall behind schedule"
+    },
+    {
+      "id": 22,
+      "word": "ahead of schedule",
+      "meaning": "比預定提前",
+      "phrase": "be completed two weeks ahead of schedule"
+    },
+    {
+      "id": 23,
+      "word": "keep track of",
+      "meaning": "追蹤；記錄",
+      "phrase": "keep track of expenses"
+    },
+    {
+      "id": 24,
+      "word": "allow for",
+      "meaning": "預留（時間、空間）；考慮到",
+      "phrase": "allow for possible delays"
+    },
+    {
+      "id": 25,
+      "word": "applicable",
+      "meaning": "適用的；相關的",
+      "phrase": "applicable taxes and fees"
+    },
+    {
+      "id": 26,
+      "word": "in full",
+      "meaning": "全額地；完整地",
+      "phrase": "be paid in full by the due date"
+    },
+    {
+      "id": 27,
+      "word": "tuition",
+      "meaning": "學費；課程費用",
+      "phrase": "tuition reimbursement for employees"
+    },
+    {
+      "id": 28,
+      "word": "instructor",
+      "meaning": "講師；教師",
+      "phrase": "a certified instructor"
+    },
+    {
+      "id": 29,
+      "word": "module",
+      "meaning": "（課程）單元；模組",
+      "phrase": "complete the online safety module"
+    },
+    {
+      "id": 30,
+      "word": "certificate",
+      "meaning": "證書；證明",
+      "phrase": "receive a certificate of completion"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Planning a Client Report",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Preparing for a budget meeting",
+            "B": "Finishing a report for a client",
+            "C": "Conducting a customer survey",
+            "D": "Hiring a new analyst"
+          },
+          "answer": "B",
+          "explanation": "男子一開始就說 the quarterly report for Holloway Foods is due on Thursday… three sections to finish，之後都在分配報告的各部分 → 完成給客戶的報告。budget meeting 是財務部的會議，survey 只是報告中的一節。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman want to start with the sales analysis?",
+          "options": {
+            "A": "It is the easiest section to write.",
+            "B": "The client asked about it first.",
+            "C": "Another department needs the figures soon.",
+            "D": "Jun has already made the charts for it."
+          },
+          "answer": "C",
+          "explanation": "The finance department needs those figures by tomorrow afternoon → 另一個部門很快就需要數字（finance department → another department）。Jun 做好的是 survey 的圖表，是干擾選項。"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman most likely do next?",
+          "options": {
+            "A": "Contact a client to request more time",
+            "B": "Write a summary of the survey results",
+            "C": "Print the data tables",
+            "D": "Attend a meeting with the finance department"
+          },
+          "answer": "A",
+          "explanation": "I'll call Ms. Ortiz at Holloway right now and ask whether we can send the appendix on Monday instead → 聯絡客戶、請求延後交附錄（send on Monday instead → request more time）。"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Managing Your Workday Seminar",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A software developer",
+            "B": "A human resources director",
+            "C": "A computer technician",
+            "D": "A workshop leader"
+          },
+          "answer": "D",
+          "explanation": "welcome back to the second session of Managing Your Workday、Before the break…、The first technique I recommend… → 研習課程的講師。tablets 只是練習工具，不代表他是技術人員。"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the speaker, what did a study find?",
+          "options": {
+            "A": "Many employees work more than eight hours a day.",
+            "B": "Office workers spend a large share of their time on e-mail.",
+            "C": "Most messages can be answered in under two minutes.",
+            "D": "Planning a week in advance saves time."
+          },
+          "answer": "B",
+          "explanation": "office workers spend about twenty-eight percent of their working hours reading and answering messages → 花很大比例的時間在 Email（28 percent → a large share）。two minutes 是建議的處理原則，不是研究結果。"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker recommend?",
+          "options": {
+            "A": "Checking messages at fixed times",
+            "B": "Replying to every message immediately",
+            "C": "Sending fewer e-mails to colleagues",
+            "D": "Using a new e-mail program"
+          },
+          "answer": "A",
+          "explanation": "check your inbox at three set times, for example at nine, at one, and at four → 在固定時間收信（set times → fixed times）。他明確反對 reacting to every new message。"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the listeners do next?",
+          "options": {
+            "A": "Pick up copies of the slides",
+            "B": "Take a short break",
+            "C": "Practice sorting sample messages",
+            "D": "Plan their schedules for the week"
+          },
+          "answer": "C",
+          "explanation": "In a moment, I'll hand out tablets with a sample inbox… you'll have fifteen minutes to sort them → 接下來練習分類範例信件。拿講義是 on your way out this afternoon，是最後才做的事。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Changing a Hotel Room Block",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the woman calling?",
+          "options": {
+            "A": "To change the size of a reservation",
+            "B": "To complain about a room charge",
+            "C": "To book a hotel for a client",
+            "D": "To ask about directions to the hotel"
+          },
+          "answer": "A",
+          "explanation": "We have a block of forty rooms reserved… I need to reduce it to thirty-two → 更改訂房數量（reduce forty rooms to thirty-two → change the size of a reservation）。"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "The hotel is fully booked.",
+            "B": "A meeting room is not available.",
+            "C": "A deadline for free changes has passed.",
+            "D": "The retreat dates have been changed."
+          },
+          "answer": "C",
+          "explanation": "our policy allows free changes only up to fourteen days before arrival, and your group arrives in ten days → 免費更改的期限已過。這題要自己算：10 天 < 14 天。"
+        },
+        {
+          "id": 3,
+          "prompt": "According to the woman, why will some employees be unable to attend?",
+          "options": {
+            "A": "They are attending a conference.",
+            "B": "They must complete work for a client.",
+            "C": "They are on vacation.",
+            "D": "They have not finished their training."
+          },
+          "answer": "B",
+          "explanation": "Eight of our engineers have to stay behind to finish a project for a client → 要完成客戶的案子（stay behind to finish a project → complete work）。"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the woman say she will do?",
+          "options": {
+            "A": "Pay the cancellation charge",
+            "B": "Visit the hotel this afternoon",
+            "C": "Move the opening session to her office",
+            "D": "Consult her manager"
+          },
+          "answer": "D",
+          "explanation": "I'll need to check with my manager first… Can I call you back by three o'clock? → 先問主管（check with → consult）。開幕會議原本就計畫在公司，現在是考慮改到飯店，方向相反。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page, E-mail, and Invoice",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Web Page] What is indicated about the Business Writing workshop?",
+          "options": {
+            "A": "It is held in a different room from the other workshops.",
+            "B": "It is shorter than the other workshops.",
+            "C": "It has the highest fee.",
+            "D": "It is offered twice in April."
+          },
+          "answer": "B",
+          "explanation": "課程表 Format 欄：Business Writing 是 Half day (9:00 A.M.–12:30 P.M.)，其他都是 Full day → 比其他課程短。它和 Advanced Excel 一樣在 Room 3，費用 $250 是最低。（規則 3：先看欄名）"
+        },
+        {
+          "id": 2,
+          "prompt": "[E-mail] What is one purpose of the e-mail?",
+          "options": {
+            "A": "To request a change of venue",
+            "B": "To cancel an earlier registration",
+            "C": "To ask whether a meal is included",
+            "D": "To recommend an instructor"
+          },
+          "answer": "C",
+          "explanation": "Does the fee cover lunch for them? If not, please let me know how we could arrange a meal → 詢問費用是否包含午餐。指名 [E-mail] 的單篇題，只讀 Email 即可。（規則 2）"
+        },
+        {
+          "id": 3,
+          "prompt": "[Web Page + E-mail + Invoice] Why was Mr. Bell not registered for the workshop on April 9?",
+          "options": {
+            "A": "The workshop was already full.",
+            "B": "He had not completed a required course.",
+            "C": "The workshop was canceled.",
+            "D": "Ms. Takeda's request was sent too late."
+          },
+          "answer": "D",
+          "explanation": "發票：your request arrived after registration had closed；課程表：Registration… closes ten days before the workshop date。Email 日期 April 2，距 April 9 只有 7 天，不到 10 天 → 報名太晚。發票沒有說額滿（high enrollment 指的是 Negotiation Skills）。（規則 4：規則＋事實＋結果）"
+        },
+        {
+          "id": 4,
+          "prompt": "[Invoice] In the invoice, the word \"reserve\" in the notes, line 2, is closest in meaning to",
+          "options": {
+            "A": "hold",
+            "B": "delay",
+            "C": "restrict",
+            "D": "protect"
+          },
+          "answer": "A",
+          "explanation": "We would be glad to reserve a place for him → 為他保留一個名額 = hold a place。restrict（限制）、protect（保護）都不符合「預留」的意思。"
+        },
+        {
+          "id": 5,
+          "prompt": "[Web Page + Invoice] Where will the Negotiation Skills workshop be held?",
+          "options": {
+            "A": "In Room 1",
+            "B": "In Room 2",
+            "C": "In Room 3",
+            "D": "In the lobby"
+          },
+          "answer": "C",
+          "explanation": "發票：held in the larger room used for Advanced Excel for Finance；課程表：Advanced Excel → Room 3。Room 1 是課程表原本寫的教室，是「沒看變更」的陷阱；lobby 是放便當的地方。（Day 74 看另一欄＋計畫變更）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Invoice] What is the total amount that Lorne Logistics has been billed?",
+          "options": {
+            "A": "$2,093",
+            "B": "$2,132",
+            "C": "$2,168",
+            "D": "$2,456"
+          },
+          "answer": "C",
+          "explanation": "發票 Total due $2,168。驗算：6 × $320 = $1,920 − 15% ($288) = $1,632；+ 2 × $250 = $500；+ 2 × $18 = $36 → $2,168。$2,132 漏了便當，$2,456 沒有折扣，$2,093 是把折扣錯套到所有課程。"
+        },
+        {
+          "id": 7,
+          "prompt": "[Web Page + E-mail + Invoice] What is suggested about the box lunches?",
+          "options": {
+            "A": "They were ordered because lunch is not provided at a half-day workshop.",
+            "B": "They are included in the workshop fee.",
+            "C": "They will be served in Room 3 at noon.",
+            "D": "They were requested by the instructor."
+          },
+          "answer": "A",
+          "explanation": "課程表：Lunch is provided at all full-day workshops；Business Writing 是半天課。Email：兩位員工下午留下開會，詢問午餐。發票：Box lunch 2 × $18 → 因為半天課不含午餐才另外訂。便當是另外收費、12:30 送到大廳。"
+        },
+        {
+          "id": 8,
+          "prompt": "[Web Page + Invoice] If Ms. Takeda cancels one Negotiation Skills registration on April 12, what will Lorne Logistics most likely receive?",
+          "options": {
+            "A": "A full refund of the fee",
+            "B": "A credit toward a future workshop",
+            "C": "A free place at the June 4 workshop",
+            "D": "A new invoice without the group discount"
+          },
+          "answer": "B",
+          "explanation": "課程表：more than seven days before → 全額退款；later cancellations → 50% credit toward a future workshop。April 12 距 April 16 只有 4 天 → 抵用額度。取消後仍有 5 人，仍符合 five or more 的團體折扣，所以 D 不成立。"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Please submit your expense report no _____ than Friday, March 6.",
+          "options": {
+            "A": "late",
+            "B": "later",
+            "C": "latest",
+            "D": "lately"
+          },
+          "answer": "B",
+          "explanation": "no later than + 時間 = 最遲在…之前（固定用法，比較級 later）。lately 是「最近」。"
+        },
+        {
+          "id": 2,
+          "prompt": "Participants who complete all four modules are _____ to a certificate of completion.",
+          "options": {
+            "A": "capable",
+            "B": "accessible",
+            "C": "entitled",
+            "D": "responsible"
+          },
+          "answer": "C",
+          "explanation": "be entitled to + 名詞 = 有權獲得。capable of、accessible to、responsible for 的意思或介系詞都不對。（COLL）"
+        },
+        {
+          "id": 3,
+          "prompt": "The instructor _____ fifteen minutes at the end of each session for questions from participants.",
+          "options": {
+            "A": "admits",
+            "B": "assumes",
+            "C": "attends",
+            "D": "allots"
+          },
+          "answer": "D",
+          "explanation": "allot + 時間 + for… = 分配時間給…。admit（承認）、assume（假設；承擔）、attend（參加）都不能接時間＋for。"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ March 1, all travel requests must be submitted through the new online portal.",
+          "options": {
+            "A": "As of",
+            "B": "In case of",
+            "C": "Instead of",
+            "D": "Because of"
+          },
+          "answer": "A",
+          "explanation": "As of + 日期 = 自某日起，常與新規定一起出現。In case of（萬一）、Instead of（而不是）、Because of（因為）都不接日期表示起始。"
+        },
+        {
+          "id": 5,
+          "prompt": "Since the registration fee is _____, participants who cancel will not be reimbursed.",
+          "options": {
+            "A": "non-refundable",
+            "B": "unavailable",
+            "C": "incomplete",
+            "D": "unaffordable"
+          },
+          "answer": "A",
+          "explanation": "後半句 will not be reimbursed（不會退款）→ 費用不可退款 non-refundable。（因果邏輯判斷）"
+        },
+        {
+          "id": 6,
+          "prompt": "Seats in the introductory course are limited and will be assigned on a first-come, first-_____ basis.",
+          "options": {
+            "A": "served",
+            "B": "serving",
+            "C": "serve",
+            "D": "servant"
+          },
+          "answer": "A",
+          "explanation": "first-come, first-served（先到先得）是固定用法，served 為過去分詞。"
+        },
+        {
+          "id": 7,
+          "prompt": "Ms. Ahn signed the agreement on _____ of the entire marketing department.",
+          "options": {
+            "A": "part",
+            "B": "behalf",
+            "C": "account",
+            "D": "place"
+          },
+          "answer": "B",
+          "explanation": "on behalf of = 代表…。on account of 是「因為」，in place of 是「代替」，介系詞與意思都不合。"
+        },
+        {
+          "id": 8,
+          "prompt": "To avoid falling _____ schedule, the team agreed to hold short progress meetings every morning.",
+          "options": {
+            "A": "under",
+            "B": "beneath",
+            "C": "behind",
+            "D": "below"
+          },
+          "answer": "C",
+          "explanation": "fall behind schedule = 進度落後（固定搭配）。"
+        },
+        {
+          "id": 9,
+          "prompt": "Thanks to favorable weather, the renovation was completed two weeks _____ of schedule.",
+          "options": {
+            "A": "ahead",
+            "B": "before",
+            "C": "early",
+            "D": "prior"
+          },
+          "answer": "A",
+          "explanation": "ahead of schedule = 比預定提前。prior 要接 to；before 與 early 不接 of schedule。"
+        },
+        {
+          "id": 10,
+          "prompt": "The new software makes it easier for managers to keep _____ of employees' vacation days.",
+          "options": {
+            "A": "trace",
+            "B": "track",
+            "C": "record",
+            "D": "note"
+          },
+          "answer": "B",
+          "explanation": "keep track of = 追蹤、記錄。keep a record of 要有冠詞 a，keep trace / keep note of 不是慣用說法。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "If the shipment _____ by noon tomorrow, we will have to postpone the product demonstration.",
+          "options": {
+            "A": "will not arrive",
+            "B": "did not arrive",
+            "C": "had not arrived",
+            "D": "does not arrive"
+          },
+          "answer": "D",
+          "explanation": "條件句 if 子句表示未來時用現在式（does not arrive），主要子句用 will。（G：條件句時態）"
+        },
+        {
+          "id": 12,
+          "prompt": "The project timeline should _____ for possible delays in obtaining building permits.",
+          "options": {
+            "A": "allow",
+            "B": "permit",
+            "C": "let",
+            "D": "enable"
+          },
+          "answer": "A",
+          "explanation": "allow for = 預留空間、把…考慮進去。permit / let / enable 都不與 for 連用表示此意。"
+        },
+        {
+          "id": 13,
+          "prompt": "Each employee may choose _____ to three electives from the list below.",
+          "options": {
+            "A": "for",
+            "B": "by",
+            "C": "until",
+            "D": "up"
+          },
+          "answer": "D",
+          "explanation": "up to + 數字 = 最多。（固定用法）"
+        },
+        {
+          "id": 14,
+          "prompt": "_____ the department's workload has increased significantly, no additional staff have been hired.",
+          "options": {
+            "A": "Despite",
+            "B": "Because",
+            "C": "Although",
+            "D": "Unless"
+          },
+          "answer": "C",
+          "explanation": "前後是讓步關係（工作量增加，卻沒增加人手），且空格後是完整子句 → 連接詞 Although。Despite 是介系詞，不能接子句。"
+        },
+        {
+          "id": 15,
+          "prompt": "Each sales representative is given a monthly _____ of twenty new client visits.",
+          "options": {
+            "A": "quote",
+            "B": "quotient",
+            "C": "quotation",
+            "D": "quota"
+          },
+          "answer": "D",
+          "explanation": "quota = 配額、定額。quote / quotation 是報價或引言，quotient 是數學的商。（形近字）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "requiring",
+            "B": "are required",
+            "C": "have required",
+            "D": "to require"
+          },
+          "answer": "B",
+          "explanation": "主詞 all customer service representatives 後需要動詞，且「員工被要求完成」用被動 be required to。have required 是主動，語意變成員工要求別人；requiring / to require 不是限定動詞。"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The Vantis X headphones were discontinued last year.",
+            "B": "These sessions will be led by the product designers.",
+            "C": "Each module also includes a short quiz.",
+            "D": "Call volume usually peaks near the end of the month, so it may be difficult to find time later."
+          },
+          "answer": "D",
+          "explanation": "下一句 We therefore recommend completing one module per week rather than… at the end of the month → 空格要提供「為什麼不要月底才做」的原因：月底來電量高峰（前承 40 分鐘的單元、後啟 therefore）。A 矛盾（新產品剛上市）、B 指涉不明（沒有提過 sessions）、C 與 therefore 無因果關係。"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "Otherwise",
+            "B": "In addition",
+            "C": "Even so",
+            "D": "Conversely"
+          },
+          "answer": "B",
+          "explanation": "前面是建議每週完成一個單元，後面提出提早完成可得禮券 → 補充新資訊 In addition。Otherwise（否則）、Even so（即使如此）、Conversely（相反地）都不合邏輯。"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "delayed",
+            "B": "excused",
+            "C": "tracked",
+            "D": "assigned"
+          },
+          "answer": "C",
+          "explanation": "後半句 there is no need to report your completion to me → 進度會在系統中自動追蹤記錄 tracked。（呼應今日單字 keep track of）"
+        }
+      ]
+    },
+    {
+      "id": "day-76-quiz",
+      "title": "Day 76 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The Reading section lasts 75 minutes. If a test taker spends 10 minutes on Part 5 and 8 minutes on Part 6, how much time remains for Part 7?",
+          "options": {
+            "A": "47 minutes",
+            "B": "55 minutes",
+            "C": "57 minutes",
+            "D": "65 minutes"
+          },
+          "answer": "C",
+          "explanation": "75 − 10 − 8 = 57 分鐘。這是今日規則 1 的時間預算，Part 7 共 54 題，大約一題一分鐘。（TIME）"
+        },
+        {
+          "id": 2,
+          "prompt": "A test taker has 57 minutes for Part 7 and plans to spend 5 minutes on each of the three triple-passage sets. How much time is left for the other Part 7 questions?",
+          "options": {
+            "A": "42 minutes",
+            "B": "37 minutes",
+            "C": "45 minutes",
+            "D": "52 minutes"
+          },
+          "answer": "A",
+          "explanation": "三組 × 5 分鐘 = 15 分鐘；57 − 15 = 42 分鐘，給 29 題單篇與 10 題雙篇。（TIME / CALC）"
+        },
+        {
+          "id": 3,
+          "prompt": "A triple-passage question reads, \"According to the e-mail, why did Mr. Grant contact the company?\" What is the best way to answer it?",
+          "options": {
+            "A": "Read all three documents carefully first",
+            "B": "Compare the table with the e-mail",
+            "C": "Read only the e-mail",
+            "D": "Skip it until the end of the set"
+          },
+          "answer": "C",
+          "explanation": "題目指名 According to the e-mail → 單篇題，只讀 Email 就好，是最該先拿下的分數。（規則 2）"
+        },
+        {
+          "id": 4,
+          "prompt": "Which of the following questions most likely requires information from more than one document?",
+          "options": {
+            "A": "Who wrote the e-mail?",
+            "B": "What is the main purpose of the notice?",
+            "C": "In the e-mail, the word \"cover\" is closest in meaning to",
+            "D": "How much will Ms. Rao's company pay after the group discount?"
+          },
+          "answer": "D",
+          "explanation": "金額＋折扣：通常折扣規則在價目表、人數在 Email → 整合題。其他三題都只問一篇文件。（規則 4：XREF）"
+        },
+        {
+          "id": 5,
+          "prompt": "A price list says, \"Orders over $500 ship free. Orders placed after 3:00 P.M. are processed the next business day.\" A customer writes, \"I placed a $460 order at 4:30 P.M. on Friday.\" What is most likely true about the order?",
+          "options": {
+            "A": "It will be processed on Friday and shipped free.",
+            "B": "It will be processed on Saturday and shipped free.",
+            "C": "It will be processed on Monday and shipped free.",
+            "D": "It will be processed on Monday, and a shipping charge will apply."
+          },
+          "answer": "D",
+          "explanation": "下午 4:30 晚於 3:00 → 下一個營業日（週五的下一個營業日是週一）；$460 未超過 $500 → 不免運。兩個條件都要對。（NOTE）"
+        },
+        {
+          "id": 6,
+          "prompt": "A notice states, \"Registrations must be received at least ten days before the workshop date.\" If a workshop is held on May 20, what is the last day on which a registration will be accepted?",
+          "options": {
+            "A": "May 9",
+            "B": "May 10",
+            "C": "May 11",
+            "D": "May 12"
+          },
+          "answer": "B",
+          "explanation": "May 20 往前推 10 天 = May 10。今天 Reading 的 Mr. Bell 在 April 2 報名 April 9 的課只差 7 天，所以被拒。（NOTE / CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "_____ the documents quickly before reading the questions wastes time for some test takers, who prefer to start with the questions.",
+          "options": {
+            "A": "Skim",
+            "B": "Skimming",
+            "C": "Skimmed",
+            "D": "To skimming"
+          },
+          "answer": "B",
+          "explanation": "空格是句子的主詞，動詞是 wastes → 用動名詞 Skimming 當主詞。To skimming 不是正確形式。（WF）"
+        },
+        {
+          "id": 8,
+          "prompt": "Please _____ at least thirty minutes for the security check when you arrive at the airport.",
+          "options": {
+            "A": "pass",
+            "B": "last",
+            "C": "allow",
+            "D": "extend"
+          },
+          "answer": "C",
+          "explanation": "allow + 時間 + for… = 預留時間給…（今日單字 allow for）。pass 是「度過」，last 是「持續」，extend 是「延長」，都不合語意。"
+        },
+        {
+          "id": 9,
+          "prompt": "The workshop materials, _____ include a workbook and two sample tests, will be distributed on the first day.",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "that",
+            "D": "they"
+          },
+          "answer": "A",
+          "explanation": "逗號後的非限定關係子句只能用 which，不能用 that；what 不需要先行詞；they 會造成兩個子句沒有連接詞。（G）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Kwon prefers to _____ the most urgent tasks at the beginning of each working day.",
+          "options": {
+            "A": "prior",
+            "B": "priority",
+            "C": "prioritized",
+            "D": "prioritize"
+          },
+          "answer": "D",
+          "explanation": "prefer to + 原形動詞 → prioritize（優先處理）。prior 是形容詞，priority 是名詞。（WF）"
+        },
+        {
+          "id": 11,
+          "prompt": "A schedule says, \"The hotel shuttle departs every 20 minutes, starting at 7:00 A.M.\" An e-mail says, \"The conference opens at 9:00 A.M., the ride takes 25 minutes, and I want to arrive at least 15 minutes early.\" What is the latest shuttle the writer should take?",
+          "options": {
+            "A": "7:40 A.M.",
+            "B": "8:00 A.M.",
+            "C": "8:20 A.M.",
+            "D": "8:40 A.M."
+          },
+          "answer": "C",
+          "explanation": "9:00 − 15 分 = 8:45 前到；8:45 − 25 分 = 8:20 前出發。班次 7:00、7:20…8:20、8:40 → 最晚 8:20。8:40 出發會在 9:05 才到。（XREF / CALC）"
+        },
+        {
+          "id": 12,
+          "prompt": "A test taker has spent two minutes on a detail question about the third document and still cannot find the answer. What should the test taker do?",
+          "options": {
+            "A": "Reread all three documents from the beginning",
+            "B": "Choose the most likely answer, mark it, and move on",
+            "C": "Leave the answer blank to avoid losing points",
+            "D": "Go back and check the Part 5 answers"
+          },
+          "answer": "B",
+          "explanation": "超過 90 秒就停損：先選最可能的答案、做記號、往下做。TOEIC 答錯不倒扣，絕對不要留空白。（規則 5：TIME）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "Part 7 三篇閱讀一組 5 分鐘：閱讀 75 分鐘＝Part 5 約 10 分＋Part 6 約 8 分＋Part 7 約 57 分，三組三篇共 15 分，其餘 42 分給單篇與雙篇。先看 5 題，指名文件的（According to the e-mail…）是單篇題，問金額、地點、能否報名的是整合題；文件先掃類型、人名、日期、表格欄名與附註，整合題通常是「規則＋事實＋變更」。一題超過 90 秒就先猜、做記號、往下做，最後 3 分鐘全部填滿。計算：6 × $320 = $1,920，85 折 $1,632，加 $500 與 $36 便當共 $2,168；4 月 2 日報名 4 月 9 日只差 7 天（需 10 天）；4 月 12 日取消 4 月 16 日的課只能拿 50% 抵用額度。",
+  "nextDay": "第十一週整合＋模考 III"
+}
