@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 77,
+  "title": "第十一週整合：Day 71–76 綜合複習＋模考 III",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 77 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 77 學習概覽",
+      "markdown": "- 第十一週整合＋模考 III：把 Day 71–76 的題型集訓（Part 5 詞彙搭配、Part 2 速度與陷阱、Part 7 同義轉換、Part 3/4 圖表與意圖、Part 6 句子插入、Part 7 三篇時間管理）放進同一份 50 題迷你模考\n- 五大易錯點總整理：搭配優先、Part 2 間接回應、同義轉換、圖表看另一欄＋意圖回推前一句、Part 6 前承後啟＋三篇 5 分鐘\n- Listening：Part 2 三題速答、Part 4 展覽講座改期（圖表題）、Part 3 三人展後檢討會（意圖題）；Reading：批發商配送說明＋首訂 Email＋顧客評論，含折扣、運費門檻與截止時間計算\n- 模考 III 作答方式：Listening 一次聽完不暫停，Part 5＋Part 6＋Reading 合計限時 17 分鐘，小考 6 分鐘；做完依錯題標籤統計 Day 71–77 最弱的兩類\n- 30 個展覽、財務與商務往來高頻字：liaise、warrant、disburse、lucrative、perishable、track record、iron out、in light of、to date、follow up on\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| discretionary | 可自由支配的；酌情決定的 | a discretionary training budget |\n| liaise | 聯絡協調 | liaise with the event organizers |\n| mandate | 命令；強制規定；授權 | a government mandate on packaging |\n| patronage | 惠顧；光顧 | Thank you for your continued patronage. |\n| proprietor | 業主；老闆 | the proprietor of a small café |\n| unanimously | 全體一致地 | The board unanimously approved the plan. |\n| warrant | 使有必要；值得 | warrant a full review |\n| disburse | 支付；撥款 | disburse funds in two installments |\n| jeopardize | 危及；損害 | jeopardize the project deadline |\n| lucrative | 利潤豐厚的 | a lucrative contract |\n| meticulous | 一絲不苟的；極仔細的 | keep meticulous records |\n| wholesale | 批發的；批發 | wholesale prices for business customers |\n| perishable | 易腐壞的 | perishable goods such as dairy products |\n| stipend | 津貼；固定補助 | a monthly travel stipend |\n| exhibit | 展示；參展；展品 | exhibit at an industry expo |\n| booth | （展覽）攤位 | reserve a corner booth |\n| proxy | 代理人；代理投票 | vote by proxy |\n| dividend | 股利；紅利 | pay a quarterly dividend |\n| margin | 利潤率；差額 | a profit margin of 25 percent |\n| kickoff | 啟動；開始 | the project kickoff meeting |\n| debrief | （事後）匯報；檢討 | debrief the team after the expo |\n| track record | 過往紀錄；實績 | a proven track record |\n| iron out | 解決（問題、細節） | iron out the remaining details |\n| run short of | 快用完 | run short of brochures |\n| wrap up | 結束；完成 | wrap up the meeting by three |\n| in light of | 鑑於；考慮到 | in light of recent feedback |\n| to date | 迄今；到目前為止 | our most successful event to date |\n| in effect | 生效中；實施中 | The policy remains in effect. |\n| rule out | 排除（可能性） | rule out the possibility of a delay |\n| follow up on | 追蹤；跟進 | follow up on a customer inquiry |"
+    },
+    {
+      "title": "② 今日文法｜Day 71–76 易錯點總整理＋模考 III 策略",
+      "markdown": "主題：**Day 71–76 易錯點總整理＋模考 III 策略：搭配優先、間接回應、同義轉換、圖表與意圖、篇章邏輯與時間分配**\n\n### 規則 1｜Part 5 詞彙題：先看搭配與後面接什麼（Day 71）\n\n四個選項意思都差不多時，答案通常由「後面接的字」決定：warrant + 名詞（使有必要）、liaise **with**、comply **with**、in light **of** + 名詞、remain in **effect**、track **record**。先圈出空格前後兩個字，再選唯一能搭的那個。\n\n> The sharp rise in complaints **warrants** a full review of our procedures.\n\n### 規則 2｜Part 2：最好的答案常常不直接回答（Day 72）\n\nTOEIC 900 等級的 Part 2 正解多是反問、推給別人、給理由或說「還不知道」。Yes / No 回答 WH 問句、重複題目的字或近音字（approved / proved、sample / sampled）幾乎都是陷阱。\n\n> Who's going to liaise with the organizers? → **Didn't Ms. Park volunteer at yesterday's meeting?**\n\n### 規則 3｜同義轉換：正解幾乎不照抄原文（Day 73）\n\n題目和選項會把原文換句話說：our most successful expo **to date** → the most successful **so far**；enter our **prize drawing** → enter a **contest**；was **referred** to you by Tom Hart, whose bakery… → learned about it from **another business owner**。看到選項和原文一字不差，反而要小心。\n\n> I'm thinking of increasing our regular order → She may **place larger orders**.\n\n### 規則 4｜圖表題看另一欄、意圖題回推前一句（Day 74）\n\n圖表題的選項只列一欄，說話者講的是另一欄或「變更」：Hale 與三點的講座 switch places → 永續材料講座改到 11:30。意圖題的引號句字面意思幾乎不是答案，要看它回應了哪一句：被指派任務時說 I'm flying to Singapore tomorrow ＝ 婉拒。\n\n> Can you follow up on that inquiry this week? — I'm flying to the Singapore office tomorrow morning. → 她不能接這個工作\n\n### 規則 5｜Part 6 前承後啟，三篇一組 5 分鐘（Day 75–76）\n\n句子插入題要能回指前一句、又能接下一句（As a result 前面要有原因）；連接副詞先判斷關係，時間空檔用 In the meantime。閱讀 75 分鐘的預算：Part 5 約 10 分、Part 6 約 8 分、Part 7 約 57 分，三篇三組共 15 分；一題超過 90 秒就先猜、做記號。\n\n> Our store will close on March 14 so that staff can move the inventory. **In the meantime**, our online shop will continue to accept orders."
+    },
+    {
+      "title": "03 Listening｜Part 2 Quick Responses",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Question 1. Has the booth design for the Home Living Expo been approved? (A) Near the main entrance. (B) It was approved unanimously this morning. (C) A design firm in Boston. (D) Yes, I've proved it. Question 2. Who's going to liaise with the event organizers? (A) At the organizers' office. (B) Yes, they organized it very well. (C) Sometime next week. (D) Didn't Ms. Park volunteer at yesterday's meeting? Question 3. We're running short of product samples, aren't we? (A) The run starts at eight. (B) Yes, I sampled them. (C) More arrived from the warehouse an hour ago. (D) In the short term."
+    },
+    {
+      "title": "04 Listening｜Expo Seminar Schedule Change",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Home Living Expo — Saturday Seminars (Hall C)\n\n| Time | Seminar | Speaker |\n|---|---|---|\n| 10:00 A.M. | Designing Small Spaces | Ana Ruiz |\n| 11:30 A.M. | Smart Lighting Trends | Victor Hale |\n| 1:30 P.M. | Pricing for Online Retail | Kemi Adebayo |\n| 3:00 P.M. | Sustainable Furniture Materials | Lars Nyberg |\n\n聽力稿：\n\n> Good morning, visitors, and welcome to day two of the Home Living Expo. Here's an update on today's seminar schedule in Hall C. Victor Hale's flight from Toronto was delayed overnight, and he won't land until after lunch. So his talk will switch places with the three o'clock seminar, and Mr. Nyberg has kindly agreed to give his presentation earlier than planned. All other sessions will take place as scheduled. Because the seminars have been very popular, seating in Hall C is limited to the first two hundred people, so we recommend arriving at least fifteen minutes before a session begins. If you can't get a seat, every session is also being shown live on the large screens in the food court. Finally, don't forget to stop by the information desk to enter our prize drawing. Today's winner will receive a five-hundred-dollar gift certificate from one of our exhibitors."
+    },
+    {
+      "title": "05 Listening｜Debriefing After a Trade Expo",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Thanks for staying, everyone. I'd like to wrap up this debrief by three, so let's go quickly. Overall, the Home Living Expo was our most successful one to date. We collected almost four hundred contacts. Woman 1: And several of them were wholesale buyers. One hotel chain asked about putting our lighting fixtures in two hundred guest rooms. Man: That could be a lucrative contract. Rita, could you follow up on that inquiry this week? Woman 1: I'm flying to the Singapore office tomorrow morning. Woman 2: I can take it. I've worked with hotel buyers before. Rita, just forward me their contact details. Man: Thanks, Joan. One more thing. Our booth was far too small on the first day. In light of the crowds, I'd like a corner booth next year. Joan, what did the organizers say? Woman 2: Corner booths cost thirty percent more, and they're already taking reservations. But if we book before January thirty-first, we get the early rate. Man: Then let's book now. I'll ask finance to approve the deposit this afternoon."
+    },
+    {
+      "title": "⑥ Reading｜Delivery Information, E-mail, and Online Review",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**模考 III 的三篇整合題**：先看 8 題並標出單篇題與整合題，再掃配送表的欄位與下方 Notes，最後到 Email 與評論找金額、日期與變更。目標 5 分鐘內完成第一輪。\n\n### Web Page\n\nFernwood Farm Wholesale — Delivery Information for Business Customers\n\n| Zone | Neighborhoods | Delivery days | Delivery fee |\n|---|---|---|---|\n| 1 | Downtown, Riverside | Monday–Saturday | $15 |\n| 2 | Eastgate, Millbrook | Tuesday, Thursday, Saturday | $25 |\n| 3 | Harlow, Pine Hill | Wednesday, Friday | $35 |\n\nNotes: Orders must be placed by 2:00 P.M. on the day before delivery. Delivery is free for orders of $400 or more (before any discount is applied). New business customers receive 10 percent off their first order. Perishable items such as dairy products, eggs, and fresh produce cannot be returned; however, if an item arrives damaged, report it with a photo within 24 hours to receive a full credit.\n\n用途：參考文件\n\n### E-mail\n\n> From: Lucia Bianchi, Proprietor, Bianchi's Café\n> To: Orders Department, Fernwood Farm Wholesale\n> Date: Monday, May 4\n> Subject: First order\n>\n> Hello,\n>\n> I recently opened a café in Millbrook, and Tom Hart, whose bakery has bought from you for years, suggested that I contact you. I would like to place my first order: 20 dozen eggs, 12 kilograms of butter, and assorted seasonal vegetables. According to your online price list, the total comes to $380. Please deliver the order this Thursday, May 7, as I am hosting a private event at the café that evening.\n>\n> I would also like to discuss setting up a standing weekly order. Could someone from your sales team call me? I am at the café every morning until 11:00.\n>\n> Best regards,\n> Lucia Bianchi\n\n用途：參考文件\n\n### Online Review\n\n> Bianchi's Café on Fernwood Farm Wholesale ★★★★☆ — Posted May 20\n>\n> We have been buying from Fernwood Farm since the beginning of this month. Our first delivery arrived on time on the morning of our event, and the vegetables were wonderfully fresh. One carton of eggs was cracked, but when I sent a photo that afternoon, the company credited our account the same day. My only complaint is that deliveries to our neighborhood are available just three days a week, so I can't get fresh butter on Mondays, when I do most of my baking for the week. I'm also thinking of increasing our regular order so that we no longer have to pay a delivery fee. Mark Osei, the representative who called me after my first order, has been very helpful in setting up our weekly order.\n>\n> — Lucia Bianchi\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Valued Customers\n> From: Harriet Cole, Proprietor, Cole & Daughters Hardware\n> Date: February 2\n> Subject: Our new location\n>\n> For more than forty years, Cole & Daughters Hardware has served the Westbury community from its shop on Market Street. On March 16, we [1] _____ to a larger building at 88 Canal Road, just two blocks from our current store.\n>\n> The new store will have twice the floor space of our current one. [2] _____ We will also have our own parking lot, so finding a space will no longer be a problem.\n>\n> Our Market Street store will close on March 14 so that our staff can move the inventory. [3] _____, our online shop will continue to accept orders, which will be shipped from our warehouse as usual.\n>\n> We are grateful for your [4] _____ over the years and look forward to welcoming you to our new home."
+    },
+    {
+      "title": "⑨ Day 77 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 74、Day 75、Day 76**，並串連 **Day 71–73**，完成第十一週整合與模考 III。\n\n### 複習重點\n- Day 71（詞彙搭配）：warrants a full review、liaise with、in light of、remain in effect、track record、iron out（Part 5 第 1、6、7、8、10、12 題；小考第 3、4 題）\n- Day 72（Part 2）：反問與間接回應（Listening 1 第 2、3 題；小考第 1、2 題）；approved / proved、sample / sampled 是近音陷阱\n- Day 73（同義轉換）：to date → so far（Listening 3 第 1 題）、prize drawing → contest（Listening 2 第 4 題）、suggested that I contact you → recommended by another business owner（Reading 第 2 題）、assorted → various（Reading 第 6 題）\n- Day 74（圖表與意圖）：switch places → 永續材料講座改到 11:30（Listening 2 第 2 題）；I'm flying to the Singapore office tomorrow → 婉拒（Listening 3 第 2 題；小考第 9 題）\n- Day 75（Part 6）：Beginning March 16 還沒到 → will be moving；As a result 前要有原因；In the meantime 填時間空檔；名詞位置用 patronage（Part 6 第 1–4 題；小考第 8 題）\n- Day 76（時間管理）：Reading 第 1、2、6 題是單篇題，第 3、4、5、7、8 題是整合題；小考第 11 題時間預算\n- Reading 計算：$380 未達 $400 → 運費 Zone 2 $25；首訂 9 折 $380 × 0.9 = $342；合計 $367。5 月 7 日（週四）送貨 → 最晚 5 月 6 日（週三）下午 2 點前下單\n\n### 錯題標籤\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `P2`：Part 2 Indirect Response\n- `SOUND`：Sound-alike Trap（近音陷阱）\n- `PARA`：Paraphrase\n- `GRAPH`：Graphic Question\n- `INTENT`：Speaker's Intent\n- `INS`：Sentence Insertion\n- `CONJ`：Conjunctive Adverb\n- `TENSE`：Tense / Timeline\n- `XREF`：Cross-reference\n- `CALC`：Calculation\n- `TIME`：Time Management"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 warrant、liaise with、in light of、in effect、track record、iron out、follow up on、rule out 各造一個與「展覽、訂單、合約」有關的句子。\n- 模考 III 錯題統計：把 Day 71–77 的錯題依標籤計數，列出錯最多的兩類，各寫一句「下次看到…就要…」的提醒。\n- Reading 計算：寫出 $380 × 0.9 = $342、$342 + $25 = $367 的算式；再算出若首訂為 $420 時應付多少（$420 × 0.9 = $378，免運）。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 6 分鐘；在題號旁標記「單」或「整」，並寫出每一題整合題用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看；Part 2 三題聽到題目後 3 秒內說出答案類型（反問／推給別人／直接回答）。\n- Day 77 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 78 採購與供應商評估：整理 quotation、bid、vendor、procurement、specification 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "discretionary",
+      "meaning": "可自由支配的；酌情決定的",
+      "phrase": "a discretionary training budget"
+    },
+    {
+      "id": 2,
+      "word": "liaise",
+      "meaning": "聯絡協調",
+      "phrase": "liaise with the event organizers"
+    },
+    {
+      "id": 3,
+      "word": "mandate",
+      "meaning": "命令；強制規定；授權",
+      "phrase": "a government mandate on packaging"
+    },
+    {
+      "id": 4,
+      "word": "patronage",
+      "meaning": "惠顧；光顧",
+      "phrase": "Thank you for your continued patronage."
+    },
+    {
+      "id": 5,
+      "word": "proprietor",
+      "meaning": "業主；老闆",
+      "phrase": "the proprietor of a small café"
+    },
+    {
+      "id": 6,
+      "word": "unanimously",
+      "meaning": "全體一致地",
+      "phrase": "The board unanimously approved the plan."
+    },
+    {
+      "id": 7,
+      "word": "warrant",
+      "meaning": "使有必要；值得",
+      "phrase": "warrant a full review"
+    },
+    {
+      "id": 8,
+      "word": "disburse",
+      "meaning": "支付；撥款",
+      "phrase": "disburse funds in two installments"
+    },
+    {
+      "id": 9,
+      "word": "jeopardize",
+      "meaning": "危及；損害",
+      "phrase": "jeopardize the project deadline"
+    },
+    {
+      "id": 10,
+      "word": "lucrative",
+      "meaning": "利潤豐厚的",
+      "phrase": "a lucrative contract"
+    },
+    {
+      "id": 11,
+      "word": "meticulous",
+      "meaning": "一絲不苟的；極仔細的",
+      "phrase": "keep meticulous records"
+    },
+    {
+      "id": 12,
+      "word": "wholesale",
+      "meaning": "批發的；批發",
+      "phrase": "wholesale prices for business customers"
+    },
+    {
+      "id": 13,
+      "word": "perishable",
+      "meaning": "易腐壞的",
+      "phrase": "perishable goods such as dairy products"
+    },
+    {
+      "id": 14,
+      "word": "stipend",
+      "meaning": "津貼；固定補助",
+      "phrase": "a monthly travel stipend"
+    },
+    {
+      "id": 15,
+      "word": "exhibit",
+      "meaning": "展示；參展；展品",
+      "phrase": "exhibit at an industry expo"
+    },
+    {
+      "id": 16,
+      "word": "booth",
+      "meaning": "（展覽）攤位",
+      "phrase": "reserve a corner booth"
+    },
+    {
+      "id": 17,
+      "word": "proxy",
+      "meaning": "代理人；代理投票",
+      "phrase": "vote by proxy"
+    },
+    {
+      "id": 18,
+      "word": "dividend",
+      "meaning": "股利；紅利",
+      "phrase": "pay a quarterly dividend"
+    },
+    {
+      "id": 19,
+      "word": "margin",
+      "meaning": "利潤率；差額",
+      "phrase": "a profit margin of 25 percent"
+    },
+    {
+      "id": 20,
+      "word": "kickoff",
+      "meaning": "啟動；開始",
+      "phrase": "the project kickoff meeting"
+    },
+    {
+      "id": 21,
+      "word": "debrief",
+      "meaning": "（事後）匯報；檢討",
+      "phrase": "debrief the team after the expo"
+    },
+    {
+      "id": 22,
+      "word": "track record",
+      "meaning": "過往紀錄；實績",
+      "phrase": "a proven track record"
+    },
+    {
+      "id": 23,
+      "word": "iron out",
+      "meaning": "解決（問題、細節）",
+      "phrase": "iron out the remaining details"
+    },
+    {
+      "id": 24,
+      "word": "run short of",
+      "meaning": "快用完",
+      "phrase": "run short of brochures"
+    },
+    {
+      "id": 25,
+      "word": "wrap up",
+      "meaning": "結束；完成",
+      "phrase": "wrap up the meeting by three"
+    },
+    {
+      "id": 26,
+      "word": "in light of",
+      "meaning": "鑑於；考慮到",
+      "phrase": "in light of recent feedback"
+    },
+    {
+      "id": 27,
+      "word": "to date",
+      "meaning": "迄今；到目前為止",
+      "phrase": "our most successful event to date"
+    },
+    {
+      "id": 28,
+      "word": "in effect",
+      "meaning": "生效中；實施中",
+      "phrase": "The policy remains in effect."
+    },
+    {
+      "id": 29,
+      "word": "rule out",
+      "meaning": "排除（可能性）",
+      "phrase": "rule out the possibility of a delay"
+    },
+    {
+      "id": 30,
+      "word": "follow up on",
+      "meaning": "追蹤；跟進",
+      "phrase": "follow up on a customer inquiry"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Part 2 Quick Responses",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Question 1: Choose the best response.",
+          "options": {
+            "A": "Near the main entrance.",
+            "B": "It was approved unanimously this morning.",
+            "C": "A design firm in Boston.",
+            "D": "Yes, I've proved it."
+          },
+          "answer": "B",
+          "explanation": "Has … been approved? 問「是否已核准」，回答「今早全體一致通過」最直接。Near the main entrance 答地點（聯想 booth），A design firm in Boston 答「誰設計」，Yes, I've proved it 用 proved 混淆 approved（近音陷阱 SOUND）。"
+        },
+        {
+          "id": 2,
+          "prompt": "Question 2: Choose the best response.",
+          "options": {
+            "A": "At the organizers' office.",
+            "B": "Yes, they organized it very well.",
+            "C": "Sometime next week.",
+            "D": "Didn't Ms. Park volunteer at yesterday's meeting?"
+          },
+          "answer": "D",
+          "explanation": "Who 問人，正解用反問「Park 小姐昨天開會時不是自願了嗎？」間接說出人選。At the organizers' office 答地點、Sometime next week 答時間；Yes 不能回答 WH 問句，且 organized 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Question 3: Choose the best response.",
+          "options": {
+            "A": "The run starts at eight.",
+            "B": "Yes, I sampled them.",
+            "C": "More arrived from the warehouse an hour ago.",
+            "D": "In the short term."
+          },
+          "answer": "C",
+          "explanation": "附加問句確認「樣品快用完了吧？」，回答「一小時前倉庫又送來了」＝間接否定，表示不缺。其他選項重複 run、sample、short 的字形或發音，是典型陷阱。（P2 / SOUND）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Expo Seminar Schedule Change",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the purpose of the announcement?",
+          "options": {
+            "A": "To report a change to a schedule",
+            "B": "To introduce a keynote speaker",
+            "C": "To promote a new product line",
+            "D": "To explain a ticket refund policy"
+          },
+          "answer": "A",
+          "explanation": "開頭 Here's an update on today's seminar schedule，接著說明 Hale 的講座與三點場對調 → 報告時程變更。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. What time will the seminar on sustainable furniture materials begin?",
+          "options": {
+            "A": "10:00 A.M.",
+            "B": "11:30 A.M.",
+            "C": "1:30 P.M.",
+            "D": "3:00 P.M."
+          },
+          "answer": "B",
+          "explanation": "Hale 的班機延誤，his talk will switch places with the three o'clock seminar，Nyberg 提前講 → 永續材料講座移到 Hale 原本的 11:30 A.M.。3:00 P.M. 是原時間（計畫變更陷阱 GRAPH）。"
+        },
+        {
+          "id": 3,
+          "prompt": "What are listeners advised to do?",
+          "options": {
+            "A": "Register for seminars online",
+            "B": "Watch the sessions from home",
+            "C": "Bring business cards to the hall",
+            "D": "Arrive before a session begins"
+          },
+          "answer": "D",
+          "explanation": "we recommend arriving at least fifteen minutes before a session begins → 提早到。直播是在 food court 的大螢幕，不是在家看。"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, what can listeners do at the information desk?",
+          "options": {
+            "A": "Pick up a seminar schedule",
+            "B": "Buy a gift certificate",
+            "C": "Enter a contest",
+            "D": "Meet one of the speakers"
+          },
+          "answer": "C",
+          "explanation": "stop by the information desk to enter our prize drawing → 改寫為 Enter a contest（同義轉換 PARA）。gift certificate 是獎品，不是在服務台購買。"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Debriefing After a Trade Expo",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What does the man say about the expo?",
+          "options": {
+            "A": "It attracted fewer visitors than expected.",
+            "B": "It was held in a new location.",
+            "C": "It will be shortened next year.",
+            "D": "It was the company's most successful one so far."
+          },
+          "answer": "D",
+          "explanation": "原文 our most successful one to date → to date = so far（PARA）。他還提到收集近 400 個聯絡人。"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does Rita say, \"I'm flying to the Singapore office tomorrow morning\"?",
+          "options": {
+            "A": "To indicate that she cannot take on a task",
+            "B": "To ask for help booking a flight",
+            "C": "To suggest meeting a client in Singapore",
+            "D": "To explain why she missed the expo"
+          },
+          "answer": "A",
+          "explanation": "前一句男子請她 follow up on that inquiry this week，她回答明天要飛新加坡 → 婉拒；Joan 接著說 I can take it 也證明這點。（INTENT：回推前一句）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does Joan offer to do?",
+          "options": {
+            "A": "Design a larger booth",
+            "B": "Forward some contact details",
+            "C": "Contact a potential client",
+            "D": "Book a flight for Rita"
+          },
+          "answer": "C",
+          "explanation": "Joan 說 I can take it. I've worked with hotel buyers before → 接手聯絡飯店集團這個潛在客戶。forward contact details 是她請 Rita 做的事。"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the man most likely do this afternoon?",
+          "options": {
+            "A": "Call the hotel chain",
+            "B": "Request approval for a payment",
+            "C": "Cancel a reservation",
+            "D": "Visit the organizers' office"
+          },
+          "answer": "B",
+          "explanation": "最後一句 I'll ask finance to approve the deposit this afternoon → 請財務核准訂金＝付款核准。下一步題答案多在最後兩句。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Delivery Information, E-mail, and Online Review",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated about Fernwood Farm Wholesale?",
+          "options": {
+            "A": "It delivers to all neighborhoods daily.",
+            "B": "It accepts returns of perishable items.",
+            "C": "It offers a discount to new business customers.",
+            "D": "It charges the same delivery fee in every zone."
+          },
+          "answer": "C",
+          "explanation": "Notes：New business customers receive 10 percent off their first order。Zone 3 只有週三、週五送貨；perishable items cannot be returned；運費 $15–$35 不同。單篇題，只讀 Web Page。"
+        },
+        {
+          "id": 2,
+          "prompt": "How did Ms. Bianchi learn about Fernwood Farm Wholesale?",
+          "options": {
+            "A": "It was recommended by another business owner.",
+            "B": "She saw an advertisement at an expo.",
+            "C": "She found it in an online review.",
+            "D": "A sales representative visited her café."
+          },
+          "answer": "A",
+          "explanation": "Email：Tom Hart, whose bakery has bought from you for years, suggested that I contact you → 另一位老闆推薦（PARA）。Mark Osei 是在她首訂之後才打電話給她。"
+        },
+        {
+          "id": 3,
+          "prompt": "How much did Ms. Bianchi most likely pay for her first order?",
+          "options": {
+            "A": "$342",
+            "B": "$380",
+            "C": "$405",
+            "D": "$367"
+          },
+          "answer": "D",
+          "explanation": "整合三步：①Email 訂單 $380，未達 $400 免運門檻（且以折扣前計算）②Millbrook 屬 Zone 2，運費 $25 ③新客首訂 9 折：$380 × 0.9 = $342；$342 + $25 = $367。$342 忘了運費，$405 忘了折扣。（CALC / XREF）"
+        },
+        {
+          "id": 4,
+          "prompt": "By what time did Ms. Bianchi need to place her order to receive the delivery she requested?",
+          "options": {
+            "A": "2:00 P.M. on Wednesday, May 6",
+            "B": "11:00 A.M. on Thursday, May 7",
+            "C": "2:00 P.M. on Monday, May 4",
+            "D": "2:00 P.M. on Tuesday, May 5"
+          },
+          "answer": "A",
+          "explanation": "她要 Thursday, May 7 送貨；規則 Orders must be placed by 2:00 P.M. on the day before delivery → 5 月 6 日（週三）下午 2 點前。11:00 是她每天早上在店裡的時間。（XREF / NOTE）"
+        },
+        {
+          "id": 5,
+          "prompt": "What is suggested about the cracked eggs?",
+          "options": {
+            "A": "They were replaced in the next delivery.",
+            "B": "They were reported within the required time.",
+            "C": "They could not be credited because they are perishable.",
+            "D": "They were delivered to the wrong café."
+          },
+          "answer": "B",
+          "explanation": "評論：sent a photo that afternoon（送貨當天上午到貨）→ 在 24 小時內附照片回報 → Web Page 規定可獲 full credit，所以當天就入帳。易腐品「不能退貨」但「損壞可抵帳」，別被 cannot be returned 誤導。（XREF / NOTE）"
+        },
+        {
+          "id": 6,
+          "prompt": "In the e-mail, the word \"assorted\" in paragraph 1, is closest in meaning to",
+          "options": {
+            "A": "expensive",
+            "B": "sorted",
+            "C": "organic",
+            "D": "various"
+          },
+          "answer": "D",
+          "explanation": "assorted seasonal vegetables = 各式各樣的當季蔬菜 → various。sorted（分類過的）是字形陷阱。（VOC）"
+        },
+        {
+          "id": 7,
+          "prompt": "On which day of the week could Ms. Bianchi receive a delivery?",
+          "options": {
+            "A": "Monday",
+            "B": "Wednesday",
+            "C": "Saturday",
+            "D": "Friday"
+          },
+          "answer": "C",
+          "explanation": "Email：咖啡館在 Millbrook → Web Page 是 Zone 2，只在 Tuesday, Thursday, Saturday 送貨；評論也說 just three days a week, can't get fresh butter on Mondays。週三、週五是 Zone 3。（XREF / TABLE）"
+        },
+        {
+          "id": 8,
+          "prompt": "What is suggested about Mark Osei?",
+          "options": {
+            "A": "He responded to a request Ms. Bianchi made in her e-mail.",
+            "B": "He owns a bakery in Millbrook.",
+            "C": "He delivered the first order to the café.",
+            "D": "He wrote a review of Bianchi's Café."
+          },
+          "answer": "A",
+          "explanation": "Email：Could someone from your sales team call me? → 評論：Mark Osei, the representative who called me after my first order → 他就是回應這個請求的業務。擁有麵包店的是 Tom Hart。（XREF）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The sharp rise in customer complaints _____ a full review of our delivery procedures.",
+          "options": {
+            "A": "warrants",
+            "B": "insists",
+            "C": "complies",
+            "D": "qualifies"
+          },
+          "answer": "A",
+          "explanation": "warrant + 名詞 = 使…有必要。insist 要接 on、comply 要接 with、qualify for，都不能直接接受詞 a review。（COLL）"
+        },
+        {
+          "id": 2,
+          "prompt": "Ms. Okafor keeps _____ records of every client meeting, which makes her reports exceptionally reliable.",
+          "options": {
+            "A": "meticulously",
+            "B": "meticulousness",
+            "C": "meticulous",
+            "D": "more meticulously"
+          },
+          "answer": "C",
+          "explanation": "空格在動詞 keeps 的受詞 records 前，修飾名詞要用形容詞 meticulous。副詞不能修飾名詞。（WF）"
+        },
+        {
+          "id": 3,
+          "prompt": "The board voted _____ to approve the merger, with all nine directors in favor.",
+          "options": {
+            "A": "unanimous",
+            "B": "unanimously",
+            "C": "unanimity",
+            "D": "unanimousness"
+          },
+          "answer": "B",
+          "explanation": "修飾動詞 voted 用副詞 unanimously（全體一致地）。後面 all nine directors in favor 是語意線索。（WF）"
+        },
+        {
+          "id": 4,
+          "prompt": "Funds for the community garden project will be _____ to the selected applicants in two installments.",
+          "options": {
+            "A": "dispersed",
+            "B": "dismissed",
+            "C": "displaced",
+            "D": "disbursed"
+          },
+          "answer": "D",
+          "explanation": "disburse funds = 撥付款項，與 in two installments（分兩期）搭配。disperse（驅散）、dismiss（解散；駁回）、displace（取代；迫使離開）都是字形相近的陷阱。（COLL）"
+        },
+        {
+          "id": 5,
+          "prompt": "Delays at the port could _____ our ability to restock the shelves before the holiday season.",
+          "options": {
+            "A": "jeopardize",
+            "B": "anticipate",
+            "C": "accommodate",
+            "D": "reinforce"
+          },
+          "answer": "A",
+          "explanation": "港口延誤「危及」補貨能力 → jeopardize。anticipate（預期）、accommodate（容納）、reinforce（加強）語意不符。"
+        },
+        {
+          "id": 6,
+          "prompt": "_____ the recent increase in shipping costs, the company has decided to raise its prices by 4 percent.",
+          "options": {
+            "A": "Even though",
+            "B": "Provided that",
+            "C": "As long as",
+            "D": "In light of"
+          },
+          "answer": "D",
+          "explanation": "空格後是名詞片語 the recent increase…，要用介系詞片語 In light of（鑑於）。Even though、Provided that、As long as 都是連接詞，後面要接子句。"
+        },
+        {
+          "id": 7,
+          "prompt": "The policy requiring all visitors to sign in at the front desk remains in _____ until further notice.",
+          "options": {
+            "A": "affect",
+            "B": "effect",
+            "C": "effective",
+            "D": "effectively"
+          },
+          "answer": "B",
+          "explanation": "remain in effect = 持續有效（固定搭配）。affect 是動詞，effective 是形容詞，in 後面要名詞。（COLL / WF）"
+        },
+        {
+          "id": 8,
+          "prompt": "Mr. Delgado was chosen to lead the project because of his excellent _____ record in managing overseas suppliers.",
+          "options": {
+            "A": "trace",
+            "B": "trail",
+            "C": "track",
+            "D": "trend"
+          },
+          "answer": "C",
+          "explanation": "track record = 過往實績（固定搭配）。trace（痕跡）、trail（小徑）、trend（趨勢）都不能和 record 組合。（COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Because the dairy products are _____, they must be stored in a refrigerated area immediately upon arrival.",
+          "options": {
+            "A": "perishable",
+            "B": "persistent",
+            "C": "permissible",
+            "D": "periodic"
+          },
+          "answer": "A",
+          "explanation": "需要冷藏的乳製品是 perishable（易腐壞的）。persistent（持續的）、permissible（允許的）、periodic（定期的）字首相近但語意不符。"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Hwang asked whether the remaining issues with the contract could be _____ out before Friday's signing.",
+          "options": {
+            "A": "carried",
+            "B": "handed",
+            "C": "turned",
+            "D": "ironed"
+          },
+          "answer": "D",
+          "explanation": "iron out issues = 解決問題。carry out（執行）、hand out（分發）、turn out（結果是）都不能接 issues 表示解決。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "Not until the quarterly figures were released _____ the true extent of the losses.",
+          "options": {
+            "A": "investors realized",
+            "B": "did investors realize",
+            "C": "investors did realize",
+            "D": "realized investors"
+          },
+          "answer": "B",
+          "explanation": "Not until … 放句首，主要子句要倒裝：did + 主詞 + 原形動詞 → did investors realize。（G：倒裝）"
+        },
+        {
+          "id": 12,
+          "prompt": "The marketing team will _____ with the design agency to make sure the new logo is delivered on time.",
+          "options": {
+            "A": "contact",
+            "B": "inform",
+            "C": "liaise",
+            "D": "notify"
+          },
+          "answer": "C",
+          "explanation": "liaise with = 與…聯絡協調。contact、inform、notify 都是及物動詞，直接接受詞，不加 with。（COLL）"
+        },
+        {
+          "id": 13,
+          "prompt": "Employees may use their _____ budget for any job-related training course without prior approval from a manager.",
+          "options": {
+            "A": "discretionary",
+            "B": "discreet",
+            "C": "discrete",
+            "D": "discretion"
+          },
+          "answer": "A",
+          "explanation": "without prior approval（不需事先核准）→ 可自行決定使用的預算 discretionary budget。discreet（謹慎的）、discrete（分開的）是易混字，discretion 是名詞。（WF / VOC）"
+        },
+        {
+          "id": 14,
+          "prompt": "The hotel chain's contract proved so _____ that the firm hired twelve additional employees to fulfill it.",
+          "options": {
+            "A": "luxurious",
+            "B": "lucid",
+            "C": "lavish",
+            "D": "lucrative"
+          },
+          "answer": "D",
+          "explanation": "合約利潤高，才會多雇 12 人 → lucrative（利潤豐厚的）。luxurious（奢華的）、lucid（清晰的）、lavish（揮霍的）不符。（VOC）"
+        },
+        {
+          "id": 15,
+          "prompt": "Had the shipment arrived on schedule, we _____ the store's grand opening by a week.",
+          "options": {
+            "A": "did not postpone",
+            "B": "would not have postponed",
+            "C": "will not postpone",
+            "D": "had not postponed"
+          },
+          "answer": "B",
+          "explanation": "Had the shipment arrived = If the shipment had arrived（與過去事實相反的倒裝假設），主要子句用 would (not) have + p.p.。（G：假設語氣）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "moved",
+            "B": "have moved",
+            "C": "will be moving",
+            "D": "had moved"
+          },
+          "answer": "C",
+          "explanation": "Email 日期是 February 2，搬遷在 March 16，還沒發生 → 未來式 will be moving。過去式與完成式都表示已發生。（TENSE）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "Unfortunately, the new store will be smaller than the old one.",
+            "B": "The parking lot was repaved last summer.",
+            "C": "Market Street has been one of the busiest streets in town.",
+            "D": "As a result, we will be able to carry a much wider range of garden and lighting products."
+          },
+          "answer": "D",
+          "explanation": "前一句說新店面積加倍，As a result 接「因此能進更多貨」，前承後啟；下一句 We will also have… 繼續列優點。Unfortunately… smaller 與前句矛盾；The parking lot 在下一句才出現，指涉不明；Market Street 那句離題。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "In the meantime",
+            "B": "Conversely",
+            "C": "Consequently",
+            "D": "Otherwise"
+          },
+          "answer": "A",
+          "explanation": "舊店 3/14 關、新店 3/16 開，中間的空檔網路商店照常營業 → In the meantime（在此期間）。Conversely（相反地）、Consequently（因此）、Otherwise（否則）邏輯不合。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "patrons",
+            "B": "patronage",
+            "C": "patronize",
+            "D": "patronized"
+          },
+          "answer": "B",
+          "explanation": "your 後要名詞，且「感謝您多年的惠顧」用 patronage。patrons 是「顧客們」，your patrons 指「您的顧客」語意不對；patronize 是動詞。（WF）"
+        }
+      ]
+    },
+    {
+      "id": "day-77-quiz",
+      "title": "Day 77 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Shouldn't we book the corner booth before the early rate ends?\"",
+          "options": {
+            "A": "Yes, it's in the corner.",
+            "B": "Finance is approving the deposit today.",
+            "C": "The book ends on page forty.",
+            "D": "At the early session."
+          },
+          "answer": "B",
+          "explanation": "否定疑問句是在提議「是不是該趕快訂」，回答「財務今天就核准訂金」＝已在處理。其他選項重複 corner、book、early 的字。（P2 / SOUND）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Where are the extra brochures?\"",
+          "options": {
+            "A": "Yes, extra large.",
+            "B": "Since last Tuesday.",
+            "C": "They describe our lighting products.",
+            "D": "Didn't you hear that we ran out yesterday?"
+          },
+          "answer": "D",
+          "explanation": "Where 問地點，正解用反問說明「昨天就發完了」。Yes 不能回答 WH 問句，Since last Tuesday 答時間，最後一個答「內容」。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Ms. Ito asked her assistant to follow _____ on the client's inquiry by the end of the week.",
+          "options": {
+            "A": "up",
+            "B": "out",
+            "C": "off",
+            "D": "over"
+          },
+          "answer": "A",
+          "explanation": "follow up on = 追蹤、跟進。follow out / off / over 都不是表示跟進的片語。（COLL）"
+        },
+        {
+          "id": 4,
+          "prompt": "We have _____ out the possibility of moving the event outdoors because of the forecast.",
+          "options": {
+            "A": "driven",
+            "B": "fallen",
+            "C": "ruled",
+            "D": "cut"
+          },
+          "answer": "C",
+          "explanation": "rule out the possibility = 排除可能性（固定搭配）。drive out（驅逐）、fall out（爭吵）、cut out（刪去；停止）不搭 possibility。（COLL）"
+        },
+        {
+          "id": 5,
+          "prompt": "Shareholders who cannot attend the annual meeting may vote by _____.",
+          "options": {
+            "A": "proximity",
+            "B": "proximate",
+            "C": "approximation",
+            "D": "proxy"
+          },
+          "answer": "D",
+          "explanation": "vote by proxy = 委託代理投票。proximity（接近）、approximation（近似值）意思不對，proximate 是形容詞。（VOC / WF）"
+        },
+        {
+          "id": 6,
+          "prompt": "The company will pay a quarterly _____ of $0.45 per share to its shareholders.",
+          "options": {
+            "A": "divide",
+            "B": "dividend",
+            "C": "division",
+            "D": "dividing"
+          },
+          "answer": "B",
+          "explanation": "to its shareholders、per share → 股利 dividend。division 是「部門；分割」，divide、dividing 是動詞形式。（VOC）"
+        },
+        {
+          "id": 7,
+          "prompt": "In a triple-passage set, a question asks, \"How much did Ms. Bianchi most likely pay?\" What is the best strategy?",
+          "options": {
+            "A": "Combine the price rules in one document with the order details in another.",
+            "B": "Read only the online review.",
+            "C": "Skip the question because it involves calculation.",
+            "D": "Choose the largest amount mentioned in the e-mail."
+          },
+          "answer": "A",
+          "explanation": "問金額＋most likely → 整合題：規則（Web Page 的折扣、運費門檻）＋事實（Email 的金額與地區）。只讀一篇或直接選最大數字都會錯。（今日規則 5／XREF）"
+        },
+        {
+          "id": 8,
+          "prompt": "In Part 6, a blank is followed by the sentence \"As a result, customers will no longer have to wait in long lines.\" Which sentence best fits the blank?",
+          "options": {
+            "A": "Our store first opened in 1998.",
+            "B": "Lines are expected to grow longer this year.",
+            "C": "We have installed six self-service checkout machines.",
+            "D": "These machines were sold last year."
+          },
+          "answer": "C",
+          "explanation": "As a result 前面要放「原因」：裝了 6 台自助結帳機 → 不必排長隊。開店年份離題；排隊變長與結果矛盾；These machines 前面沒提過機器，指涉不明。（INS）"
+        },
+        {
+          "id": 9,
+          "prompt": "In a meeting, a man asks, \"Can you lead tomorrow's kickoff meeting?\" and the woman replies, \"I'll be at the client's site all day.\" What does the woman mean?",
+          "options": {
+            "A": "She will meet the client tomorrow morning only.",
+            "B": "She wants to hold the meeting at the client's site.",
+            "C": "She has already prepared for the meeting.",
+            "D": "She is unable to lead the meeting."
+          },
+          "answer": "D",
+          "explanation": "被指派任務時回答「我明天整天都在客戶那裡」＝婉拒。意圖題回推前一句，與 Listening 3 Rita 的回答同一模式。（INTENT）"
+        },
+        {
+          "id": 10,
+          "prompt": "A café's first order totals $420. New customers receive 10 percent off their first order, and a $25 delivery fee applies only to orders under $400 before discounts. How much does the café pay?",
+          "options": {
+            "A": "$378",
+            "B": "$403",
+            "C": "$420",
+            "D": "$445"
+          },
+          "answer": "A",
+          "explanation": "$420 ≥ $400（折扣前計算）→ 免運；$420 × 0.9 = $378。$403 是誤加運費，$445 是忘了折扣又加運費。（CALC / NOTE）"
+        },
+        {
+          "id": 11,
+          "prompt": "In the Reading section, a test taker finishes Part 5 and Part 6 in 20 minutes and spends 5 minutes on each of the three triple-passage sets. How much time is left for the single and double passages?",
+          "options": {
+            "A": "35 minutes",
+            "B": "42 minutes",
+            "C": "55 minutes",
+            "D": "40 minutes"
+          },
+          "answer": "D",
+          "explanation": "75 − 20 − 3 × 5 = 40 分鐘。若 Part 5＋6 用了 20 分鐘（比預算的 18 分鐘多 2 分），單篇與雙篇就只剩 40 分鐘，要在下一組追回。（TIME）"
+        },
+        {
+          "id": 12,
+          "prompt": "A product costs $60 to make and sells for $80. What is its profit margin as a percentage of the selling price?",
+          "options": {
+            "A": "20 percent",
+            "B": "33 percent",
+            "C": "25 percent",
+            "D": "75 percent"
+          },
+          "answer": "C",
+          "explanation": "利潤 $80 − $60 = $20；以售價計算 $20 ÷ $80 = 25%。33% 是以成本 $60 計算（加成率），不是題目問的。（CALC）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "第十一週整合＋模考 III：Part 5 先看搭配（warrant + 名詞、liaise with、in light of + 名詞、remain in effect、track record、iron out）；Part 2 正解常是反問、推給別人或間接否定，Yes 回答 WH 問句與近音字（approved / proved）都是陷阱；同義轉換 to date → so far、prize drawing → contest；圖表題看另一欄與變更（switch places → 永續材料講座 11:30），意圖題回推前一句（被指派任務時說要出差＝婉拒）；Part 6 前承後啟（As a result 前要原因、In the meantime 填時間空檔）。計算：$380 未達 $400 免運門檻，Zone 2 運費 $25，首訂 9 折 $342，合計 $367；5 月 7 日送貨需 5 月 6 日下午 2 點前下單；利潤率以售價計算 $20 ÷ $80 = 25%。",
+  "nextDay": "採購與供應商評估"
+}
