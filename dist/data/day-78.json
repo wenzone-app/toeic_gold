@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 78,
+  "title": "採購與供應商評估",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 78 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 78 學習概覽",
+      "markdown": "- 主題週第一天：採購與供應商評估。TOEIC 常考的情境是「比較報價 → 依規格與期限淘汰 → 選定廠商 → 發出採購單 → 交貨延誤」，Part 3/4 與 Part 7 都會出現\n- 文法：主詞動詞一致與數量詞（each / every、a number of / the number of、neither…nor、as well as、時間與金額當單數），Part 5 幾乎每份考卷都有 1–2 題\n- Listening：比較兩家辦公椅報價、供應商評分卡說明會、零件延期交貨的電話；Reading：報價邀請公告＋報價彙整表＋採購建議 Email，含規格淘汰與預付折扣計算\n- Part 7 整合題延續 Day 76 方法：公告給「規則」、表格給「事實」、Email 給「決定」，先掃規格、截止日與金額門檻\n- 30 個採購高頻字：procurement、vendor、quotation、bid、specification、lead time、purchase order、backorder、be subject to、in accordance with\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| procurement | 採購（作業） | the procurement department |\n| vendor | 供應商；賣方 | an approved vendor list |\n| quotation | 報價（單） | request a quotation from three suppliers |\n| bid | 投標；出價 | submit a bid for the cleaning contract |\n| specification | 規格；規格說明 | meet the technical specifications |\n| tender | 招標；投標 | invite tenders for office renovation |\n| purchase order | 採購單 | issue a purchase order |\n| lead time | 前置時間；交貨所需時間 | a lead time of three weeks |\n| bulk | 大量；大批的 | buy paper in bulk / a bulk discount |\n| minimum order quantity | 最低訂購量 | a minimum order quantity of 500 units |\n| unit price | 單價 | a unit price of $9.40 |\n| shortlist | 列入候選名單；候選名單 | shortlist three suppliers |\n| criteria | 標準（criterion 的複數） | The evaluation criteria are listed below. |\n| weigh | 權衡；考量 | weigh cost against quality |\n| reliability | 可靠性 | supplier reliability |\n| compliance | 遵循；合規 | compliance with safety standards |\n| audit | 稽核；查核 | conduct an on-site audit |\n| defect rate | 不良率 | keep the defect rate below 1 percent |\n| negotiate | 協商；談判 | negotiate better payment terms |\n| payment terms | 付款條件 | payment terms of 30 days |\n| upfront | 預先（付款）；事先的 | a 5 percent discount for orders paid upfront |\n| consolidate | 整併；合併 | consolidate orders with a single supplier |\n| sole | 唯一的；獨家的 | the sole supplier of this component |\n| backorder | 延期交貨（的訂單） | The item is currently on backorder. |\n| inventory | 庫存；存貨 | keep inventory levels low |\n| cost-effective | 符合成本效益的 | a cost-effective alternative |\n| at no extra cost | 不另收費 | Assembly is included at no extra cost. |\n| be subject to | 以…為準；受…約束 | Prices are subject to change without notice. |\n| in accordance with | 依照；根據 | in accordance with the contract |\n| on a trial basis | 以試用方式 | place an order on a trial basis |"
+    },
+    {
+      "title": "② 今日文法｜主詞動詞一致與數量詞",
+      "markdown": "主題：**主詞動詞一致與數量詞：each / every 單數、a number of vs. the number of、就近原則、插入語不算主詞、時間金額與不規則複數**\n\n### 規則 1｜each、every、either、neither 接單數動詞\n\nEach / Every + 單數名詞，或 Each of / Either of / Neither of + the 複數名詞，真正主詞都是 each / either / neither，動詞用單數。Every A and B 也視為逐一看待，用單數。\n\n> Each of the shortlisted vendors **was** asked to revise its quotation.\n\n### 規則 2｜a number of 複數，the number of 單數\n\na number of + 複數名詞 = many，動詞用複數；the number of + 複數名詞 = …的數量，主詞是 number，動詞用單數。同理：a variety of / a range of 多半接複數動詞，the variety / the range 接單數。\n\n> A number of suppliers **have** responded, but the number of valid bids **is** still small.\n\n### 規則 3｜修飾語與插入語不改變主詞\n\n介系詞片語（of…、for…）、關係子句、分詞片語，以及 as well as / along with / together with / in addition to 引導的插入語，都不影響動詞。先把它們刪掉，再找真正的主詞。\n\n> The quality of the samples, as well as the price, **explains** our choice.\n\n### 規則 4｜either…or、neither…nor、not only…but also 用就近原則\n\n動詞跟最靠近的那個主詞一致；but 也一樣。考題常把複數放在後面，讓只看前面的人選錯。\n\n> Neither the director nor the analysts **have** approved the order.\n\n### 規則 5｜時間、金額、距離當整體用單數；criteria、data 是複數\n\nThree weeks / $40,000 / Five kilometers 指一個總量時用單數動詞。不規則複數：criterion → criteria、phenomenon → phenomena，criteria 一定接複數動詞；不可數的 equipment、merchandise、information 接單數。\n\n> Three weeks **is** the standard lead time. / The evaluation criteria **are** listed below."
+    },
+    {
+      "title": "03 Listening｜Comparing Two Quotations",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Daniel, I've just received the second quotation for the new desk chairs for the call center. Do you have a minute to go over it? Man: Sure. How does it compare with the one from Brightline Furniture? Woman: Well, Ostrander Office Supply's unit price is about ten dollars higher, but they include assembly at no extra cost. Brightline charges separately for that. Man: And how long would delivery take? We need the chairs before the new staff start on March third. Woman: Ostrander can deliver in two weeks. Brightline's lead time is five weeks. Man: Then Brightline's out, no matter how low its price is. Woman: That's what I thought. Before I issue a purchase order, though, I'd like to see one of Ostrander's chairs in person. Man: Good idea. Ask them whether they can send a sample to the office this week."
+    },
+    {
+      "title": "04 Listening｜Introducing the Supplier Scorecard",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good afternoon, everyone. As most of you know, our procurement team has been reviewing how we choose and monitor suppliers. Last year, nearly a quarter of our late shipments to customers were caused by just two vendors, and we didn't notice the pattern until the annual review in December. So, starting next month, every supplier will be rated each quarter on a scorecard. The scorecard has four criteria: on-time delivery, defect rate, price, and responsiveness. On-time delivery counts for forty percent of the total score, since that's what our customers care about most. The other three criteria count for twenty percent each. Any supplier that scores below seventy for two quarters in a row will be placed on a review list, and we'll begin looking for alternatives. Now, I know many of you work closely with these suppliers every day, and your experience matters. I'll be sending out a short online form this Friday, and I'd appreciate it if you'd tell us which suppliers you'd recommend keeping and why. The results will be shared at the next department meeting."
+    },
+    {
+      "title": "05 Listening｜A Backordered Component",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Hello, this is Ken Morita from the purchasing department at Halvorsen Appliances. I'm calling about our order of twelve hundred motor units, purchase order 4471. Our system shows that the delivery date has been pushed back. Woman: Yes, Mr. Morita, I'm sorry about that. A fire at one of our parts suppliers has put the motor units on backorder. We now expect to ship them on June twentieth instead of June sixth. Man: That's going to be a problem. Our production line needs at least five hundred units by June tenth, or we'll have to stop assembly. Woman: I understand. We do have four hundred units in stock at our Dayton warehouse. I could ship those to you tomorrow by express freight, and we'd cover the extra shipping charge. Man: That would help, though we'd still be a hundred short. Woman: Let me check with our Memphis facility. They may have the rest. I'll call you back within the hour. Man: Thanks. Meanwhile, I'll let our production manager know."
+    },
+    {
+      "title": "⑥ Reading｜Notice, Quotation Summary, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：先看 8 題、標出單篇題與整合題，再掃公告的規格、期限與金額門檻，然後到報價表逐列比對，最後看 Email 的決定。\n\n### Notice\n\n> **Lindqvist Hotels — Request for Quotations: Guest Room Towels**\n>\n> Lindqvist Hotels invites quotations for 4,000 bath towels for its six properties in the northern region. Towels must be 100 percent cotton, white, and have a minimum weight of 600 grams per square meter (gsm). All towels must be delivered to our central warehouse no later than September 15.\n>\n> Quotations are due by August 1. Evaluation: price 50 percent, quality 30 percent, delivery 20 percent. Vendors that have not previously supplied Lindqvist Hotels must include two business references. Orders totaling more than $40,000 require approval from the regional director.\n\n用途：參考文件\n\n### Quotation Summary\n\nPrepared by Ruth Okafor, Procurement Analyst — August 3\n\n| Vendor | Unit price | Towel weight | Delivery date | Notes |\n|---|---|---|---|---|\n| Arden Textiles | $9.80 | 650 gsm | September 10 | Current supplier |\n| Bellmont Mills | $8.90 | 550 gsm | September 5 | New vendor |\n| Corvana Linen | $9.40 | 620 gsm | September 12 | New vendor; 5% discount on orders paid upfront |\n| Delmar Supply | $10.50 | 700 gsm | September 20 | Current supplier |\n\n用途：參考文件\n\n### E-mail\n\n> From: Ruth Okafor\n> To: Martin Feld\n> Date: August 4\n> Subject: Towel quotations\n>\n> Dear Mr. Feld,\n>\n> Of the four quotations we received, one does not meet our specifications and another could not meet our deadline, so I have excluded both. Of the remaining two, I recommend Corvana Linen. Even without its discount, Corvana's price is lower than our current supplier's, and the sample towels it sent were comparable in quality. If we pay upfront, the total comes to $35,720.\n>\n> Because Corvana has not worked with us before, I contacted the two references it provided — Westbrook Resorts and the Halden Inn — and both reported excellent service. As the order is below the amount that requires your approval, I will issue the purchase order on Friday unless you have any concerns. I would also suggest that we treat this first order as a trial: if it goes well, we could consider Corvana for our bed sheet contract in the spring.\n>\n> Best regards,\n> Ruth Okafor\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Department Heads\n> From: Hector Alvarez, Procurement Director\n> Date: January 12\n> Subject: Changes to purchasing procedures\n>\n> Beginning February 1, all purchases over $5,000 [1] _____ through the new online procurement portal. Requests submitted by e-mail or on paper forms will no longer be accepted.\n>\n> The portal will automatically send each request to the appropriate manager for approval. [2] _____ This should shorten the approval process from about a week to two or three days.\n>\n> In addition, departments will now be required to obtain at least three quotations for any purchase over $20,000. [3] _____, purchases from a sole supplier may be exempt if a justification form is attached.\n>\n> Training sessions on the portal will be held next week. Please make sure that every staff member responsible for ordering [4] _____ one of the sessions."
+    },
+    {
+      "title": "⑨ Day 78 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 75、Day 76、Day 77**，並把題型集訓週的方法用在新主題「採購」上。\n\n### 複習重點\n- Day 75（Part 6 篇章邏輯）：Part 6 第 2 題用下一句的 This 回推前一句的內容；第 3 題 However 引出例外；小考第 7 題 Consequently\n- Day 76（三篇時間管理）：Reading 第 1、2、5 題是單篇題，第 3、4、6、7、8 題是整合題；公告的附註（600 gsm、September 15、$40,000）就是整合題答案；小考第 8 題 90 秒停損\n- Day 77（模考 III）：Part 2 間接回應與重複字陷阱（小考第 1、11 題）；說話者意圖題 though 的轉折（小考第 9 題）\n- 今日規則 1（each / every）：Part 5 第 1 題；小考第 3 題；Part 6 第 4 題\n- 今日規則 2（a number of / the number of）：Part 5 第 2、3 題\n- 今日規則 3、4（插入語、就近原則）：Part 5 第 4、10 題；小考第 2 題\n- 今日規則 5（時間當單數、criteria 複數）：Part 5 第 13 題；小考第 10 題\n- Reading 計算：Arden 4,000 × $9.80 = $39,200；Corvana 4,000 × $9.40 = $37,600，預付 5% 折扣 $1,880 → $35,720；差額 $3,480；$35,720 < $40,000 → 不需區域總監核准\n\n### 錯題標籤\n- `SVA`：Subject-Verb Agreement（主詞動詞一致）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `VOICE`：Active / Passive Voice\n- `CONJ`：Conjunction / Conjunctive Adverb\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 quotation、lead time、purchase order、backorder、be subject to、in accordance with、on a trial basis、at no extra cost 各造一個與「採購、交貨、合約」有關的句子。\n- 主詞動詞一致：自己寫 5 個句子，各用 Each of the…、A number of…、The number of…、Neither…nor…、…as well as…，並把真正的主詞圈起來。\n- Reading 計算：寫出 4,000 × $9.40 = $37,600、× 5% = $1,880、$37,600 − $1,880 = $35,720、$39,200 − $35,720 = $3,480 的算式；再算出若 Arden 也給 5% 預付折扣時兩家的差額（$37,240 − $35,720 = $1,520）。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，並寫出每一題整合題用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 but、though、instead、unfortunately 時停下來說出情況怎麼改變。\n- Day 78 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 79 專案管理與延誤處理：整理 milestone、deliverable、behind schedule、contingency、push back 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "procurement",
+      "meaning": "採購（作業）",
+      "phrase": "the procurement department"
+    },
+    {
+      "id": 2,
+      "word": "vendor",
+      "meaning": "供應商；賣方",
+      "phrase": "an approved vendor list"
+    },
+    {
+      "id": 3,
+      "word": "quotation",
+      "meaning": "報價（單）",
+      "phrase": "request a quotation from three suppliers"
+    },
+    {
+      "id": 4,
+      "word": "bid",
+      "meaning": "投標；出價",
+      "phrase": "submit a bid for the cleaning contract"
+    },
+    {
+      "id": 5,
+      "word": "specification",
+      "meaning": "規格；規格說明",
+      "phrase": "meet the technical specifications"
+    },
+    {
+      "id": 6,
+      "word": "tender",
+      "meaning": "招標；投標",
+      "phrase": "invite tenders for office renovation"
+    },
+    {
+      "id": 7,
+      "word": "purchase order",
+      "meaning": "採購單",
+      "phrase": "issue a purchase order"
+    },
+    {
+      "id": 8,
+      "word": "lead time",
+      "meaning": "前置時間；交貨所需時間",
+      "phrase": "a lead time of three weeks"
+    },
+    {
+      "id": 9,
+      "word": "bulk",
+      "meaning": "大量；大批的",
+      "phrase": "buy paper in bulk / a bulk discount"
+    },
+    {
+      "id": 10,
+      "word": "minimum order quantity",
+      "meaning": "最低訂購量",
+      "phrase": "a minimum order quantity of 500 units"
+    },
+    {
+      "id": 11,
+      "word": "unit price",
+      "meaning": "單價",
+      "phrase": "a unit price of $9.40"
+    },
+    {
+      "id": 12,
+      "word": "shortlist",
+      "meaning": "列入候選名單；候選名單",
+      "phrase": "shortlist three suppliers"
+    },
+    {
+      "id": 13,
+      "word": "criteria",
+      "meaning": "標準（criterion 的複數）",
+      "phrase": "The evaluation criteria are listed below."
+    },
+    {
+      "id": 14,
+      "word": "weigh",
+      "meaning": "權衡；考量",
+      "phrase": "weigh cost against quality"
+    },
+    {
+      "id": 15,
+      "word": "reliability",
+      "meaning": "可靠性",
+      "phrase": "supplier reliability"
+    },
+    {
+      "id": 16,
+      "word": "compliance",
+      "meaning": "遵循；合規",
+      "phrase": "compliance with safety standards"
+    },
+    {
+      "id": 17,
+      "word": "audit",
+      "meaning": "稽核；查核",
+      "phrase": "conduct an on-site audit"
+    },
+    {
+      "id": 18,
+      "word": "defect rate",
+      "meaning": "不良率",
+      "phrase": "keep the defect rate below 1 percent"
+    },
+    {
+      "id": 19,
+      "word": "negotiate",
+      "meaning": "協商；談判",
+      "phrase": "negotiate better payment terms"
+    },
+    {
+      "id": 20,
+      "word": "payment terms",
+      "meaning": "付款條件",
+      "phrase": "payment terms of 30 days"
+    },
+    {
+      "id": 21,
+      "word": "upfront",
+      "meaning": "預先（付款）；事先的",
+      "phrase": "a 5 percent discount for orders paid upfront"
+    },
+    {
+      "id": 22,
+      "word": "consolidate",
+      "meaning": "整併；合併",
+      "phrase": "consolidate orders with a single supplier"
+    },
+    {
+      "id": 23,
+      "word": "sole",
+      "meaning": "唯一的；獨家的",
+      "phrase": "the sole supplier of this component"
+    },
+    {
+      "id": 24,
+      "word": "backorder",
+      "meaning": "延期交貨（的訂單）",
+      "phrase": "The item is currently on backorder."
+    },
+    {
+      "id": 25,
+      "word": "inventory",
+      "meaning": "庫存；存貨",
+      "phrase": "keep inventory levels low"
+    },
+    {
+      "id": 26,
+      "word": "cost-effective",
+      "meaning": "符合成本效益的",
+      "phrase": "a cost-effective alternative"
+    },
+    {
+      "id": 27,
+      "word": "at no extra cost",
+      "meaning": "不另收費",
+      "phrase": "Assembly is included at no extra cost."
+    },
+    {
+      "id": 28,
+      "word": "be subject to",
+      "meaning": "以…為準；受…約束",
+      "phrase": "Prices are subject to change without notice."
+    },
+    {
+      "id": 29,
+      "word": "in accordance with",
+      "meaning": "依照；根據",
+      "phrase": "in accordance with the contract"
+    },
+    {
+      "id": 30,
+      "word": "on a trial basis",
+      "meaning": "以試用方式",
+      "phrase": "place an order on a trial basis"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Comparing Two Quotations",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Hiring staff for a call center",
+            "B": "Choosing a supplier for office furniture",
+            "C": "Repairing some damaged chairs",
+            "D": "Planning an office renovation"
+          },
+          "answer": "B",
+          "explanation": "女子一開始就說 I've just received the second quotation for the new desk chairs，之後兩人比較 Ostrander 與 Brightline 兩家的報價與交期 → 選擇家具供應商。new staff 只是需要椅子的原因。（L）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the woman, what does Brightline Furniture charge extra for?",
+          "options": {
+            "A": "Delivery",
+            "B": "An extended warranty",
+            "C": "Assembly",
+            "D": "Removal of old chairs"
+          },
+          "answer": "C",
+          "explanation": "Ostrander … include assembly at no extra cost. Brightline charges separately for that. → Brightline 的組裝要另外收費（charges separately → charge extra）。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man ask the woman to do?",
+          "options": {
+            "A": "Request a sample product",
+            "B": "Visit a showroom",
+            "C": "Negotiate a lower price",
+            "D": "Postpone a start date"
+          },
+          "answer": "A",
+          "explanation": "Ask them whether they can send a sample to the office this week → 向廠商索取樣品。女子想 see one of Ostrander's chairs in person，但不是去展示間。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Introducing the Supplier Scorecard",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A sales representative",
+            "B": "A customer service agent",
+            "C": "A delivery driver",
+            "D": "A member of a procurement team"
+          },
+          "answer": "D",
+          "explanation": "As most of you know, our procurement team has been reviewing how we choose and monitor suppliers → 說話者屬於採購團隊。（L）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the speaker, what problem occurred last year?",
+          "options": {
+            "A": "A supplier problem was not identified quickly.",
+            "B": "A department meeting was canceled.",
+            "C": "Several customers canceled their contracts.",
+            "D": "The price of raw materials rose sharply."
+          },
+          "answer": "A",
+          "explanation": "late shipments … caused by just two vendors, and we didn't notice the pattern until the annual review in December → 供應商造成的問題拖到年底才發現（didn't notice the pattern until… → was not identified quickly）。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker say about on-time delivery?",
+          "options": {
+            "A": "It improved over the past year.",
+            "B": "It is weighted more heavily than the other criteria.",
+            "C": "It will be measured by customers.",
+            "D": "It will be reviewed only once a year."
+          },
+          "answer": "B",
+          "explanation": "On-time delivery counts for forty percent … The other three criteria count for twenty percent each → 權重比其他標準高。評分是 each quarter，不是一年一次。（DETAIL）"
+        },
+        {
+          "id": 4,
+          "prompt": "What are the listeners asked to do?",
+          "options": {
+            "A": "Contact their suppliers directly",
+            "B": "Attend a training session",
+            "C": "Submit feedback through an online form",
+            "D": "Update a list of vendors"
+          },
+          "answer": "C",
+          "explanation": "I'll be sending out a short online form this Friday, and I'd appreciate it if you'd tell us which suppliers you'd recommend keeping → 透過線上表單提供意見。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "A Backordered Component",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the man calling?",
+          "options": {
+            "A": "To place a new order",
+            "B": "To change a delivery address",
+            "C": "To complain about defective products",
+            "D": "To ask about a delayed shipment"
+          },
+          "answer": "D",
+          "explanation": "I'm calling about our order … Our system shows that the delivery date has been pushed back → 詢問延後的出貨（pushed back → delayed）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What caused the problem?",
+          "options": {
+            "A": "A shortage of trained staff",
+            "B": "A fire at a parts supplier",
+            "C": "An error in a purchase order",
+            "D": "Bad weather in Dayton"
+          },
+          "answer": "B",
+          "explanation": "A fire at one of our parts suppliers has put the motor units on backorder → 零件供應商失火。Dayton 是有庫存的倉庫，不是原因。（L）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman offer to do?",
+          "options": {
+            "A": "Pay for faster shipping of available units",
+            "B": "Reduce the unit price of the order",
+            "C": "Cancel the order without a fee",
+            "D": "Send a technician to the factory"
+          },
+          "answer": "A",
+          "explanation": "We do have four hundred units in stock … ship those to you tomorrow by express freight, and we'd cover the extra shipping charge → 先用快遞送出現有庫存，運費由她公司負擔。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the woman most likely do next?",
+          "options": {
+            "A": "Speak with a production manager",
+            "B": "Revise the delivery schedule online",
+            "C": "Check stock at another facility",
+            "D": "Visit the Dayton warehouse"
+          },
+          "answer": "C",
+          "explanation": "Let me check with our Memphis facility. They may have the rest. I'll call you back within the hour. → 向另一個據點確認庫存。通知 production manager 的是男子。（L）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Notice, Quotation Summary, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Notice] What is indicated about the evaluation of quotations?",
+          "options": {
+            "A": "Delivery speed is the most important factor.",
+            "B": "Vendors may revise their prices after August 1.",
+            "C": "Price is given the greatest weight.",
+            "D": "Quality will be judged by hotel guests."
+          },
+          "answer": "C",
+          "explanation": "公告的 Evaluation：price 50 percent, quality 30 percent, delivery 20 percent → 價格權重最高。（單篇題）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Notice] What are vendors that have not worked with Lindqvist Hotels required to provide?",
+          "options": {
+            "A": "Two business references",
+            "B": "A sample of 100 towels",
+            "C": "Proof of insurance",
+            "D": "A discount for upfront payment"
+          },
+          "answer": "A",
+          "explanation": "Vendors that have not previously supplied Lindqvist Hotels must include two business references → 兩個業務推薦人。樣品是 Ms. Okafor 另外提到，不是規定。（單篇題）"
+        },
+        {
+          "id": 3,
+          "prompt": "Which vendor's quotation did not meet the product specifications?",
+          "options": {
+            "A": "Arden Textiles",
+            "B": "Corvana Linen",
+            "C": "Delmar Supply",
+            "D": "Bellmont Mills"
+          },
+          "answer": "D",
+          "explanation": "公告規定 a minimum weight of 600 grams per square meter；報價彙整表中 Bellmont Mills 只有 550 gsm → 不符規格。（整合題：規則＋事實）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why was Delmar Supply most likely excluded?",
+          "options": {
+            "A": "Its unit price was too high.",
+            "B": "It could not deliver by the required date.",
+            "C": "It did not provide references.",
+            "D": "Its towels were too light."
+          },
+          "answer": "B",
+          "explanation": "公告要求 delivered … no later than September 15；表中 Delmar 的交期是 September 20 → Email 說 another could not meet our deadline 指的就是它。700 gsm 反而最重。（整合題）"
+        },
+        {
+          "id": 5,
+          "prompt": "In the e-mail, the word \"comparable\" in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "affordable",
+            "B": "superior",
+            "C": "similar",
+            "D": "available"
+          },
+          "answer": "C",
+          "explanation": "the sample towels they sent were comparable in quality = 品質相當、差不多 → similar。（VOC）"
+        },
+        {
+          "id": 6,
+          "prompt": "If Lindqvist Hotels pays upfront, how much less will it spend on Corvana's towels than it would on Arden's?",
+          "options": {
+            "A": "$1,600",
+            "B": "$1,880",
+            "C": "$3,800",
+            "D": "$3,480"
+          },
+          "answer": "D",
+          "explanation": "Arden：4,000 × $9.80 = $39,200。Corvana：4,000 × $9.40 = $37,600，預付 95 折扣 $1,880 → $35,720。差額 $39,200 − $35,720 = $3,480。$1,600 是沒扣折扣的差額，$1,880 只是折扣金額。（CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "What is implied about Mr. Feld?",
+          "options": {
+            "A": "He is the regional director.",
+            "B": "He recommended Corvana Linen.",
+            "C": "He works for Westbrook Resorts.",
+            "D": "He will issue the purchase order."
+          },
+          "answer": "A",
+          "explanation": "公告：Orders totaling more than $40,000 require approval from the regional director；Email：the order is below the amount that requires your approval → 收信人 Mr. Feld 就是區域總監。發採購單的是 Ms. Okafor。（整合題）"
+        },
+        {
+          "id": 8,
+          "prompt": "What is suggested about Corvana Linen?",
+          "options": {
+            "A": "It currently supplies bed sheets to Lindqvist Hotels.",
+            "B": "It has done business with Westbrook Resorts.",
+            "C": "It offered the earliest delivery date.",
+            "D": "It requires all orders to be paid upfront."
+          },
+          "answer": "B",
+          "explanation": "Email：I contacted the two references they provided — Westbrook Resorts and the Halden Inn — and both reported excellent service → 曾服務過 Westbrook Resorts。最早交期是 Bellmont（Sept 5）；預付只是可選的折扣；床單合約要春天才考慮。（INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Each of the three shortlisted vendors _____ asked to submit a revised quotation by Friday.",
+          "options": {
+            "A": "was",
+            "B": "were",
+            "C": "have been",
+            "D": "are"
+          },
+          "answer": "A",
+          "explanation": "Each of the + 複數名詞，真正主詞是 Each → 單數動詞 was。（SVA）"
+        },
+        {
+          "id": 2,
+          "prompt": "A number of suppliers _____ expressed interest in the hotel's linen tender.",
+          "options": {
+            "A": "has",
+            "B": "have",
+            "C": "was",
+            "D": "is"
+          },
+          "answer": "B",
+          "explanation": "a number of + 複數名詞 = 許多…，接複數動詞 have。（SVA）"
+        },
+        {
+          "id": 3,
+          "prompt": "The number of approved vendors on our list _____ dropped from eighteen to twelve since the audit.",
+          "options": {
+            "A": "have",
+            "B": "are",
+            "C": "has",
+            "D": "were"
+          },
+          "answer": "C",
+          "explanation": "the number of = …的數量，主詞是 number → 單數；since 引導現在完成式 → has dropped。（SVA）"
+        },
+        {
+          "id": 4,
+          "prompt": "Neither the unit price nor the delivery terms _____ been finalized yet.",
+          "options": {
+            "A": "has",
+            "B": "is",
+            "C": "was",
+            "D": "have"
+          },
+          "answer": "D",
+          "explanation": "neither A nor B 的動詞跟最靠近的 B（the delivery terms，複數）一致；yet 用現在完成式 → have been。（SVA）"
+        },
+        {
+          "id": 5,
+          "prompt": "Prices quoted in this catalog are subject _____ change without notice.",
+          "options": {
+            "A": "to",
+            "B": "for",
+            "C": "on",
+            "D": "with"
+          },
+          "answer": "A",
+          "explanation": "be subject to + 名詞 = 以…為準、可能會…。這裡的 change 是名詞。（COLL）"
+        },
+        {
+          "id": 6,
+          "prompt": "All packaging must be labeled in accordance _____ the specifications in Section 4.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "by",
+            "D": "of"
+          },
+          "answer": "B",
+          "explanation": "固定搭配 in accordance with = 依照。according to 才用 to。（COLL）"
+        },
+        {
+          "id": 7,
+          "prompt": "Because Ardent Paper is the _____ supplier of this coated stock, we have little room to negotiate.",
+          "options": {
+            "A": "solely",
+            "B": "soles",
+            "C": "sole",
+            "D": "solitude"
+          },
+          "answer": "C",
+          "explanation": "the ___ supplier：冠詞與名詞之間要形容詞 → sole（唯一的）。solely 是副詞、solitude 是名詞（孤獨）。（WF）"
+        },
+        {
+          "id": 8,
+          "prompt": "The procurement team will _____ cost against reliability before selecting a vendor.",
+          "options": {
+            "A": "weight",
+            "B": "weighing",
+            "C": "weighed",
+            "D": "weigh"
+          },
+          "answer": "D",
+          "explanation": "助動詞 will 後接原形動詞；weigh A against B = 權衡 A 與 B。weight 主要當名詞。（WF / COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Park asked the vendor to confirm the _____ time for the replacement parts.",
+          "options": {
+            "A": "lead",
+            "B": "led",
+            "C": "leading",
+            "D": "leader"
+          },
+          "answer": "A",
+          "explanation": "lead time = 交貨前置時間，是固定複合名詞。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "The quality of the samples, as well as the competitive pricing, _____ the committee's decision.",
+          "options": {
+            "A": "explain",
+            "B": "explains",
+            "C": "are explaining",
+            "D": "have explained"
+          },
+          "answer": "B",
+          "explanation": "as well as 引導的部分是插入語，不影響主詞；真正主詞 The quality 是單數 → explains。（SVA）"
+        },
+        {
+          "id": 11,
+          "prompt": "We placed a small initial order on a _____ basis to assess the supplier's reliability.",
+          "options": {
+            "A": "tries",
+            "B": "tried",
+            "C": "trial",
+            "D": "trying"
+          },
+          "answer": "C",
+          "explanation": "on a trial basis = 以試用方式；trial 是名詞當修飾語。（COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "Ordering stationery in _____ allows the branch offices to reduce unit costs significantly.",
+          "options": {
+            "A": "bulky",
+            "B": "bulked",
+            "C": "bulkiness",
+            "D": "bulk"
+          },
+          "answer": "D",
+          "explanation": "buy / order in bulk = 大量購買。bulky 是「笨重的」，bulkiness 是「龐大」。（COLL）"
+        },
+        {
+          "id": 13,
+          "prompt": "Three weeks _____ the standard lead time for custom-printed materials.",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "were being",
+            "D": "have been"
+          },
+          "answer": "A",
+          "explanation": "表示一段時間、金額、距離的整體概念時，用單數動詞：Three weeks is…。（SVA）"
+        },
+        {
+          "id": 14,
+          "prompt": "_____ the new vendor met every criterion on the scorecard, the director approved the contract within a day.",
+          "options": {
+            "A": "Despite",
+            "B": "Because",
+            "C": "Even",
+            "D": "Whereas"
+          },
+          "answer": "B",
+          "explanation": "空格後是完整子句，需要連接詞；前因後果 → Because。Despite 是介系詞，Whereas 表對比。（CONJ）"
+        },
+        {
+          "id": 15,
+          "prompt": "Suppliers that fail to maintain _____ with our safety standards will be removed from the approved list.",
+          "options": {
+            "A": "comply",
+            "B": "compliant",
+            "C": "compliance",
+            "D": "compliantly"
+          },
+          "answer": "C",
+          "explanation": "maintain 是及物動詞，後面要名詞當受詞 → compliance with。（WF）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "must process",
+            "B": "processing",
+            "C": "has processed",
+            "D": "must be processed"
+          },
+          "answer": "D",
+          "explanation": "purchases 是「被處理」的對象，要被動語態；Beginning February 1 是未來規定 → must be processed。（VOICE）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The vendor has agreed to lower its prices.",
+            "B": "Approvers will also receive an automatic reminder if a request is not reviewed within 24 hours.",
+            "C": "Paper request forms can be picked up at the front desk.",
+            "D": "The training sessions were well attended."
+          },
+          "answer": "B",
+          "explanation": "下一句 This should shorten the approval process，This 要指一個能加快審核的措施 → 自動提醒審核者。紙本表單與前文「不再接受」矛盾；訓練課程是下週才舉行。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "Therefore",
+            "B": "Similarly",
+            "C": "However",
+            "D": "For example"
+          },
+          "answer": "C",
+          "explanation": "前句規定須取得至少三份報價，後句說獨家供應商可以免除 → 例外、轉折 → However。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "attend",
+            "B": "attends",
+            "C": "attending",
+            "D": "have attended"
+          },
+          "answer": "B",
+          "explanation": "that 子句的主詞是 every staff member（responsible for ordering 是修飾語），every + 單數 → attends。（SVA）"
+        }
+      ]
+    },
+    {
+      "id": "day-78-quiz",
+      "title": "Day 78 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Has the vendor sent the revised quotation yet?\"",
+          "options": {
+            "A": "It's in your inbox, marked urgent.",
+            "B": "Yes, I quoted him.",
+            "C": "The vendor booth is on the left.",
+            "D": "No, it's revised."
+          },
+          "answer": "A",
+          "explanation": "間接回答「在你信箱裡，標了急件」= 已經寄了。quoted、vendor、revised 都是重複字陷阱。（P2 / SOUND）"
+        },
+        {
+          "id": 2,
+          "prompt": "Either the regional director or her assistants _____ the final approval.",
+          "options": {
+            "A": "gives",
+            "B": "give",
+            "C": "giving",
+            "D": "has given"
+          },
+          "answer": "B",
+          "explanation": "either A or B 的動詞跟最近的 B（her assistants，複數）一致 → give。（SVA）"
+        },
+        {
+          "id": 3,
+          "prompt": "Every quotation and bid _____ reviewed by two analysts before a decision is made.",
+          "options": {
+            "A": "are",
+            "B": "were",
+            "C": "is",
+            "D": "be"
+          },
+          "answer": "C",
+          "explanation": "Every A and B 仍視為逐一看待，接單數動詞 → is。時態配合 is made。（SVA）"
+        },
+        {
+          "id": 4,
+          "prompt": "The supplier offered a 5 percent discount for orders paid _____.",
+          "options": {
+            "A": "upfront",
+            "B": "upward",
+            "C": "uphold",
+            "D": "update"
+          },
+          "answer": "A",
+          "explanation": "paid upfront = 預先付款。upward 是「向上」，uphold、update 是動詞。（VOC）"
+        },
+        {
+          "id": 5,
+          "prompt": "A buyer orders 1,500 units at $4.20 each and receives a 10 percent bulk discount. What is the total cost?",
+          "options": {
+            "A": "$6,300",
+            "B": "$630",
+            "C": "$5,760",
+            "D": "$5,670"
+          },
+          "answer": "D",
+          "explanation": "1,500 × $4.20 = $6,300；打 9 折 $6,300 × 0.9 = $5,670。$630 是折扣金額，$5,760 是數字顛倒的陷阱。（CALC）"
+        },
+        {
+          "id": 6,
+          "prompt": "The item you ordered is currently on _____; we expect new stock to arrive by May 12.",
+          "options": {
+            "A": "inventory",
+            "B": "quota",
+            "C": "bid",
+            "D": "backorder"
+          },
+          "answer": "D",
+          "explanation": "on backorder = 缺貨待補、延期交貨，與後半句「預計 5 月 12 日到貨」吻合。（VOC）"
+        },
+        {
+          "id": 7,
+          "prompt": "Our usual supplier raised its prices by 12 percent. _____, we have begun requesting quotations from other vendors.",
+          "options": {
+            "A": "Conversely",
+            "B": "Likewise",
+            "C": "Consequently",
+            "D": "Nevertheless"
+          },
+          "answer": "C",
+          "explanation": "漲價是原因、找其他廠商報價是結果 → Consequently（Day 75 連接副詞）。（CONJ）"
+        },
+        {
+          "id": 8,
+          "prompt": "In Part 7, what should you do if you have spent more than 90 seconds on one question without finding the evidence?",
+          "options": {
+            "A": "Guess, mark the question, and move on",
+            "B": "Reread all three passages carefully",
+            "C": "Leave the answer blank to avoid a penalty",
+            "D": "Skip the remaining questions in that set"
+          },
+          "answer": "A",
+          "explanation": "Day 76 規則 5：90 秒停損 → 先猜、做記號、往下做。TOEIC 答錯不倒扣，不要留白。（TIME）"
+        },
+        {
+          "id": 9,
+          "prompt": "In the telephone conversation, why does the man say, \"That would help, though we'd still be a hundred short\"?",
+          "options": {
+            "A": "To decline the woman's offer",
+            "B": "To request a lower price",
+            "C": "To correct an order number",
+            "D": "To indicate that the offer does not fully solve the problem"
+          },
+          "answer": "D",
+          "explanation": "需要 500 個，對方只能先送 400 個 → 有幫助但還差 100 個，問題沒有完全解決。though 是語氣轉折的訊號。（INTENT）"
+        },
+        {
+          "id": 10,
+          "prompt": "The criteria for selecting a vendor _____ listed on page 3 of the request for quotations.",
+          "options": {
+            "A": "is",
+            "B": "was",
+            "C": "has been",
+            "D": "are"
+          },
+          "answer": "D",
+          "explanation": "criteria 是 criterion 的複數 → are。for selecting a vendor 是修飾語，不影響主詞。（SVA）"
+        },
+        {
+          "id": 11,
+          "prompt": "Choose the best response: \"Why don't we consolidate our orders with one supplier?\"",
+          "options": {
+            "A": "Because it was consolidated.",
+            "B": "That might help us negotiate better terms.",
+            "C": "One per order.",
+            "D": "He supplied them yesterday."
+          },
+          "answer": "B",
+          "explanation": "Why don't we… 是提議，回應「這樣也許能談到更好的條件」= 贊成。A 把提議誤當成問原因並重複 consolidate。（P2）"
+        },
+        {
+          "id": 12,
+          "prompt": "Supplier references must be submitted _____ the quotation, not afterward.",
+          "options": {
+            "A": "along with",
+            "B": "in spite of",
+            "C": "instead of",
+            "D": "apart from"
+          },
+          "answer": "A",
+          "explanation": "not afterward 表示要「和報價一起」交 → along with。instead of 是「取代」，apart from 是「除了」。（COLL）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "採購題的流程是「比較報價 → 依規格與期限淘汰 → 選定廠商 → 發採購單 → 處理延期交貨」：公告給規則（600 gsm、9 月 15 日前、超過 $40,000 需總監核准），表格給事實，Email 給決定。主詞動詞一致先刪掉修飾語找真正主詞：each / every 單數、a number of 複數、the number of 單數、neither…nor 跟最近的主詞、as well as 是插入語、Three weeks is…、criteria are…。計算：4,000 × $9.40 = $37,600，預付 95 折 $35,720，比 Arden 的 $39,200 少 $3,480。",
+  "nextDay": "專案管理與延誤處理"
+}
