@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 79,
+  "title": "專案管理與延誤處理",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 79 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 79 學習概覽",
+      "markdown": "- 主題週第二天：專案管理與延誤處理。TOEIC 常考的流程是「發現問題 → 說明原因 → 評估影響 → 提出補救方案 → 請對方核准」，Part 3/4 與 Part 7 的 Email、時程表都會出現\n- 文法：原因、結果與目的表達（because vs. due to、so / such…that、so that vs. in order to、consequently、attributable to），Part 5 與 Part 6 每份考卷都會考\n- Listening：網站上線照片延遲、工地鋼材延誤的週會說明、手機 App 付款功能延期的電話；Reading：延誤通知 Email＋修訂時程表＋客戶回覆，含工作日計算與合約條件推論\n- Part 7 整合題延續 Day 76、78 方法：第一封 Email 給「規則」、表格給「日期」、回覆給「新提案」，把提案套回規則重新判斷\n- 30 個專案管理高頻字：milestone、deliverable、scope、behind schedule、on track、push back、contingency、bottleneck、mitigate、sign off on\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| milestone | 里程碑；重要階段 | reach a key milestone |\n| deliverable | 交付成果 | submit the final deliverables |\n| scope | 範圍 | expand the scope of the project |\n| timeline | 時程表 | a revised project timeline |\n| behind schedule | 進度落後 | two weeks behind schedule |\n| on track | 進度正常；按計畫進行 | get the project back on track |\n| push back | 延後 | push back the launch date |\n| postpone | 延期 | postpone the site inspection |\n| contingency | 意外狀況；應變 | a contingency plan |\n| buffer | 緩衝 | build a two-week buffer into the schedule |\n| bottleneck | 瓶頸 | remove a bottleneck in the approval process |\n| setback | 挫折；阻礙 | a temporary setback |\n| overrun | 超支；超時 | a cost overrun of 12 percent |\n| stakeholder | 利害關係人 | keep all stakeholders informed |\n| allocate | 分配 | allocate additional resources to testing |\n| delegate | 委派 | delegate tasks to team members |\n| oversee | 監督；負責督導 | oversee the renovation project |\n| coordinate | 協調 | coordinate with the design agency |\n| status report | 進度報告 | submit a weekly status report |\n| critical path | 要徑（決定總工期的工作鏈） | a task on the critical path |\n| phase | 階段 | the second phase of the project |\n| interim | 暫時的；期中的 | an interim report / in the interim |\n| expedite | 加快；促進 | expedite the approval process |\n| mitigate | 減輕；降低 | mitigate the risk of further delays |\n| unforeseen | 未預見的 | due to unforeseen circumstances |\n| attributable to | 可歸因於 | delays attributable to bad weather |\n| make up for | 彌補 | make up for lost time |\n| on hold | 暫停；擱置 | put the project on hold |\n| sign off on | 簽核；正式核准 | sign off on the final design |\n| move up | 提前 | move up the inspection date |"
+    },
+    {
+      "title": "② 今日文法｜原因、結果與目的表達",
+      "markdown": "主題：**原因、結果與目的表達：because vs. because of / due to、so…that / such…that、so that vs. in order to、結果連接副詞、due to 與 attributable to 當補語**\n\n### 規則 1｜because / since / as 接子句，because of / due to / owing to / thanks to 接名詞\n\n連接詞後面要有主詞＋動詞；介系詞（片語）後面只能接名詞或動名詞。Part 5 最常見的陷阱就是空格後是名詞片語卻放 because，或空格後是完整子句卻放 due to。thanks to 用在好的原因。\n\n> The launch was postponed **due to** a shortage of testers. / The launch was postponed **because** the testers were unavailable.\n\n### 規則 2｜so + 形容詞／副詞 + that，such (a/an) + (形容詞) + 名詞 + that\n\nso 後面直接接形容詞或副詞；such 後面一定有名詞（單數可數要加 a/an）。看到空格後是 a complex migration 這種名詞片語，選 such；只有形容詞 tight，選 so。\n\n> The deadline was **so** tight **that** the team worked through the weekend. / It was **such** a complex migration **that** the vendor asked for an extra month.\n\n### 規則 3｜目的：so that + 子句，in order to / so as to + 原形動詞\n\nso that 後面是子句，常搭配 can / could / will / would；in order to 後面接原形動詞（否定是 in order not to）。in order that 也接子句，但較正式。\n\n> We split the project into phases **so that** progress **could** be measured. / The committee met early **in order to approve** the budget.\n\n### 規則 4｜結果連接副詞：as a result、consequently、therefore、hence\n\n它們是副詞，不能像連接詞一樣直接連接兩個子句。用法是句號或分號後面接，再加逗號：…; consequently, … 。as a result 後面接逗號與子句；as a result of 後面接名詞。\n\n> The supplier missed two delivery dates; **consequently**, the contract was terminated.\n\n### 規則 5｜due to / attributable to 當補語，result in vs. result from\n\nbe due to 與 be attributable to 可放在 be 動詞後當補語：The delay was due to / attributable to the weather。result in 接「結果」，result from 接「原因」；cause + 受詞 + to V，enable / allow + 受詞 + to V。\n\n> The delay **was attributable to** a defective unit, which **resulted in** a two-week extension."
+    },
+    {
+      "title": "03 Listening｜Delayed Product Photos",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Marcus, do you have a minute? I just got off the phone with the design agency. The product photos for the new website won't be ready until the twenty-fourth. Man: The twenty-fourth? That's four days after our launch date. Woman: I know. Their photographer was sick last week, so the whole shoot had to be rescheduled. Man: Well, we can't push back the launch. The spring catalog goes out on the twentieth, and it lists the new web address on every page. Woman: Then how about launching on schedule and using last year's photos on the product pages that aren't ready yet? We could replace them as the new ones come in. Man: That could work, as long as the prices and descriptions are current. Woman: They will be. The copywriting was finished on Monday. Man: All right. I'll let the marketing director know we're keeping the original date, and I'll ask her to approve the temporary images."
+    },
+    {
+      "title": "04 Listening｜A Steel Delivery Delay",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good morning, everyone. Before we start the weekly update, I want to talk about the delay on the east wing of the Larkspur Medical Center. As you know, the steel beams for the third floor were supposed to arrive last Monday. The supplier has now told us that they won't be delivered until the end of next week, which puts us about ten days behind schedule. Because the roof can't be installed until the steel frame is complete, this affects almost every task that comes after it. So here's what we're going to do. First, the interior crews will move ahead with plumbing and electrical work on the first and second floors, which was originally planned for later in the month. That way, nobody will be standing around waiting. Second, once the steel arrives, the framing crew will work extended shifts, including Saturdays, for three weeks. The client has already approved the overtime. If everything goes according to plan, we'll be back on track by the end of next month, and the opening date of September first won't change. Now, I know extended shifts aren't easy. So if you have a family commitment that makes Saturday work difficult, please talk to Ines in the site office by Thursday, and we'll arrange the schedule around it."
+    },
+    {
+      "title": "05 Listening｜Postponing a Payment Feature",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Alan, it's Grace Lim at Halbrook Credit Union. I'm calling about the mobile banking app. Your status report says the payment feature won't be ready for the beta release. Man: That's right, Grace. During testing, we found that some payments were being recorded twice when a phone lost its connection. We've fixed the cause, but we need another two weeks to retest everything. Woman: The board meets on the fifteenth. Man: I understand. What if we release the beta on time without the payment feature? Customers in the test group could still check balances, move money between their own accounts, and set up alerts. Woman: That might be acceptable, as long as the board members can see the payment screens in a demonstration. Man: We can definitely do that. I'll ask our designer to put together a short demonstration using test data. Woman: Good. Could you also send me a revised timeline for the payment feature by tomorrow afternoon? I'd like to include it in the board packet. Man: Of course. You'll have it before noon."
+    },
+    {
+      "title": "⑥ Reading｜E-mail, Revised Schedule, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：專案延誤通知 Email＋修訂時程表＋客戶回覆。先看 8 題、標出單篇題與整合題；第一封 Email 給「規則與原因」（合約允許延後幾天、超過會怎樣），時程表給「日期事實」，第二封 Email 給「新提案」，整合題就是把提案套回規則與表格重新計算。\n\n### First E-mail\n\n> From: Priya Natarajan, Project Manager, Corbel Systems\n> To: Tobias Grell, Operations Director, Fenwick Logistics\n> Date: August 18\n> Subject: Revised project timeline\n>\n> Dear Mr. Grell,\n>\n> As I mentioned during this morning's call, the test run of the data migration uncovered a large number of duplicate inventory records in your existing database. Because these records must be cleaned before they can be transferred, the migration phase will take three weeks longer than planned.\n>\n> To keep the overall delay to a minimum, we have assigned two additional engineers to the testing phase, which will shorten it from four weeks to three. As a result, the go-live date will move by two weeks rather than three. The revised schedule is shown below.\n>\n> Under our agreement, the go-live date may be moved by up to five business days without any change to the contract terms. Since the new date exceeds that limit, Corbel will waive the fee for on-site support during the first month after launch, normally $6,500.\n>\n> Please let me know by August 22 whether the revised schedule is acceptable.\n>\n> Sincerely,\n> Priya Natarajan\n\n用途：參考文件\n\n### Revised Schedule\n\nFenwick Logistics Warehouse Management System — updated August 18\n\n| Phase | Original dates | Revised dates | Status |\n|---|---|---|---|\n| 1. Requirements review | June 2 – June 27 | — | Completed |\n| 2. System configuration | June 30 – August 1 | — | Completed |\n| 3. Data migration | August 4 – August 22 | August 4 – September 12 | Behind schedule |\n| 4. Testing | August 25 – September 19 | September 15 – October 3 | Not started |\n| 5. User training | September 22 – October 3 | October 6 – October 17 | Not started |\n| Go-live | October 6 | October 20 | — |\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Tobias Grell\n> To: Priya Natarajan\n> Date: August 20\n> Subject: RE: Revised project timeline\n>\n> Dear Ms. Natarajan,\n>\n> Thank you for the clear explanation. Unfortunately, October 20 is the first day of our peak season, when we begin handling holiday orders for our retail clients, and I would rather not switch systems on that day.\n>\n> I would like to suggest an alternative. Our warehouse supervisors will use only the receiving and shipping modules, which your team plans to test first. Could their training begin during the final week of testing instead of after it? That would allow us to go live one week earlier than the revised date. I understand that the delay would then fall within the limit set in our agreement, so we would pay for the first month of on-site support as originally planned.\n>\n> Best regards,\n> Tobias Grell\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Riverside Library Renovation Team\n> From: Dana Whitlock, Project Director\n> Date: March 9\n> Subject: Revised completion date\n>\n> As many of you have heard, the installation of the new heating and cooling system has been delayed [1] _____ the manufacturer discovered a defect in one of the units. A replacement unit will be shipped on March 23. [2] _____ As a result, the library's reopening will move from April 6 to April 20.\n>\n> To make up for lost time, the flooring and painting crews will start in the children's wing, where the work does not depend on the heating system. [3] _____, the electrical inspection originally scheduled for March 30 will be moved up to March 24.\n>\n> Please update your task lists accordingly, and report any further risks to the schedule to me [4] _____."
+    },
+    {
+      "title": "⑨ Day 79 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 76、Day 77、Day 78**，把三篇閱讀的時間管理、模考策略與採購情境用在今天的「專案延誤」上。\n\n### 複習重點\n- Day 76（三篇時間管理）：今天 Reading 第 1、2、5、6 題是單篇題，第 3、4、7、8 題是整合題；先做單篇題，整合題回到第一封 Email 的規則（up to five business days、$6,500）\n- Day 77（模考 III）：說話者意圖題看前後文的轉折（今天 Listening 3 第 2 題 The board meets on the fifteenth）；Part 2 間接回應（小考第 1、3、11 題）\n- Day 78（採購）：主詞動詞一致 neither…nor 就近原則（小考第 8 題）；交貨延誤 → 補救方案的對話流程，今天 Listening 2 的鋼材延遲是同一種結構\n- 今日規則 1（because vs. due to）：Part 5 第 1、2、8 題；Part 6 第 1 題；小考第 4、5 題\n- 今日規則 2（so / such…that）：Part 5 第 3、4 題；小考第 9 題\n- 今日規則 3（so that / in order to）：Part 5 第 5、6 題\n- 今日規則 4（結果連接副詞）：Part 5 第 7 題；Part 6 第 3 題（In addition 表示追加調整，不是因果）\n- 今日規則 5（attributable to、enable + O + to V）：Part 5 第 12、13 題\n- Reading 計算：Data migration 由 3 週變 6 週（+3 週）；Testing 由 4 週壓到 3 週（−1 週）→ 上線日 October 6 → October 20，延後 2 週 = 10 個工作日 > 5 → 免收 $6,500；Grell 提案讓訓練與測試最後一週重疊（September 29 – October 10）→ 上線 October 13，延後 5 個工作日，在上限內 → 照付 $6,500\n\n### 錯題標籤\n- `CAUSE`：Cause / Result / Purpose（原因、結果、目的）\n- `SVA`：Subject-Verb Agreement（主詞動詞一致）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `CONJ`：Conjunction / Conjunctive Adverb\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 milestone、deliverable、behind schedule、on track、push back、contingency、make up for、sign off on 各造一個與「專案進度、延誤、補救」有關的句子。\n- 原因結果目的：自己寫 6 個句子，分別用 because、due to、so…that、such…that、so that、consequently，並在旁邊標出後面接的是子句還是名詞。\n- Reading 計算：畫出原始與修訂時程的週數（Migration 3 → 6、Testing 4 → 3、Training 2 → 2），寫出 October 6 → October 20 = 10 個工作日、October 6 → October 13 = 5 個工作日，說明為什麼 Grell 的提案會讓 $6,500 不再免收。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，整合題寫出用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 won't be ready、behind schedule、what if、how about 時停下來說出「問題」與「補救方案」各是什麼。\n- Day 79 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 80 客服升級與危機處理：整理 escalate、resolve、compensate、goodwill gesture、refund in full 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "milestone",
+      "meaning": "里程碑；重要階段",
+      "phrase": "reach a key milestone"
+    },
+    {
+      "id": 2,
+      "word": "deliverable",
+      "meaning": "交付成果",
+      "phrase": "submit the final deliverables"
+    },
+    {
+      "id": 3,
+      "word": "scope",
+      "meaning": "範圍",
+      "phrase": "expand the scope of the project"
+    },
+    {
+      "id": 4,
+      "word": "timeline",
+      "meaning": "時程表",
+      "phrase": "a revised project timeline"
+    },
+    {
+      "id": 5,
+      "word": "behind schedule",
+      "meaning": "進度落後",
+      "phrase": "two weeks behind schedule"
+    },
+    {
+      "id": 6,
+      "word": "on track",
+      "meaning": "進度正常；按計畫進行",
+      "phrase": "get the project back on track"
+    },
+    {
+      "id": 7,
+      "word": "push back",
+      "meaning": "延後",
+      "phrase": "push back the launch date"
+    },
+    {
+      "id": 8,
+      "word": "postpone",
+      "meaning": "延期",
+      "phrase": "postpone the site inspection"
+    },
+    {
+      "id": 9,
+      "word": "contingency",
+      "meaning": "意外狀況；應變",
+      "phrase": "a contingency plan"
+    },
+    {
+      "id": 10,
+      "word": "buffer",
+      "meaning": "緩衝",
+      "phrase": "build a two-week buffer into the schedule"
+    },
+    {
+      "id": 11,
+      "word": "bottleneck",
+      "meaning": "瓶頸",
+      "phrase": "remove a bottleneck in the approval process"
+    },
+    {
+      "id": 12,
+      "word": "setback",
+      "meaning": "挫折；阻礙",
+      "phrase": "a temporary setback"
+    },
+    {
+      "id": 13,
+      "word": "overrun",
+      "meaning": "超支；超時",
+      "phrase": "a cost overrun of 12 percent"
+    },
+    {
+      "id": 14,
+      "word": "stakeholder",
+      "meaning": "利害關係人",
+      "phrase": "keep all stakeholders informed"
+    },
+    {
+      "id": 15,
+      "word": "allocate",
+      "meaning": "分配",
+      "phrase": "allocate additional resources to testing"
+    },
+    {
+      "id": 16,
+      "word": "delegate",
+      "meaning": "委派",
+      "phrase": "delegate tasks to team members"
+    },
+    {
+      "id": 17,
+      "word": "oversee",
+      "meaning": "監督；負責督導",
+      "phrase": "oversee the renovation project"
+    },
+    {
+      "id": 18,
+      "word": "coordinate",
+      "meaning": "協調",
+      "phrase": "coordinate with the design agency"
+    },
+    {
+      "id": 19,
+      "word": "status report",
+      "meaning": "進度報告",
+      "phrase": "submit a weekly status report"
+    },
+    {
+      "id": 20,
+      "word": "critical path",
+      "meaning": "要徑（決定總工期的工作鏈）",
+      "phrase": "a task on the critical path"
+    },
+    {
+      "id": 21,
+      "word": "phase",
+      "meaning": "階段",
+      "phrase": "the second phase of the project"
+    },
+    {
+      "id": 22,
+      "word": "interim",
+      "meaning": "暫時的；期中的",
+      "phrase": "an interim report / in the interim"
+    },
+    {
+      "id": 23,
+      "word": "expedite",
+      "meaning": "加快；促進",
+      "phrase": "expedite the approval process"
+    },
+    {
+      "id": 24,
+      "word": "mitigate",
+      "meaning": "減輕；降低",
+      "phrase": "mitigate the risk of further delays"
+    },
+    {
+      "id": 25,
+      "word": "unforeseen",
+      "meaning": "未預見的",
+      "phrase": "due to unforeseen circumstances"
+    },
+    {
+      "id": 26,
+      "word": "attributable to",
+      "meaning": "可歸因於",
+      "phrase": "delays attributable to bad weather"
+    },
+    {
+      "id": 27,
+      "word": "make up for",
+      "meaning": "彌補",
+      "phrase": "make up for lost time"
+    },
+    {
+      "id": 28,
+      "word": "on hold",
+      "meaning": "暫停；擱置",
+      "phrase": "put the project on hold"
+    },
+    {
+      "id": 29,
+      "word": "sign off on",
+      "meaning": "簽核；正式核准",
+      "phrase": "sign off on the final design"
+    },
+    {
+      "id": 30,
+      "word": "move up",
+      "meaning": "提前",
+      "phrase": "move up the inspection date"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Delayed Product Photos",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the woman report?",
+          "options": {
+            "A": "Some photographs will be delivered late.",
+            "B": "A website has stopped working.",
+            "C": "A catalog contains incorrect prices.",
+            "D": "A photographer has raised his fee."
+          },
+          "answer": "A",
+          "explanation": "The product photos for the new website won't be ready until the twenty-fourth → 照片會晚交（won't be ready → delivered late）。價格錯誤、網站故障都沒提到。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the man say the launch cannot be postponed?",
+          "options": {
+            "A": "The design agency has other clients.",
+            "B": "A printed catalog will refer to the website.",
+            "C": "The marketing director is leaving soon.",
+            "D": "A competitor is launching a similar site."
+          },
+          "answer": "B",
+          "explanation": "The spring catalog goes out on the twentieth, and it lists the new web address on every page → 印刷目錄上寫了新網址，所以不能延後上線。（L）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next?",
+          "options": {
+            "A": "Call the design agency",
+            "B": "Seek approval for a temporary solution",
+            "C": "Hire another photographer",
+            "D": "Revise some product descriptions"
+          },
+          "answer": "B",
+          "explanation": "I'll let the marketing director know … and I'll ask her to approve the temporary images → 請主管核准暫用舊照片的方案。打電話給設計公司的是女子，已經做過了。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Steel Delivery Delay",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where does the speaker most likely work?",
+          "options": {
+            "A": "At a construction company",
+            "B": "At a medical clinic",
+            "C": "At a steel factory",
+            "D": "At an architecture school"
+          },
+          "answer": "A",
+          "explanation": "steel beams、roof、framing crew、plumbing and electrical work、site office → 營建公司的工地週會。Larkspur Medical Center 是正在興建的案子，不是說話者的工作地點。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "What has caused the delay?",
+          "options": {
+            "A": "A permit has not been approved.",
+            "B": "A shipment of materials is late.",
+            "C": "Bad weather has stopped work.",
+            "D": "Some workers have been reassigned."
+          },
+          "answer": "B",
+          "explanation": "the steel beams … were supposed to arrive last Monday … won't be delivered until the end of next week → 建材延遲到貨（steel beams → materials）。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the interior crews do?",
+          "options": {
+            "A": "Work on the third floor",
+            "B": "Begin some tasks earlier than planned",
+            "C": "Take a short break",
+            "D": "Help install the roof"
+          },
+          "answer": "B",
+          "explanation": "the interior crews will move ahead with plumbing and electrical work … which was originally planned for later in the month → 把原本月底的工作提前做（move ahead → begin earlier）。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why should some listeners talk to Ines?",
+          "options": {
+            "A": "They want to request overtime pay.",
+            "B": "They cannot work on Saturdays.",
+            "C": "They need a copy of the new schedule.",
+            "D": "They have ideas for saving time."
+          },
+          "answer": "B",
+          "explanation": "if you have a family commitment that makes Saturday work difficult, please talk to Ines → 週六不方便加班的人要找 Ines 調整班表。加班費已由客戶核准，不需要申請。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Postponing a Payment Feature",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem was found during testing?",
+          "options": {
+            "A": "Customers could not log in to the app.",
+            "B": "Some transactions were recorded twice.",
+            "C": "Account balances were displayed incorrectly.",
+            "D": "Alerts were sent to the wrong customers."
+          },
+          "answer": "B",
+          "explanation": "some payments were being recorded twice when a phone lost its connection → 部分付款被重複記錄（payments → transactions、recorded twice）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"The board meets on the fifteenth\"?",
+          "options": {
+            "A": "To suggest a time for a demonstration",
+            "B": "To correct a date in a report",
+            "C": "To explain why she is unavailable",
+            "D": "To express concern about a delay"
+          },
+          "answer": "D",
+          "explanation": "男子說還需要兩週重新測試，女子回這句話，暗示延兩週會趕不上董事會，是在表達擔心；男子接著回 I understand. What if… 提出替代方案也證明這一點。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man suggest?",
+          "options": {
+            "A": "Hiring additional testers",
+            "B": "Canceling a board meeting",
+            "C": "Releasing a limited version on schedule",
+            "D": "Removing a security feature"
+          },
+          "answer": "C",
+          "explanation": "What if we release the beta on time without the payment feature? → 準時推出不含付款功能的版本（without the payment feature → limited version）。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the woman ask the man to send her?",
+          "options": {
+            "A": "Some test data",
+            "B": "A list of board members",
+            "C": "A customer survey",
+            "D": "An updated schedule"
+          },
+          "answer": "D",
+          "explanation": "Could you also send me a revised timeline for the payment feature by tomorrow afternoon? → revised timeline = updated schedule。test data 是做示範用的，不是寄給她。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "E-mail, Revised Schedule, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[First E-mail] What caused the migration phase to take longer?",
+          "options": {
+            "A": "Two engineers left the project.",
+            "B": "The client changed its requirements.",
+            "C": "A testing tool was delivered late.",
+            "D": "Problems were found in a client's existing records."
+          },
+          "answer": "D",
+          "explanation": "the test run … uncovered a large number of duplicate inventory records in your existing database. Because these records must be cleaned… → 客戶既有資料有大量重複紀錄。（單篇題／PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "[First E-mail] What has Corbel Systems done to reduce the delay?",
+          "options": {
+            "A": "Removed a module from the system",
+            "B": "Added staff to one phase of the project",
+            "C": "Offered a discount on the contract",
+            "D": "Asked the client to clean the records"
+          },
+          "answer": "B",
+          "explanation": "we have assigned two additional engineers to the testing phase → 在測試階段加派人手。免收的是上線後的駐點支援費，不是合約折扣。（單篇題／PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "[First E-mail + Revised Schedule] How long will the testing phase last under the revised schedule?",
+          "options": {
+            "A": "Two weeks",
+            "B": "Four weeks",
+            "C": "Three weeks",
+            "D": "Six weeks"
+          },
+          "answer": "C",
+          "explanation": "Email 說加派工程師後 shorten it from four weeks to three；時程表 September 15 – October 3 也正好 3 週。Six weeks 是修訂後的 Data migration（August 4 – September 12）。（整合題／CALC）"
+        },
+        {
+          "id": 4,
+          "prompt": "[First E-mail + Revised Schedule] Why will Corbel waive the on-site support fee?",
+          "options": {
+            "A": "The client has requested additional training.",
+            "B": "The duplicate records were Corbel's mistake.",
+            "C": "The go-live date has moved by more than five business days.",
+            "D": "The testing phase has been shortened."
+          },
+          "answer": "C",
+          "explanation": "合約允許延後 up to five business days；時程表的上線日由 October 6 改為 October 20，延後兩週 = 10 個工作日，超過上限 → 免收 $6,500。（整合題／CALC）"
+        },
+        {
+          "id": 5,
+          "prompt": "[Second E-mail] Why does Mr. Grell object to the revised go-live date?",
+          "options": {
+            "A": "It is too close to the end of the contract.",
+            "B": "His supervisors will be on vacation.",
+            "C": "It falls on the first day of a busy period.",
+            "D": "Testing will not be finished by then."
+          },
+          "answer": "C",
+          "explanation": "October 20 is the first day of our peak season, when we begin handling holiday orders → 正好是旺季第一天（peak season → busy period）。（單篇題／PARA）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Second E-mail] What does Mr. Grell propose?",
+          "options": {
+            "A": "Testing the shipping module last",
+            "B": "Training only the retail clients",
+            "C": "Hiring more warehouse supervisors",
+            "D": "Starting training before testing is finished"
+          },
+          "answer": "D",
+          "explanation": "Could their training begin during the final week of testing instead of after it? → 讓訓練與測試最後一週重疊。receiving and shipping modules 是先測，不是最後測。（單篇題／PARA）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Second E-mail + Revised Schedule] If Mr. Grell's proposal is accepted, when will the system most likely go live?",
+          "options": {
+            "A": "October 6",
+            "B": "October 17",
+            "C": "October 13",
+            "D": "October 27"
+          },
+          "answer": "C",
+          "explanation": "Grell 說 go live one week earlier than the revised date；時程表的修訂上線日是 October 20 → 提前一週 = October 13（訓練改為 September 29 – October 10）。October 6 是原始日期。（整合題／CALC）"
+        },
+        {
+          "id": 8,
+          "prompt": "[First E-mail + Second E-mail + Revised Schedule] If the proposal is accepted, how much will Fenwick Logistics most likely pay for on-site support in the first month?",
+          "options": {
+            "A": "$0",
+            "B": "$3,250",
+            "C": "$6,500",
+            "D": "$13,000"
+          },
+          "answer": "C",
+          "explanation": "October 6 → October 13 只延後 5 個工作日，在合約 up to five business days 的範圍內，免收條件不成立；Grell 也說 we would pay for the first month of on-site support as originally planned → 照付第一封 Email 的 $6,500。（整合題／INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The launch of the new booking system was postponed _____ a shortage of qualified testers.",
+          "options": {
+            "A": "because",
+            "B": "so that",
+            "C": "due to",
+            "D": "therefore"
+          },
+          "answer": "C",
+          "explanation": "空格後 a shortage of qualified testers 是名詞片語 → 用介系詞片語 due to；because、so that 後面要接子句，therefore 是副詞。（CAUSE）"
+        },
+        {
+          "id": 2,
+          "prompt": "_____ the contractor had underestimated the lead time for the windows, the renovation fell two weeks behind.",
+          "options": {
+            "A": "Because of",
+            "B": "As a result",
+            "C": "Owing to",
+            "D": "Because"
+          },
+          "answer": "D",
+          "explanation": "空格後是完整子句 the contractor had underestimated…，要用連接詞 Because；Because of、Owing to 接名詞，As a result 是副詞片語不能連接子句。（CAUSE）"
+        },
+        {
+          "id": 3,
+          "prompt": "The deadline for the proposal was so tight _____ the team had to work through the weekend.",
+          "options": {
+            "A": "as",
+            "B": "which",
+            "C": "than",
+            "D": "that"
+          },
+          "answer": "D",
+          "explanation": "so + 形容詞 + that + 結果子句：so tight that…。（CAUSE）"
+        },
+        {
+          "id": 4,
+          "prompt": "It was _____ complex migration that the vendor asked for an additional month.",
+          "options": {
+            "A": "such a",
+            "B": "so",
+            "C": "too",
+            "D": "very"
+          },
+          "answer": "A",
+          "explanation": "空格後是名詞片語 complex migration（單數可數）→ such a + 形容詞 + 名詞 + that；so 後面要直接接形容詞。（CAUSE）"
+        },
+        {
+          "id": 5,
+          "prompt": "Ms. Ortiz divided the project into four phases _____ progress could be measured more easily.",
+          "options": {
+            "A": "in order to",
+            "B": "so that",
+            "C": "because of",
+            "D": "as a result"
+          },
+          "answer": "B",
+          "explanation": "空格後是子句 progress could be measured，表目的 → so that；in order to 接原形動詞，because of 接名詞。（CAUSE）"
+        },
+        {
+          "id": 6,
+          "prompt": "The steering committee met two days early in order _____ the revised budget before the quarter ended.",
+          "options": {
+            "A": "approving",
+            "B": "approve",
+            "C": "to approve",
+            "D": "for approving"
+          },
+          "answer": "C",
+          "explanation": "in order to + 原形動詞 → in order to approve。（CAUSE）"
+        },
+        {
+          "id": 7,
+          "prompt": "The supplier missed two delivery dates in a row; _____, the company decided to terminate the contract.",
+          "options": {
+            "A": "because",
+            "B": "although",
+            "C": "consequently",
+            "D": "owing to"
+          },
+          "answer": "C",
+          "explanation": "分號後接逗號再接子句，要用連接副詞；前因後果 → consequently。because、although 是連接詞，owing to 接名詞。（CONJ）"
+        },
+        {
+          "id": 8,
+          "prompt": "_____ the two engineers assigned last month, the project is now back on track.",
+          "options": {
+            "A": "Since",
+            "B": "So that",
+            "C": "Therefore",
+            "D": "Thanks to"
+          },
+          "answer": "D",
+          "explanation": "空格後是名詞片語，且是好的原因 → Thanks to；Since、So that 接子句，Therefore 是副詞。（CAUSE）"
+        },
+        {
+          "id": 9,
+          "prompt": "The project manager has built a two-week _____ into the schedule in case of unexpected delays.",
+          "options": {
+            "A": "lapse",
+            "B": "buffer",
+            "C": "pause",
+            "D": "gap"
+          },
+          "answer": "B",
+          "explanation": "build a buffer into the schedule 是固定搭配：在時程中預留緩衝。lapse 是失誤或期滿，pause 是暫停。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "To prevent _____ creep, all requests for additional features must be submitted through a formal change request.",
+          "options": {
+            "A": "range",
+            "B": "scope",
+            "C": "extent",
+            "D": "field"
+          },
+          "answer": "B",
+          "explanation": "scope creep 是專案管理固定用語：範圍不斷擴大。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "Work on the second phase cannot begin _____ the design has been formally approved.",
+          "options": {
+            "A": "by",
+            "B": "during",
+            "C": "until",
+            "D": "within"
+          },
+          "answer": "C",
+          "explanation": "not … until + 子句：直到…才。by、during、within 是介系詞，後面不能接子句。（CONJ）"
+        },
+        {
+          "id": 12,
+          "prompt": "The delay was _____ to factors beyond the contractor's control, so no penalty was charged.",
+          "options": {
+            "A": "attributable",
+            "B": "responsible",
+            "C": "caused",
+            "D": "resulted"
+          },
+          "answer": "A",
+          "explanation": "be attributable to + 原因：可歸因於。responsible 要用 be responsible for；caused 後不接 to；resulted 要說 resulted from。（CAUSE）"
+        },
+        {
+          "id": 13,
+          "prompt": "The revised schedule _____ the team to complete testing before the holiday period.",
+          "options": {
+            "A": "enables",
+            "B": "makes",
+            "C": "lets",
+            "D": "ensures"
+          },
+          "answer": "A",
+          "explanation": "enable + 受詞 + to V；make / let + 受詞 + 原形動詞，不加 to；ensure 不接「受詞 + to V」。（COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "Because the original cost estimate proved _____, the budget had to be increased by 15 percent.",
+          "options": {
+            "A": "unrealistic",
+            "B": "unrealistically",
+            "C": "reality",
+            "D": "realize"
+          },
+          "answer": "A",
+          "explanation": "prove 當連綴動詞，後面接形容詞補語 → proved unrealistic。（WF）"
+        },
+        {
+          "id": 15,
+          "prompt": "_____ several unforeseen setbacks, the renovation was completed within budget.",
+          "options": {
+            "A": "Although",
+            "B": "Because of",
+            "C": "Due to",
+            "D": "Despite"
+          },
+          "answer": "D",
+          "explanation": "前後是讓步關係（雖有挫折，仍在預算內完成），空格後是名詞片語 → Despite；Although 接子句，Because of、Due to 意思相反。（CONJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "because of",
+            "B": "so that",
+            "C": "despite",
+            "D": "because"
+          },
+          "answer": "D",
+          "explanation": "空格後是完整子句 the manufacturer discovered a defect，且說明延誤的原因 → because。because of、despite 接名詞，so that 表目的。（CAUSE）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The library has been one of the city's most popular buildings.",
+            "B": "Installation and testing are expected to take about two weeks after it arrives.",
+            "C": "Please return all borrowed books by Friday.",
+            "D": "The manufacturer has also offered a discount on future orders."
+          },
+          "answer": "B",
+          "explanation": "前句說替換機組 March 23 才出貨，後句 As a result 說重新開放延後兩週到 April 20；中間需要「到貨後還要約兩週安裝測試」來銜接因果。it 指 the replacement unit。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "However",
+            "B": "Otherwise",
+            "C": "In addition",
+            "D": "Instead"
+          },
+          "answer": "C",
+          "explanation": "前句是第一項補救調整（先做兒童區），本句是另一項調整（電檢提前），屬於追加 → In addition。沒有轉折或替代關係。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "prompt",
+            "B": "promptness",
+            "C": "promptly",
+            "D": "prompted"
+          },
+          "answer": "C",
+          "explanation": "修飾動詞 report 要用副詞 → promptly（立即地）。（WF）"
+        }
+      ]
+    },
+    {
+      "id": "day-79-quiz",
+      "title": "Day 79 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"When will the revised timeline be ready?\"",
+          "options": {
+            "A": "I'm finishing it now.",
+            "B": "It's a long line.",
+            "C": "At the train station.",
+            "D": "Yes, it was revised."
+          },
+          "answer": "A",
+          "explanation": "間接回答「正在完成」= 很快就好。line、revised 是重複字陷阱；疑問詞問句不能用 Yes 回答。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Why was the site inspection pushed back?\"",
+          "options": {
+            "A": "Push the door harder.",
+            "B": "Inspect it carefully.",
+            "C": "Back at the main office.",
+            "D": "The inspector had a scheduling conflict."
+          },
+          "answer": "D",
+          "explanation": "Why 問原因，回答檢查員時間衝突。push、inspect、back 都是重複字或相似音陷阱。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Shouldn't we tell the client about the delay?\"",
+          "options": {
+            "A": "I already called them this morning.",
+            "B": "The client list is quite long.",
+            "C": "No, it didn't take long.",
+            "D": "Tell me when you're ready to order."
+          },
+          "answer": "A",
+          "explanation": "否定問句 = 是不是該告訴客戶；回答「我早上已經打給他們了」最自然。client、tell 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 4,
+          "prompt": "The project fell behind schedule _____ the building permits arrived three weeks late.",
+          "options": {
+            "A": "due to",
+            "B": "because",
+            "C": "because of",
+            "D": "in spite of"
+          },
+          "answer": "B",
+          "explanation": "空格後是子句 the building permits arrived… → 連接詞 because。（CAUSE）"
+        },
+        {
+          "id": 5,
+          "prompt": "_____ heavy rain, all outdoor work was suspended for three days.",
+          "options": {
+            "A": "Because",
+            "B": "Therefore",
+            "C": "Due to",
+            "D": "So that"
+          },
+          "answer": "C",
+          "explanation": "空格後是名詞 heavy rain → Due to；Because、So that 接子句，Therefore 是副詞。（CAUSE）"
+        },
+        {
+          "id": 6,
+          "prompt": "The final _____ of the project include a user manual and a training video.",
+          "options": {
+            "A": "deliverables",
+            "B": "deliveries",
+            "C": "delivering",
+            "D": "deliverers"
+          },
+          "answer": "A",
+          "explanation": "deliverables = 專案交付成果，主詞是複數，動詞 include 也是複數。deliveries 是送貨。（VOC）"
+        },
+        {
+          "id": 7,
+          "prompt": "We have prepared a _____ plan in case the supplier cannot deliver the parts on time.",
+          "options": {
+            "A": "coincidence",
+            "B": "consequence",
+            "C": "convenience",
+            "D": "contingency"
+          },
+          "answer": "D",
+          "explanation": "contingency plan = 應變計畫，in case… 是線索。（COLL）"
+        },
+        {
+          "id": 8,
+          "prompt": "Neither the project manager nor the engineers _____ aware of the problem until the client called.",
+          "options": {
+            "A": "were",
+            "B": "was",
+            "C": "has been",
+            "D": "is"
+          },
+          "answer": "A",
+          "explanation": "Day 78 就近原則：neither A nor B，動詞跟最近的 the engineers（複數）一致；until the client called 是過去 → were。（SVA）"
+        },
+        {
+          "id": 9,
+          "prompt": "The response to the pilot program was _____ positive that management extended it for another year.",
+          "options": {
+            "A": "so",
+            "B": "such",
+            "C": "such a",
+            "D": "too"
+          },
+          "answer": "A",
+          "explanation": "空格後只有形容詞 positive，沒有名詞 → so…that。（CAUSE）"
+        },
+        {
+          "id": 10,
+          "prompt": "A project originally planned to take 12 weeks has been extended by 25 percent. How many weeks will it take in total?",
+          "options": {
+            "A": "13 weeks",
+            "B": "14 weeks",
+            "C": "16 weeks",
+            "D": "15 weeks"
+          },
+          "answer": "D",
+          "explanation": "12 × 25% = 3 週，12 + 3 = 15 週。（CALC）"
+        },
+        {
+          "id": 11,
+          "prompt": "Choose the best response: \"Should we cut the testing phase or move the deadline?\"",
+          "options": {
+            "A": "Yes, I think we should.",
+            "B": "It moved last week.",
+            "C": "The test was easier than expected.",
+            "D": "Neither, if we can add another tester."
+          },
+          "answer": "D",
+          "explanation": "選擇疑問句不能用 Yes / No 回答；提出第三種做法（加派測試人員）是 TOEIC 常見的正解。（P2）"
+        },
+        {
+          "id": 12,
+          "prompt": "The vendor has asked to _____ the delivery date to June 12 because of a parts shortage.",
+          "options": {
+            "A": "push back",
+            "B": "turn down",
+            "C": "take over",
+            "D": "set up"
+          },
+          "answer": "A",
+          "explanation": "push back the date = 把日期延後；turn down 是拒絕，take over 是接管，set up 是設立。（VOC）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "專案延誤題的流程是「發現問題 → 說明原因 → 評估影響 → 提出補救 → 請對方核准」：第一封 Email 給規則（延後上限 5 個工作日、超過免收 $6,500），時程表給日期，回覆給新提案，整合題要把提案套回規則重算（October 20 延 10 個工作日 → 免收；October 13 延 5 個工作日 → 照付）。原因結果目的：because 接子句、due to / because of / thanks to 接名詞，so + 形容詞 + that、such a + 名詞 + that，so that 接子句、in order to 接原形，consequently 前面用分號或句號，be attributable to、enable + O + to V。",
+  "nextDay": "客服升級與危機處理"
+}

@@ -391,8 +391,8 @@
   },
   {
     "day": 79,
-    "available": false,
-    "title": "教材待匯入"
+    "available": true,
+    "title": "專案管理與延誤處理"
   },
   {
     "day": 80,
