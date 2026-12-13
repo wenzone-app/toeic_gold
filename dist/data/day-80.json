@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 80,
+  "title": "客服升級與危機處理",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 80 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 80 學習概覽",
+      "markdown": "- 主題週第三天：客服升級與危機處理。TOEIC 常見流程是「客訴 → 道歉與說明原因 → 依規定補償 → 升級給主管核准 → 額外的善意補償」，Part 3/4 的客服電話、內部說明會與 Part 7 的客訴 Email 都會出現\n- 文法：讓步與對比表達（although vs. despite、however / nevertheless、whereas / while、even if vs. even though、regardless of / no matter how），Part 5 與 Part 6 必考\n- Listening：咖啡機重複故障升級換新、網路服務中斷的客服說明會、標示錯誤產品召回的危機溝通；Reading：客訴 Email＋服務保證表＋客戶關係經理回覆，含延誤分級與退款計算\n- Part 7 整合題延續 Day 76、79 方法：客訴給「事實」（延誤幾分鐘、哪些品項出錯）、表格給「規則」、回覆給「實際決定」，把事實套進規則再加總\n- 30 個客服與危機處理高頻字：escalate、resolve、compensate、goodwill gesture、refund in full、outage、recall、reassure、rectify、bear with\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| escalate | （將問題）升級處理；上呈 | escalate the complaint to a supervisor |\n| resolve | 解決 | resolve the issue within 24 hours |\n| compensate | 補償 | compensate customers for the inconvenience |\n| goodwill gesture | 善意補償；表達誠意的舉動 | offer a voucher as a goodwill gesture |\n| refund in full | 全額退款 | refund the deposit in full |\n| grievance | 不滿；申訴 | file a formal grievance |\n| dissatisfied | 不滿意的 | dissatisfied with the response time |\n| inconvenience | 不便 | apologize for any inconvenience |\n| outage | （服務）中斷；停電 | a nationwide service outage |\n| recall | 召回（產品） | issue a voluntary recall |\n| crisis | 危機 | crisis management / handle a crisis |\n| contain | 控制；遏止（擴大） | contain the damage |\n| reassure | 使安心；向…保證 | reassure customers that their data is safe |\n| transparency | 透明（度） | communicate with full transparency |\n| acknowledge | 承認；確認收到 | acknowledge receipt of a complaint |\n| rectify | 糾正；修正 | rectify the billing error |\n| reimburse | 償還；核銷 | reimburse customers for shipping costs |\n| voucher | 兌換券；抵用券 | a $20 voucher toward a future purchase |\n| waive | 免除（費用、規定） | waive the late payment fee |\n| courtesy | 禮遇；（作形容詞）免費提供的 | a courtesy upgrade / as a courtesy |\n| representative | 代表；客服人員 | a customer service representative |\n| support ticket | 客服單；支援請求 | open a support ticket |\n| backlog | 積壓（的工作） | clear a backlog of orders |\n| turnaround time | 處理時間；周轉時間 | a 48-hour turnaround time |\n| accountable | 應負責的 | hold the contractor accountable |\n| retention | 留住；保留（率） | improve customer retention |\n| at one's earliest convenience | 盡早；方便時儘快 | reply at your earliest convenience |\n| look into | 調查；研究 | look into the matter |\n| bear with | 耐心等候；包涵 | please bear with us |\n| get ahead of | 搶先處理；走在…前面 | get ahead of the story |"
+    },
+    {
+      "title": "② 今日文法｜讓步與對比表達",
+      "markdown": "主題：**讓步與對比表達：although / even though vs. despite / in spite of、however / nevertheless、whereas / while、even if vs. even though、regardless of / no matter + 疑問詞**\n\n### 規則 1｜although / even though / though 接子句，despite / in spite of 接名詞或動名詞\n\n讓步的意思是「雖然 A，但仍然 B」。連接詞 although 後面要有主詞＋動詞；despite、in spite of 是介系詞，後面只能接名詞片語或 V-ing。despite 後面不能加 of，in spite 後面一定要加 of。\n\n> **Although** the refund was processed quickly, the customer posted a negative review. / **Despite** the quick refund, the customer posted a negative review.\n\n### 規則 2｜however / nevertheless / nonetheless / even so 是副詞，不能連接兩個子句\n\n它們放在句號或分號後面，再加逗號：…; nevertheless, … 。看到空格前是分號、空格後是逗號，選副詞，不選 although 或 despite。however 另一個用法是 however + 形容詞／副詞 = no matter how。\n\n> The technician arrived on time; **nevertheless**, the repair took longer than expected.\n\n### 規則 3｜whereas / while 對比兩件不同的事實；while 放句首也可表讓步\n\nwhereas 用來對照兩個主詞的差異（A 是這樣，而 B 是那樣），前面常有逗號。while 可以和 whereas 一樣表對比，也可以放句首表示「雖然」。\n\n> Premium members receive a reply within an hour, **whereas** standard members may wait up to two days. / **While** the outage was brief, it affected thousands of users.\n\n### 規則 4｜even though 是「雖然（事實）」，even if 是「即使（假設）」\n\neven though 後面是已經發生或確定的事；even if 後面是可能發生也可能不發生的情況，常搭配現在式表未來。even so 是副詞（即便如此），不能接子句。\n\n> **Even though** the item was returned without a receipt, the store issued a refund. / We will keep the hotline open **even if** call volumes drop.\n\n### 規則 5｜regardless of + 名詞，no matter + how / what / who + 子句\n\nregardless of 是介系詞片語，後面接名詞或 whether 子句；no matter how / what / who 後面接子句，等於 however / whatever / whoever。\n\n> All vouchers will be honored **regardless of** their expiration date. / **No matter how** carefully we word the statement, some customers will remain dissatisfied."
+    },
+    {
+      "title": "03 Listening｜Repeated Equipment Failure",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Thank you for calling Brevia Appliances customer support. This is Daniel. How can I help you? Woman: Hi, this is Hannah Cho from Morning Lantern Café. Our commercial espresso machine stopped heating again this morning. It's the second time this month, and your technician already replaced a part two weeks ago. Man: I'm very sorry to hear that, Ms. Cho. I can schedule another repair visit for tomorrow morning. Woman: Honestly, another repair won't solve the problem. We lose sales every hour the machine is down, so I'd really like a replacement. Man: I understand. Replacements have to be approved by a supervisor, so let me escalate your case right now. Could you hold for a moment? Woman: Sure. Man: Thank you for waiting. My supervisor has approved a replacement, and since this is a repeat problem, we'll also waive the delivery and installation charge. The new machine can be delivered on Thursday. Woman: Thursday is fine. But what do we do until then? Man: We'll drop off a loaner machine this afternoon, so you can keep serving customers in the meantime."
+    },
+    {
+      "title": "04 Listening｜Handling a Service Outage",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good afternoon, team. As most of you know, a fiber cable near the Westbrook substation was damaged by a road construction crew early this morning, and about eighteen thousand of our customers in the northern district have been without internet service since six A.M. Our engineers expect to restore service by nine o'clock tonight, but I'd rather we didn't promise that to customers until it's confirmed. Call volume is already three times higher than normal, so here's how we'll handle it. First, when customers call, acknowledge the problem right away and tell them that repairs are under way. Don't spend time troubleshooting their routers. The problem is on our side, not theirs. Second, every affected customer will automatically receive a credit for two days of service on their next bill. They don't need to request it. Third, if a customer runs a business from home, or says they rely on the connection for medical equipment, escalate the call to the priority team at extension four-forty. Finally, we'll post an update on our website every two hours, so please direct customers there for the latest information. I know today is going to be stressful. To help, lunch will be delivered to the break room at noon, and all of the managers will be taking calls this afternoon as well."
+    },
+    {
+      "title": "05 Listening｜A Product Labeling Recall",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Kevin, have you seen the comments on our social media pages? Customers are saying our oat granola bars contain peanuts. Man: I have. Quality control confirmed it an hour ago. One production batch was packed in the wrong wrappers, so the peanut warning isn't on the label. Woman: That's serious. People with allergies could get sick. We need to get ahead of this before the news picks it up. Man: Agreed. Legal has already approved a voluntary recall of that batch, and stores are removing the bars from their shelves this afternoon. Woman: Good. Then I'll post a statement tonight explaining exactly which products are affected. Even though only one batch is involved, I'd like to include photos of the wrapper and the batch number so people can check the bars they have at home. Man: What about refunds? Woman: Let's refund customers in full, whether or not they have a receipt. They can return the bars to any store. Man: The call center is going to be busy, too. I'll set up a dedicated hotline and train ten extra representatives tomorrow morning. Woman: Perfect. And please ask the store managers to send any questions from reporters to me."
+    },
+    {
+      "title": "⑥ Reading｜E-mail, Service Guarantee, and Reply",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：客訴 Email＋服務保證表＋客戶關係經理回覆。先看 8 題、標出單篇題與整合題；第一封 Email 給「事實」（延誤多久、哪個品項出錯、訂單金額），服務保證表給「規則」（延誤分級與誰有權核准），回覆給「實際決定」，整合題就是把事實套進規則再加總。\n\n### First E-mail\n\n> From: Leah Moreau, Office Manager, Talbot Analytics\n> To: Customer Support, Clearwater Catering\n> Date: June 10\n> Subject: Order CC-4471 — late delivery and incorrect items\n>\n> Dear Clearwater Catering team,\n>\n> I am writing about the food your company provided for our client reception yesterday evening (order CC-4471, total $4,800). The delivery was scheduled for 5:00 P.M., half an hour before our 80 guests were due to arrive. However, your van did not arrive until 6:15 P.M., and no one from your company called to tell us it would be late. Our guests had to wait with only drinks for nearly an hour.\n>\n> In addition, the vegetarian platter we ordered (40 servings, listed at $480) was replaced with a chicken dish. Twelve of our guests do not eat meat, and our staff had to buy food for them from a nearby restaurant at our own expense.\n>\n> This is the second time this year that one of your deliveries has arrived late. Given the circumstances, I believe a full refund is appropriate. I would also like to know what steps you will take to prevent this from happening again, since we are deciding which caterer to use for our annual conference in September.\n>\n> Sincerely,\n> Leah Moreau\n\n用途：參考文件\n\n### Service Guarantee\n\nClearwater Catering — Our Service Guarantee\n\n| Delivery delay (measured from the scheduled time) | Compensation |\n|---|---|\n| 15–29 minutes | $50 voucher toward a future order |\n| 30–59 minutes | Credit of 10% of the order total toward a future order |\n| 60–119 minutes | Refund of 25% of the order total |\n| 120 minutes or more, or no delivery | Full refund |\n\n- Incorrect or missing items are refunded at their listed price, in addition to any delay compensation.\n- Claims must be submitted within 7 days of the event.\n- Any compensation above $1,000 must be approved by our Customer Relations Manager, who will reply to the customer directly.\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Owen Pratt, Customer Relations Manager, Clearwater Catering\n> To: Leah Moreau\n> Date: June 11\n> Subject: RE: Order CC-4471 — late delivery and incorrect items\n>\n> Dear Ms. Moreau,\n>\n> Thank you for bringing this matter to our attention, and please accept my sincere apologies. I have looked into what happened on June 9. The delivery van broke down on the highway, and a replacement vehicle had to be sent from our Eastfield kitchen. Our driver should have called you as soon as the problem occurred, and I have reminded all of our drivers of this requirement. The vegetarian platter was mislabeled in our kitchen, so we have introduced a second check before every order leaves the building.\n>\n> Although your claim does not qualify for a full refund under our service guarantee, I have approved the maximum refund it allows for the delay, together with a refund for the vegetarian platter. Please also send me the receipt for the food your staff purchased, and we will reimburse that amount as well.\n>\n> Finally, as a goodwill gesture, I would like to offer you 15 percent off your September conference order. Should you decide to use our services again, I will personally oversee the planning to make sure everything goes smoothly.\n>\n> Sincerely,\n> Owen Pratt\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Fernhill Home Goods Customers\n> From: Customer Care Team\n> Date: May 9\n> Subject: An update on your order\n>\n> Dear Valued Customer,\n>\n> We are writing to let you know that your recent order will arrive later than expected. Last week, a fire at our main distribution center in Harlow forced us to suspend shipping for three days. Fortunately, no one was injured. [1] _____ our staff have been working extended hours since operations resumed, we still have a backlog of about 6,000 orders.\n>\n> [2] _____ We expect it to reach you by May 18.\n>\n> To thank you for your patience, we have [3] _____ the shipping charge on your order and added a $15 voucher to your account. The voucher can be used on any purchase until August 31.\n>\n> If you would prefer to cancel your order, simply reply to this e-mail, and we will refund the full amount [4] _____ two business days.\n>\n> We sincerely apologize for the inconvenience."
+    },
+    {
+      "title": "⑨ Day 80 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 77、Day 78、Day 79**，把模考策略、採購與專案延誤的情境用在今天的「客服升級與危機處理」上。\n\n### 複習重點\n- Day 77（模考 III）：說話者意圖題看前後文（今天 Listening 2 第 2 題 I'd rather we didn't promise that、Listening 3 第 2 題 get ahead of this）；Part 2 間接回應（小考第 1、3、10 題）\n- Day 78（採購）：neither…nor 就近一致（小考第 8 題 the representatives are）；供應商出錯 → 補償的流程與今天 Reading 相同\n- Day 79（專案延誤）：「問題 → 原因 → 補救 → 核准」的結構，今天 Listening 1 是客戶端版本；Reading 延續「規則表＋實際決定」的整合計算\n- Day 51（倒裝條件）：Should you decide…、Should you have any questions…（Reading 回覆最後一段、小考第 12 題）\n- 今日規則 1（although vs. despite）：Part 5 第 1、2 題；Part 6 第 1 題；小考第 4、5 題\n- 今日規則 2（nevertheless / however）：Part 5 第 3 題\n- 今日規則 3（whereas / while）：Part 5 第 4、13 題\n- 今日規則 4（even though vs. even if）：Part 5 第 5、15 題\n- 今日規則 5（regardless of / no matter how）：Part 5 第 6、7 題\n- Reading 計算：5:00 P.M. → 6:15 P.M. = 75 分鐘 → 落在 60–119 分鐘 → 退 25%：$4,800 × 25% = $1,200；素食拼盤品項錯誤另退 $480 → 合計 $1,680（不含餐廳收據的金額）；$1,680 > $1,000 → 需由 Customer Relations Manager 核准並親自回覆，所以回信的是 Owen Pratt\n\n### 錯題標籤\n- `CONC`：Concession / Contrast（讓步與對比）\n- `SVA`：Subject-Verb Agreement（主詞動詞一致）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `CONJ`：Conjunction / Conjunctive Adverb\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 escalate、resolve、compensate、goodwill gesture、refund in full、outage、reassure、bear with 各造一個與「客訴處理或危機溝通」有關的句子。\n- 讓步與對比：自己寫 6 個句子，分別用 although、despite、nevertheless、whereas、even if、regardless of，並在旁邊標出後面接的是子句還是名詞。\n- Reading 計算：寫出 5:00 → 6:15 = 75 分鐘 → 25% 級距 → $1,200，再加 $480 → $1,680；說明為什麼 Leah Moreau 要求的全額退款（需延誤 120 分鐘以上）不成立，以及為什麼回信的是 Customer Relations Manager。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，整合題寫出用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 escalate、waive、acknowledge、recall、refund in full 時停下來說出「問題」與「補償方式」各是什麼。\n- Day 80 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 81 員工培訓與績效評估：整理 performance review、appraisal、mentor、onboarding、competency 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "escalate",
+      "meaning": "（將問題）升級處理；上呈",
+      "phrase": "escalate the complaint to a supervisor"
+    },
+    {
+      "id": 2,
+      "word": "resolve",
+      "meaning": "解決",
+      "phrase": "resolve the issue within 24 hours"
+    },
+    {
+      "id": 3,
+      "word": "compensate",
+      "meaning": "補償",
+      "phrase": "compensate customers for the inconvenience"
+    },
+    {
+      "id": 4,
+      "word": "goodwill gesture",
+      "meaning": "善意補償；表達誠意的舉動",
+      "phrase": "offer a voucher as a goodwill gesture"
+    },
+    {
+      "id": 5,
+      "word": "refund in full",
+      "meaning": "全額退款",
+      "phrase": "refund the deposit in full"
+    },
+    {
+      "id": 6,
+      "word": "grievance",
+      "meaning": "不滿；申訴",
+      "phrase": "file a formal grievance"
+    },
+    {
+      "id": 7,
+      "word": "dissatisfied",
+      "meaning": "不滿意的",
+      "phrase": "dissatisfied with the response time"
+    },
+    {
+      "id": 8,
+      "word": "inconvenience",
+      "meaning": "不便",
+      "phrase": "apologize for any inconvenience"
+    },
+    {
+      "id": 9,
+      "word": "outage",
+      "meaning": "（服務）中斷；停電",
+      "phrase": "a nationwide service outage"
+    },
+    {
+      "id": 10,
+      "word": "recall",
+      "meaning": "召回（產品）",
+      "phrase": "issue a voluntary recall"
+    },
+    {
+      "id": 11,
+      "word": "crisis",
+      "meaning": "危機",
+      "phrase": "crisis management / handle a crisis"
+    },
+    {
+      "id": 12,
+      "word": "contain",
+      "meaning": "控制；遏止（擴大）",
+      "phrase": "contain the damage"
+    },
+    {
+      "id": 13,
+      "word": "reassure",
+      "meaning": "使安心；向…保證",
+      "phrase": "reassure customers that their data is safe"
+    },
+    {
+      "id": 14,
+      "word": "transparency",
+      "meaning": "透明（度）",
+      "phrase": "communicate with full transparency"
+    },
+    {
+      "id": 15,
+      "word": "acknowledge",
+      "meaning": "承認；確認收到",
+      "phrase": "acknowledge receipt of a complaint"
+    },
+    {
+      "id": 16,
+      "word": "rectify",
+      "meaning": "糾正；修正",
+      "phrase": "rectify the billing error"
+    },
+    {
+      "id": 17,
+      "word": "reimburse",
+      "meaning": "償還；核銷",
+      "phrase": "reimburse customers for shipping costs"
+    },
+    {
+      "id": 18,
+      "word": "voucher",
+      "meaning": "兌換券；抵用券",
+      "phrase": "a $20 voucher toward a future purchase"
+    },
+    {
+      "id": 19,
+      "word": "waive",
+      "meaning": "免除（費用、規定）",
+      "phrase": "waive the late payment fee"
+    },
+    {
+      "id": 20,
+      "word": "courtesy",
+      "meaning": "禮遇；（作形容詞）免費提供的",
+      "phrase": "a courtesy upgrade / as a courtesy"
+    },
+    {
+      "id": 21,
+      "word": "representative",
+      "meaning": "代表；客服人員",
+      "phrase": "a customer service representative"
+    },
+    {
+      "id": 22,
+      "word": "support ticket",
+      "meaning": "客服單；支援請求",
+      "phrase": "open a support ticket"
+    },
+    {
+      "id": 23,
+      "word": "backlog",
+      "meaning": "積壓（的工作）",
+      "phrase": "clear a backlog of orders"
+    },
+    {
+      "id": 24,
+      "word": "turnaround time",
+      "meaning": "處理時間；周轉時間",
+      "phrase": "a 48-hour turnaround time"
+    },
+    {
+      "id": 25,
+      "word": "accountable",
+      "meaning": "應負責的",
+      "phrase": "hold the contractor accountable"
+    },
+    {
+      "id": 26,
+      "word": "retention",
+      "meaning": "留住；保留（率）",
+      "phrase": "improve customer retention"
+    },
+    {
+      "id": 27,
+      "word": "at one's earliest convenience",
+      "meaning": "盡早；方便時儘快",
+      "phrase": "reply at your earliest convenience"
+    },
+    {
+      "id": 28,
+      "word": "look into",
+      "meaning": "調查；研究",
+      "phrase": "look into the matter"
+    },
+    {
+      "id": 29,
+      "word": "bear with",
+      "meaning": "耐心等候；包涵",
+      "phrase": "please bear with us"
+    },
+    {
+      "id": 30,
+      "word": "get ahead of",
+      "meaning": "搶先處理；走在…前面",
+      "phrase": "get ahead of the story"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Repeated Equipment Failure",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the woman calling?",
+          "options": {
+            "A": "A delivery has not arrived.",
+            "B": "A machine has stopped working again.",
+            "C": "She was charged the wrong price.",
+            "D": "She wants to cancel a service contract."
+          },
+          "answer": "B",
+          "explanation": "Our commercial espresso machine stopped heating again… It's the second time this month → 機器再次故障（stopped heating again → stopped working again）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the man escalate the case?",
+          "options": {
+            "A": "The woman asked to speak to a manager.",
+            "B": "The technician is unavailable tomorrow.",
+            "C": "A supervisor must approve a replacement.",
+            "D": "The machine is no longer under warranty."
+          },
+          "answer": "C",
+          "explanation": "Replacements have to be approved by a supervisor, so let me escalate your case → 換新需要主管核准。女子沒有要求找主管，技師明天可以來。（L）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will happen this afternoon?",
+          "options": {
+            "A": "A technician will repair the heater.",
+            "B": "The woman will receive a refund.",
+            "C": "A new machine will be installed.",
+            "D": "A temporary machine will be dropped off."
+          },
+          "answer": "D",
+          "explanation": "We'll drop off a loaner machine this afternoon → 下午先送暫用機（loaner → temporary machine）；新機是 Thursday 才送。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Handling a Service Outage",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What caused the service problem?",
+          "options": {
+            "A": "A storm knocked out power.",
+            "B": "A cable was damaged during construction work.",
+            "C": "New equipment failed to start.",
+            "D": "A software update contained an error."
+          },
+          "answer": "B",
+          "explanation": "a fiber cable… was damaged by a road construction crew → 施工損壞了纜線。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the speaker say, \"I'd rather we didn't promise that to customers until it's confirmed\"?",
+          "options": {
+            "A": "Customers have already been told.",
+            "B": "She disagrees with the engineers.",
+            "C": "The promise is against company policy.",
+            "D": "The repair time could change."
+          },
+          "answer": "D",
+          "explanation": "前一句 Our engineers expect to restore service by nine o'clock tonight，接著說先別向客戶承諾 → 修復時間還不確定、可能改變。would rather + 主詞 + 過去式表示「希望某人（不要）做」。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will affected customers receive?",
+          "options": {
+            "A": "A free equipment upgrade",
+            "B": "A discount on a new service plan",
+            "C": "A gift card mailed to their homes",
+            "D": "A credit on their next bill"
+          },
+          "answer": "D",
+          "explanation": "every affected customer will automatically receive a credit for two days of service on their next bill → 下期帳單的抵扣，而且不需申請。（L）"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, when should a call be escalated?",
+          "options": {
+            "A": "When a customer asks for a refund",
+            "B": "When a call lasts more than ten minutes",
+            "C": "When a customer depends on the connection for work or health",
+            "D": "When a router needs troubleshooting"
+          },
+          "answer": "C",
+          "explanation": "if a customer runs a business from home, or… rely on the connection for medical equipment, escalate the call → 工作或醫療需求（business → work、medical equipment → health）。說話者明確要大家不要排查路由器。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "A Product Labeling Recall",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem are the speakers discussing?",
+          "options": {
+            "A": "A store ran out of a popular product.",
+            "B": "A supplier raised its prices.",
+            "C": "A factory failed a safety inspection.",
+            "D": "Some products were packed in incorrect wrappers."
+          },
+          "answer": "D",
+          "explanation": "One production batch was packed in the wrong wrappers, so the peanut warning isn't on the label → 包裝錯誤、缺少過敏警語。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman mean when she says, \"We need to get ahead of this before the news picks it up\"?",
+          "options": {
+            "A": "They should inform the public before reporters do.",
+            "B": "They need to hire more staff.",
+            "C": "They should advertise a new product.",
+            "D": "They must finish a report by a deadline."
+          },
+          "answer": "A",
+          "explanation": "get ahead of = 搶先處理；the news picks it up = 媒體報導。她接著說今晚就發聲明 → 要在記者報導前主動對外說明。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman include in her statement?",
+          "options": {
+            "A": "A list of store locations",
+            "B": "Photos and a batch number",
+            "C": "Advice from a doctor",
+            "D": "A discount code"
+          },
+          "answer": "B",
+          "explanation": "I'd like to include photos of the wrapper and the batch number → 照片與批號。（L）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the man do tomorrow morning?",
+          "options": {
+            "A": "Visit the production plant",
+            "B": "Train additional representatives",
+            "C": "Meet with store managers",
+            "D": "Speak to reporters"
+          },
+          "answer": "B",
+          "explanation": "I'll set up a dedicated hotline and train ten extra representatives tomorrow morning → 明早培訓額外客服人員。回答記者的是女子。（L）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "E-mail, Service Guarantee, and Reply",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[First E-mail] What is the main purpose of the first e-mail?",
+          "options": {
+            "A": "To complain about a service and request compensation",
+            "B": "To place an order for a conference",
+            "C": "To confirm the details of a reception",
+            "D": "To recommend a restaurant to a colleague"
+          },
+          "answer": "A",
+          "explanation": "I am writing about the food your company provided… I believe a full refund is appropriate → 客訴並要求退款。September conference 只是還在考慮的事。（單篇題）"
+        },
+        {
+          "id": 2,
+          "prompt": "[First E-mail] What is suggested about Talbot Analytics?",
+          "options": {
+            "A": "It is planning to move its offices.",
+            "B": "It has used Clearwater Catering before.",
+            "C": "It has already chosen a caterer for September.",
+            "D": "It holds a client reception every month."
+          },
+          "answer": "B",
+          "explanation": "This is the second time this year that one of your deliveries has arrived late → 之前就用過這家外燴。September 的廠商還在決定中（we are deciding）。（單篇題／INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "[First E-mail + Service Guarantee] Under the service guarantee, what compensation does the late delivery qualify for?",
+          "options": {
+            "A": "A refund of 25 percent of the order total",
+            "B": "A full refund",
+            "C": "A credit of 10 percent toward a future order",
+            "D": "A $50 voucher"
+          },
+          "answer": "A",
+          "explanation": "預定 5:00 P.M.，實際 6:15 P.M. → 延誤 75 分鐘，落在 60–119 minutes 級距 → 退 25%。全額退款要延誤 120 分鐘以上。（整合題／CALC）"
+        },
+        {
+          "id": 4,
+          "prompt": "[First E-mail + Service Guarantee + Second E-mail] Not including the cost of the restaurant food, how much will Talbot Analytics be refunded?",
+          "options": {
+            "A": "$480",
+            "B": "$1,200",
+            "C": "$1,680",
+            "D": "$4,800"
+          },
+          "answer": "C",
+          "explanation": "延誤退款 $4,800 × 25% = $1,200（the maximum refund it allows for the delay），加上品項錯誤的素食拼盤按標價另退 $480（in addition to any delay compensation）→ $1,680。（整合題／CALC）"
+        },
+        {
+          "id": 5,
+          "prompt": "[Second E-mail] What caused the late delivery?",
+          "options": {
+            "A": "The driver went to the wrong address.",
+            "B": "The order was prepared too late.",
+            "C": "Traffic was heavier than usual.",
+            "D": "A vehicle broke down."
+          },
+          "answer": "D",
+          "explanation": "The delivery van broke down on the highway → 車輛故障（van → vehicle）。（單篇題／PARA）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Second E-mail] What does Mr. Pratt offer as a goodwill gesture?",
+          "options": {
+            "A": "A free reception for 80 guests",
+            "B": "A refund of the delivery charge",
+            "C": "A meeting with the head chef",
+            "D": "A discount on an upcoming order"
+          },
+          "answer": "D",
+          "explanation": "as a goodwill gesture, I would like to offer you 15 percent off your September conference order → 下一筆訂單打折。（單篇題／PARA）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Service Guarantee + Second E-mail] Why was the reply most likely written by Mr. Pratt rather than a support agent?",
+          "options": {
+            "A": "Ms. Moreau asked to speak to a manager.",
+            "B": "The claim was submitted after the deadline.",
+            "C": "The compensation is more than $1,000.",
+            "D": "Mr. Pratt supervises the delivery drivers."
+          },
+          "answer": "C",
+          "explanation": "保證條款：Any compensation above $1,000 must be approved by our Customer Relations Manager, who will reply to the customer directly；本案退款 $1,680 > $1,000，Pratt 正是 Customer Relations Manager。客訴隔天就送出，沒有超過 7 天。（整合題／INFER）"
+        },
+        {
+          "id": 8,
+          "prompt": "[Second E-mail] In paragraph 1, the phrase \"looked into\" is closest in meaning to",
+          "options": {
+            "A": "investigated",
+            "B": "observed",
+            "C": "admired",
+            "D": "waited for"
+          },
+          "answer": "A",
+          "explanation": "I have looked into what happened → 調查（look into = investigate）。（VOC）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "_____ the delay was caused by a supplier, the company apologized to every affected customer.",
+          "options": {
+            "A": "Despite",
+            "B": "Although",
+            "C": "However",
+            "D": "In spite of"
+          },
+          "answer": "B",
+          "explanation": "空格後 the delay was caused by a supplier 是完整子句 → 連接詞 Although。Despite、In spite of 接名詞，However 是副詞不能連接子句。（CONC）"
+        },
+        {
+          "id": 2,
+          "prompt": "_____ repeated complaints from customers, the issue was not escalated to a supervisor until Friday.",
+          "options": {
+            "A": "Despite",
+            "B": "Even though",
+            "C": "Whereas",
+            "D": "Nevertheless"
+          },
+          "answer": "A",
+          "explanation": "空格後 repeated complaints 是名詞片語，沒有動詞 → 介系詞 Despite。Even though、Whereas 接子句，Nevertheless 是副詞。（CONC）"
+        },
+        {
+          "id": 3,
+          "prompt": "The repair was completed within an hour; _____, several customers still requested refunds.",
+          "options": {
+            "A": "nevertheless",
+            "B": "although",
+            "C": "despite",
+            "D": "whereas"
+          },
+          "answer": "A",
+          "explanation": "分號後、逗號前 → 連接副詞 nevertheless（儘管如此）。although、whereas 是連接詞，despite 是介系詞，都不能這樣放。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Premium members receive a reply within an hour, _____ standard members may wait up to two days.",
+          "options": {
+            "A": "despite",
+            "B": "however",
+            "C": "whereas",
+            "D": "in spite of"
+          },
+          "answer": "C",
+          "explanation": "對照兩種會員的差異（A 這樣，B 那樣），空格後是子句 → whereas。however 是副詞，despite、in spite of 接名詞。（CONC）"
+        },
+        {
+          "id": 5,
+          "prompt": "_____ the item was returned without a receipt, the store issued a full refund.",
+          "options": {
+            "A": "Even so",
+            "B": "Even though",
+            "C": "Regardless",
+            "D": "In spite of"
+          },
+          "answer": "B",
+          "explanation": "退貨沒收據是已發生的事實，空格後是子句 → Even though。Even so 是副詞，Regardless 要加 of，In spite of 接名詞。（CONC）"
+        },
+        {
+          "id": 6,
+          "prompt": "The hotel will honor all vouchers issued before June 1, _____ of their expiration date.",
+          "options": {
+            "A": "although",
+            "B": "even",
+            "C": "regardless",
+            "D": "whereas"
+          },
+          "answer": "C",
+          "explanation": "regardless of + 名詞 = 不論…。其他選項都不能和 of 搭配。（CONC）"
+        },
+        {
+          "id": 7,
+          "prompt": "_____ how carefully the statement is worded, some customers will remain dissatisfied.",
+          "options": {
+            "A": "Whatever",
+            "B": "No matter",
+            "C": "Although",
+            "D": "Despite"
+          },
+          "answer": "B",
+          "explanation": "no matter how + 形容詞／副詞 + 子句 = 不論多麼…（= However carefully…）。Whatever 後面接名詞，不接 how。（CONC）"
+        },
+        {
+          "id": 8,
+          "prompt": "The airline offered each passenger a meal voucher as a _____ gesture after the eight-hour delay.",
+          "options": {
+            "A": "goodness",
+            "B": "good",
+            "C": "goodwill",
+            "D": "well"
+          },
+          "answer": "C",
+          "explanation": "goodwill gesture 是固定搭配：善意補償。（COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Customers who were charged twice will be _____ within five business days.",
+          "options": {
+            "A": "reimbursing",
+            "B": "reimbursement",
+            "C": "reimburse",
+            "D": "reimbursed"
+          },
+          "answer": "D",
+          "explanation": "will be + 過去分詞 → 被動語態「會被退款」。（WF）"
+        },
+        {
+          "id": 10,
+          "prompt": "Any complaint that cannot be resolved within 24 hours must be _____ to a team leader.",
+          "options": {
+            "A": "escalated",
+            "B": "elevated",
+            "C": "enlarged",
+            "D": "extended"
+          },
+          "answer": "A",
+          "explanation": "escalate a complaint to + 主管 = 把客訴上呈處理，是客服情境的固定搭配。elevated 指物理位置抬高，不和 complaint 搭配。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "The company acted quickly to _____ the damage after the security breach was reported.",
+          "options": {
+            "A": "contain",
+            "B": "consist",
+            "C": "compose",
+            "D": "convince"
+          },
+          "answer": "A",
+          "explanation": "contain the damage = 控制損害、防止擴大。consist 是不及物動詞（consist of），compose、convince 意思不合。（COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "The spokesperson publicly _____ that the company had made a mistake and promised a full investigation.",
+          "options": {
+            "A": "apologized",
+            "B": "acknowledged",
+            "C": "complained",
+            "D": "insisted on"
+          },
+          "answer": "B",
+          "explanation": "acknowledge that + 子句 = 承認…。apologize 要用 apologize for；insisted on 後面不能直接接 that 子句；complained 語意不合。（VOC）"
+        },
+        {
+          "id": 13,
+          "prompt": "_____ the outage lasted only two hours, it affected more than 20,000 users.",
+          "options": {
+            "A": "During",
+            "B": "Despite",
+            "C": "Whereas",
+            "D": "While"
+          },
+          "answer": "D",
+          "explanation": "while 放句首可表讓步「雖然」，後接子句。During、Despite 接名詞；whereas 用來對照兩個不同主詞，不表示「雖然…卻」。（CONC）"
+        },
+        {
+          "id": 14,
+          "prompt": "Please _____ with us while our technicians work to restore service in your area.",
+          "options": {
+            "A": "hold",
+            "B": "bear",
+            "C": "stand",
+            "D": "carry"
+          },
+          "answer": "B",
+          "explanation": "bear with + 人 = 請耐心包涵，常見於服務中斷公告。（COLL）"
+        },
+        {
+          "id": 15,
+          "prompt": "We will keep the customer hotline open this weekend even _____ call volumes drop below normal levels.",
+          "options": {
+            "A": "if",
+            "B": "so",
+            "C": "despite",
+            "D": "whether"
+          },
+          "answer": "A",
+          "explanation": "週末來電量會不會下降還不確定 → even if（即使）接假設情況。even so 是副詞，不接子句。（CONC）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "Despite",
+            "B": "Although",
+            "C": "However",
+            "D": "Because of"
+          },
+          "answer": "B",
+          "explanation": "空格後是完整子句 our staff have been working extended hours，後句說仍有積壓 → 讓步連接詞 Although。Despite、Because of 接名詞，However 是副詞。（CONC）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The fire department has praised our emergency procedures.",
+            "B": "Our new distribution center will open next spring.",
+            "C": "Please check that your shipping address is correct.",
+            "D": "Your order is among those that are now being prepared for shipment."
+          },
+          "answer": "D",
+          "explanation": "下一句 We expect it to reach you by May 18 的 it 要指「你的訂單」→ 只有 Your order… 提供 it 的先行詞，並銜接前段的 backlog。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "waiving",
+            "B": "waive",
+            "C": "waived",
+            "D": "waiver"
+          },
+          "answer": "C",
+          "explanation": "we have + 過去分詞（現在完成式），且與後面的 added 平行 → waived。waiver 是名詞。（WF）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "during",
+            "B": "until",
+            "C": "since",
+            "D": "within"
+          },
+          "answer": "D",
+          "explanation": "within + 一段時間 = 在…之內完成。during 接事件或期間名詞，until 接時間點，since 接過去時間點。（COLL）"
+        }
+      ]
+    },
+    {
+      "id": "day-80-quiz",
+      "title": "Day 80 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Has the customer's complaint been resolved yet?\"",
+          "options": {
+            "A": "The supervisor is looking into it now.",
+            "B": "She's one of our regular customers.",
+            "C": "Yes, a formal complaint form.",
+            "D": "It was a difficult problem to solve last year."
+          },
+          "answer": "A",
+          "explanation": "間接回答「主管正在處理」= 還沒解決。customer、complaint 重複字陷阱；Yes 後面內容不對題。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Why was the call transferred to the manager?\"",
+          "options": {
+            "A": "Transfer at Central Station.",
+            "B": "The customer wanted a larger refund than I can approve.",
+            "C": "Yes, he's the new manager.",
+            "D": "About ten minutes ago."
+          },
+          "answer": "B",
+          "explanation": "Why 問原因 → 客戶要求的退款超過我的權限（所以升級）。Transfer 是重複字陷阱；疑問詞問句不能用 Yes；About ten minutes ago 回答 When。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Shouldn't we issue a public statement today?\"",
+          "options": {
+            "A": "It's a state holiday tomorrow.",
+            "B": "No, a monthly bank statement.",
+            "C": "Legal is still reviewing the draft.",
+            "D": "I issued the tickets yesterday."
+          },
+          "answer": "C",
+          "explanation": "否定疑問句問建議，間接回答「法務還在審稿」= 今天可能還不行。statement、issue 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ the refund was processed promptly, the customer still posted a negative review.",
+          "options": {
+            "A": "Despite",
+            "B": "Because",
+            "C": "Although",
+            "D": "Unless"
+          },
+          "answer": "C",
+          "explanation": "空格後是子句，且前後語意相反（很快退款 vs. 仍給負評）→ Although。Because、Unless 語意不合，Despite 接名詞。（CONC）"
+        },
+        {
+          "id": 5,
+          "prompt": "_____ the long wait, most callers said they were satisfied with the outcome.",
+          "options": {
+            "A": "Although",
+            "B": "Despite",
+            "C": "Even though",
+            "D": "Whereas"
+          },
+          "answer": "B",
+          "explanation": "空格後 the long wait 是名詞片語 → 介系詞 Despite。其他選項都要接子句。（CONC）"
+        },
+        {
+          "id": 6,
+          "prompt": "The front desk offered a free room upgrade as a _____ to the guests whose rooms were not ready.",
+          "options": {
+            "A": "courtesy",
+            "B": "courteous",
+            "C": "courteously",
+            "D": "courtesies"
+          },
+          "answer": "A",
+          "explanation": "as a + 單數名詞 → courtesy（禮遇）。courteous 是形容詞，courteously 是副詞，courtesies 是複數不能接 a。（WF）"
+        },
+        {
+          "id": 7,
+          "prompt": "The help desk has a _____ of more than 300 unanswered tickets after last week's system outage.",
+          "options": {
+            "A": "outlet",
+            "B": "overview",
+            "C": "upkeep",
+            "D": "backlog"
+          },
+          "answer": "D",
+          "explanation": "a backlog of + 待處理事項 = 積壓。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "Neither the store manager nor the sales representatives _____ authorized to approve refunds over $500.",
+          "options": {
+            "A": "is",
+            "B": "being",
+            "C": "are",
+            "D": "has been"
+          },
+          "answer": "C",
+          "explanation": "neither A nor B 的動詞和較近的 B（the sales representatives，複數）一致 → are。（SVA）"
+        },
+        {
+          "id": 9,
+          "prompt": "A customer pays $240 for a 30-day service plan. Service was interrupted for 6 days, and the company credits the affected days plus 10 percent of the plan fee as a goodwill gesture. How much is the total credit?",
+          "options": {
+            "A": "$24",
+            "B": "$48",
+            "C": "$64",
+            "D": "$72"
+          },
+          "answer": "D",
+          "explanation": "每日 $240 ÷ 30 = $8，6 天 = $48；善意補償 $240 × 10% = $24 → $48 + $24 = $72。（CALC）"
+        },
+        {
+          "id": 10,
+          "prompt": "Choose the best response: \"Would you prefer a replacement or a full refund?\"",
+          "options": {
+            "A": "Yes, I would.",
+            "B": "It was placed on the shelf.",
+            "C": "Whichever you can process faster.",
+            "D": "The refund desk closes at six."
+          },
+          "answer": "C",
+          "explanation": "選擇疑問句不能用 Yes / No 回答；Whichever… 表示哪個快就選哪個，是常見的間接回應。（P2）"
+        },
+        {
+          "id": 11,
+          "prompt": "The company has promised to communicate with complete _____ throughout the investigation.",
+          "options": {
+            "A": "transparency",
+            "B": "transparent",
+            "C": "transparently",
+            "D": "transparencies"
+          },
+          "answer": "A",
+          "explanation": "complete（形容詞）+ 名詞 → transparency；communicate with transparency = 透明地溝通。（WF）"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ you have any further questions, please contact our customer relations team at extension 215.",
+          "options": {
+            "A": "Had",
+            "B": "Were",
+            "C": "Should",
+            "D": "Unless"
+          },
+          "answer": "C",
+          "explanation": "Should + 主詞 + 原形動詞 = If you have…（條件倒裝，Day 51 複習）。Had、Were 後面不能接 have；Unless 語意不合。（CONJ）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "客訴與危機處理題的流程是「客訴 → 道歉與說明原因 → 依規定補償 → 升級給主管核准 → 額外善意補償」：客訴 Email 給事實（5:00 → 6:15 = 延誤 75 分鐘、素食拼盤 $480 出錯），保證表給規則（60–119 分鐘退 25%、品項錯誤另退、超過 $1,000 由經理核准），回覆給決定（$1,200 + $480 = $1,680，加碼九月訂單 85 折）。讓步與對比：although / even though 接子句、despite / in spite of 接名詞，nevertheless / however 前面用分號或句號，whereas 對照兩件事、while 句首可表讓步，even though 是事實、even if 是假設，regardless of + 名詞、no matter how + 子句。",
+  "nextDay": "員工培訓與績效評估"
+}
