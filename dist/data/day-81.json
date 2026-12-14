@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 81,
+  "title": "員工培訓與績效評估",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 81 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 81 學習概覽",
+      "markdown": "- 主題週第四天：員工培訓與績效評估。TOEIC 常見情境是「新人到職訓練 → 導師制度 → 進修課程與學費補助 → 年度績效考核與自評」，Part 3/4 的主管面談、研習開場白與 Part 7 的人資政策＋Email 都會出現\n- 文法：使役動詞與要求／建議句型（have / make / let + O + 原形、have / get + 物 + p.p.、require / ask / enable / allow + O + to V、recommend / require that + S + 原形、It is essential that + S + 原形），Part 5 與 Part 6 必考\n- Listening：績效考核前的自評討論、領導力課程開場說明、導師試辦計畫的擴大與調整；Reading：學費補助政策＋員工申請 Email＋人資回覆，含成績比例、年度上限與離職償還的整合計算\n- Part 7 整合題延續 Day 79、80 方法：政策給「規則」（成績比例、年度上限、只補學費）、員工 Email 給「事實」（成績、學費、已領金額）、回覆給「決定」，把事實套進規則再逐條扣除\n- 30 個培訓與績效高頻字：performance review、appraisal、mentor、onboarding、competency、probationary period、eligible for、track record、exceed expectations、brush up on\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| performance review | 績效考核；績效面談 | conduct annual performance reviews |\n| appraisal | 評估；考核 | a formal appraisal of each employee |\n| mentor | 導師；指導（新人） | mentor newly hired staff |\n| onboarding | 新進人員到職訓練 | a two-week onboarding program |\n| competency | 能力；職能 | core competencies for team leaders |\n| proficiency | 熟練度；精通 | proficiency in data analysis |\n| orientation | 新人說明會；到職介紹 | attend a new-employee orientation |\n| refresher course | 複習課程；進修課 | take a refresher course on safety procedures |\n| certification | 認證；證照 | obtain professional certification |\n| upskill | 提升（員工）技能 | upskill the existing workforce |\n| constructive | 建設性的 | give constructive feedback |\n| self-assessment | 自我評量 | complete a self-assessment form |\n| benchmark | 基準；標竿 | set a benchmark for customer satisfaction |\n| merit | 功績；優點 | a merit-based pay increase |\n| incentive | 激勵；獎勵 | an incentive program for top performers |\n| probationary period | 試用期 | complete a six-month probationary period |\n| mandatory | 強制的；必須參加的 | mandatory for all new hires |\n| enroll in | 報名；註冊（課程） | enroll in an evening course |\n| eligible for | 有資格獲得 | be eligible for a promotion |\n| track record | 過往紀錄；實績 | a proven track record |\n| hands-on | 實作的；親自動手的 | hands-on training |\n| in-house | 公司內部的 | an in-house training program |\n| peer | 同儕；同事 | peer evaluations |\n| exceed expectations | 超出預期 | consistently exceed expectations |\n| attendance | 出席（率） | attendance at all sessions is required |\n| facilitator | （研習）引導者；主持人 | a workshop facilitator |\n| curriculum | 課程（內容） | revise the training curriculum |\n| tuition | 學費 | a tuition assistance program |\n| brush up on | 溫習；加強（技能） | brush up on presentation skills |\n| live up to | 達到（期望、標準） | live up to the company's standards |"
+    },
+    {
+      "title": "② 今日文法｜使役動詞與要求／建議句型",
+      "markdown": "主題：**使役動詞與要求／建議句型：have / make / let + O + 原形、have / get + 物 + p.p.、require / ask / enable + O + to V、recommend / require that + S + 原形、It is essential that + S + 原形**\n\n### 規則 1｜have / make / let + 人 + 原形動詞；get / help 例外\n\n使役動詞 have（請、叫）、make（迫使）、let（允許）後面的受詞接原形動詞，不加 to。get 的意思接近 have，但要接 to V；help 接原形或 to V 都可以。\n\n> The manager **had** each trainee **give** a short presentation. / She **got** a senior colleague **to check** her self-assessment.\n\n### 規則 2｜have / get + 物 + 過去分詞＝讓某物「被」處理\n\n受詞是「被處理的東西」時，用過去分詞，常常後面還有 by + 執行者。看到受詞是 report、records、form 等物品，又有 by，就選 p.p.。\n\n> We **had** the training records **reviewed** by an outside consultant.\n\n### 規則 3｜require / ask / encourage / allow / enable / expect + O + to V；被動 be + p.p. + to V\n\n這些動詞接「受詞 + to V」，改成被動時直接變成 be required / asked / allowed to V。特別注意 make 的被動要補回 to：be made to V。let 沒有被動。\n\n> All supervisors **are required to complete** a refresher course. / The team **was made to revise** the curriculum.\n\n### 規則 4｜recommend / suggest / require / request / insist that + S +（should）原形\n\n表示要求、建議的動詞後面接 that 子句時，子句動詞用原形（美式省略 should），不管主詞單複數或主要子句時態。suggest 不能接「人 + to V」，可以接 V-ing 或 that 子句。\n\n> HR **recommends that** every new employee **be** paired with a mentor. / Ms. Ortega **suggested making** the evaluations anonymous.\n\n### 規則 5｜It is essential / imperative / vital / mandatory that + S + 原形\n\n形容詞表示「必要、重要」時，後面的 that 子句同樣用原形動詞。Part 5 常把 finishes、will finish 放在選項裡當陷阱。\n\n> **It is essential that** each participant **finish** the online module before the workshop begins."
+    },
+    {
+      "title": "03 Listening｜Preparing for a Performance Review",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Hi, Priya. You wanted to see me? Woman: Yes, thanks, Marcus. It's about the self-assessment form for my performance review next week. The form asks me to rate my progress on last year's objectives. One of them was to cut the time it takes to prepare the monthly sales report, and I did, but only by fifteen percent, not the twenty percent we'd agreed on. Should I rate that one as not met? Man: Not necessarily. Remember, halfway through the year the team lost two analysts, and you took over their accounts as well. I'd explain that in the comments section. The review panel looks at the circumstances, not just the numbers. Woman: That makes sense. I'd also like to talk about training during the review. I want to brush up on my data visualization skills. Man: Good idea. Actually, our in-house analytics team is running a hands-on workshop next month. Places fill up fast, though, so I'd enroll today if I were you. Woman: Then I'll sign up right after lunch."
+    },
+    {
+      "title": "04 Listening｜Leadership Program Orientation",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good morning, everyone, and welcome to the first session of our Leadership Foundations program. I'm Grace Liu, and I'll be your facilitator for the next three weeks. All of you have been promoted to team leader within the past six months, and one thing new leaders tell us they find especially difficult is giving feedback, so that's where we'll begin. This morning, we'll look at how to make feedback constructive rather than simply critical. After lunch, you'll work in pairs and practice giving feedback, using situations taken from real performance reviews. Now, I know some of you are thinking, \"I've been giving feedback for years.\" Well, the research might surprise you. Just a few housekeeping points. Attendance at all six sessions is mandatory to receive your certificate, so if you have a scheduling conflict, please let me know by Friday, and we'll move you to the next group, which starts in March. Also, the company will pay the fee for the optional external certification exam, as long as you take the exam within three months of finishing the program. All right, let's get started. Please turn to page four of your workbook."
+    },
+    {
+      "title": "05 Listening｜Expanding a Mentoring Program",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Sofia, I've just read the results of the mentoring pilot. Of the twenty new hires who were paired with a mentor, eighteen are still with us a year later. That's much better than our usual retention rate. Woman: It is. The trouble is, several mentors told me they had to stay late to keep up with their own work. If we expand the program to every department, I'm worried we'll burn people out. Man: What if mentoring counted toward their performance objectives? Then their managers would have to lower some of their other targets to make room for it. Woman: I like that. It would also show people that the company really values mentoring. I'll have the HR team draft a proposal for the leadership meeting on the twelfth. Man: Great. Could you also have them include some of the comments from the new hires' survey? Numbers alone may not convince everyone. Woman: Sure. I'll ask Ji-ho to pick out the most useful ones."
+    },
+    {
+      "title": "⑥ Reading｜Tuition Policy and E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：學費補助政策＋員工申請 Email＋人資回覆。先看 8 題、標出單篇題與整合題；政策給「規則」（成績比例、只補學費、年度上限、12 個月償還條款），員工 Email 給「事實」（兩門課的成績與學費、五月已領的金額），回覆給「實際決定」。整合題就是把事實套進規則：先算成績比例，再扣年度上限。\n\n### Tuition Assistance Policy\n\nHalvorsen Logistics — Tuition Assistance Policy\n\nHalvorsen Logistics encourages employees to pursue further education related to their current role or to a position they may hold in the future.\n\n- Eligibility: Full-time employees who have completed their six-month probationary period.\n- Approval: Each course must be approved by the employee's manager before the employee enrolls.\n- Reimbursement is based on the final grade received:\n\n| Final grade | Share of tuition reimbursed |\n|---|---|\n| A | 100% |\n| B | 80% |\n| C | 50% |\n| Below C | 0% |\n\n- Only tuition is covered. Textbooks, registration fees, and travel costs are the employee's responsibility.\n- Annual limit: $5,000 per employee. The limit applies to reimbursements paid within a single calendar year.\n- Official grade reports must be submitted to Human Resources within 30 days of completing a course.\n- Employees who leave the company within 12 months of receiving a reimbursement must repay that reimbursement in full.\n\n用途：參考文件\n\n### First E-mail\n\n> From: Tomás Rivera, Logistics Analyst\n> To: Nadia Okafor, Human Resources\n> Date: December 15\n> Subject: Tuition reimbursement — fall courses\n>\n> Dear Ms. Okafor,\n>\n> I have just received my final grades for the two evening courses I took at Brenmoor College this fall, both of which my manager, Alan Fisk, approved in August. I earned an A in Supply Chain Analytics (tuition: $2,400) and a B in Business Writing (tuition: $1,500). I have attached the official grade reports, along with my receipts for textbooks ($180) and registration fees ($100).\n>\n> As you may recall, I was reimbursed $1,800 in May for the statistics course I completed last spring.\n>\n> I am also planning to take Advanced Forecasting next year as part of my work toward a certificate in supply chain management. Could you let me know whether the timing of that course will affect how much I can be reimbursed?\n>\n> Best regards,\n> Tomás Rivera\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Nadia Okafor, Human Resources\n> To: Tomás Rivera\n> Date: December 16\n> Subject: RE: Tuition reimbursement — fall courses\n>\n> Dear Mr. Rivera,\n>\n> Congratulations on completing both courses. Based on your grades, your fall courses would qualify for a total of $3,600. However, because you already received $1,800 earlier this year, the amount we can pay you in this calendar year is limited to $3,200. This amount will be included in your December 30 paycheck. Unfortunately, we are unable to process your receipts for textbooks and registration fees, as these costs are not covered by the program.\n>\n> As for Advanced Forecasting, your full $5,000 allowance will be available again on January 1, and any reimbursement paid next year will count toward next year's limit. Please remember to have Mr. Fisk approve the course before you enroll.\n>\n> Best regards,\n> Nadia Okafor\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Lena Whitfield, Director of Human Resources\n> Date: January 6\n> Subject: New mentoring program\n>\n> Starting on February 1, every employee who joins Corvane Industries will be paired with an experienced mentor for his or her first six months. The program builds on last year's pilot, in which 18 of the 20 participating new hires were still with the company a year later. [1] _____\n>\n> Mentors will meet with their mentees at least twice a month. To make room for this commitment, managers [2] _____ to reduce each mentor's other objectives by up to 10 percent. In addition, mentoring will now be [3] _____ in every mentor's annual performance review.\n>\n> We recommend that anyone interested in becoming a mentor [4] _____ the online application by January 20. Information sessions will be held in the main conference room on January 10 and 14."
+    },
+    {
+      "title": "⑨ Day 81 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 78、Day 79、Day 80**，把採購、專案管理與客服的「規則表＋實際決定」整合題方法，用在今天的「員工培訓與績效評估」上。\n\n### 複習重點\n- Day 78（採購）：資格條件與核准流程（供應商評選 ↔ 今天的學費補助資格與主管核准）；主詞動詞一致在 Part 5 仍會混入\n- Day 79（原因、結果與目的）：so that 表目的（Part 5 第 6 題 so that staff would answer more honestly）；Listening 1 用「原因 → 結果」解釋目標未達成\n- Day 80（讓步與對比）：小考第 11 題 Although…not mandatory；Reading 同樣是「事實 → 規則 → 決定」再加總或扣除\n- Day 51（倒裝條件）：小考第 12 題 Should you wish to…\n- 今日規則 1（have / make / let + 原形）：Part 5 第 1、7 題；小考第 5 題；Reading 第 7 題的 have Mr. Fisk approve\n- 今日規則 2（have / get + 物 + p.p.）：Part 5 第 2 題；小考第 8 題\n- 今日規則 3（O + to V 與被動 be + p.p. + to V）：Part 5 第 3、11、12、14 題；Part 6 第 2 題；小考第 10 題\n- 今日規則 4、5（that + S + 原形）：Part 5 第 4、5 題；Part 6 第 4 題；小考第 6 題\n- Reading 計算：A 100% × $2,400 = $2,400；B 80% × $1,500 = $1,200 → $3,600；年度上限 $5,000 − 五月已領 $1,800 = $3,200 → 只能付 $3,200；教科書 $180、註冊費 $100 不補助；隔年 6 月離職 → 12 月 30 日的 $3,200 未滿 12 個月須償還，五月的 $1,800 已超過 12 個月不用還\n\n### 錯題標籤\n- `CAUS`：Causative / Verb + Object + Complement（使役與受詞補語）\n- `SUBJ`：Mandative Subjunctive（要求建議句的原形動詞）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `CONJ`：Conjunction（連接詞）\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 performance review、mentor、onboarding、probationary period、eligible for、track record、exceed expectations、brush up on 各造一個與「新人訓練或績效考核」有關的句子。\n- 使役與要求句型：自己寫 6 個句子，分別用 have + 人 + 原形、get + 物 + p.p.、require + O + to V、be made to V、recommend that + S + 原形、It is essential that + S + 原形，並圈出動詞形式。\n- Reading 計算：寫出 $2,400 + $1,200 = $3,600 → 上限 $5,000 − $1,800 = $3,200 的過程，並說明為什麼隔年 6 月離職只需償還 $3,200、不必償還五月的 $1,800。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，整合題寫出用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 self-assessment、facilitator、mandatory、retention、performance objectives 時停下來說出「問題」與「解決方式」。\n- Day 81 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 82 銀行、付款與帳務：整理 invoice、statement、overdue、wire transfer、outstanding balance 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "performance review",
+      "meaning": "績效考核；績效面談",
+      "phrase": "conduct annual performance reviews"
+    },
+    {
+      "id": 2,
+      "word": "appraisal",
+      "meaning": "評估；考核",
+      "phrase": "a formal appraisal of each employee"
+    },
+    {
+      "id": 3,
+      "word": "mentor",
+      "meaning": "導師；指導（新人）",
+      "phrase": "mentor newly hired staff"
+    },
+    {
+      "id": 4,
+      "word": "onboarding",
+      "meaning": "新進人員到職訓練",
+      "phrase": "a two-week onboarding program"
+    },
+    {
+      "id": 5,
+      "word": "competency",
+      "meaning": "能力；職能",
+      "phrase": "core competencies for team leaders"
+    },
+    {
+      "id": 6,
+      "word": "proficiency",
+      "meaning": "熟練度；精通",
+      "phrase": "proficiency in data analysis"
+    },
+    {
+      "id": 7,
+      "word": "orientation",
+      "meaning": "新人說明會；到職介紹",
+      "phrase": "attend a new-employee orientation"
+    },
+    {
+      "id": 8,
+      "word": "refresher course",
+      "meaning": "複習課程；進修課",
+      "phrase": "take a refresher course on safety procedures"
+    },
+    {
+      "id": 9,
+      "word": "certification",
+      "meaning": "認證；證照",
+      "phrase": "obtain professional certification"
+    },
+    {
+      "id": 10,
+      "word": "upskill",
+      "meaning": "提升（員工）技能",
+      "phrase": "upskill the existing workforce"
+    },
+    {
+      "id": 11,
+      "word": "constructive",
+      "meaning": "建設性的",
+      "phrase": "give constructive feedback"
+    },
+    {
+      "id": 12,
+      "word": "self-assessment",
+      "meaning": "自我評量",
+      "phrase": "complete a self-assessment form"
+    },
+    {
+      "id": 13,
+      "word": "benchmark",
+      "meaning": "基準；標竿",
+      "phrase": "set a benchmark for customer satisfaction"
+    },
+    {
+      "id": 14,
+      "word": "merit",
+      "meaning": "功績；優點",
+      "phrase": "a merit-based pay increase"
+    },
+    {
+      "id": 15,
+      "word": "incentive",
+      "meaning": "激勵；獎勵",
+      "phrase": "an incentive program for top performers"
+    },
+    {
+      "id": 16,
+      "word": "probationary period",
+      "meaning": "試用期",
+      "phrase": "complete a six-month probationary period"
+    },
+    {
+      "id": 17,
+      "word": "mandatory",
+      "meaning": "強制的；必須參加的",
+      "phrase": "mandatory for all new hires"
+    },
+    {
+      "id": 18,
+      "word": "enroll in",
+      "meaning": "報名；註冊（課程）",
+      "phrase": "enroll in an evening course"
+    },
+    {
+      "id": 19,
+      "word": "eligible for",
+      "meaning": "有資格獲得",
+      "phrase": "be eligible for a promotion"
+    },
+    {
+      "id": 20,
+      "word": "track record",
+      "meaning": "過往紀錄；實績",
+      "phrase": "a proven track record"
+    },
+    {
+      "id": 21,
+      "word": "hands-on",
+      "meaning": "實作的；親自動手的",
+      "phrase": "hands-on training"
+    },
+    {
+      "id": 22,
+      "word": "in-house",
+      "meaning": "公司內部的",
+      "phrase": "an in-house training program"
+    },
+    {
+      "id": 23,
+      "word": "peer",
+      "meaning": "同儕；同事",
+      "phrase": "peer evaluations"
+    },
+    {
+      "id": 24,
+      "word": "exceed expectations",
+      "meaning": "超出預期",
+      "phrase": "consistently exceed expectations"
+    },
+    {
+      "id": 25,
+      "word": "attendance",
+      "meaning": "出席（率）",
+      "phrase": "attendance at all sessions is required"
+    },
+    {
+      "id": 26,
+      "word": "facilitator",
+      "meaning": "（研習）引導者；主持人",
+      "phrase": "a workshop facilitator"
+    },
+    {
+      "id": 27,
+      "word": "curriculum",
+      "meaning": "課程（內容）",
+      "phrase": "revise the training curriculum"
+    },
+    {
+      "id": 28,
+      "word": "tuition",
+      "meaning": "學費",
+      "phrase": "a tuition assistance program"
+    },
+    {
+      "id": 29,
+      "word": "brush up on",
+      "meaning": "溫習；加強（技能）",
+      "phrase": "brush up on presentation skills"
+    },
+    {
+      "id": 30,
+      "word": "live up to",
+      "meaning": "達到（期望、標準）",
+      "phrase": "live up to the company's standards"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Preparing for a Performance Review",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "A complaint from a client",
+            "B": "The results of a sales campaign",
+            "C": "A plan to hire two new analysts",
+            "D": "Preparation for an upcoming performance review"
+          },
+          "answer": "D",
+          "explanation": "It's about the self-assessment form for my performance review next week → 準備下週的績效考核（自評表）。team lost two analysts 只是背景。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the man say the woman should not necessarily rate the objective as not met?",
+          "options": {
+            "A": "The objective was changed in the middle of the year.",
+            "B": "The review panel has not set the targets yet.",
+            "C": "She took on additional work during the year.",
+            "D": "Her report was the most accurate on the team."
+          },
+          "answer": "C",
+          "explanation": "the team lost two analysts, and you took over their accounts as well → 她多接了同事的客戶，所以評審會考量情況。（INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman most likely do after lunch?",
+          "options": {
+            "A": "Submit her self-assessment form",
+            "B": "Register for a workshop",
+            "C": "Meet with the review panel",
+            "D": "Contact the analytics team about a report"
+          },
+          "answer": "B",
+          "explanation": "I'd enroll today if I were you → Then I'll sign up right after lunch（sign up / enroll → register）。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Leadership Program Orientation",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely are the listeners?",
+          "options": {
+            "A": "Newly hired interns",
+            "B": "Human resources specialists",
+            "C": "External certification examiners",
+            "D": "Recently promoted team leaders"
+          },
+          "answer": "D",
+          "explanation": "All of you have been promoted to team leader within the past six months → 最近升任的組長。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What will the listeners do in the afternoon?",
+          "options": {
+            "A": "Take a certification exam",
+            "B": "Practice giving feedback in pairs",
+            "C": "Write their own performance reviews",
+            "D": "Listen to a guest speaker"
+          },
+          "answer": "B",
+          "explanation": "After lunch, you'll work in pairs and practice giving feedback → 兩人一組練習給回饋。exam 是課程結束後三個月內自選。（L）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"Well, the research might surprise you\"?",
+          "options": {
+            "A": "To suggest that experienced listeners can still learn something new",
+            "B": "To explain why the program has been shortened",
+            "C": "To introduce a guest researcher",
+            "D": "To admit that she disagrees with a study"
+          },
+          "answer": "A",
+          "explanation": "前一句是學員可能心想「我給回饋好多年了」，她回應研究結果可能讓你意外 → 暗示有經驗的人也能學到新東西。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, what must the listeners do to have the exam fee paid?",
+          "options": {
+            "A": "Attend the next group in March",
+            "B": "Take the exam within three months of completing the program",
+            "C": "Notify the speaker by Friday",
+            "D": "Score above a certain level on the exam"
+          },
+          "answer": "B",
+          "explanation": "the company will pay the fee… as long as you take the exam within three months of finishing the program → 結業後三個月內應考。by Friday 是課程衝堂時要通知的期限。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Expanding a Mentoring Program",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the man pleased about?",
+          "options": {
+            "A": "Most participants in a program have stayed with the company.",
+            "B": "A department has exceeded its sales target.",
+            "C": "A survey was completed ahead of schedule.",
+            "D": "The company has hired twenty new mentors."
+          },
+          "answer": "A",
+          "explanation": "eighteen are still with us a year later… much better than our usual retention rate → 大多數參與者留任（retention 的同義轉換）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What concern does the woman mention?",
+          "options": {
+            "A": "New hires may not like their mentors.",
+            "B": "The program may be too expensive.",
+            "C": "Mentors may become overworked.",
+            "D": "Managers may refuse to take part."
+          },
+          "answer": "C",
+          "explanation": "several mentors… had to stay late to keep up with their own work… I'm worried we'll burn people out → 擔心導師負荷過重。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man suggest doing?",
+          "options": {
+            "A": "Hiring outside trainers",
+            "B": "Including mentoring in employees' performance objectives",
+            "C": "Limiting the program to one department",
+            "D": "Paying mentors an extra bonus"
+          },
+          "answer": "B",
+          "explanation": "What if mentoring counted toward their performance objectives? → 把擔任導師納入績效目標。（L）"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the man ask to be included in the proposal?",
+          "options": {
+            "A": "Comments from new employees",
+            "B": "A budget estimate",
+            "C": "A list of available mentors",
+            "D": "Retention figures from other companies"
+          },
+          "answer": "A",
+          "explanation": "include some of the comments from the new hires' survey → 新進員工的問卷意見。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Tuition Policy and E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Policy] Who is eligible for tuition assistance?",
+          "options": {
+            "A": "Full-time employees who have completed their probationary period",
+            "B": "All employees who have worked for at least 12 months",
+            "C": "Part-time employees with a manager's recommendation",
+            "D": "Employees who are studying for a supply chain certificate"
+          },
+          "answer": "A",
+          "explanation": "Eligibility: Full-time employees who have completed their six-month probationary period. 12 months 是離職需償還的期限，不是資格。（單篇題）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Policy] In the policy, the word \"pursue\" is closest in meaning to",
+          "options": {
+            "A": "chase",
+            "B": "undertake",
+            "C": "require",
+            "D": "persuade"
+          },
+          "answer": "B",
+          "explanation": "pursue further education = 從事、進修（undertake）。chase 是「追趕」實體的人或物，不能搭配 education。（VOC）"
+        },
+        {
+          "id": 3,
+          "prompt": "[First E-mail] Why did Mr. Rivera write to Ms. Okafor?",
+          "options": {
+            "A": "To request approval for a fall course",
+            "B": "To complain about a delayed payment",
+            "C": "To recommend a course to his colleagues",
+            "D": "To submit his course results and ask about reimbursement"
+          },
+          "answer": "D",
+          "explanation": "I have attached the official grade reports… Could you let me know… → 繳交成績並詢問報銷。課程在 August 已由主管核准。（單篇題）"
+        },
+        {
+          "id": 4,
+          "prompt": "[Policy + First E-mail] Before the annual limit is applied, how much tuition reimbursement do the fall courses qualify for?",
+          "options": {
+            "A": "$3,900",
+            "B": "$3,200",
+            "C": "$3,600",
+            "D": "$4,180"
+          },
+          "answer": "C",
+          "explanation": "A：$2,400 × 100% = $2,400；B：$1,500 × 80% = $1,200；合計 $3,600。$3,900 是學費全額，$4,180 再加了教科書與註冊費。（CALC）"
+        },
+        {
+          "id": 5,
+          "prompt": "[All three] Why will Mr. Rivera receive $3,200 rather than the full amount?",
+          "options": {
+            "A": "He has already used part of this year's allowance.",
+            "B": "He received a B in one of the courses.",
+            "C": "He submitted his grade reports too late.",
+            "D": "His manager approved only one course."
+          },
+          "answer": "A",
+          "explanation": "年度上限 $5,000 − 五月已領 $1,800 = 剩 $3,200，小於 $3,600 → 只能付 $3,200。B 等級的影響已算在 $3,600 裡。（CALC）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Policy + Second E-mail] Why were some of Mr. Rivera's receipts not processed?",
+          "options": {
+            "A": "They were submitted after the deadline.",
+            "B": "The program covers tuition only.",
+            "C": "They were not signed by his manager.",
+            "D": "They were from a college that is not approved."
+          },
+          "answer": "B",
+          "explanation": "Only tuition is covered. Textbooks, registration fees… are the employee's responsibility → 教科書 $180 與註冊費 $100 不在補助範圍。（PARA）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Second E-mail] What does Ms. Okafor remind Mr. Rivera to do?",
+          "options": {
+            "A": "Submit his receipts again in January",
+            "B": "Get approval before he enrolls in his next course",
+            "C": "Complete his certificate by the end of next year",
+            "D": "Choose a course that costs less than $5,000"
+          },
+          "answer": "B",
+          "explanation": "Please remember to have Mr. Fisk approve the course before you enroll（have + O + 原形，今日文法規則 1）→ 報名前先取得主管核准。（單篇題）"
+        },
+        {
+          "id": 8,
+          "prompt": "[Policy + Second E-mail] If Mr. Rivera left Halvorsen Logistics next June, what would he most likely have to do?",
+          "options": {
+            "A": "Repay the $3,200 he receives in December",
+            "B": "Repay the $1,800 he received in May",
+            "C": "Repay both reimbursements, totaling $5,000",
+            "D": "Pay for his textbooks and registration fees"
+          },
+          "answer": "A",
+          "explanation": "離職前 12 個月內領到的補助要全額償還：12 月 30 日的 $3,200 → 隔年 6 月未滿 12 個月，要還；今年 5 月的 $1,800 → 到隔年 6 月已超過 12 個月，不用還。（INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The manager had each new hire _____ a short presentation at the end of orientation week.",
+          "options": {
+            "A": "give",
+            "B": "to give",
+            "C": "given",
+            "D": "giving"
+          },
+          "answer": "A",
+          "explanation": "have + 人 + 原形動詞（使役）→ give。（CAUS）"
+        },
+        {
+          "id": 2,
+          "prompt": "Before the meeting, Ms. Patel got her self-assessment _____ by a senior colleague.",
+          "options": {
+            "A": "check",
+            "B": "checking",
+            "C": "to check",
+            "D": "checked"
+          },
+          "answer": "D",
+          "explanation": "get + 物 + 過去分詞：自評表「被」檢查，後面還有 by a senior colleague → checked。（CAUS）"
+        },
+        {
+          "id": 3,
+          "prompt": "The new policy requires all supervisors _____ a refresher course on workplace safety every two years.",
+          "options": {
+            "A": "complete",
+            "B": "completing",
+            "C": "completed",
+            "D": "to complete"
+          },
+          "answer": "D",
+          "explanation": "require + 受詞 + to V → to complete。注意 require that S + 原形 是另一種句型。（CAUS）"
+        },
+        {
+          "id": 4,
+          "prompt": "The training committee recommends that every new employee _____ paired with an experienced mentor.",
+          "options": {
+            "A": "is",
+            "B": "be",
+            "C": "was",
+            "D": "being"
+          },
+          "answer": "B",
+          "explanation": "recommend that + S +（should）原形動詞 → be，不受主詞單數影響。（SUBJ）"
+        },
+        {
+          "id": 5,
+          "prompt": "It is essential that each participant _____ the online module before the workshop begins.",
+          "options": {
+            "A": "finishes",
+            "B": "finished",
+            "C": "will finish",
+            "D": "finish"
+          },
+          "answer": "D",
+          "explanation": "It is essential / imperative / vital that + S + 原形 → finish，不加 -es。（SUBJ）"
+        },
+        {
+          "id": 6,
+          "prompt": "Ms. Ortega suggested _____ the peer evaluations anonymous so that staff would answer more honestly.",
+          "options": {
+            "A": "make",
+            "B": "to make",
+            "C": "making",
+            "D": "made"
+          },
+          "answer": "C",
+          "explanation": "suggest + V-ing（或 that 子句），不接 to V → making。（CAUS）"
+        },
+        {
+          "id": 7,
+          "prompt": "The facilitator let the participants _____ their own groups for the role-play exercise.",
+          "options": {
+            "A": "to choose",
+            "B": "chose",
+            "C": "choosing",
+            "D": "choose"
+          },
+          "answer": "D",
+          "explanation": "let + 受詞 + 原形動詞 → choose。let 沒有被動用法，也不接 to V。（CAUS）"
+        },
+        {
+          "id": 8,
+          "prompt": "Employees who consistently _____ expectations are considered for merit-based bonuses.",
+          "options": {
+            "A": "succeed",
+            "B": "achieve",
+            "C": "exceed",
+            "D": "accomplish"
+          },
+          "answer": "C",
+          "explanation": "exceed / meet expectations 是固定搭配。achieve 接 goals / targets，succeed 是不及物動詞（succeed in）。（COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Only staff who have completed their probationary period are _____ for the tuition assistance program.",
+          "options": {
+            "A": "eligible",
+            "B": "capable",
+            "C": "available",
+            "D": "entitled"
+          },
+          "answer": "A",
+          "explanation": "be eligible for = 有資格參加。capable of、entitled to 介系詞不符，available 意思不對。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Kwon has a proven _____ of developing junior analysts into effective team leaders.",
+          "options": {
+            "A": "path",
+            "B": "measure",
+            "C": "track record",
+            "D": "trail"
+          },
+          "answer": "C",
+          "explanation": "a proven track record of + V-ing = 有實績證明。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "The workshop is designed to _____ employees to give constructive feedback with confidence.",
+          "options": {
+            "A": "make",
+            "B": "enable",
+            "C": "let",
+            "D": "have"
+          },
+          "answer": "B",
+          "explanation": "空格後是 to give → 需要接 O + to V 的動詞 enable。make / let / have 都接原形動詞。（CAUS）"
+        },
+        {
+          "id": 12,
+          "prompt": "Participants are asked _____ their workbooks to every session.",
+          "options": {
+            "A": "bring",
+            "B": "bringing",
+            "C": "to bring",
+            "D": "brought"
+          },
+          "answer": "C",
+          "explanation": "ask + O + to V 的被動 → be asked to V → to bring。（CAUS）"
+        },
+        {
+          "id": 13,
+          "prompt": "The annual appraisal focuses not only on results _____ on the competencies an employee has developed.",
+          "options": {
+            "A": "and",
+            "B": "as well",
+            "C": "but also",
+            "D": "or"
+          },
+          "answer": "C",
+          "explanation": "not only A but also B 配對連接詞。（CONJ）"
+        },
+        {
+          "id": 14,
+          "prompt": "After the audit, Mr. Dunn's team was made _____ the entire training curriculum.",
+          "options": {
+            "A": "to revise",
+            "B": "revise",
+            "C": "revised",
+            "D": "revising"
+          },
+          "answer": "A",
+          "explanation": "主動 make + O + 原形，改成被動要補 to：be made to V → to revise。（CAUS）"
+        },
+        {
+          "id": 15,
+          "prompt": "_____ the new hires have completed the onboarding program, they will be assigned to their departments.",
+          "options": {
+            "A": "Once",
+            "B": "Despite",
+            "C": "During",
+            "D": "Unless"
+          },
+          "answer": "A",
+          "explanation": "空格後是完整子句且語意為「一旦完成就…」→ 連接詞 Once。Despite、During 是介系詞；Unless 語意相反。（CONJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best sentence for blank [1].",
+          "options": {
+            "A": "The pilot will begin later this spring.",
+            "B": "Mentors will be chosen by a random drawing.",
+            "C": "This rate is far higher than our company average.",
+            "D": "Unfortunately, the program has been canceled."
+          },
+          "answer": "C",
+          "explanation": "前一句給出 18/20 留任的結果，This rate 回指這個留任率並與公司平均比較；pilot 已在去年完成，計畫也沒有取消。（INS）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best answer for blank [2].",
+          "options": {
+            "A": "requiring",
+            "B": "will be required",
+            "C": "have required",
+            "D": "require"
+          },
+          "answer": "B",
+          "explanation": "managers 是「被要求」去降低目標，後接 to reduce，且計畫二月才開始 → 未來被動 will be required to V。（CAUS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "reflecting",
+            "B": "reflected",
+            "C": "reflection",
+            "D": "reflective"
+          },
+          "answer": "B",
+          "explanation": "will now be + 過去分詞（被動）→ reflected，意思是「被反映在」考核中。（WF）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "submits",
+            "B": "submitted",
+            "C": "will submit",
+            "D": "submit"
+          },
+          "answer": "D",
+          "explanation": "recommend that + S +（should）原形，主詞 anyone 是單數也用 submit。（SUBJ）"
+        }
+      ]
+    },
+    {
+      "id": "day-81-quiz",
+      "title": "Day 81 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Who's facilitating tomorrow's workshop?\"",
+          "options": {
+            "A": "In the main training room.",
+            "B": "Someone from the Boston office, I believe.",
+            "C": "Yes, it was very helpful.",
+            "D": "The work should be finished by then."
+          },
+          "answer": "B",
+          "explanation": "Who 問人 → 波士頓辦公室的人。In the main training room 回答 Where；疑問詞問句不能用 Yes；work 與 workshop 是相似音陷阱。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Have you finished your self-assessment yet?\"",
+          "options": {
+            "A": "I'm still working on the last section.",
+            "B": "He assessed the damage carefully.",
+            "C": "Yes, a self-service kiosk.",
+            "D": "At the front desk."
+          },
+          "answer": "A",
+          "explanation": "間接回答「還在寫最後一段」= 還沒寫完。assess、self 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Why don't we pair each new hire with a mentor?\"",
+          "options": {
+            "A": "Because the pair of shoes was too small.",
+            "B": "They were hired last month.",
+            "C": "A new hiring manager.",
+            "D": "That's what we did in the pilot, and it worked well."
+          },
+          "answer": "D",
+          "explanation": "Why don't we… 是提議，不是問原因；回應「試辦時就這樣做，效果很好」= 贊成。Because 是 Why 的陷阱，pair、hire 是重複字。（P2）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Isn't the safety training mandatory for everyone?\"",
+          "options": {
+            "A": "Only for staff who work in the warehouse.",
+            "B": "Yes, the train arrived on time.",
+            "C": "Several new safety helmets.",
+            "D": "Everyone enjoyed the party."
+          },
+          "answer": "A",
+          "explanation": "否定疑問句確認事實，回答「只有倉庫員工必須參加」。train / training 相似音陷阱，safety、everyone 重複字。（P2）"
+        },
+        {
+          "id": 5,
+          "prompt": "The supervisor had the trainees _____ the safety checklist aloud.",
+          "options": {
+            "A": "to read",
+            "B": "reading",
+            "C": "read",
+            "D": "reads"
+          },
+          "answer": "C",
+          "explanation": "have + 人 + 原形動詞 → read。（CAUS）"
+        },
+        {
+          "id": 6,
+          "prompt": "The new regulation requires that each forklift operator _____ certified every year.",
+          "options": {
+            "A": "is",
+            "B": "being",
+            "C": "to be",
+            "D": "be"
+          },
+          "answer": "D",
+          "explanation": "require that + S +（should）原形 → be。（SUBJ）"
+        },
+        {
+          "id": 7,
+          "prompt": "We are offering several short courses to help employees _____ on their presentation skills.",
+          "options": {
+            "A": "brushed up",
+            "B": "brushes up",
+            "C": "brushing up",
+            "D": "brush up"
+          },
+          "answer": "D",
+          "explanation": "help + O +（to）原形動詞 → brush up；brush up on = 加強、溫習。（CAUS）"
+        },
+        {
+          "id": 8,
+          "prompt": "After the audit, the department had its training records _____ by an outside consultant.",
+          "options": {
+            "A": "reviewed",
+            "B": "review",
+            "C": "to review",
+            "D": "reviewing"
+          },
+          "answer": "A",
+          "explanation": "have + 物 + 過去分詞（紀錄被審查），後面有 by → reviewed。（CAUS）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Lambert was promoted to regional manager in recognition of her outstanding _____ record.",
+          "options": {
+            "A": "trace",
+            "B": "track",
+            "C": "trail",
+            "D": "path"
+          },
+          "answer": "B",
+          "explanation": "track record = 過往實績。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Interns are not allowed _____ customer files without a supervisor present.",
+          "options": {
+            "A": "access",
+            "B": "accessing",
+            "C": "to access",
+            "D": "accessed"
+          },
+          "answer": "C",
+          "explanation": "allow + O + to V 的被動 → be allowed to V → to access。（CAUS）"
+        },
+        {
+          "id": 11,
+          "prompt": "Although the training was not _____, nearly every employee in the department signed up for it.",
+          "options": {
+            "A": "eligible",
+            "B": "tentative",
+            "C": "mandatory",
+            "D": "competent"
+          },
+          "answer": "C",
+          "explanation": "Although 表讓步：雖然「非強制」，幾乎人人報名 → mandatory。（VOC）"
+        },
+        {
+          "id": 12,
+          "prompt": "Should you wish to _____ in the spring leadership program, please contact Human Resources by March 1.",
+          "options": {
+            "A": "attend",
+            "B": "apply",
+            "C": "sign",
+            "D": "enroll"
+          },
+          "answer": "D",
+          "explanation": "enroll in a program = 報名課程。attend 是及物動詞不加 in，apply 要用 for，sign 要用 sign up for。Should you… 是 Day 51 的倒裝條件。（COLL）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "培訓與績效題的流程是「到職訓練 → 導師制度 → 進修補助 → 績效考核」：政策給規則（成績 A 100%、B 80%、只補學費、年度上限 $5,000、12 個月內離職須償還），Email 給事實（$2,400 拿 A、$1,500 拿 B、五月已領 $1,800），回覆給決定（$3,600 超過剩餘額度 → 只付 $3,200）。使役與要求句型：have / make / let + 人 + 原形，have / get + 物 + p.p.，require / ask / enable / allow + O + to V（被動 be required to V、be made to V），recommend / require / suggest that + S + 原形，It is essential that + S + 原形，suggest 接 V-ing 不接人 + to V。",
+  "nextDay": "銀行、付款與帳務"
+}
