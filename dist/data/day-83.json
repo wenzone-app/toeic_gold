@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 83,
+  "title": "研討會、講者與出差安排",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 83 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 83 學習概覽",
+      "markdown": "- 主題週第六天：研討會、講者與出差安排。TOEIC 常見情境是「報名與早鳥價 → 講者行程與住宿 → 議程變更 → 出差津貼與報帳」，Part 3/4 的主辦單位電話、開幕公告與 Part 7 的報名頁＋Email 都會出現\n- 文法：未來安排與預定的表達（be scheduled / set / due / expected to、現在進行式與簡單現在式表未來、will be V-ing、be to + V、be about to），議程與公告的必考句型\n- Listening：講者班機取消與議程對調、研討會開幕公告、商展住宿超過差旅上限；Reading：研討會報名頁＋團體報名 Email＋主辦單位回覆，含早鳥價、團體折扣不含工作坊的整合計算\n- Part 7 整合題延續 Day 79–82 方法：報名頁給「規則」（早鳥期限、四人以上九折、9 月 30 日後不退費但可換人），Email 給「事實」（8 月 28 日報名四人），回覆給「決定」，把事實套進規則再逐步計算\n- 30 個會議與差旅高頻字：keynote speaker、itinerary、accommodations、per diem、breakout session、honorarium、early-bird rate、block of rooms、layover、fill in for\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| keynote speaker | 主題演講者 | invite a keynote speaker |\n| registration | 報名；註冊 | online registration closes on May 5 |\n| itinerary | 行程表 | send speakers a revised itinerary |\n| accommodations | 住宿 | arrange accommodations for presenters |\n| per diem | 每日津貼 | a per diem of $70 for meals |\n| venue | 場地 | secure a venue for the conference |\n| attendee | 與會者 | a list of registered attendees |\n| panel discussion | 座談會 | moderate a panel discussion |\n| breakout session | 分組討論場次 | attend a breakout session in Room 204 |\n| moderator | 主持人 | serve as moderator |\n| presenter | 簡報者；講者 | a guest presenter |\n| handout | 講義；書面資料 | distribute handouts to participants |\n| abstract | （論文、演講）摘要 | submit an abstract for review |\n| proceedings | 會議論文集；會議紀錄 | publish the conference proceedings |\n| honorarium | （講者）酬金 | pay speakers an honorarium |\n| early-bird rate | 早鳥價 | register at the early-bird rate |\n| exhibitor | 參展商 | exhibitors may set up on Monday |\n| booth | 攤位 | staff the company booth |\n| sponsor | 贊助商；贊助 | a corporate sponsor of the summit |\n| networking | 人脈交流 | a networking reception |\n| RSVP | 回覆是否出席 | RSVP by Friday |\n| layover | 轉機停留 | a two-hour layover in Frankfurt |\n| round-trip | 來回的 | a round-trip ticket |\n| boarding pass | 登機證 | print your boarding pass |\n| shuttle | 接駁車 | a free airport shuttle |\n| complimentary | 免費贈送的 | complimentary breakfast |\n| block of rooms | （團體）保留房 | reserve a block of rooms at a group rate |\n| expense report | 費用報告；報帳單 | submit an expense report |\n| waitlist | 候補名單 | be placed on a waitlist |\n| fill in for | 代替（某人） | fill in for an absent speaker |"
+    },
+    {
+      "title": "② 今日文法｜未來安排與預定的表達",
+      "markdown": "主題：**未來安排與預定的表達：be scheduled / set / due / expected to、現在進行式與簡單現在式表未來、未來進行式、be to + V、be about to**\n\n### 規則 1｜be scheduled to / be set to / be due to + V；be scheduled for + 名詞或時間\n\n會議、班機、活動的「預定」最常用這組被動句型。to 後面接原形動詞；for 後面接名詞或時間。be due to + V 表「預定」，但 due to + 名詞是「由於」，要看後面接什麼。\n\n> The keynote **is scheduled to begin** at 9 A.M. / The awards dinner **is scheduled for** Thursday evening. / The new edition **is due to be released** in May.\n\n### 規則 2｜現在進行式＝已安排好的個人計畫；簡單現在式＝時刻表\n\n已經約好、訂好的未來計畫常用現在進行式（We're meeting the sponsors on Friday）；班機、火車、議程等固定時刻表用簡單現在式（The flight departs at 6:40）。\n\n> Dr. Rao **is giving** the opening address tomorrow. / The shuttle **leaves** the hotel every twenty minutes.\n\n### 規則 3｜未來進行式 will be + V-ing＝未來某時正在進行／照計畫會發生\n\n搭配 at this time tomorrow、next week 等時間，也用來客氣地說明「接下來會…」，公告與 Email 很常見。\n\n> At this time next week, we **will be meeting** with exhibitors in Seattle. / Our travel agency **will be contacting** you within the next few days.\n\n### 規則 4｜be to + V＝正式的安排或指示；be about to + V＝即將\n\nbe to + V 多用於公告與規定，意思接近 must / be supposed to。be about to + V 表「馬上就要」，不和明確的未來時間（tomorrow）連用。\n\n> All presenters **are to submit** their slides by October 2. / The registration desk **is about to close**.\n\n### 規則 5｜be expected / likely / required to + V\n\n預測與要求也常用被動或形容詞＋不定詞：be expected to（預計）、be likely to（可能）、be required to（被要求）。主詞是被預期、被要求的對象，所以用過去分詞。\n\n> More than 2,000 attendees **are expected to register**. / Speakers **are required to arrive** the evening before their session."
+    },
+    {
+      "title": "03 Listening｜A Keynote Speaker's Flight Change",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Hi, Ms. Duarte. This is Kevin Shaw, Dr. Anita Rao's assistant. I'm calling about her keynote speech at the summit on Thursday. Woman: Hi, Kevin. Is everything all right? Man: Unfortunately, her connecting flight from Singapore was canceled because of a storm. The airline has rebooked her, but she won't be landing until ten-thirty on Thursday morning, and her keynote is scheduled to start at nine. Woman: Hmm. Well, the panel on warehouse automation is set to begin at two that afternoon, and all of the panelists live here in the city. What if we moved Dr. Rao's keynote to the afternoon and held the panel in the morning instead? Man: That would work perfectly. She'll have time to check in at the hotel and get ready. Woman: Great. I'll update the schedule in the conference app and send a notice to all registered attendees this afternoon. And I'll ask our driver to pick Dr. Rao up at the airport."
+    },
+    {
+      "title": "04 Listening｜Opening Remarks at a Summit",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good morning, and welcome to the twelfth annual Pacific Logistics Summit. Before our first keynote speaker takes the stage, I have a few announcements. First, if you haven't picked up your badge yet, the registration desk on the second floor will be open until noon today. You'll need your badge to enter every session, including this afternoon's breakout sessions. Second, there's been one change to the printed program. Because more than three hundred people signed up for the session on last-mile delivery, it has been moved from Room 204 to the Grand Ballroom, where we are now. Third, for those of you staying at the Harborview Grand, a complimentary shuttle will run between the hotel and the convention center every twenty minutes until 9 P.M. Finally, please take a few minutes at the end of each day to fill out the survey in the summit app. Everyone who completes all three surveys will be entered into a drawing for a free full pass to next year's summit. Now, let's get started."
+    },
+    {
+      "title": "05 Listening｜Booking a Hotel for a Trade Show",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Tom, I'm booking our hotel for the trade show in Chicago. The conference hotel is charging two hundred and forty-nine dollars a night, but our travel policy caps hotel rates at two hundred and twenty. Man: Hmm. Our booth opens at seven-thirty every morning, though. Woman: I know, and I think I've found a solution. The Lakeview Inn is a five-minute walk from the convention center, and its rate is two hundred and five dollars a night. It also includes breakfast, so we won't have to spend part of our per diem on it. Man: That sounds even better. Do they still have rooms for all three nights? Woman: They have two rooms left, but the rate is guaranteed only if we book by tomorrow. Man: Then go ahead. I'm presenting at a breakout session on Wednesday afternoon, so I'd rather not spend my mornings in taxis. Woman: OK. I'll book both rooms right now and forward the confirmation to the finance department."
+    },
+    {
+      "title": "⑥ Reading｜Conference Registration and E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：研討會報名頁＋報名 Email＋主辦單位回覆。先看 8 題、標出單篇題與整合題；報名頁給「規則」（早鳥期限 9 月 1 日、四人以上同時報名九折、折扣不含工作坊、9 月 30 日後不退費但可換人），Email 給「事實」（8 月 28 日報名四人：三張全票、一張兩日票、兩人加報工作坊），回覆給「決定」（早鳥價＋團體折扣、工作坊原價、換人要在 10 月 7 日前告知）。整合題就是把事實套進規則：先判斷適用哪個價格，再決定哪些項目打折。\n\n### Registration Page\n\n> Pacific Logistics Summit — Registration\n> October 14–16 · Harborview Convention Center, Seattle\n>\n> | Pass type | Early-bird rate (registered by September 1) | Standard rate (after September 1) |\n> |---|---|---|\n> | Full pass (3 days) | $640 | $790 |\n> | Two-day pass | $480 | $590 |\n> | One-day pass | $260 | $320 |\n>\n> Pre-conference workshop (October 13): $150 per person.\n>\n> Group discount: Organizations that register four or more employees at the same time receive 10% off the total cost of their passes. The discount does not apply to the pre-conference workshop.\n>\n> Cancellations: Cancellations received before September 30 will be refunded in full, minus a $50 administrative fee. No refunds will be issued after that date; however, a registered attendee may be replaced by a colleague from the same organization at no charge.\n>\n> Accommodations: A block of rooms has been reserved at the Harborview Grand at a special rate of $189 per night. The rate is available until September 20 or until the block is full.\n\n用途：參考文件\n\n### First E-mail\n\n> From: Marcus Lee, Brightline Freight\n> To: Registration Office, Pacific Logistics Summit\n> Date: August 28\n> Subject: Group registration\n>\n> Hello,\n>\n> I would like to register four of our employees for this year's summit. Three of them will attend all three days, and our regional manager, Dana Ruiz, will attend only the first two days. In addition, two of the employees with full passes would like to take the pre-conference workshop.\n>\n> Could you confirm whether our group discount also covers the workshop fees? Also, Ms. Ruiz may have to travel to a client meeting in October. If she cannot come, what are our options?\n>\n> Best regards,\n> Marcus Lee\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Felix Bauer, Registration Office\n> To: Marcus Lee\n> Date: August 29\n> Subject: RE: Group registration\n>\n> Dear Mr. Lee,\n>\n> Thank you for registering your team. Because you registered before our early-bird deadline, all four passes are priced at the early-bird rate, and your group discount has been applied to them. As stated on our registration page, the discount cannot be applied to the workshop, so those two fees are charged at the regular price. Your invoice is attached.\n>\n> If Ms. Ruiz is unable to attend, you may send another Brightline Freight employee in her place. Just let us know the new attendee's name by October 7 so that we can print a badge.\n>\n> Finally, only twelve rooms remain in our block at the Harborview Grand, so I recommend that you secure rooms for your team as soon as possible.\n>\n> Sincerely,\n> Felix Bauer\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Summit Speakers\n> From: Lena Novak, Speaker Relations\n> Date: September 2\n> Subject: Your travel arrangements\n>\n> Thank you again for agreeing to speak at the Pacific Logistics Summit. Our travel agency [1] _____ you within the next few days to book your flights, so please have your preferred departure times ready. [2] _____\n>\n> We have reserved a room for you at the Harborview Grand for two nights. [3] _____, you will receive a per diem of $70 for each day of the summit to cover meals and local transportation.\n>\n> Your honorarium will be paid [4] _____ the conclusion of the summit, once you have submitted your expense report with all of your receipts."
+    },
+    {
+      "title": "⑨ Day 83 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 80、Day 81、Day 82**，把客服、培訓與帳務的「規則表＋實際決定」整合題方法，用在今天的「研討會、講者與出差安排」上。\n\n### 複習重點\n- Day 80（讓步與對比）：Listening 3 的 Our booth opens at seven-thirty, though（though 句尾表轉折）；Part 6 第 3 題 However 是干擾選項，要分清楚「補充」與「對比」\n- Day 81（使役與要求句型）：Listening 1 的 I'll ask our driver to pick Dr. Rao up（ask + O + to V）；Second e-mail 的 I recommend that you secure rooms（recommend that + 原形）\n- Day 82（時間與期限）：Part 5 第 14 題 by the time + will have p.p.；Part 6 第 4 題 upon the conclusion；小考第 7 題 once + 現在式、第 10 題 within two weeks of\n- Day 51（倒裝條件）：小考第 12 題 Should you need…\n- 今日規則 1（be scheduled / set / due to）：Part 5 第 1 題；小考第 9 題；Listening 1 的 is scheduled to start、is set to begin\n- 今日規則 2（現在進行式與簡單現在式表未來）：Part 5 第 2 題；小考第 5 題\n- 今日規則 3（未來進行式）：Part 5 第 3 題；Part 6 第 1 題\n- 今日規則 4（be to + V、be about to）：Part 5 第 4、11 題\n- 今日規則 5（be expected / required to）：Part 5 第 8 題；小考第 6 題（被動 will be notified）\n- Reading 計算：8 月 28 日報名 → 早鳥價；3 × $640 + $480 = $2,400 → 四人團體九折 $2,160；工作坊 2 × $150 = $300 不打折 → **$2,460**。若誤把工作坊也打折是 $2,430，若誤用一般價是 (3 × $790 + $590) × 0.9 + $300 = $2,964；Ruiz 十月才能確定是否出席，已過 9 月 30 日，所以選擇是「換人」而不是「退費」\n\n### 錯題標籤\n- `FUT`：Future Arrangements（未來安排與預定）\n- `TENSE`：Tense in Time Clauses（時間子句時態）\n- `PREP`：Preposition of Time / Deadline（時間與期限介系詞）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `CONJ`：Conjunction / Transition（連接詞與轉折語）\n- `REL`：Relative Clause（關係子句）\n- `INV`：Inversion（倒裝）\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 keynote speaker、itinerary、accommodations、per diem、breakout session、honorarium、early-bird rate、block of rooms 各造一個與「辦研討會或出差」有關的句子。\n- 未來安排句型：自己寫 6 個句子，分別用 be scheduled to、be set to、現在進行式（已安排的計畫）、簡單現在式（時刻表）、will be V-ing、be to + V，再寫 2 句 be about to，並說明為什麼 be about to 不能接 tomorrow。\n- Reading 計算：寫出 3 × $640 + $480 = $2,400 → × 0.9 = $2,160 → + 2 × $150 = $2,460 的過程，並說明為什麼工作坊不打折、為什麼 Ruiz 若不能出席只能換人不能退費。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，整合題寫出用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 is scheduled to、is set to、complimentary、per diem、caps hotel rates 時停下來說出「問題」與「解決方式」；第 10 題寫下說話者的言外之意。\n- Day 83 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；明天 Day 84 是第十二週整合＋全真模考 IV，先把 Day 78–83 的錯題本各看一遍。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "keynote speaker",
+      "meaning": "主題演講者",
+      "phrase": "invite a keynote speaker"
+    },
+    {
+      "id": 2,
+      "word": "registration",
+      "meaning": "報名；註冊",
+      "phrase": "online registration closes on May 5"
+    },
+    {
+      "id": 3,
+      "word": "itinerary",
+      "meaning": "行程表",
+      "phrase": "send speakers a revised itinerary"
+    },
+    {
+      "id": 4,
+      "word": "accommodations",
+      "meaning": "住宿",
+      "phrase": "arrange accommodations for presenters"
+    },
+    {
+      "id": 5,
+      "word": "per diem",
+      "meaning": "每日津貼",
+      "phrase": "a per diem of $70 for meals"
+    },
+    {
+      "id": 6,
+      "word": "venue",
+      "meaning": "場地",
+      "phrase": "secure a venue for the conference"
+    },
+    {
+      "id": 7,
+      "word": "attendee",
+      "meaning": "與會者",
+      "phrase": "a list of registered attendees"
+    },
+    {
+      "id": 8,
+      "word": "panel discussion",
+      "meaning": "座談會",
+      "phrase": "moderate a panel discussion"
+    },
+    {
+      "id": 9,
+      "word": "breakout session",
+      "meaning": "分組討論場次",
+      "phrase": "attend a breakout session in Room 204"
+    },
+    {
+      "id": 10,
+      "word": "moderator",
+      "meaning": "主持人",
+      "phrase": "serve as moderator"
+    },
+    {
+      "id": 11,
+      "word": "presenter",
+      "meaning": "簡報者；講者",
+      "phrase": "a guest presenter"
+    },
+    {
+      "id": 12,
+      "word": "handout",
+      "meaning": "講義；書面資料",
+      "phrase": "distribute handouts to participants"
+    },
+    {
+      "id": 13,
+      "word": "abstract",
+      "meaning": "（論文、演講）摘要",
+      "phrase": "submit an abstract for review"
+    },
+    {
+      "id": 14,
+      "word": "proceedings",
+      "meaning": "會議論文集；會議紀錄",
+      "phrase": "publish the conference proceedings"
+    },
+    {
+      "id": 15,
+      "word": "honorarium",
+      "meaning": "（講者）酬金",
+      "phrase": "pay speakers an honorarium"
+    },
+    {
+      "id": 16,
+      "word": "early-bird rate",
+      "meaning": "早鳥價",
+      "phrase": "register at the early-bird rate"
+    },
+    {
+      "id": 17,
+      "word": "exhibitor",
+      "meaning": "參展商",
+      "phrase": "exhibitors may set up on Monday"
+    },
+    {
+      "id": 18,
+      "word": "booth",
+      "meaning": "攤位",
+      "phrase": "staff the company booth"
+    },
+    {
+      "id": 19,
+      "word": "sponsor",
+      "meaning": "贊助商；贊助",
+      "phrase": "a corporate sponsor of the summit"
+    },
+    {
+      "id": 20,
+      "word": "networking",
+      "meaning": "人脈交流",
+      "phrase": "a networking reception"
+    },
+    {
+      "id": 21,
+      "word": "RSVP",
+      "meaning": "回覆是否出席",
+      "phrase": "RSVP by Friday"
+    },
+    {
+      "id": 22,
+      "word": "layover",
+      "meaning": "轉機停留",
+      "phrase": "a two-hour layover in Frankfurt"
+    },
+    {
+      "id": 23,
+      "word": "round-trip",
+      "meaning": "來回的",
+      "phrase": "a round-trip ticket"
+    },
+    {
+      "id": 24,
+      "word": "boarding pass",
+      "meaning": "登機證",
+      "phrase": "print your boarding pass"
+    },
+    {
+      "id": 25,
+      "word": "shuttle",
+      "meaning": "接駁車",
+      "phrase": "a free airport shuttle"
+    },
+    {
+      "id": 26,
+      "word": "complimentary",
+      "meaning": "免費贈送的",
+      "phrase": "complimentary breakfast"
+    },
+    {
+      "id": 27,
+      "word": "block of rooms",
+      "meaning": "（團體）保留房",
+      "phrase": "reserve a block of rooms at a group rate"
+    },
+    {
+      "id": 28,
+      "word": "expense report",
+      "meaning": "費用報告；報帳單",
+      "phrase": "submit an expense report"
+    },
+    {
+      "id": 29,
+      "word": "waitlist",
+      "meaning": "候補名單",
+      "phrase": "be placed on a waitlist"
+    },
+    {
+      "id": 30,
+      "word": "fill in for",
+      "meaning": "代替（某人）",
+      "phrase": "fill in for an absent speaker"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "A Keynote Speaker's Flight Change",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "A speaker has become ill.",
+            "B": "The venue was booked twice.",
+            "C": "A hotel reservation was lost.",
+            "D": "A speaker's flight was canceled."
+          },
+          "answer": "D",
+          "explanation": "her connecting flight from Singapore was canceled because of a storm → 講者班機取消。生病、場地重複預訂都沒提到。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman suggest?",
+          "options": {
+            "A": "Having the speaker present by video",
+            "B": "Switching the times of two events",
+            "C": "Canceling the panel discussion",
+            "D": "Extending the summit by one day"
+          },
+          "answer": "B",
+          "explanation": "What if we moved Dr. Rao's keynote to the afternoon and held the panel in the morning instead? → 把主題演講和座談會的時段對調。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman do this afternoon?",
+          "options": {
+            "A": "Meet Dr. Rao at the airport",
+            "B": "Print new copies of the program",
+            "C": "Call the airline to change a flight",
+            "D": "Notify attendees of a schedule change"
+          },
+          "answer": "D",
+          "explanation": "I'll update the schedule… and send a notice to all registered attendees this afternoon → 通知與會者時程變更。接機是請司機去，不是她本人。（L）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Opening Remarks at a Summit",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely is the speaker?",
+          "options": {
+            "A": "A hotel manager",
+            "B": "An event organizer",
+            "C": "A keynote speaker",
+            "D": "A shuttle driver"
+          },
+          "answer": "B",
+          "explanation": "welcome to the twelfth annual…summit… I have a few announcements（報名處、議程變更、接駁車、問卷）→ 活動主辦人員。她是在 keynote speaker 上台前發言，所以不是講者本人。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "What change to the program does the speaker mention?",
+          "options": {
+            "A": "A session has been canceled.",
+            "B": "A session has been moved to a larger room.",
+            "C": "The keynote speech will start late.",
+            "D": "The breakout sessions will be held in the morning."
+          },
+          "answer": "B",
+          "explanation": "more than three hundred people signed up… moved from Room 204 to the Grand Ballroom → 因報名人數多而換到較大的場地。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker say about the shuttle?",
+          "options": {
+            "A": "It is free of charge.",
+            "B": "It leaves once an hour.",
+            "C": "It runs only in the morning.",
+            "D": "It must be reserved in advance."
+          },
+          "answer": "A",
+          "explanation": "a complimentary shuttle → complimentary = free。每二十分鐘一班、營運到晚上 9 點。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why should the listeners complete the surveys?",
+          "options": {
+            "A": "To receive a certificate of attendance",
+            "B": "To pick up their badges",
+            "C": "For a chance to win a free pass",
+            "D": "To vote on next year's venue"
+          },
+          "answer": "C",
+          "explanation": "Everyone who completes all three surveys will be entered into a drawing for a free full pass → 有機會抽中明年的免費全票。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Booking a Hotel for a Trade Show",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Choosing accommodations for a business trip",
+            "B": "Designing a booth for a trade show",
+            "C": "Revising a company's travel policy",
+            "D": "Preparing a presentation for a client"
+          },
+          "answer": "A",
+          "explanation": "I'm booking our hotel for the trade show in Chicago → 整段討論出差住宿。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the woman mention?",
+          "options": {
+            "A": "A trade show has been postponed.",
+            "B": "A convention center is fully booked.",
+            "C": "A flight to Chicago has been canceled.",
+            "D": "A hotel's rate is higher than a company limit."
+          },
+          "answer": "D",
+          "explanation": "$249 a night, but our travel policy caps hotel rates at $220 → 會議飯店房價超過公司上限。（CALC）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the man say, \"Our booth opens at seven-thirty every morning\"?",
+          "options": {
+            "A": "To suggest hiring additional booth staff",
+            "B": "To complain that the schedule is too tight",
+            "C": "To express concern about staying far from the venue",
+            "D": "To ask the woman to arrive at the booth early"
+          },
+          "answer": "C",
+          "explanation": "女子剛說會議飯店太貴，男子回「攤位每天 7:30 就開」→ 擔心住別的飯店離會場太遠、早上趕不到；女子接著說 a five-minute walk 解除疑慮。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the woman most likely do next?",
+          "options": {
+            "A": "Request approval from a manager",
+            "B": "Call the convention center",
+            "C": "Make a hotel reservation",
+            "D": "Prepare for a breakout session"
+          },
+          "answer": "C",
+          "explanation": "I'll book both rooms right now → 立刻訂房。準備分組簡報的是男子。（L）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Conference Registration and E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Registration page] What is indicated about the pre-conference workshop?",
+          "options": {
+            "A": "It is included in the full pass.",
+            "B": "It takes place the day before the summit begins.",
+            "C": "It is open only to speakers.",
+            "D": "It is held at the Harborview Grand."
+          },
+          "answer": "B",
+          "explanation": "Pre-conference workshop (October 13)，而會期是 October 14–16 → 在大會開始前一天。全票不含工作坊（另收 $150）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Registration page] What is stated about cancellations made after September 30?",
+          "options": {
+            "A": "They are charged a $50 fee.",
+            "B": "They must be approved by a manager.",
+            "C": "They are not eligible for a refund.",
+            "D": "They are refunded as credit for next year."
+          },
+          "answer": "C",
+          "explanation": "No refunds will be issued after that date → 9 月 30 日後取消不退費；$50 手續費是 9 月 30 日前取消才扣。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "[E-mail] What is one purpose of Mr. Lee's e-mail?",
+          "options": {
+            "A": "To cancel a group registration",
+            "B": "To ask whether a discount applies to a workshop",
+            "C": "To request a larger hotel room",
+            "D": "To propose a topic for a breakout session"
+          },
+          "answer": "B",
+          "explanation": "Could you confirm whether our group discount also covers the workshop fees? → 詢問團體折扣是否適用工作坊。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "[Integration] How much will Brightline Freight pay in total?",
+          "options": {
+            "A": "$2,430",
+            "B": "$2,700",
+            "C": "$2,460",
+            "D": "$2,964"
+          },
+          "answer": "C",
+          "explanation": "早鳥價（8 月 28 日 < 9 月 1 日）：全票 3 × $640 + 兩日票 $480 = $2,400 → 四人團體九折 $2,160；工作坊 2 × $150 = $300 不打折 → $2,460。$2,430 是工作坊也打折的錯誤；$2,700 沒打折；$2,964 誤用一般價。（CALC）"
+        },
+        {
+          "id": 5,
+          "prompt": "[Integration] Why are Brightline Freight's passes discounted?",
+          "options": {
+            "A": "The company is a summit sponsor.",
+            "B": "Some employees are presenting at the summit.",
+            "C": "Four employees were registered together.",
+            "D": "The company booked rooms at the Harborview Grand."
+          },
+          "answer": "C",
+          "explanation": "報名頁：register four or more employees at the same time receive 10% off；Email：I would like to register four of our employees → 四人同時報名。（INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Second e-mail] What does Mr. Bauer recommend?",
+          "options": {
+            "A": "Reserving hotel rooms soon",
+            "B": "Registering for the workshop early",
+            "C": "Arriving at the venue before noon",
+            "D": "Paying the invoice by credit card"
+          },
+          "answer": "A",
+          "explanation": "only twelve rooms remain… I recommend that you secure rooms… as soon as possible → 建議盡快訂房。（PARA）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Integration] What will Mr. Lee most likely do if Ms. Ruiz cannot attend the summit?",
+          "options": {
+            "A": "Request a refund minus a $50 fee",
+            "B": "Change her pass to a one-day pass",
+            "C": "Ask her to join the sessions online",
+            "D": "Send Mr. Bauer the name of a replacement"
+          },
+          "answer": "D",
+          "explanation": "Email 說 Ruiz 十月可能要出差；回覆：you may send another… employee in her place. Just let us know the new attendee's name by October 7 → 告知代替者姓名。十月才決定已過 9 月 30 日，不能退費。（INFER）"
+        },
+        {
+          "id": 8,
+          "prompt": "[Second e-mail] In paragraph 3, the word \"secure\" is closest in meaning to",
+          "options": {
+            "A": "protect",
+            "B": "fasten",
+            "C": "calm",
+            "D": "obtain"
+          },
+          "answer": "D",
+          "explanation": "secure rooms = 取得、訂到房間 → obtain。protect / fasten 是 secure 的其他字義，這裡不適用。（VOC）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The keynote speaker _____ to arrive at the venue at 8 A.M. for a sound check.",
+          "options": {
+            "A": "schedules",
+            "B": "scheduling",
+            "C": "has scheduled",
+            "D": "is scheduled"
+          },
+          "answer": "D",
+          "explanation": "be scheduled to + V（預定要…）。主詞是講者，被安排 → 被動 is scheduled。（FUT）"
+        },
+        {
+          "id": 2,
+          "prompt": "Our flight to Lisbon _____ at 6:40 tomorrow morning, so we should leave for the airport by 4:30.",
+          "options": {
+            "A": "departed",
+            "B": "has departed",
+            "C": "was departing",
+            "D": "departs"
+          },
+          "answer": "D",
+          "explanation": "時刻表上的固定班次，即使是未來也用簡單現在式 → departs。（FUT）"
+        },
+        {
+          "id": 3,
+          "prompt": "Ms. Okafor _____ a workshop on supply chain analytics at this time next week.",
+          "options": {
+            "A": "has led",
+            "B": "had led",
+            "C": "will be leading",
+            "D": "was leading"
+          },
+          "answer": "C",
+          "explanation": "at this time next week（下週此時正在…）→ 未來進行式 will be leading。（FUT）"
+        },
+        {
+          "id": 4,
+          "prompt": "All presenters _____ submit their slides to the organizing committee no later than October 2.",
+          "options": {
+            "A": "are to",
+            "B": "are about",
+            "C": "are due",
+            "D": "are on"
+          },
+          "answer": "A",
+          "explanation": "be to + V 表正式的安排或指示（應於…）。are about 要加 to、are due 也要加 to 才成立。（FUT）"
+        },
+        {
+          "id": 5,
+          "prompt": "The ballroom was _____ full when the moderator opened the panel discussion.",
+          "options": {
+            "A": "nearly",
+            "B": "near",
+            "C": "nearby",
+            "D": "nearest"
+          },
+          "answer": "A",
+          "explanation": "修飾形容詞 full 要用副詞 nearly（幾乎）。near / nearby 表位置。（WF）"
+        },
+        {
+          "id": 6,
+          "prompt": "Attendees who wish to join the factory tour should sign up _____ it at the registration desk.",
+          "options": {
+            "A": "with",
+            "B": "at",
+            "C": "for",
+            "D": "to"
+          },
+          "answer": "C",
+          "explanation": "sign up for + 活動（報名參加）是固定搭配。（COLL）"
+        },
+        {
+          "id": 7,
+          "prompt": "Because the hotel offers a _____ shuttle to the airport, guests do not need to pay for a taxi.",
+          "options": {
+            "A": "complementary",
+            "B": "complimentary",
+            "C": "compliment",
+            "D": "complimenting"
+          },
+          "answer": "B",
+          "explanation": "complimentary = 免費贈送的；complementary = 互補的，是拼字相近的陷阱。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "The new sales director is _____ to announce the regional results at the end of the summit.",
+          "options": {
+            "A": "expected",
+            "B": "expecting",
+            "C": "expectation",
+            "D": "expectedly"
+          },
+          "answer": "A",
+          "explanation": "be expected to + V（預計將…）。主詞被預期 → 過去分詞 expected。（FUT）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Chen will _____ for Mr. Rossi, who is unable to attend the panel because of illness.",
+          "options": {
+            "A": "fill out",
+            "B": "fill up",
+            "C": "fill in",
+            "D": "fill over"
+          },
+          "answer": "C",
+          "explanation": "fill in for + 人（代替某人）。fill out 是填寫表格，fill up 是裝滿。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Travelers must keep all receipts so that their expenses can be _____ accurately in their expense reports.",
+          "options": {
+            "A": "occupied",
+            "B": "documented",
+            "C": "anticipated",
+            "D": "accommodated"
+          },
+          "answer": "B",
+          "explanation": "費用要被「記錄、佐證」→ documented。so that 表目的（Day 79）。（VOC）"
+        },
+        {
+          "id": 11,
+          "prompt": "We are about _____ the registration desk, so please collect your badge now.",
+          "options": {
+            "A": "close",
+            "B": "to close",
+            "C": "closing",
+            "D": "closed"
+          },
+          "answer": "B",
+          "explanation": "be about to + V（即將…）。（FUT）"
+        },
+        {
+          "id": 12,
+          "prompt": "The organizers reserved a _____ of rooms at the Grandview Hotel at a discounted group rate.",
+          "options": {
+            "A": "stack",
+            "B": "block",
+            "C": "chain",
+            "D": "package"
+          },
+          "answer": "B",
+          "explanation": "a block of rooms（團體保留房）是會議與飯店的固定說法。（COLL）"
+        },
+        {
+          "id": 13,
+          "prompt": "Mr. Haddad's _____ includes a two-hour layover in Frankfurt.",
+          "options": {
+            "A": "attendance",
+            "B": "proceeds",
+            "C": "venue",
+            "D": "itinerary"
+          },
+          "answer": "D",
+          "explanation": "包含轉機停留的是「行程表」itinerary。（VOC）"
+        },
+        {
+          "id": 14,
+          "prompt": "By the time the exhibitors arrive, the technicians _____ all of the booths.",
+          "options": {
+            "A": "set up",
+            "B": "are setting up",
+            "C": "had set up",
+            "D": "will have set up"
+          },
+          "answer": "D",
+          "explanation": "by the time + 現在式（代替未來）→ 主句用未來完成式 will have set up（Day 82 規則 5）。（TENSE）"
+        },
+        {
+          "id": 15,
+          "prompt": "Employees traveling overseas receive a per diem _____ covers meals and local transportation.",
+          "options": {
+            "A": "what",
+            "B": "that",
+            "C": "whom",
+            "D": "whose"
+          },
+          "answer": "B",
+          "explanation": "先行詞 a per diem，關係代名詞當主詞 → that（= which）。what 不能有先行詞。（REL）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "will be contacting",
+            "B": "contacted",
+            "C": "has contacted",
+            "D": "was contacting"
+          },
+          "answer": "A",
+          "explanation": "within the next few days 指未來 → 未來進行式 will be contacting（將會聯絡）。過去式與現在完成式和「接下來幾天」矛盾。（FUT）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The summit was first held in Vancouver twelve years ago.",
+            "B": "Exhibitors must submit booth requests by August 15.",
+            "C": "Speakers are asked to arrive no later than the evening before their scheduled session.",
+            "D": "Registration fees are not refundable after September 30."
+          },
+          "answer": "C",
+          "explanation": "前句談訂機票與出發時間，空格補充「講者最晚要在場次前一晚抵達」，延續行程安排的主題。其他選項與講者的交通無關。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "However",
+            "B": "Otherwise",
+            "C": "Instead",
+            "D": "In addition"
+          },
+          "answer": "D",
+          "explanation": "前句提供住宿，後句再提供每日津貼 → 補充「此外」In addition。However 表對比、Instead 表取代。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "within",
+            "B": "until",
+            "C": "during",
+            "D": "upon"
+          },
+          "answer": "D",
+          "explanation": "upon + 名詞（一…就）：upon the conclusion of the summit。within 後面要接一段時間；until 搭配持續狀態（Day 82）。（PREP）"
+        }
+      ]
+    },
+    {
+      "id": "day-83-quiz",
+      "title": "Day 83 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"When does the keynote address start?\"",
+          "options": {
+            "A": "In the main ballroom.",
+            "B": "Right after the opening remarks.",
+            "C": "Yes, she's an excellent speaker.",
+            "D": "The keys are at the front desk."
+          },
+          "answer": "B",
+          "explanation": "When 問時間 → 「開幕致詞後馬上開始」。In the main ballroom 回答 Where；keys 是 keynote 的音近陷阱。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Have you booked your flight to the trade show yet?\"",
+          "options": {
+            "A": "I'm still waiting for my budget to be approved.",
+            "B": "The show was a big success.",
+            "C": "A round-trip ticket, please.",
+            "D": "Yes, I've read that book."
+          },
+          "answer": "A",
+          "explanation": "間接回答「還在等預算核准」= 還沒訂。book 名詞/動詞的重複字陷阱。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Why don't we take the shuttle to the venue?\"",
+          "options": {
+            "A": "Sure, it leaves from the hotel lobby.",
+            "B": "Because the venue is very large.",
+            "C": "The shuttle driver's name is Ken.",
+            "D": "Since last Monday."
+          },
+          "answer": "A",
+          "explanation": "Why don't we…? 是提議，不是問原因 → 用 Sure 接受。Because 是陷阱。（P2）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Who's moderating the panel discussion?\"",
+          "options": {
+            "A": "At two o'clock.",
+            "B": "It's listed in the program.",
+            "C": "It was a lively discussion.",
+            "D": "The panel is made of glass."
+          },
+          "answer": "B",
+          "explanation": "間接回答「節目表上有寫」。At two o'clock 回答 When；panel（面板）是字義陷阱。（P2）"
+        },
+        {
+          "id": 5,
+          "prompt": "The CEO _____ the opening address tomorrow at 9 A.M.; it has been on the agenda for weeks.",
+          "options": {
+            "A": "gave",
+            "B": "has given",
+            "C": "had given",
+            "D": "is giving"
+          },
+          "answer": "D",
+          "explanation": "已經排定的未來安排 → 現在進行式 is giving。（FUT）"
+        },
+        {
+          "id": 6,
+          "prompt": "Applicants whose abstracts are accepted _____ notified by e-mail by June 30.",
+          "options": {
+            "A": "will be",
+            "B": "will have",
+            "C": "being",
+            "D": "to be"
+          },
+          "answer": "A",
+          "explanation": "主詞被通知 → 被動 will be notified。will have notified 是主動，缺受詞。（FUT）"
+        },
+        {
+          "id": 7,
+          "prompt": "Once you _____ at the airport, a driver will take you directly to the hotel.",
+          "options": {
+            "A": "arrive",
+            "B": "will arrive",
+            "C": "arrived",
+            "D": "will have arrived"
+          },
+          "answer": "A",
+          "explanation": "once 引導時間子句，以現在式代替未來 → arrive（Day 82 規則 5）。（TENSE）"
+        },
+        {
+          "id": 8,
+          "prompt": "The conference _____ will be published online for those who could not attend.",
+          "options": {
+            "A": "proceeds",
+            "B": "proceedings",
+            "C": "procedures",
+            "D": "processions"
+          },
+          "answer": "B",
+          "explanation": "proceedings = 會議論文集／紀錄。proceeds 是收益，procedures 是程序。（VOC）"
+        },
+        {
+          "id": 9,
+          "prompt": "The final session is _____ to end at 5:30 P.M. and will be followed by a networking reception.",
+          "options": {
+            "A": "set",
+            "B": "setting",
+            "C": "sets",
+            "D": "to set"
+          },
+          "answer": "A",
+          "explanation": "be set to + V（預定…）。（FUT）"
+        },
+        {
+          "id": 10,
+          "prompt": "Please submit your expense report _____ two weeks of returning from your trip.",
+          "options": {
+            "A": "within",
+            "B": "by",
+            "C": "until",
+            "D": "since"
+          },
+          "answer": "A",
+          "explanation": "within + 一段期間（of + 起算點）→ within two weeks of returning。by 後面接時間點（Day 82）。（PREP）"
+        },
+        {
+          "id": 11,
+          "prompt": "Refreshments will be served in the lobby _____ the morning sessions.",
+          "options": {
+            "A": "while",
+            "B": "since",
+            "C": "during",
+            "D": "despite"
+          },
+          "answer": "C",
+          "explanation": "後面是名詞片語 the morning sessions → 介系詞 during。while 是連接詞要接子句；despite 語意不合。（CONJ）"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ you need to change your travel dates, please contact the travel desk at least 48 hours in advance.",
+          "options": {
+            "A": "Had",
+            "B": "Were",
+            "C": "Should",
+            "D": "Unless"
+          },
+          "answer": "C",
+          "explanation": "Should + S + V（= If you need…）的倒裝條件句（Day 51）。Had / Were 後面不接原形動詞 need。（INV）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "研討會與出差題的流程是「報名與價格 → 講者行程與住宿 → 議程變更 → 津貼與報帳」：報名頁給規則（9 月 1 日前早鳥價、四人以上同時報名九折、折扣不含工作坊、9 月 30 日後不退費但可換人），Email 給事實（8 月 28 日報名三張全票＋一張兩日票、兩人加報工作坊），回覆給決定 → (3 × $640 + $480) × 0.9 + 2 × $150 = $2,460。未來安排句型：be scheduled / set / due / expected to + V，已排定的個人計畫用現在進行式、時刻表用簡單現在式，will be V-ing 表未來某時正在進行或照計畫會發生，be to + V 表正式指示，be about to 表即將（不接明確未來時間）。",
+  "nextDay": "第十二週整合＋全真模考 IV"
+}
