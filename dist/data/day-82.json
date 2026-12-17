@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 82,
+  "title": "銀行、付款與帳務",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 82 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 82 學習概覽",
+      "markdown": "- 主題週第五天：銀行、付款與帳務。TOEIC 常見情境是「發票與付款條件 → 電匯與入帳時間 → 對帳與差異 → 逾期與滯納金」，Part 3/4 的銀行客服電話、財務部門公告與 Part 7 的發票＋Email 都會出現\n- 文法：時間與期限的介系詞／連接詞（by vs. until、within、no later than、prior to、as of、upon receipt、時間子句用現在式代替未來、by the time + 未來完成式），Part 5 與 Part 6 必考\n- Listening：電匯延誤的客服電話、應付帳款新流程公告、月底對帳差異；Reading：供應商發票＋退貨 Email＋供應商回覆，含早付折扣、運費不打折、刷卡附加費的整合計算\n- Part 7 整合題延續 Day 79–81 方法：發票給「規則」（2% 折扣只算商品小計、30 天到期、刷卡加收 3%）、客戶 Email 給「事實」（退回兩張椅子）、回覆給「決定」（扣款、延長折扣期限），把事實套進規則再逐步計算\n- 30 個銀行與帳務高頻字：invoice、statement、overdue、wire transfer、outstanding balance、remit、reconcile、discrepancy、installment、upon receipt\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| invoice | 發票；請款單 | issue an invoice to the client |\n| statement | 對帳單 | a monthly bank statement |\n| overdue | 逾期的 | an overdue payment |\n| wire transfer | 電匯 | send a wire transfer to a supplier |\n| outstanding balance | 未付餘額 | pay the outstanding balance in full |\n| remit | 匯（款）；支付 | remit payment within 30 days |\n| accounts payable | 應付帳款（部門） | submit invoices to accounts payable |\n| accounts receivable | 應收帳款（部門） | follow up on overdue accounts receivable |\n| deposit | 存款；存入 | make a deposit at any branch |\n| withdrawal | 提款 | a daily withdrawal limit |\n| transaction | 交易 | process a transaction |\n| interest rate | 利率 | a fixed interest rate |\n| late fee | 滯納金 | charge a late fee on overdue invoices |\n| installment | 分期付款（的一期） | pay in monthly installments |\n| billing cycle | 帳單週期 | the current billing cycle |\n| account holder | 帳戶持有人 | notify all account holders |\n| authorize | 授權；核准 | authorize a payment |\n| discrepancy | 不一致；差異 | a discrepancy between the invoice and the statement |\n| reconcile | 核對（帳目）使一致 | reconcile the ledger with the bank statement |\n| ledger | 分類帳；帳簿 | record the fee in the ledger |\n| overdraft | 透支 | an overdraft fee |\n| settle | 結清；支付 | settle the account |\n| itemized | 逐項列出的 | an itemized bill |\n| surcharge | 附加費 | a 3 percent surcharge on card payments |\n| direct deposit | （薪資）直接入帳 | set up direct deposit |\n| credit limit | 信用額度 | exceed the credit limit |\n| payment terms | 付款條件 | negotiate payment terms with a supplier |\n| upon receipt | 一收到就 | payable upon receipt |\n| fraudulent | 詐欺的；不實的 | report fraudulent activity |\n| verify | 核實；驗證 | verify your identity |"
+    },
+    {
+      "title": "② 今日文法｜時間與期限的介系詞與連接詞",
+      "markdown": "主題：**時間與期限的介系詞／連接詞：by vs. until、within / no later than / prior to、as of / effective、upon + N / V-ing、時間子句用現在式代替未來**\n\n### 規則 1｜by＝「最晚在…之前（完成）」；until＝「一直持續到…」\n\nby 搭配一次性完成的動作（pay、submit、arrive），表示截止時間；until 搭配持續的狀態（remain、stay、be open、wait）。否定句 not…until 表示「直到…才」，例如款項直到下一個營業日才入帳。\n\n> All invoices must be paid **by** the end of the billing cycle. / The branch will remain open **until** 7 P.M. / Payments will not be credited **until** the following business day.\n\n### 規則 2｜within + 一段期間；no later than + 時間點；prior to + N / V-ing\n\nwithin 後面接「一段時間」（within 30 days）；no later than 與 by 同義，後面接「時間點」（no later than the 25th）。prior to 等於 before，但 to 是介系詞，後面接名詞或 V-ing，不接原形動詞。\n\n> Payment is due **within** 30 days of the invoice date. / Please verify the account details **prior to submitting** a wire transfer request.\n\n### 規則 3｜as of / effective + 日期＝「自某日起（生效）」\n\n公告新費率、新政策時最常見。as of 也可表示「截至某時」（as of today, the balance is…），依語意判斷。since 要搭配完成式，不能接未來。\n\n> **As of** July 1, we will no longer accept paper invoices. / **Effective** March 1, the monthly fee will increase to $15.\n\n### 規則 4｜upon / on + 名詞 / V-ing＝「一…就」\n\nupon receipt（一收到就）、upon completion（一完成就）、upon request（應要求）是付款與帳務文件的固定說法。upon 是介系詞，後面不能接子句。\n\n> The balance is payable **upon receipt**. / Customers will receive a confirmation e-mail **upon completion** of each transaction.\n\n### 規則 5｜時間子句用現在式代替未來；by the time + 現在式 → 主句 will have + p.p.\n\nonce、as soon as、when、until、before、by the time 引導的時間副詞子句，即使講未來也用現在式。by the time 子句是現在式時，主要子句常用未來完成式，表示「到那時已經完成」。\n\n> **Once** the bank **verifies** your identity, your card will be activated. / **By the time** the auditors **arrive**, we **will have reconciled** every account."
+    },
+    {
+      "title": "03 Listening｜A Delayed Wire Transfer",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hello, my name is Elena Marsh. I own a small furniture business, and I have a business account with your bank. On Friday I sent a wire transfer to a supplier in Germany, but they say they still haven't received it, and their invoice was due yesterday. Man: I'm sorry about that, Ms. Marsh. Let me look it up. Yes, here it is. The transfer was submitted at 4:15 P.M. on Friday. International transfers requested after our 3 P.M. cut-off are processed on the next business day, so it actually went out this morning. Woman: I see. So when will it arrive? Man: International transfers usually take one to two business days, so your supplier should receive the funds by Wednesday at the latest. Woman: The problem is, they've said they'll add a late fee if the payment doesn't arrive soon. Man: In that case, I'll e-mail you a confirmation with the transfer's reference number right now. If you forward it to your supplier, they can track the payment themselves. Many companies will hold off on a late fee once they have proof that the money is on its way."
+    },
+    {
+      "title": "04 Listening｜A New Invoice Approval Process",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Good afternoon, everyone. Before we get into the quarterly numbers, I want to go over a change in how accounts payable handles supplier invoices. As of July 1, we'll no longer accept paper invoices. Suppliers will upload them directly to our new online payment portal, and you'll receive an e-mail asking you to approve each invoice that's charged to your department. The good news is that approved invoices will now be paid within fifteen days instead of forty-five. That's not a typo. Many of our suppliers offer a discount for early payment, and until now we've almost never qualified for it. There's one more rule to keep in mind. Any invoice over ten thousand dollars will need to be approved by two managers, not just one, before it can be paid. And please approve invoices no later than the twenty-fifth of the month if you want them included in that month's payment run. Training on the portal will be held next Tuesday, and I'll send you a sign-up link this afternoon."
+    },
+    {
+      "title": "05 Listening｜A Month-End Reconciliation Problem",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Rachel, do you have a minute? I'm doing the month-end reconciliation, and the bank statement shows four hundred and fifty dollars less than our ledger. I've gone through every transaction twice. Woman: Did you check the payment from Northgate Media? They're the client in Toronto. Man: Yes. We invoiced them fifteen thousand dollars, and the ledger shows fifteen thousand received. Woman: That's probably it, then. They pay from a Canadian-dollar account, so the bank converted the money and deducted a conversion fee before depositing it. The same thing happened with another Canadian client last year. Man: That would explain it. You know, maybe we should change our payment terms so that international clients cover any conversion fees themselves. Woman: That's worth considering. In the meantime, could you record the fee in the ledger as a bank charge so the two balances match? And I'll call Northgate before we send their next invoice to explain the new terms."
+    },
+    {
+      "title": "⑥ Reading｜Invoice and E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：供應商發票＋客戶 Email＋供應商回覆。先看 8 題、標出單篇題與整合題；發票給「規則」（付款條件 2% 早付折扣只算商品小計、30 天到期、刷卡加收 3%），客戶 Email 給「事實」（兩張椅子損壞退回），回覆給「決定」（扣除退貨金額、延長折扣期限）。整合題就是把事實套進規則：先改小計，再算折扣，最後加回運費。\n\n### Invoice\n\n> Larkfield Office Supply — INVOICE No. 20417\n> Bill to: Corbett Architecture, Accounts Payable\n> Invoice date: April 3\n>\n> | Item | Quantity | Unit price | Amount |\n> |---|---|---|---|\n> | Ergonomic chair | 6 | $300 | $1,800 |\n> | Filing cabinet | 4 | $450 | $1,800 |\n> | Desk lamp | 12 | $50 | $600 |\n> | Merchandise subtotal | | | $4,200 |\n> | Delivery | | | $150 |\n> | Total due | | | $4,350 |\n>\n> Payment terms: A 2% discount on the merchandise subtotal applies if payment is received within 10 days of the invoice date. Delivery charges are not eligible for the discount. The balance is due within 30 days of the invoice date. A late fee of 1.5% of the outstanding balance will be added for each month that the balance remains unpaid after the due date.\n>\n> Accepted payment methods: wire transfer (no fee), check, or credit card (a 3% processing surcharge applies to the amount charged).\n\n用途：參考文件\n\n### First E-mail\n\n> From: Hana Ito, Accounts Payable, Corbett Architecture\n> To: Billing Department, Larkfield Office Supply\n> Date: April 10\n> Subject: Invoice No. 20417\n>\n> Dear Billing Department,\n>\n> We received our order on April 7. Unfortunately, two of the six ergonomic chairs arrived with broken armrests, and we returned them with your driver the following day. Could you please send us a corrected invoice that reflects the return?\n>\n> We intend to settle the balance by wire transfer as soon as we receive the corrected invoice. Since this problem has delayed our payment, we would also like to confirm that we will still be eligible for the early-payment discount.\n>\n> Sincerely,\n> Hana Ito\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Owen Pratt, Billing Department, Larkfield Office Supply\n> To: Hana Ito\n> Date: April 11\n> Subject: RE: Invoice No. 20417\n>\n> Dear Ms. Ito,\n>\n> Please accept our apologies for the damaged chairs. The attached corrected invoice includes a credit of $600 for the two returned chairs, which reduces the merchandise subtotal to $3,600. Because it took us several days to process the return, we have extended the discount period for this invoice: the 2% discount will apply to any payment we receive by April 18. The delivery charge remains unchanged.\n>\n> Would you like us to ship two replacement chairs? If so, they will be billed on a separate invoice, and we will deliver them free of charge.\n>\n> Best regards,\n> Owen Pratt\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Business Account Holders\n> From: Ridgeway Savings Bank\n> Date: July 20\n> Subject: Changes to your monthly statements\n>\n> Ridgeway Savings Bank is moving to paperless statements for all business accounts. [1] _____ Starting with the September billing cycle, your statement will be posted to your online account on the first business day of each month, and you will receive an e-mail alert as soon as it [2] _____ available.\n>\n> Each statement will include an itemized list of all deposits, withdrawals, and fees. [3] _____ this change, account holders will also be able to download up to seven years of past statements at no cost.\n>\n> Customers who still prefer paper statements must request them [4] _____ August 31 by calling our business service line. A fee of $3 per mailed statement will apply."
+    },
+    {
+      "title": "⑨ Day 82 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 79、Day 80、Day 81**，把專案管理、客服與人資的「規則表＋實際決定」整合題方法，用在今天的「銀行、付款與帳務」上。\n\n### 複習重點\n- Day 79（原因、結果與目的）：Listening 3 的 so that international clients cover any conversion fees、so the two balances match（so that 表目的）；Listening 1 用「原因（超過 3 點截止）→ 結果（下一個營業日才匯出）」\n- Day 80（讓步與對比）：Part 6 第 3 題的 Despite / Although 是干擾選項，要分清楚介系詞與連接詞，再看語意\n- Day 81（使役與要求句型）：Listening 2 的 an e-mail asking you to approve（ask + O + to V）；Reading 的 We would like to confirm…；Part 5 搭配題延續「動詞 + 受詞」判斷\n- Day 51（倒裝條件）：小考第 12 題 Should you notice…\n- 今日規則 1（by vs. until、not…until）：Part 5 第 1、2、14 題；Part 6 第 4 題；小考第 7 題\n- 今日規則 2（within / no later than / prior to）：Part 5 第 5、6 題；小考第 5 題；Listening 2 的 no later than the twenty-fifth\n- 今日規則 3（as of / effective）：Part 5 第 4 題；Listening 2 的 As of July 1\n- 今日規則 4（upon + N）：Part 5 第 3 題；小考第 8 題\n- 今日規則 5（時間子句現在式、by the time + will have p.p.）：Part 5 第 7、8 題；Part 6 第 2 題；小考第 6 題\n- Reading 計算：原小計 $4,200 − 退貨 2 × $300 = $3,600；4 月 17 日電匯仍在延長期限（4 月 18 日）內 → $3,600 × 0.98 = $3,528，再加運費 $150（不打折）＝ **$3,678**；原本的折扣期限是 4 月 3 日 + 10 天 = 4 月 13 日；4 月 25 日刷卡 → 超過折扣期限、未過 5 月 3 日到期日（無滯納金），但要加 3% 附加費\n\n### 錯題標籤\n- `PREP`：Preposition of Time / Deadline（時間與期限介系詞）\n- `TENSE`：Tense in Time Clauses（時間子句時態）\n- `COLL`：Collocation（搭配）\n- `WF`：Word Form（詞性）\n- `CONJ`：Conjunction（連接詞）\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `CALC`：Calculation\n- `INFER`：Inference\n- `VOC`：Vocabulary-in-context\n- `P2`：Part 2 Indirect Response\n- `INTENT`：Speaker's Intent\n- `L`：Listening"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 invoice、overdue、wire transfer、outstanding balance、remit、reconcile、discrepancy、upon receipt 各造一個與「付款或對帳」有關的句子。\n- 時間與期限句型：自己寫 6 個句子，分別用 by、until、not…until、within、prior to + V-ing、As of + 日期，再寫 2 句 by the time + 現在式 → will have p.p.，並圈出介系詞後面接的是時間點還是一段期間。\n- Reading 計算：寫出 $4,200 − $600 = $3,600 → $3,600 × 0.98 = $3,528 → + $150 = $3,678 的過程，並說明為什麼運費不打折、為什麼 4 月 25 日刷卡沒有滯納金卻有附加費。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 7 分鐘；在題號旁標記「單」或「整」，整合題寫出用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看，聽到 cut-off、reference number、as of、no later than、reconciliation、conversion fee 時停下來說出「問題」與「解決方式」。\n- Day 82 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 83 研討會、講者與出差安排：整理 keynote speaker、registration、itinerary、accommodations、per diem 的用法。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "invoice",
+      "meaning": "發票；請款單",
+      "phrase": "issue an invoice to the client"
+    },
+    {
+      "id": 2,
+      "word": "statement",
+      "meaning": "對帳單",
+      "phrase": "a monthly bank statement"
+    },
+    {
+      "id": 3,
+      "word": "overdue",
+      "meaning": "逾期的",
+      "phrase": "an overdue payment"
+    },
+    {
+      "id": 4,
+      "word": "wire transfer",
+      "meaning": "電匯",
+      "phrase": "send a wire transfer to a supplier"
+    },
+    {
+      "id": 5,
+      "word": "outstanding balance",
+      "meaning": "未付餘額",
+      "phrase": "pay the outstanding balance in full"
+    },
+    {
+      "id": 6,
+      "word": "remit",
+      "meaning": "匯（款）；支付",
+      "phrase": "remit payment within 30 days"
+    },
+    {
+      "id": 7,
+      "word": "accounts payable",
+      "meaning": "應付帳款（部門）",
+      "phrase": "submit invoices to accounts payable"
+    },
+    {
+      "id": 8,
+      "word": "accounts receivable",
+      "meaning": "應收帳款（部門）",
+      "phrase": "follow up on overdue accounts receivable"
+    },
+    {
+      "id": 9,
+      "word": "deposit",
+      "meaning": "存款；存入",
+      "phrase": "make a deposit at any branch"
+    },
+    {
+      "id": 10,
+      "word": "withdrawal",
+      "meaning": "提款",
+      "phrase": "a daily withdrawal limit"
+    },
+    {
+      "id": 11,
+      "word": "transaction",
+      "meaning": "交易",
+      "phrase": "process a transaction"
+    },
+    {
+      "id": 12,
+      "word": "interest rate",
+      "meaning": "利率",
+      "phrase": "a fixed interest rate"
+    },
+    {
+      "id": 13,
+      "word": "late fee",
+      "meaning": "滯納金",
+      "phrase": "charge a late fee on overdue invoices"
+    },
+    {
+      "id": 14,
+      "word": "installment",
+      "meaning": "分期付款（的一期）",
+      "phrase": "pay in monthly installments"
+    },
+    {
+      "id": 15,
+      "word": "billing cycle",
+      "meaning": "帳單週期",
+      "phrase": "the current billing cycle"
+    },
+    {
+      "id": 16,
+      "word": "account holder",
+      "meaning": "帳戶持有人",
+      "phrase": "notify all account holders"
+    },
+    {
+      "id": 17,
+      "word": "authorize",
+      "meaning": "授權；核准",
+      "phrase": "authorize a payment"
+    },
+    {
+      "id": 18,
+      "word": "discrepancy",
+      "meaning": "不一致；差異",
+      "phrase": "a discrepancy between the invoice and the statement"
+    },
+    {
+      "id": 19,
+      "word": "reconcile",
+      "meaning": "核對（帳目）使一致",
+      "phrase": "reconcile the ledger with the bank statement"
+    },
+    {
+      "id": 20,
+      "word": "ledger",
+      "meaning": "分類帳；帳簿",
+      "phrase": "record the fee in the ledger"
+    },
+    {
+      "id": 21,
+      "word": "overdraft",
+      "meaning": "透支",
+      "phrase": "an overdraft fee"
+    },
+    {
+      "id": 22,
+      "word": "settle",
+      "meaning": "結清；支付",
+      "phrase": "settle the account"
+    },
+    {
+      "id": 23,
+      "word": "itemized",
+      "meaning": "逐項列出的",
+      "phrase": "an itemized bill"
+    },
+    {
+      "id": 24,
+      "word": "surcharge",
+      "meaning": "附加費",
+      "phrase": "a 3 percent surcharge on card payments"
+    },
+    {
+      "id": 25,
+      "word": "direct deposit",
+      "meaning": "（薪資）直接入帳",
+      "phrase": "set up direct deposit"
+    },
+    {
+      "id": 26,
+      "word": "credit limit",
+      "meaning": "信用額度",
+      "phrase": "exceed the credit limit"
+    },
+    {
+      "id": 27,
+      "word": "payment terms",
+      "meaning": "付款條件",
+      "phrase": "negotiate payment terms with a supplier"
+    },
+    {
+      "id": 28,
+      "word": "upon receipt",
+      "meaning": "一收到就",
+      "phrase": "payable upon receipt"
+    },
+    {
+      "id": 29,
+      "word": "fraudulent",
+      "meaning": "詐欺的；不實的",
+      "phrase": "report fraudulent activity"
+    },
+    {
+      "id": 30,
+      "word": "verify",
+      "meaning": "核實；驗證",
+      "phrase": "verify your identity"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "A Delayed Wire Transfer",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the woman calling?",
+          "options": {
+            "A": "To apply for a business loan",
+            "B": "To report that a payment has not reached a supplier",
+            "C": "To open an account for her furniture business",
+            "D": "To dispute a fee on her monthly statement"
+          },
+          "answer": "B",
+          "explanation": "they say they still haven't received it → 匯給德國供應商的款項還沒到。loan、open an account 都沒提到。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the man, why was the transfer delayed?",
+          "options": {
+            "A": "The account number was entered incorrectly.",
+            "B": "The bank's online system was being repaired.",
+            "C": "The exchange rate changed over the weekend.",
+            "D": "It was requested after the daily cut-off time."
+          },
+          "answer": "D",
+          "explanation": "submitted at 4:15 P.M.… requested after our 3 P.M. cut-off are processed on the next business day → 超過每日截止時間。（INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next?",
+          "options": {
+            "A": "Send the woman a confirmation e-mail",
+            "B": "Call the supplier on the woman's behalf",
+            "C": "Cancel the supplier's late fee",
+            "D": "Refund the cost of the transfer"
+          },
+          "answer": "A",
+          "explanation": "I'll e-mail you a confirmation with the transfer's reference number right now → 寄確認信。late fee 是供應商收的，銀行無法取消。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A New Invoice Approval Process",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely are the listeners?",
+          "options": {
+            "A": "Bank tellers",
+            "B": "Supplier representatives",
+            "C": "Department managers",
+            "D": "Newly hired interns"
+          },
+          "answer": "C",
+          "explanation": "you'll receive an e-mail asking you to approve each invoice that's charged to your department；Any invoice over ten thousand dollars will need to be approved by two managers → 聽眾是各部門主管。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "What will happen as of July 1?",
+          "options": {
+            "A": "Invoices will be submitted through an online system.",
+            "B": "Suppliers will raise their prices.",
+            "C": "Payments will be made only on the twenty-fifth.",
+            "D": "Quarterly results will be posted online."
+          },
+          "answer": "A",
+          "explanation": "As of July 1, we'll no longer accept paper invoices. Suppliers will upload them directly to our new online payment portal → 改用線上系統。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the speaker say, \"That's not a typo\"?",
+          "options": {
+            "A": "To apologize for an error in a document",
+            "B": "To correct a figure she mentioned earlier",
+            "C": "To ask the listeners to check some numbers",
+            "D": "To emphasize that a large change is real"
+          },
+          "answer": "D",
+          "explanation": "付款天數從 45 天大幅縮短為 15 天，她補一句「這不是打錯字」→ 強調這個驚人的改變是真的。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, what is required before an invoice over $10,000 can be paid?",
+          "options": {
+            "A": "The supplier must offer a discount.",
+            "B": "Two managers must approve it.",
+            "C": "It must be submitted on paper.",
+            "D": "The finance director must sign a check."
+          },
+          "answer": "B",
+          "explanation": "Any invoice over ten thousand dollars will need to be approved by two managers, not just one → 兩位主管核准。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "A Month-End Reconciliation Problem",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "Two financial records do not match.",
+            "B": "A client has not paid an invoice.",
+            "C": "A bank statement has not arrived.",
+            "D": "Some transactions were recorded twice."
+          },
+          "answer": "A",
+          "explanation": "the bank statement shows four hundred and fifty dollars less than our ledger → 對帳單與帳簿金額不一致（discrepancy）。他說檢查了兩次，不是重複記帳。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the woman, what most likely caused the problem?",
+          "options": {
+            "A": "A payment was sent to the wrong account.",
+            "B": "A client paid less than the invoiced amount.",
+            "C": "A bank deducted a fee for converting currency.",
+            "D": "An invoice was issued in the wrong currency."
+          },
+          "answer": "C",
+          "explanation": "the bank converted the money and deducted a conversion fee before depositing it → 銀行扣了匯兌手續費。客戶付的是全額 $15,000。（INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man suggest doing?",
+          "options": {
+            "A": "Opening a Canadian-dollar account",
+            "B": "Revising the company's payment terms",
+            "C": "Charging the client a late fee",
+            "D": "Switching to a different bank"
+          },
+          "answer": "B",
+          "explanation": "maybe we should change our payment terms so that international clients cover any conversion fees themselves → 修改付款條件。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will the woman do?",
+          "options": {
+            "A": "Record a fee in the ledger",
+            "B": "Deposit a check at the bank",
+            "C": "Prepare the month-end report",
+            "D": "Contact a client before issuing an invoice"
+          },
+          "answer": "D",
+          "explanation": "I'll call Northgate before we send their next invoice → 開下一張發票前先聯絡客戶。Record the fee 是她請男生做的事。（L）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Invoice and E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Invoice] What is indicated about the delivery charge?",
+          "options": {
+            "A": "It is waived for orders over $4,000.",
+            "B": "It is not included when the discount is calculated.",
+            "C": "It must be paid by credit card.",
+            "D": "It is added only to late payments."
+          },
+          "answer": "B",
+          "explanation": "Delivery charges are not eligible for the discount → 運費不列入折扣計算。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Invoice] Which payment method would result in an additional charge?",
+          "options": {
+            "A": "Wire transfer",
+            "B": "Check",
+            "C": "Cash",
+            "D": "Credit card"
+          },
+          "answer": "D",
+          "explanation": "credit card (a 3% processing surcharge applies) → 刷卡要加 3% 附加費；wire transfer (no fee)。發票沒有列 cash。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "[First E-mail] Why did Ms. Ito write to Larkfield Office Supply?",
+          "options": {
+            "A": "To report a problem with an order and request a revised invoice",
+            "B": "To order two additional filing cabinets",
+            "C": "To ask for a longer payment period",
+            "D": "To complain about a late delivery"
+          },
+          "answer": "A",
+          "explanation": "two of the six ergonomic chairs arrived with broken armrests… Could you please send us a corrected invoice → 回報商品損壞並要求修正發票。貨在 4 月 7 日送達，沒有抱怨延遲。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "[First E-mail] In the e-mail, the word \"settle\" in paragraph 2 is closest in meaning to",
+          "options": {
+            "A": "decide",
+            "B": "calm",
+            "C": "pay",
+            "D": "establish"
+          },
+          "answer": "C",
+          "explanation": "settle the balance = 結清餘額 = pay。decide 是 settle on 的意思，calm 是 settle down。（VOC）"
+        },
+        {
+          "id": 5,
+          "prompt": "[All three] If Corbett Architecture pays the corrected invoice by wire transfer on April 17, how much will it pay?",
+          "options": {
+            "A": "$3,678",
+            "B": "$3,675",
+            "C": "$3,750",
+            "D": "$4,263"
+          },
+          "answer": "A",
+          "explanation": "小計 $4,200 − $600 = $3,600；4 月 17 日在延長期限 4 月 18 日內 → $3,600 × 0.98 = $3,528；運費 $150 不打折 → $3,678。$3,675 是把運費也打折，$3,750 是沒扣折扣，$4,263 是用原發票計算。（CALC）"
+        },
+        {
+          "id": 6,
+          "prompt": "[Invoice + Second E-mail] Why can Corbett Architecture receive the discount after April 13?",
+          "options": {
+            "A": "It has paid Larkfield on time in the past.",
+            "B": "It placed an order worth more than $4,000.",
+            "C": "It agreed to pay by wire transfer.",
+            "D": "Larkfield extended the discount period."
+          },
+          "answer": "D",
+          "explanation": "原本折扣期限是發票日 4 月 3 日 + 10 天 = 4 月 13 日；回覆說 we have extended the discount period… by April 18 → 供應商延長了折扣期限。（INFER）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Second E-mail] What does Mr. Pratt ask Ms. Ito?",
+          "options": {
+            "A": "Whether she received the corrected invoice",
+            "B": "Whether she would like replacement chairs",
+            "C": "When the chairs were returned",
+            "D": "How she plans to pay the balance"
+          },
+          "answer": "B",
+          "explanation": "Would you like us to ship two replacement chairs? → 詢問是否要補寄椅子。（PARA）"
+        },
+        {
+          "id": 8,
+          "prompt": "[All three] If Corbett Architecture paid the corrected invoice by credit card on April 25, what would most likely apply?",
+          "options": {
+            "A": "A late fee but no surcharge",
+            "B": "The discount and a surcharge",
+            "C": "A surcharge but no discount",
+            "D": "Neither the discount nor a surcharge"
+          },
+          "answer": "C",
+          "explanation": "4 月 25 日已超過延長的折扣期限 4 月 18 日 → 沒有折扣；到期日是 4 月 3 日 + 30 天 = 5 月 3 日，尚未逾期 → 沒有滯納金；刷卡要加 3% 附加費。（INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "All invoices must be paid _____ the end of the billing cycle to avoid a late fee.",
+          "options": {
+            "A": "by",
+            "B": "until",
+            "C": "since",
+            "D": "during"
+          },
+          "answer": "A",
+          "explanation": "pay 是一次完成的動作，表示「最晚在…之前」→ by。until 要搭配持續的狀態。（PREP）"
+        },
+        {
+          "id": 2,
+          "prompt": "The Fairview branch will remain open _____ 7 P.M. on weekdays during the holiday season.",
+          "options": {
+            "A": "by",
+            "B": "within",
+            "C": "until",
+            "D": "upon"
+          },
+          "answer": "C",
+          "explanation": "remain open 是持續狀態，「一直營業到晚上 7 點」→ until。（PREP）"
+        },
+        {
+          "id": 3,
+          "prompt": "Customers will receive a confirmation e-mail _____ completion of each online transaction.",
+          "options": {
+            "A": "as of",
+            "B": "prior",
+            "C": "despite",
+            "D": "upon"
+          },
+          "answer": "D",
+          "explanation": "upon completion of = 一完成就。prior 要接 to（prior to）；as of 接日期；despite 語意不符。（PREP）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ March 1, the monthly maintenance fee for business accounts will increase to $15.",
+          "options": {
+            "A": "Since",
+            "B": "As of",
+            "C": "Until",
+            "D": "Upon"
+          },
+          "answer": "B",
+          "explanation": "as of + 日期 = 自某日起生效，搭配未來式 will increase。since 要搭配完成式；upon 不接日期。（PREP）"
+        },
+        {
+          "id": 5,
+          "prompt": "Payment is due _____ 30 days of the invoice date.",
+          "options": {
+            "A": "by",
+            "B": "until",
+            "C": "within",
+            "D": "prior"
+          },
+          "answer": "C",
+          "explanation": "within + 一段期間（30 days）+ of + 起算點 → within 30 days of the invoice date。by 接時間點。（PREP）"
+        },
+        {
+          "id": 6,
+          "prompt": "Please verify the recipient's account details _____ to submitting a wire transfer request.",
+          "options": {
+            "A": "prior",
+            "B": "before",
+            "C": "ahead",
+            "D": "earlier"
+          },
+          "answer": "A",
+          "explanation": "prior to + V-ing = before + V-ing。before 後面不加 to；ahead 要用 ahead of。（PREP）"
+        },
+        {
+          "id": 7,
+          "prompt": "Once the bank _____ your identity, your new debit card will be activated.",
+          "options": {
+            "A": "will verify",
+            "B": "verifying",
+            "C": "will have verified",
+            "D": "verifies"
+          },
+          "answer": "D",
+          "explanation": "Once 引導時間副詞子句，用現在式代替未來 → verifies。（TENSE）"
+        },
+        {
+          "id": 8,
+          "prompt": "By the time the auditors arrive next week, the finance team _____ all of the company's accounts.",
+          "options": {
+            "A": "reconciles",
+            "B": "will have reconciled",
+            "C": "has reconciled",
+            "D": "reconciling"
+          },
+          "answer": "B",
+          "explanation": "By the time + 現在式（arrive）→ 主要子句用未來完成式 will have reconciled，表示屆時已完成。（TENSE）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Delgado noticed a _____ between the amount on the invoice and the amount on her statement.",
+          "options": {
+            "A": "discrepancy",
+            "B": "discretion",
+            "C": "dispatch",
+            "D": "disposal"
+          },
+          "answer": "A",
+          "explanation": "a discrepancy between A and B = A 與 B 不一致。discretion 是「斟酌權」，dispatch 是「發送」，disposal 是「處置」。（VOC）"
+        },
+        {
+          "id": 10,
+          "prompt": "Mr. Han set up automatic payments so that his loan is repaid in equal monthly _____.",
+          "options": {
+            "A": "deposits",
+            "B": "withdrawals",
+            "C": "statements",
+            "D": "installments"
+          },
+          "answer": "D",
+          "explanation": "repay in monthly installments = 按月分期償還。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "Please _____ payment within 30 days of receiving this invoice.",
+          "options": {
+            "A": "deposit",
+            "B": "withdraw",
+            "C": "remit",
+            "D": "charge"
+          },
+          "answer": "C",
+          "explanation": "remit payment = 付款、匯款，是發票的固定說法。deposit 是存入自己的帳戶，charge 是收費的一方。（COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "The bank charges a 3 percent _____ on all purchases made in foreign currencies.",
+          "options": {
+            "A": "deduction",
+            "B": "surcharge",
+            "C": "discount",
+            "D": "refund"
+          },
+          "answer": "B",
+          "explanation": "charge a surcharge = 加收附加費。discount、refund 與 charge 語意相反；deduction 是「扣除額」。（VOC）"
+        },
+        {
+          "id": 13,
+          "prompt": "Our accounting team _____ the ledger with the bank statement at the end of each month.",
+          "options": {
+            "A": "settles",
+            "B": "transfers",
+            "C": "deposits",
+            "D": "reconciles"
+          },
+          "answer": "D",
+          "explanation": "reconcile A with B = 核對 A 與 B 使其一致。（COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "Checks deposited after 3 P.M. will not be credited to your account _____ the following business day.",
+          "options": {
+            "A": "until",
+            "B": "by",
+            "C": "within",
+            "D": "as of"
+          },
+          "answer": "A",
+          "explanation": "not…until = 直到…才。款項直到下一個營業日才入帳。（PREP）"
+        },
+        {
+          "id": 15,
+          "prompt": "The client has asked whether the remaining balance can be paid in three _____ installments.",
+          "options": {
+            "A": "equality",
+            "B": "equally",
+            "C": "equal",
+            "D": "equalize"
+          },
+          "answer": "C",
+          "explanation": "空格在名詞 installments 前 → 形容詞 equal。（WF）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best sentence for blank [1].",
+          "options": {
+            "A": "Customers may withdraw cash at any of our branches.",
+            "B": "Interest rates on savings accounts will rise next quarter.",
+            "C": "This change will reduce paper use and give you faster access to your records.",
+            "D": "Our branches will close early on national holidays."
+          },
+          "answer": "C",
+          "explanation": "前一句宣布改為無紙化對帳單，空格要說明這項改變的好處，後面再接實施細節。其他選項與對帳單無關。（INS）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best answer for blank [2].",
+          "options": {
+            "A": "becomes",
+            "B": "became",
+            "C": "will become",
+            "D": "becoming"
+          },
+          "answer": "A",
+          "explanation": "as soon as 引導時間副詞子句，用現在式代替未來 → becomes。（TENSE）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "Despite",
+            "B": "Although",
+            "C": "Instead",
+            "D": "With"
+          },
+          "answer": "D",
+          "explanation": "With this change, … will also be able to… = 有了這項改變。Although 要接子句；Despite 表讓步，語意不符；Instead 要用 Instead of。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "until",
+            "B": "by",
+            "C": "within",
+            "D": "upon"
+          },
+          "answer": "B",
+          "explanation": "must request…by August 31 = 最晚 8 月 31 日前申請（截止日）。until 要搭配持續動作；within 接一段期間。（PREP）"
+        }
+      ]
+    },
+    {
+      "id": "day-82-quiz",
+      "title": "Day 82 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"When is the payment for this invoice due?\"",
+          "options": {
+            "A": "At the main branch.",
+            "B": "It was paid by check.",
+            "C": "Yes, it's overdue.",
+            "D": "Let me check the payment terms."
+          },
+          "answer": "D",
+          "explanation": "間接回答：「我查一下付款條件」。When 問句不能用 Yes 回答；At the main branch 回答 Where。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Have you transferred the funds to the supplier yet?\"",
+          "options": {
+            "A": "He transferred to the Paris office.",
+            "B": "I'm waiting for Ms. Wu to authorize it.",
+            "C": "Yes, the fund-raiser was a success.",
+            "D": "A wire transfer fee."
+          },
+          "answer": "B",
+          "explanation": "間接回答「還在等吳小姐核准」= 還沒匯。transferred、fund 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Why don't we pay this invoice early to get the discount?\"",
+          "options": {
+            "A": "Good idea. I'll send it today.",
+            "B": "Because the count was wrong.",
+            "C": "It's twenty percent off.",
+            "D": "Yes, they paid last week."
+          },
+          "answer": "A",
+          "explanation": "Why don't we… 是提議，回應「好主意，今天就付」。Because 是 Why 問原因的陷阱；discount / count 相似音。（P2）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Shouldn't this statement show last week's deposit?\"",
+          "options": {
+            "A": "The bank is on Main Street.",
+            "B": "Put it in the deposit box.",
+            "C": "It may not have been processed yet.",
+            "D": "I'll make a statement to the press."
+          },
+          "answer": "C",
+          "explanation": "否定疑問句表示疑惑，回答「可能還沒入帳」。statement、deposit 是重複字陷阱。（P2）"
+        },
+        {
+          "id": 5,
+          "prompt": "Your new debit card will be mailed to you _____ five business days.",
+          "options": {
+            "A": "by",
+            "B": "within",
+            "C": "until",
+            "D": "since"
+          },
+          "answer": "B",
+          "explanation": "within + 一段期間 → within five business days。（PREP）"
+        },
+        {
+          "id": 6,
+          "prompt": "As soon as the client _____ the outstanding balance, we will resume shipping its orders.",
+          "options": {
+            "A": "will pay",
+            "B": "paying",
+            "C": "will have paid",
+            "D": "pays"
+          },
+          "answer": "D",
+          "explanation": "As soon as 引導時間副詞子句，用現在式代替未來 → pays。（TENSE）"
+        },
+        {
+          "id": 7,
+          "prompt": "Ms. Reyes will be out of the office _____ Thursday, so please send all billing questions to Mr. Cole.",
+          "options": {
+            "A": "until",
+            "B": "by",
+            "C": "within",
+            "D": "upon"
+          },
+          "answer": "A",
+          "explanation": "be out of the office 是持續狀態，「一直不在到週四」→ until。（PREP）"
+        },
+        {
+          "id": 8,
+          "prompt": "_____ receipt of your signed application, we will open your business account.",
+          "options": {
+            "A": "Prior",
+            "B": "As of",
+            "C": "Upon",
+            "D": "Within"
+          },
+          "answer": "C",
+          "explanation": "Upon receipt of = 一收到就。Prior 要接 to；As of 接日期；Within 接一段期間。（PREP）"
+        },
+        {
+          "id": 9,
+          "prompt": "The monthly statement provides an _____ list of every charge made during the billing cycle.",
+          "options": {
+            "A": "itemize",
+            "B": "itemizing",
+            "C": "itemizes",
+            "D": "itemized"
+          },
+          "answer": "D",
+          "explanation": "空格在名詞 list 前要形容詞；清單是「被逐項列出的」→ 過去分詞 itemized。（WF）"
+        },
+        {
+          "id": 10,
+          "prompt": "Cardholders who exceed their credit _____ will be charged an additional fee.",
+          "options": {
+            "A": "limit",
+            "B": "border",
+            "C": "edge",
+            "D": "margin"
+          },
+          "answer": "A",
+          "explanation": "credit limit = 信用額度，exceed the credit limit 是固定搭配。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "The client finally _____ its account last week by paying the full $8,200 balance.",
+          "options": {
+            "A": "resolved",
+            "B": "settled",
+            "C": "deposited",
+            "D": "reconciled"
+          },
+          "answer": "B",
+          "explanation": "settle an account = 結清帳款。reconcile 是「核對」；deposit 是「存入」。（COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "Should you notice any _____ activity on your account, contact our fraud department immediately.",
+          "options": {
+            "A": "fraud",
+            "B": "fraudulently",
+            "C": "fraudulent",
+            "D": "defraud"
+          },
+          "answer": "C",
+          "explanation": "空格在名詞 activity 前 → 形容詞 fraudulent。句首 Should you… 是倒裝條件（= If you should…）。（WF）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "付款與帳務題的流程是「發票與付款條件 → 匯款與入帳時間 → 對帳差異 → 逾期處理」：發票給規則（2% 早付折扣只算商品小計、運費不打折、30 天到期、刷卡加收 3%），Email 給事實（退回兩張 $300 的椅子），回覆給決定（小計改為 $3,600、折扣延到 4 月 18 日）→ 4 月 17 日電匯付 $3,528 + $150 = $3,678。時間與期限句型：by（最晚…之前完成）vs. until（持續到；not…until 直到…才），within + 一段期間、no later than / by + 時間點、prior to + V-ing，as of / effective + 日期，upon receipt / completion，時間子句用現在式代替未來，by the time + 現在式 → will have p.p.。",
+  "nextDay": "研討會、講者與出差安排"
+}
