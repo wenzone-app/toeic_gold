@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 84,
+  "title": "第十二週整合：Day 78–83 綜合複習＋全真模考 IV",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 84 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 84 學習概覽",
+      "markdown": "- 第十二週整合＋全真模考 IV：把 Day 78–83 的商務主題（採購與供應商、專案延誤、客訴與危機、培訓與績效、付款與帳務、研討會與出差）放進同一份 50 題模考\n- 文法五大易錯點總整理：主詞動詞一致、原因結果目的、讓步與對比、使役動詞與 that 子句用原形、時間期限與未來安排\n- Listening：Part 3 零件延期改向新供應商下單、Part 4 員工發展日議程變更（圖表題）、Part 3 三人處理重複扣款客訴（意圖題）；Reading：培訓公司價目表＋人資訂購 Email＋回覆，含多場折扣、超額人數與講義費的整合計算\n- 全真模考 IV 作答方式：Listening 一次聽完不暫停，Part 5＋Part 6＋Reading 合計限時 17 分鐘，小考 6 分鐘；做完依錯題標籤統計 Day 78–84 錯最多的兩類，作為 Day 85–88 考前總複習的起點\n- 30 個綜合商務高頻字：requisition、vet、arrears、earmark、pro rata、forfeit、recoup、slippage、placate、commensurate with\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| requisition | 請購單；正式申請 | submit a purchase requisition |\n| sourcing | 採購尋源；物料來源開發 | strategic sourcing of raw materials |\n| vet | 審查；仔細檢查 | vet potential suppliers carefully |\n| collateral | 擔保品；抵押品 | offer equipment as collateral for a loan |\n| depreciation | 折舊；貶值 | the depreciation of office equipment |\n| arrears | 欠款；拖欠（in arrears 拖欠中） | be two months in arrears on rent |\n| solvent | 有償債能力的 | remain financially solvent |\n| liquidity | （資金）流動性 | maintain sufficient liquidity |\n| earmark | 指定（款項）用途；撥出 | earmark $20,000 for the system upgrade |\n| pro rata | 按比例（的） | a pro rata refund for unused months |\n| deferred | 延期的；遞延的 | a deferred payment plan |\n| forfeit | 喪失；被沒收 | forfeit the deposit |\n| recoup | 收回（成本）；彌補（損失） | recoup the initial investment within two years |\n| slippage | （進度）落後；延誤 | minimize schedule slippage |\n| pushback | 反對；抗拒 | face pushback from department heads |\n| teething problems | （新系統、新事業的）初期問題 | iron out the new system's teething problems |\n| placate | 安撫；平息（怒氣） | placate an angry customer |\n| irate | 憤怒的；發火的 | handle an irate caller |\n| redress | 補救；賠償 | seek redress for the damaged goods |\n| attrition | （人員）自然流失；耗損 | reduce staff attrition |\n| aptitude | 天資；才能 | show an aptitude for data analysis |\n| succession planning | 接班人規劃 | part of our succession planning |\n| secondment | 借調；外派（暫時） | a six-month secondment to the Tokyo office |\n| commensurate with | 與…相稱的 | salary commensurate with experience |\n| plenary session | 全體大會 | the opening plenary session |\n| red-eye flight | 夜班機（深夜起飛清晨抵達） | take a red-eye flight to New York |\n| stopover | 中途停留 | a two-night stopover in Dubai |\n| jet lag | 時差（不適） | recover from jet lag |\n| foot the bill | 付帳；負擔費用 | The company will foot the bill for the training. |\n| follow through on | 落實；貫徹（承諾、計畫） | follow through on our commitments |"
+    },
+    {
+      "title": "② 今日文法｜Day 78–83 易錯點總整理＋全真模考 IV 策略",
+      "markdown": "主題：**Day 78–83 文法易錯點總整理：主詞動詞一致、原因結果目的、讓步對比、使役與原形子句、時間期限與未來安排**\n\n### 規則 1｜主詞動詞一致：先刪修飾語，找真正的主詞（Day 78）\n\n介系詞片語、關係子句、as well as / along with 都不影響動詞。each / every / the number of 接單數；a number of 接複數；neither A nor B、either A or B 跟靠近動詞的 B 一致；金額、時間、距離當作一個整體時用單數。\n\n> **The number of** bids received for the project **was** higher than expected. / **Neither** the director **nor** the regional managers **have** signed the contract.\n\n### 規則 2｜原因、結果、目的：先看後面接名詞還是子句（Day 79）\n\nbecause / since / as + 子句；because of / due to / owing to + 名詞。so that + 子句（主詞＋can / will）、in order to + 原形表目的。so + 形容詞 + that、such a + 名詞 + that 表結果；consequently、as a result 是副詞，前面要有句號或分號。\n\n> The launch was postponed **so that** the software **could** be tested more thoroughly. / **Due to** the strike, the shipment was delayed.\n\n### 規則 3｜讓步與對比：although 接子句、despite 接名詞（Day 80）\n\nalthough / even though + 子句；despite / in spite of + 名詞或 V-ing（不加 of 的 despite）。even though 講事實，even if 講假設；whereas 對照兩件事；however / nevertheless 是副詞，不能直接連接兩個子句。\n\n> **Despite** the supplier's repeated delays, we renewed the contract. / **Even if** the bank processes the transfer today, it will not arrive until Monday.\n\n### 規則 4｜使役與要求：have / make / let + 人 + 原形；建議要求 that 子句用原形（Day 81）\n\nhave / make / let + 人 + 原形；have / get + 物 + p.p.；get / ask / require / allow + 人 + to V。recommend / suggest / insist / require that + 主詞 + **原形**（不管主詞單複數、不管時態），It is essential / vital that + 主詞 + 原形。\n\n> The manager **had** the vendor **replace** the defective units. / Ms. Lin recommended that each new employee **be assigned** a mentor.\n\n### 規則 5｜時間、期限與未來安排（Day 82–83）\n\nby + 時間點＝最晚之前完成；until＝持續到；within + 一段期間。時間與條件子句（when / as soon as / once / before / if）用現在式代替未來式；by the time + 現在式，主句用 will have p.p.。be scheduled / set / due to + 原形，be scheduled for + 時間；時刻表用簡單現在式。\n\n> **As soon as** we **receive** the signed contract, the first installment will be paid. / **By the time** the auditors **arrive**, we **will have reconciled** every account."
+    },
+    {
+      "title": "03 Listening｜A Late Component Shipment",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Tom. I just heard from our supplier in Ohio. The control panels for the Westfield project won't ship until next Friday. That's a full week later than they promised. Man: Another delay? Didn't the same thing happen in March? Woman: It did. Their reliability has been slipping all year. Man: Well, the installation is set to begin on the twelfth, and the client has made it clear that the opening date can't move. Woman: Rather than wait, I'd like to place a small order with Darnell Electric. Their unit price is about eight percent higher, but they can deliver within three days. Man: That makes sense, although we'll need the director's approval for any order over ten thousand dollars. Woman: This one comes to just under nine thousand, so we should be fine. Man: Great. Then go ahead, and I'll add the Ohio supplier's delays to the agenda for next month's vendor review."
+    },
+    {
+      "title": "04 Listening｜A Staff Development Day Schedule Change",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Halden Logistics — Staff Development Day\n\n| Time | Session | Room |\n|---|---|---|\n| 9:00 A.M. | Negotiating with Suppliers | Room 101 |\n| 10:30 A.M. | Managing Project Delays | Room 204 |\n| 1:00 P.M. | Handling Escalated Complaints | Room 305 |\n| 2:30 P.M. | Reading Financial Statements | Room 101 |\n\n聽力稿：\n\n> Good morning, everyone, and welcome to Staff Development Day. Before we begin, here's a quick update on today's schedule. Because more than forty of you signed up for the session on managing project delays, it has been moved to the auditorium on the ground floor, which seats over a hundred people. The time hasn't changed. Also, the facilitator for the session on financial statements is stuck in traffic on the highway, so that session will start thirty minutes later than planned. Lunch will be served in the cafeteria from noon until one. Finally, a reminder that all employees are required to complete a short self-assessment before their next performance review. Today's sessions are a great opportunity to identify the skills you'd like to work on. You'll find the self-assessment form in the folder on your seat. Please hand it in to your manager by Friday."
+    },
+    {
+      "title": "05 Listening｜A Double-Charged Customer",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Ms. Ortiz, Laura, thanks for joining me. I've got Mr. Ellison from Ridgeway Catering on hold, and he's pretty irate. His company was charged twice for last month's equipment rental. Woman 1: I can see it here. Our new billing system processed his payment of two thousand four hundred dollars two times. Woman 2: That's the third complaint about the new system this week. Even though it's only been running for ten days, these teething problems are costing us customers. Man: He also says that because of the extra charge, his business account went into overdraft, and his bank charged him a thirty-five-dollar fee. Woman 2: Then we'll cover that as well. Laura, can the duplicate payment be refunded today? Woman 1: If I submit the refund before three o'clock, it'll reach his account by tomorrow morning. Woman 2: Good. And Daniel, please tell Mr. Ellison that, as a goodwill gesture, we'll take ten percent off his next rental. Man: I'll let him know right away."
+    },
+    {
+      "title": "⑥ Reading｜Rate Sheet and E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：培訓公司價目表＋人資訂購 Email＋培訓公司回覆。先看 8 題、標出單篇題與整合題；價目表給「規則」（全天課 $3,200 含 20 人、超過每人 $95、紙本講義每人 $25、同一筆訂單三場以上課程費 85 折、折扣不含超額人數與紙本講義、7 天前改期免費、14 天內取消沒收訂金），Email 給「事實」（三場全天課 18 / 24 / 20 人、第三場要紙本講義、第二場要改期），回覆給「決定」（三場都打折、超額人數與講義照原價、訂金是總額一半、3 月 11 日前付）。整合題就是把事實套進規則，再分開計算打折與不打折的項目。\n\n### Rate Sheet\n\n> Keystone Learning — Corporate Workshop Rates (effective January 1)\n>\n> | Workshop | Fee (up to 20 participants) |\n> |---|---|\n> | Half-day (3 hours) | $1,800 |\n> | Full-day (6 hours) | $3,200 |\n>\n> Additional participants: $95 per person beyond 20, per workshop.\n>\n> Workbooks: Digital workbooks are included at no extra cost. Printed workbooks are $25 per participant.\n>\n> Multi-workshop discount: Clients who book three or more workshops in a single order receive 15% off workshop fees. The discount does not apply to additional-participant fees or printed workbooks.\n>\n> Payment: A 50% deposit is due within seven days of booking to secure your dates. The balance is due within 30 days of the final workshop.\n>\n> Changes: Workshops may be rescheduled free of charge with at least seven days' notice. Clients who cancel a workshop with fewer than 14 days' notice forfeit their deposit for that workshop.\n\n用途：參考文件\n\n### First E-mail\n\n> From: Priya Nair, Training Manager, Halden Logistics\n> To: Owen Pratt, Keystone Learning\n> Date: March 3\n> Subject: Spring workshops\n>\n> Dear Mr. Pratt,\n>\n> Following our call last week, I would like to book three full-day workshops for our staff this spring: Negotiating with Suppliers on April 2 (18 participants), Managing Project Delays on April 9 (24 participants), and Handling Escalated Complaints on April 23 (20 participants).\n>\n> Digital workbooks will be fine for the first two workshops. However, the participants in the complaints workshop work at our warehouse and rarely use computers, so please provide printed workbooks for that group.\n>\n> Also, several participants in the April 9 workshop have just learned that they will be exhibiting at a trade show that week. Would it be possible to move that workshop to April 16? Finally, please let me know the amount of the deposit so that our accounts payable team can process it.\n>\n> Best regards,\n> Priya Nair\n\n用途：參考文件\n\n### Second E-mail\n\n> From: Owen Pratt, Keystone Learning\n> To: Priya Nair\n> Date: March 4\n> Subject: RE: Spring workshops\n>\n> Dear Ms. Nair,\n>\n> Thank you for choosing Keystone Learning. Your three workshops are now confirmed, and the Managing Project Delays workshop has been moved to April 16 as you requested. Since you gave us more than a week's notice, there is no charge for the change.\n>\n> Because you booked three workshops in a single order, the 15 percent discount has been applied to all three workshop fees. The additional-participant fees and the printed workbooks, however, are charged at our standard rates, as stated on our rate sheet. Your invoice is attached. The deposit is half of the total, and it must be received by March 11 to hold your dates.\n>\n> Our facilitator for the complaints workshop, Grace Adeyemi, has run the same program for several logistics firms. She will contact you next week to learn more about the challenges your team faces.\n>\n> Sincerely,\n> Owen Pratt\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Finance Department\n> Date: May 2\n> Subject: New expense reporting system\n>\n> Beginning June 1, all travel and training expenses [1] _____ through ExpensePoint, our new online reporting system. Paper forms will no longer be accepted after that date. [2] _____ Employees who have never used the system should attend one of the 30-minute training sessions offered next week. The sessions will show you how to upload receipts and track the status of a claim.\n>\n> Please note that the new system will not change our reimbursement policy. [3] _____, claims must still be submitted within 30 days of the expense, and hotel costs above the nightly limit will still require a manager's approval.\n>\n> Approved reimbursements will be [4] _____ to your bank account by direct deposit within five business days."
+    },
+    {
+      "title": "⑨ Day 84 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 81、Day 82、Day 83**，並串連 **Day 78–80**，完成第十二週整合與全真模考 IV。\n\n### 複習重點\n- Day 78（採購與主詞動詞一致）：the number of + 單數、neither…nor 跟最近的主詞、each of + 單數（Part 5 第 1、2 題；小考第 3 題）；Listening 1 供應商延誤改向 Darnell Electric 下單，未達 $10,000 不需總監核准\n- Day 79（專案延誤與原因目的）：so that + 子句表目的（Part 5 第 4 題）；Listening 1 的 set to begin on the twelfth、opening date can't move\n- Day 80（客訴與讓步對比）：despite + 名詞（Part 5 第 3 題）、even if 表假設（小考第 4 題）；Listening 3 That's the third complaint this week → 問題不是個案（INTENT）\n- Day 81（培訓與使役）：recommend that + 原形 be assigned（Part 5 第 5 題）、had the vendor replace（Part 5 第 11 題）、made the new hires complete（小考第 7 題）；Listening 2 are required to complete a self-assessment\n- Day 82（付款與期限）：by Friday（Part 5 第 6 題）、as soon as + 現在式（Part 5 第 12 題）、by the time → will have reconciled（Part 5 第 14 題）、credited to your bank account（Part 6 第 4 題）；Listening 3 退款三點前送出、明早入帳\n- Day 83（研討會與未來安排）：be scheduled to arrive（Part 5 第 7 題）、Beginning June 1 → will be submitted（Part 6 第 1 題）、時刻表用 opens（小考第 12 題）；Listening 2 圖表題：專案延誤課從 Room 204 移到禮堂、財報課 2:30 延 30 分鐘 → 3:00\n- Reading 計算：課程費 3 × $3,200 = $9,600 × 0.85 = $8,160；超額 24 − 20 = 4 人 × $95 = $380；紙本講義 20 × $25 = $500；總額 $9,040；訂金一半 $4,520，3 月 11 日前付（訂課後 7 天內）。18 人的課不會因不足 20 人而退費\n- Reading 陷阱：改期（7 天前免費）和取消（14 天內沒收訂金）是兩條不同規則；$10,480 是忘了打折、$8,540 是漏算講義\n\n### 錯題標籤\n- `AGR`：Subject-Verb Agreement（主詞動詞一致）\n- `CAUSE`：Cause / Result / Purpose（原因結果目的）\n- `CONC`：Concession / Contrast（讓步對比）\n- `CAUS`：Causative & Base-form Clause（使役與原形子句）\n- `PREP`：Preposition of Time / Deadline（時間與期限）\n- `FUT`：Future Arrangements（未來安排）\n- `TENSE`：Tense in Time Clauses（時間子句時態）\n- `CONJ`：Conjunction / Transition（連接詞與轉折語）\n- `COLL`：Collocation（搭配）\n- `VOC`：Vocabulary-in-context\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `XREF`：Cross-reference\n- `CALC`：Calculation\n- `GRAPH`：Graphic Question\n- `INTENT`：Speaker's Intent\n- `P2`：Part 2 Indirect Response\n- `TIME`：Time Management"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 requisition、vet、in arrears、earmark、pro rata、forfeit、recoup、placate、commensurate with、follow through on 各造一個與「採購、付款、客訴或培訓」有關的句子。\n- 全真模考 IV 錯題統計：把 Day 78–84 的錯題依標籤計數，列出錯最多的兩類，各寫一句「下次看到…就要…」的提醒；這兩類就是 Day 85–88 總複習的優先項目。\n- Reading 計算：寫出 3 × $3,200 × 0.85 = $8,160、$8,160 + $380 + $500 = $9,040、$9,040 ÷ 2 = $4,520 的算式；再算出若 Ms. Nair 只訂兩場課（沒有折扣）、其他條件相同時的總額。\n- 計時重做 Reading：第一輪 10 分鐘，第二輪限時 6 分鐘；在題號旁標記「單」或「整」，並寫出每一題整合題用到哪兩篇文件的哪一句。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看；Listening 2 聽完後不看稿，說出兩個變更（地點與時間）各影響圖表的哪一格。\n- Day 84 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 85 考前總複習 I：把 Day 1–84 文法錯題中最常錯的三個規則各抄一個錯題與正解。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "requisition",
+      "meaning": "請購單；正式申請",
+      "phrase": "submit a purchase requisition"
+    },
+    {
+      "id": 2,
+      "word": "sourcing",
+      "meaning": "採購尋源；物料來源開發",
+      "phrase": "strategic sourcing of raw materials"
+    },
+    {
+      "id": 3,
+      "word": "vet",
+      "meaning": "審查；仔細檢查",
+      "phrase": "vet potential suppliers carefully"
+    },
+    {
+      "id": 4,
+      "word": "collateral",
+      "meaning": "擔保品；抵押品",
+      "phrase": "offer equipment as collateral for a loan"
+    },
+    {
+      "id": 5,
+      "word": "depreciation",
+      "meaning": "折舊；貶值",
+      "phrase": "the depreciation of office equipment"
+    },
+    {
+      "id": 6,
+      "word": "arrears",
+      "meaning": "欠款；拖欠（in arrears 拖欠中）",
+      "phrase": "be two months in arrears on rent"
+    },
+    {
+      "id": 7,
+      "word": "solvent",
+      "meaning": "有償債能力的",
+      "phrase": "remain financially solvent"
+    },
+    {
+      "id": 8,
+      "word": "liquidity",
+      "meaning": "（資金）流動性",
+      "phrase": "maintain sufficient liquidity"
+    },
+    {
+      "id": 9,
+      "word": "earmark",
+      "meaning": "指定（款項）用途；撥出",
+      "phrase": "earmark $20,000 for the system upgrade"
+    },
+    {
+      "id": 10,
+      "word": "pro rata",
+      "meaning": "按比例（的）",
+      "phrase": "a pro rata refund for unused months"
+    },
+    {
+      "id": 11,
+      "word": "deferred",
+      "meaning": "延期的；遞延的",
+      "phrase": "a deferred payment plan"
+    },
+    {
+      "id": 12,
+      "word": "forfeit",
+      "meaning": "喪失；被沒收",
+      "phrase": "forfeit the deposit"
+    },
+    {
+      "id": 13,
+      "word": "recoup",
+      "meaning": "收回（成本）；彌補（損失）",
+      "phrase": "recoup the initial investment within two years"
+    },
+    {
+      "id": 14,
+      "word": "slippage",
+      "meaning": "（進度）落後；延誤",
+      "phrase": "minimize schedule slippage"
+    },
+    {
+      "id": 15,
+      "word": "pushback",
+      "meaning": "反對；抗拒",
+      "phrase": "face pushback from department heads"
+    },
+    {
+      "id": 16,
+      "word": "teething problems",
+      "meaning": "（新系統、新事業的）初期問題",
+      "phrase": "iron out the new system's teething problems"
+    },
+    {
+      "id": 17,
+      "word": "placate",
+      "meaning": "安撫；平息（怒氣）",
+      "phrase": "placate an angry customer"
+    },
+    {
+      "id": 18,
+      "word": "irate",
+      "meaning": "憤怒的；發火的",
+      "phrase": "handle an irate caller"
+    },
+    {
+      "id": 19,
+      "word": "redress",
+      "meaning": "補救；賠償",
+      "phrase": "seek redress for the damaged goods"
+    },
+    {
+      "id": 20,
+      "word": "attrition",
+      "meaning": "（人員）自然流失；耗損",
+      "phrase": "reduce staff attrition"
+    },
+    {
+      "id": 21,
+      "word": "aptitude",
+      "meaning": "天資；才能",
+      "phrase": "show an aptitude for data analysis"
+    },
+    {
+      "id": 22,
+      "word": "succession planning",
+      "meaning": "接班人規劃",
+      "phrase": "part of our succession planning"
+    },
+    {
+      "id": 23,
+      "word": "secondment",
+      "meaning": "借調；外派（暫時）",
+      "phrase": "a six-month secondment to the Tokyo office"
+    },
+    {
+      "id": 24,
+      "word": "commensurate with",
+      "meaning": "與…相稱的",
+      "phrase": "salary commensurate with experience"
+    },
+    {
+      "id": 25,
+      "word": "plenary session",
+      "meaning": "全體大會",
+      "phrase": "the opening plenary session"
+    },
+    {
+      "id": 26,
+      "word": "red-eye flight",
+      "meaning": "夜班機（深夜起飛清晨抵達）",
+      "phrase": "take a red-eye flight to New York"
+    },
+    {
+      "id": 27,
+      "word": "stopover",
+      "meaning": "中途停留",
+      "phrase": "a two-night stopover in Dubai"
+    },
+    {
+      "id": 28,
+      "word": "jet lag",
+      "meaning": "時差（不適）",
+      "phrase": "recover from jet lag"
+    },
+    {
+      "id": 29,
+      "word": "foot the bill",
+      "meaning": "付帳；負擔費用",
+      "phrase": "The company will foot the bill for the training."
+    },
+    {
+      "id": 30,
+      "word": "follow through on",
+      "meaning": "落實；貫徹（承諾、計畫）",
+      "phrase": "follow through on our commitments"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "A Late Component Shipment",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the woman report?",
+          "options": {
+            "A": "A client has canceled an order.",
+            "B": "A project budget has been exceeded.",
+            "C": "A shipment will arrive later than promised.",
+            "D": "An installation team is unavailable."
+          },
+          "answer": "C",
+          "explanation": "won't ship until next Friday… a full week later than they promised → 出貨比承諾晚一週。客戶沒有取消，安裝日期也沒變，預算沒被提到。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman propose?",
+          "options": {
+            "A": "Ordering parts from a different supplier",
+            "B": "Asking the client to change the opening date",
+            "C": "Paying the current supplier a higher price",
+            "D": "Delaying the installation by one week"
+          },
+          "answer": "A",
+          "explanation": "I'd like to place a small order with Darnell Electric → 改向另一家供應商下單。男士說 the opening date can't move，所以不能改開幕日或延後安裝；貴 8% 的是 Darnell 的價格，不是原供應商。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next month?",
+          "options": {
+            "A": "Approve an order over ten thousand dollars",
+            "B": "Visit a supplier in Ohio",
+            "C": "Sign a contract with Darnell Electric",
+            "D": "Raise an issue at a supplier review meeting"
+          },
+          "answer": "D",
+          "explanation": "I'll add the Ohio supplier's delays to the agenda for next month's vendor review → 在供應商評估會議上提出延誤問題。這筆訂單 just under nine thousand，不需要總監核准（超過 $10,000 才需要）。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Staff Development Day Schedule Change",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the talk?",
+          "options": {
+            "A": "To introduce a new facilitator",
+            "B": "To explain a performance review policy",
+            "C": "To describe the cafeteria's lunch menu",
+            "D": "To announce changes to a schedule"
+          },
+          "answer": "D",
+          "explanation": "Before we begin, here's a quick update on today's schedule → 宣布議程變更（換教室、延後開始）。自我評估表只是最後的提醒，不是主要目的。"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Which room was originally assigned to the session that has been moved?",
+          "options": {
+            "A": "Room 101",
+            "B": "Room 204",
+            "C": "Room 305",
+            "D": "The auditorium"
+          },
+          "answer": "B",
+          "explanation": "被移到禮堂的是 the session on managing project delays，圖表上它原本在 Room 204。The auditorium 是新地點，不是原本的教室（GRAPH）。"
+        },
+        {
+          "id": 3,
+          "prompt": "Look at the graphic. What time will the session on financial statements most likely begin?",
+          "options": {
+            "A": "1:00 P.M.",
+            "B": "2:30 P.M.",
+            "C": "3:00 P.M.",
+            "D": "3:30 P.M."
+          },
+          "answer": "C",
+          "explanation": "Reading Financial Statements 原訂 2:30 P.M.，講師塞車 → start thirty minutes later than planned → 3:00 P.M.。2:30 是原時間（變更陷阱 GRAPH／CALC）。"
+        },
+        {
+          "id": 4,
+          "prompt": "What are listeners asked to do by Friday?",
+          "options": {
+            "A": "Submit a form to their managers",
+            "B": "Sign up for an additional session",
+            "C": "Schedule a performance review",
+            "D": "Evaluate the facilitators"
+          },
+          "answer": "A",
+          "explanation": "Please hand it in to your manager by Friday → hand in the self-assessment form = submit a form to their managers。by Friday 是最晚期限（Day 82 PREP）。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "A Double-Charged Customer",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is Mr. Ellison unhappy?",
+          "options": {
+            "A": "His equipment was delivered late.",
+            "B": "His rental agreement was canceled.",
+            "C": "He was billed twice for a service.",
+            "D": "He was charged a higher rate than usual."
+          },
+          "answer": "C",
+          "explanation": "His company was charged twice for last month's equipment rental → 同一筆租金被扣兩次（duplicate payment）。設備沒有遲送，費率也沒變。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does Ms. Ortiz say, \"That's the third complaint about the new system this week\"?",
+          "options": {
+            "A": "To praise the billing team for responding quickly",
+            "B": "To indicate that the problem is not an isolated case",
+            "C": "To suggest that the customer is exaggerating",
+            "D": "To explain why a refund cannot be issued today"
+          },
+          "answer": "B",
+          "explanation": "她接著說 these teething problems are costing us customers → 強調新系統的問題一再發生、不是個案。她沒有懷疑客戶，下一步還指示當天退款。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does Ms. Ortiz agree to do in addition to refunding the payment?",
+          "options": {
+            "A": "Replace the rental equipment",
+            "B": "Upgrade the billing system immediately",
+            "C": "Waive the customer's next rental fee",
+            "D": "Cover a fee charged by the customer's bank"
+          },
+          "answer": "D",
+          "explanation": "his bank charged him a thirty-five-dollar fee → Then we'll cover that as well → 負擔銀行的透支手續費。下次租金是打九折，不是免費（waive 是陷阱）。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "When will the refund most likely reach Mr. Ellison's account?",
+          "options": {
+            "A": "By tomorrow morning",
+            "B": "Before three o'clock today",
+            "C": "In ten days",
+            "D": "At the end of the month"
+          },
+          "answer": "A",
+          "explanation": "If I submit the refund before three o'clock, it'll reach his account by tomorrow morning → 三點前送出、明早入帳。three o'clock 是送出期限，ten days 是新系統上線的天數（數字陷阱）。if 子句用現在式代替未來（Day 82 TENSE）。"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Rate Sheet and E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[Rate sheet] What is indicated about digital workbooks?",
+          "options": {
+            "A": "They are provided at no additional charge.",
+            "B": "They must be ordered seven days in advance.",
+            "C": "They are available only for half-day workshops.",
+            "D": "They cost $25 per participant."
+          },
+          "answer": "A",
+          "explanation": "Digital workbooks are included at no extra cost → at no additional charge（免費）。$25 是紙本講義的價格。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "[Rate sheet] What happens if a client cancels a workshop ten days before it is scheduled?",
+          "options": {
+            "A": "The client pays a $95 fee.",
+            "B": "The workshop is rescheduled free of charge.",
+            "C": "The client loses the deposit for that workshop.",
+            "D": "The client receives a 50% refund."
+          },
+          "answer": "C",
+          "explanation": "cancel a workshop with fewer than 14 days' notice forfeit their deposit → 10 天前取消＝少於 14 天 → 沒收訂金。「7 天前免費改期」是改期規則，不是取消規則（規則混淆陷阱）。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "[E-mail] Why does Ms. Nair request printed workbooks for one workshop?",
+          "options": {
+            "A": "The workshop is longer than the others.",
+            "B": "Its participants seldom work on computers.",
+            "C": "The digital workbooks are out of date.",
+            "D": "Her company wants to avoid extra fees."
+          },
+          "answer": "B",
+          "explanation": "the participants in the complaints workshop work at our warehouse and rarely use computers → rarely = seldom（同義轉換 PARA）。紙本反而要額外付費。"
+        },
+        {
+          "id": 4,
+          "prompt": "[E-mail] Why does Ms. Nair ask to change the date of a workshop?",
+          "options": {
+            "A": "The facilitator is unavailable on April 9.",
+            "B": "The training room has been double-booked.",
+            "C": "She needs more time to process the deposit.",
+            "D": "Some participants will be exhibiting at an event."
+          },
+          "answer": "D",
+          "explanation": "several participants… will be exhibiting at a trade show that week → 有學員要參展（an event）。日期問題和講師、場地、訂金無關。（PARA）"
+        },
+        {
+          "id": 5,
+          "prompt": "[Rate sheet + E-mail] For how many participants will Halden Logistics pay an additional-participant fee?",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "24"
+          },
+          "answer": "B",
+          "explanation": "每場含 20 人，超過才收 $95：4 月 2 日 18 人（不收）、改到 4 月 16 日的課 24 人（多 4 人）、4 月 23 日 20 人（剛好不收）→ 共 4 人。24 是那場的總人數。（XREF）"
+        },
+        {
+          "id": 6,
+          "prompt": "[All three documents] What is the total cost of Halden Logistics' order?",
+          "options": {
+            "A": "$8,160",
+            "B": "$8,540",
+            "C": "$9,040",
+            "D": "$10,480"
+          },
+          "answer": "C",
+          "explanation": "課程費 3 × $3,200 = $9,600，85 折 = $8,160；超額人數 4 × $95 = $380 與紙本講義 20 × $25 = $500 不打折 → $8,160 + $380 + $500 = $9,040。$8,540 漏算講義；$10,480 忘了打折。（CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "[Second e-mail + rate sheet] How much must Halden Logistics pay by March 11?",
+          "options": {
+            "A": "$4,080",
+            "B": "$4,270",
+            "C": "$4,800",
+            "D": "$4,520"
+          },
+          "answer": "D",
+          "explanation": "The deposit is half of the total → $9,040 ÷ 2 = $4,520；3 月 4 日訂課，訂金 within seven days of booking → 3 月 11 日。$4,080、$4,270、$4,800 分別是 $8,160、$8,540、$9,600 的一半。（CALC／XREF）"
+        },
+        {
+          "id": 8,
+          "prompt": "[Second e-mail] What is suggested about Ms. Adeyemi?",
+          "options": {
+            "A": "She has worked with companies in the same industry as Halden Logistics.",
+            "B": "She will lead the workshop on negotiating with suppliers.",
+            "C": "She recently joined Keystone Learning.",
+            "D": "She will visit the Halden Logistics warehouse next week."
+          },
+          "answer": "A",
+          "explanation": "Halden Logistics 是物流公司，Ms. Adeyemi has run the same program for several logistics firms → 有同業經驗（推論＋同義轉換）。她負責的是客訴課；下週是 contact you，不是到倉庫拜訪。（INFER／PARA）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Neither the sales director nor the regional managers _____ reviewed the new vendor contract yet.",
+          "options": {
+            "A": "has",
+            "B": "have",
+            "C": "having",
+            "D": "is having"
+          },
+          "answer": "B",
+          "explanation": "neither A nor B 動詞跟靠近的 B（the regional managers，複數）→ have reviewed。yet 搭配現在完成式。（AGR，Day 78）"
+        },
+        {
+          "id": 2,
+          "prompt": "The number of bids received for the warehouse project _____ higher than the procurement team had expected.",
+          "options": {
+            "A": "were",
+            "B": "are",
+            "C": "was",
+            "D": "have been"
+          },
+          "answer": "C",
+          "explanation": "the number of（…的數量）是單數主詞 → was；had expected 表比「是」更早的預期，主句用過去式。a number of 才接複數。（AGR，Day 78）"
+        },
+        {
+          "id": 3,
+          "prompt": "_____ the supplier's repeated delays, Varden Corp. decided to renew the contract for another quarter.",
+          "options": {
+            "A": "Although",
+            "B": "Even though",
+            "C": "Whereas",
+            "D": "Despite"
+          },
+          "answer": "D",
+          "explanation": "空格後是名詞片語 the supplier's repeated delays → 介系詞 Despite。Although、Even though、Whereas 都是連接詞，後面要接子句。（CONC，Day 80）"
+        },
+        {
+          "id": 4,
+          "prompt": "The launch of the payment app was postponed _____ the software could be tested more thoroughly.",
+          "options": {
+            "A": "because of",
+            "B": "so that",
+            "C": "in order to",
+            "D": "due to"
+          },
+          "answer": "B",
+          "explanation": "空格後是子句（the software could be tested）且表目的 → so that。in order to 接原形；because of、due to 接名詞。（CAUSE，Day 79）"
+        },
+        {
+          "id": 5,
+          "prompt": "Ms. Lin recommended that each new employee _____ a mentor during the probationary period.",
+          "options": {
+            "A": "is assigned",
+            "B": "was assigned",
+            "C": "assigning",
+            "D": "be assigned"
+          },
+          "answer": "D",
+          "explanation": "recommend that + 主詞 + 原形，被動用 be + p.p. → be assigned。不受主詞 each new employee 單數或主句過去式影響。（CAUS，Day 81）"
+        },
+        {
+          "id": 6,
+          "prompt": "Please submit your expense report _____ Friday so that it can be processed in this month's payroll.",
+          "options": {
+            "A": "by",
+            "B": "until",
+            "C": "within",
+            "D": "during"
+          },
+          "answer": "A",
+          "explanation": "submit 是一次完成的動作，「最晚在週五前」→ by。until 搭配持續狀態；within 後接一段期間（within five days）。（PREP，Day 82）"
+        },
+        {
+          "id": 7,
+          "prompt": "The keynote speaker is scheduled _____ at the convention center at 8 A.M. on Thursday.",
+          "options": {
+            "A": "arrive",
+            "B": "arriving",
+            "C": "to arrive",
+            "D": "arrived"
+          },
+          "answer": "C",
+          "explanation": "be scheduled to + 原形 → is scheduled to arrive。be scheduled for 才接名詞或時間。（FUT，Day 83）"
+        },
+        {
+          "id": 8,
+          "prompt": "All purchases over $5,000 require a signed purchase _____ before an order can be placed with a vendor.",
+          "options": {
+            "A": "requisition",
+            "B": "recognition",
+            "C": "repetition",
+            "D": "reputation"
+          },
+          "answer": "A",
+          "explanation": "purchase requisition＝請購單，下單前需簽核。recognition 認可、repetition 重複、reputation 名聲，都是字形相近的干擾。（VOC）"
+        },
+        {
+          "id": 9,
+          "prompt": "Because the client had fallen into _____ on its monthly payments, its credit account was temporarily frozen.",
+          "options": {
+            "A": "liquidity",
+            "B": "collateral",
+            "C": "depreciation",
+            "D": "arrears"
+          },
+          "answer": "D",
+          "explanation": "fall into arrears (on payments)＝拖欠款項 → 帳戶被凍結。liquidity 流動性、collateral 擔保品、depreciation 折舊，都不能接 fall into…on payments。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Salaries for the regional manager position will be _____ with experience and qualifications.",
+          "options": {
+            "A": "commensurate",
+            "B": "considerate",
+            "C": "consecutive",
+            "D": "concurrent"
+          },
+          "answer": "A",
+          "explanation": "commensurate with＝與…相稱，徵才廣告常用。considerate 體貼的、consecutive 連續的、concurrent 同時發生的。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "The project manager had the vendor _____ the defective units at no extra cost.",
+          "options": {
+            "A": "replaced",
+            "B": "replace",
+            "C": "to replace",
+            "D": "replacing"
+          },
+          "answer": "B",
+          "explanation": "have + 人 + 原形（叫某人做）→ had the vendor replace。have + 物 + p.p. 才用 replaced；get + 人 才接 to replace。（CAUS，Day 81）"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ we receive the signed contract, the first installment of the fee will be paid to the contractor.",
+          "options": {
+            "A": "Despite",
+            "B": "During",
+            "C": "As soon as",
+            "D": "In case of"
+          },
+          "answer": "C",
+          "explanation": "空格後是子句（we receive…），表「一…就」→ As soon as；時間子句用現在式 receive 代替未來。Despite、During、In case of 後面接名詞。（TENSE，Day 82）"
+        },
+        {
+          "id": 13,
+          "prompt": "The finance department has _____ $20,000 for the upgrade of the company's billing system.",
+          "options": {
+            "A": "vetted",
+            "B": "forfeited",
+            "C": "placated",
+            "D": "earmarked"
+          },
+          "answer": "D",
+          "explanation": "earmark + 金額 + for…＝撥出、指定用途。vet 審查、forfeit 喪失、placate 安撫，都不和 $20,000 for the upgrade 搭配。（COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "By the time the external auditors arrive next week, the accounting team _____ all of last year's transactions.",
+          "options": {
+            "A": "reconcile",
+            "B": "will have reconciled",
+            "C": "have reconciled",
+            "D": "reconciled"
+          },
+          "answer": "B",
+          "explanation": "By the time + 現在式（arrive），主句表「到那時已完成」→ 未來完成式 will have reconciled。主詞 the accounting team 也不能用 reconcile / have reconciled。（TENSE，Day 82）"
+        },
+        {
+          "id": 15,
+          "prompt": "Our customer service representative managed to _____ the irate caller by offering a full refund and a discount.",
+          "options": {
+            "A": "recoup",
+            "B": "defer",
+            "C": "placate",
+            "D": "vet"
+          },
+          "answer": "C",
+          "explanation": "irate（憤怒的）客人 → placate（安撫）。recoup 收回成本、defer 延期、vet 審查。（VOC）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best answer for blank [1].",
+          "options": {
+            "A": "will be submitted",
+            "B": "submitted",
+            "C": "have submitted",
+            "D": "are submitting"
+          },
+          "answer": "A",
+          "explanation": "Beginning June 1 指未來，主詞 expenses 是「被提交」→ 未來被動 will be submitted。are submitting 是主動，費用不會自己提交。（FUT，Day 83）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best sentence for blank [2].",
+          "options": {
+            "A": "The system was developed by an outside vendor in 2019.",
+            "B": "ExpensePoint can also be accessed from your mobile phone.",
+            "C": "Training sessions on leadership are held every year.",
+            "D": "Paper forms are available at the front desk."
+          },
+          "answer": "B",
+          "explanation": "前句介紹新系統、後句說沒用過的人去上課 → 補充系統的使用方式（手機也能用）最順。紙本表格與前句「不再受理紙本」矛盾；開發年份與領導力課程離題。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best answer for blank [3].",
+          "options": {
+            "A": "Otherwise",
+            "B": "Instead",
+            "C": "For example",
+            "D": "In contrast"
+          },
+          "answer": "C",
+          "explanation": "前句「報銷規定不變」，後句列出不變的規定（30 天內申請、超過住宿上限要核准）→ For example 舉例。Instead、In contrast 表對比，與「不變」矛盾。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best answer for blank [4].",
+          "options": {
+            "A": "spent",
+            "B": "charged",
+            "C": "withdrawn",
+            "D": "credited"
+          },
+          "answer": "D",
+          "explanation": "退款入帳到員工帳戶 → be credited to your bank account。charged、withdrawn 是扣款，方向相反；spent 不和 to your bank account 搭配。（COLL，Day 82）"
+        }
+      ]
+    },
+    {
+      "id": "day-84-quiz",
+      "title": "Day 84 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Who's going to fill in for Mr. Grant at the supplier seminar?\"",
+          "options": {
+            "A": "Ms. Duval offered to do it.",
+            "B": "In the main conference room.",
+            "C": "Yes, I'll fill out the form.",
+            "D": "It starts at ten."
+          },
+          "answer": "A",
+          "explanation": "Who 問人 → Ms. Duval 自願代打。In the main conference room 答地點、It starts at ten 答時間；fill out 是 fill in 的字形陷阱，Yes 也不能回答 WH 問句。（P2）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Why was the shipment of monitors delayed?\"",
+          "options": {
+            "A": "Ship it by express mail.",
+            "B": "The supplier ran short of a key component.",
+            "C": "About three days late.",
+            "D": "Yes, it was delayed."
+          },
+          "answer": "B",
+          "explanation": "Why 問原因 → 供應商缺關鍵零件。Ship it 是 shipment 的重複字陷阱；About three days late 答「晚多久」；Yes 不能回答 Why。（P2）"
+        },
+        {
+          "id": 3,
+          "prompt": "Each of the vendors on the shortlist _____ been asked to submit a revised quotation.",
+          "options": {
+            "A": "has",
+            "B": "have",
+            "C": "are",
+            "D": "having"
+          },
+          "answer": "A",
+          "explanation": "Each of + 複數名詞，真正主詞是 Each（單數）→ has been asked。of the vendors 只是修飾語。（AGR）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ the bank processes the wire transfer today, the payment will not reach the supplier until Monday.",
+          "options": {
+            "A": "Even if",
+            "B": "Because of",
+            "C": "Despite",
+            "D": "Unless"
+          },
+          "answer": "A",
+          "explanation": "「即使今天處理，週一前也不會到」→ 假設性讓步 Even if + 子句。Because of、Despite 接名詞；Unless（除非）與句意矛盾。（CONC）"
+        },
+        {
+          "id": 5,
+          "prompt": "Our itinerary includes a two-night _____ in Dubai before we continue on to London.",
+          "options": {
+            "A": "stopover",
+            "B": "takeover",
+            "C": "handover",
+            "D": "turnover"
+          },
+          "answer": "A",
+          "explanation": "行程中途停留兩晚 → stopover。takeover 收購、handover 移交、turnover 營業額或人員流動率。（VOC）"
+        },
+        {
+          "id": 6,
+          "prompt": "The merger talks _____ when the two companies could not agree on a price.",
+          "options": {
+            "A": "carried out",
+            "B": "fell through",
+            "C": "followed up",
+            "D": "took over"
+          },
+          "answer": "B",
+          "explanation": "雙方談不攏價格 → 談判告吹 fell through。carried out 執行、followed up 追蹤、took over 接管，都不合句意。（COLL）"
+        },
+        {
+          "id": 7,
+          "prompt": "The manager made the new hires _____ the safety training twice.",
+          "options": {
+            "A": "to complete",
+            "B": "complete",
+            "C": "completed",
+            "D": "completing"
+          },
+          "answer": "B",
+          "explanation": "make + 人 + 原形（使役）→ made the new hires complete。被動才是 were made to complete。（CAUS）"
+        },
+        {
+          "id": 8,
+          "prompt": "In a triple-passage set, a rate sheet says a discount \"does not apply to additional-participant fees or printed workbooks.\" What should you do when calculating the total?",
+          "options": {
+            "A": "Apply the discount to every item on the invoice.",
+            "B": "Apply the discount only to the workshop fees and add the other fees at full price.",
+            "C": "Leave the additional fees out of the total.",
+            "D": "Use the deposit amount as the total."
+          },
+          "answer": "B",
+          "explanation": "先把「打折的項目」和「不打折的項目」分開算再相加：$8,160 + $380 + $500 = $9,040。全部打折、漏算額外費用或把訂金當總額，都是今天 Reading 的錯誤選項。（XREF／CALC）"
+        },
+        {
+          "id": 9,
+          "prompt": "A manager is asked, \"Can you approve this $12,000 order today?\" She replies, \"Anything over ten thousand has to go to the director.\" What does she mean?",
+          "options": {
+            "A": "She will approve the order right away.",
+            "B": "She thinks the order is too small.",
+            "C": "She is not authorized to approve the order.",
+            "D": "She believes the director is on vacation."
+          },
+          "answer": "C",
+          "explanation": "訂單 $12,000 超過一萬，她說要交給總監 → 她沒有核准權限（間接婉拒）。字面沒有提到總監休假。（INTENT）"
+        },
+        {
+          "id": 10,
+          "prompt": "Employee _____ fell sharply after the company introduced flexible hours and a mentoring program.",
+          "options": {
+            "A": "aptitude",
+            "B": "solvency",
+            "C": "attrition",
+            "D": "secondment"
+          },
+          "answer": "C",
+          "explanation": "彈性工時和導師制度降低了「人員流失」→ attrition fell。aptitude 天資、solvency 償債能力、secondment 借調，都不會因此 fall sharply。（VOC）"
+        },
+        {
+          "id": 11,
+          "prompt": "In the full mock test, you have 75 minutes for the Reading section. About how much time should you leave for Part 7?",
+          "options": {
+            "A": "10 minutes",
+            "B": "20 minutes",
+            "C": "35 minutes",
+            "D": "55 minutes"
+          },
+          "answer": "D",
+          "explanation": "Day 76–77 的時間預算：Part 5 約 10 分、Part 6 約 8 分，Part 7 要留約 55–57 分鐘。只留 35 分鐘以下，三篇題一定來不及。（TIME）"
+        },
+        {
+          "id": 12,
+          "prompt": "According to the program, the conference _____ on October 14, and online registration closes two weeks earlier.",
+          "options": {
+            "A": "opened",
+            "B": "has opened",
+            "C": "was opening",
+            "D": "opens"
+          },
+          "answer": "D",
+          "explanation": "依議程表（According to the program）的固定時刻表 → 簡單現在式 opens 表未來，和後半句 closes 一致。（FUT，Day 83）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "第十二週整合＋全真模考 IV：Day 78–83 文法易錯點是主詞動詞一致（the number of 單數、neither…nor 跟最近的主詞、each of 單數）、原因目的（so that + 子句、due to + 名詞）、讓步（despite + 名詞、even if 表假設）、使役與原形子句（have + 人 + 原形、recommend that + S + be p.p.）、時間期限與未來安排（by vs. until、as soon as + 現在式、by the time → will have p.p.、be scheduled to + V）。Reading 計算先分開打折與不打折的項目：3 × $3,200 × 0.85 = $8,160，加超額 4 人 × $95 = $380 與紙本講義 20 × $25 = $500 → $9,040，訂金一半 $4,520；改期（7 天前免費）與取消（14 天內沒收訂金）是兩條不同規則。",
+  "nextDay": "考前總複習 I：文法錯題"
+}
