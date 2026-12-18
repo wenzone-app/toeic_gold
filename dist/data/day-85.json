@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 85,
+  "title": "考前總複習 I：文法錯題",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 85 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 85 學習概覽",
+      "markdown": "- 考前總複習 I：把 Day 1–84 文法錯題最常出現的五類一次整理——詞性判斷、動詞（一致／時態／主被動）、連接詞 vs. 介系詞 vs. 連接副詞、關係詞與名詞子句、假設語氣與倒裝\n- 用「先看選項、再看空格前後」的三秒判斷法，把 Part 5 文法題壓到每題 15 秒內\n- Listening：Part 3 提案送出前抓錯、Part 4 印刷廠來電報告文件數字不一致（圖表題）、Part 3 三人修訂公司寫作規範（意圖題）\n- Reading：進修課程網頁＋學費補助辦法＋員工 Email，練「折扣後學費 × 75%」與「年度上限剩餘額度」的雙規則計算\n- 30 個文件與寫作相關高頻字：proofread、erratum、ambiguous、succinct、caveat、proviso、pursuant to、inadvertent、conform to、albeit\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| proofread | 校對 | proofread the proposal before submission |\n| erratum | 勘誤（複數 errata） | issue an erratum for the brochure |\n| ambiguous | 模稜兩可的；不明確的 | an ambiguous clause in the contract |\n| succinct | 簡潔扼要的 | a succinct summary of the findings |\n| coherent | 條理清楚的；連貫的 | a coherent marketing strategy |\n| verbatim | 逐字地；一字不差地 | quote the client's comments verbatim |\n| caveat | 但書；提醒 | with one important caveat |\n| proviso | 附帶條件 | with the proviso that costs stay within budget |\n| henceforth | 從今以後 | Henceforth, all invoices must be approved online. |\n| pursuant to | 依照；根據（正式） | pursuant to Section 4 of the agreement |\n| inadvertent | 無心的；疏忽造成的 | an inadvertent error in the invoice |\n| elaborate on | 詳細說明 | elaborate on the proposed changes |\n| articulate | 清楚表達 | articulate the company's long-term vision |\n| legible | 清晰可讀的 | make sure all signatures are legible |\n| jargon | 行話；術語 | avoid technical jargon in customer letters |\n| wording | 措辭 | revise the wording of the notice |\n| punctuation | 標點符號 | check spelling and punctuation |\n| cross-check | 交叉核對 | cross-check the figures against the ledger |\n| painstaking | 費盡心力的；極仔細的 | painstaking attention to detail |\n| scrupulous | 一絲不苟的；嚴謹的 | scrupulous record-keeping |\n| consistency | 一致性 | ensure consistency across all documents |\n| conform to | 符合；遵守（規範） | conform to the company style guide |\n| deviate from | 偏離 | deviate from the approved plan |\n| stylistic | 文體上的；風格上的 | make a few minor stylistic changes |\n| placeholder | 暫代文字；占位符 | replace the placeholder text before printing |\n| appendix | 附錄 | see the appendix for the full data |\n| cumulative | 累計的 | cumulative sales for the year |\n| provisionally | 暫時地；暫定地 | The date has been provisionally set for May 3. |\n| stringent | 嚴格的 | meet stringent quality standards |\n| albeit | 雖然（接形容詞或片語） | a modest, albeit steady, increase in sales |"
+    },
+    {
+      "title": "② 今日文法｜Day 1–84 文法錯題 Top 5",
+      "markdown": "主題：**考前文法錯題總整理：詞性、動詞三檢查、連接詞三分法、關係詞與名詞子句、假設語氣與倒裝**\n\n### 規則 1｜詞性判斷：選項同字根，只看空格位置（WF）\n\nbe 動詞／become／remain 後、more…than 中間當補語 → 形容詞；修飾動詞、形容詞、比較級 → 副詞（far more succinctly、considerably more accurate）；冠詞、所有格、形容詞後 → 名詞；far more 後面不能再接 more。\n\n> The revised proposal was far more **coherent** than the first draft. / The new manual explains the procedure far more **succinctly**.\n\n### 規則 2｜動詞三檢查：一致 → 時態 → 主被動（AGR／TENSE／PASS）\n\n先找真正主詞（each of、neither…nor 跟最近的 B）；再看時間線索（yesterday → 過去式、since + 過去子句 → 現在完成、by the time + 現在式 → will have p.p.、Starting next month → 未來）；最後看後面有沒有受詞或 by → 被動。\n\n> Complaints **have fallen** sharply **since** the new software was introduced. / All contracts **must be reviewed** by the legal department.\n\n### 規則 3｜連接詞、介系詞、連接副詞三分法（CONJ）\n\n空格後是子句 → 連接詞（although、because、since、whether）；是名詞或 V-ing → 介系詞（despite、due to、because of、in spite of）；however、nevertheless、in addition、otherwise 是副詞，前面要句號或分號，後面加逗號。\n\n> **Although** the printer had been notified, the brochures were distributed with the wrong date. / The session was postponed **due to** the instructor's illness.\n\n### 規則 4｜關係詞與名詞子句：看缺什麼（REL／NC）\n\n先行詞＋缺主詞或受詞 → who／which／that（逗號後不用 that）；後面直接接名詞（「…的」）→ whose；沒有先行詞、子句缺主詞或受詞 → what；子句完整、語意「是否」→ whether；子句完整、只是陳述 → that。\n\n> Employees **whose** expense reports contain errors will be asked to resubmit them. / **What** is most important is a clear explanation of the costs.\n\n### 規則 5｜假設語氣、原形子句與倒裝（SUBJ／INV）\n\nIf + had p.p. → would have p.p.；If 省略倒裝：Had S p.p.、Should S V、Were S…；insist／recommend／ask that + S + 原形（be verified）；Only after…、Not only、Never 放句首 → 助動詞 + 主詞 + 原形。\n\n> **Should** you have any questions, please contact Mr. Ito. / **Only after** the final proof had been approved **did we send** the files to the printer."
+    },
+    {
+      "title": "03 Listening｜A Proposal Before the Deadline",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Keiko, do you have a minute? I'm about to send our proposal to Brightline Foods, and I'd like a second pair of eyes on it. Woman: Sure. When is it due? Man: By five o'clock today. Woman: OK, let me take a look. Hmm, on page three, the delivery schedule says the first shipment will arrive on June 4, but the cover letter says June 14. Man: Oh, the cover letter is wrong. Their purchasing manager asked for June 4 specifically. Woman: And the pricing table still has placeholder text in the last row. It just says \"insert figure here.\" Man: That's embarrassing. That row is the installation fee, two thousand dollars. I'll fix both right now. Woman: Also, since the client's team isn't technical, you might want to cut some of the jargon in the summary. Man: Good point. I'll rewrite that paragraph and send you the revised version before I submit it."
+    },
+    {
+      "title": "04 Listening｜A Message from a Print Shop",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Copperleaf Printing — Production Options\n\n| Service | Delivery | Price (500 booklets) |\n|---|---|---|\n| Standard | 5 business days | $640 |\n| Express | 3 business days | $790 |\n| Priority | 2 business days | $910 |\n| Same-day | Same business day | $1,150 |\n\n聽力稿：\n\n> Hi, this is Ramon Diaz calling from Copperleaf Printing for Ms. Grant. It's about your order of five hundred annual report booklets. We've just finished checking the proof you sent on Monday, and before we go to print, I wanted to point out a problem. On page twelve, the revenue figure in the chart doesn't match the number in the paragraph above it. The chart shows four point two million dollars, but the text says four point eight million. Pursuant to our company policy, we never make content changes without the customer's written approval, so we'll need you to tell us which figure is correct and send us a corrected file. Now, I know you need the booklets for your shareholders' meeting next Thursday. If we receive the new file by tomorrow morning, we'll upgrade you to our three-day service and still charge you the standard rate. If it comes in any later than that, the only way to meet your deadline would be our two-day service, at the regular price for that option. Please call me back at 555-0184."
+    },
+    {
+      "title": "05 Listening｜Updating the Company Style Guide",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman 1: Thanks for coming, Victor, Hana. As you know, we're updating the company style guide, and I'd like to finalize the changes by the end of the month. Man: I've gone through all the customer letters we sent last quarter. The biggest issue is consistency. Some departments write dates as numbers, others spell out the month, and a few use both in the same letter. Woman 2: That's confusing for our overseas clients especially. A date like three slash four means March fourth here, but April third in many other countries. Woman 1: Then henceforth we'll require the month to be written out. What else? Man: Long sentences. The average sentence in our customer letters is over thirty words. I'd suggest a limit of twenty. Woman 2: Well, the legal department has to approve every template. Woman 1: Hmm, that's true. Hana, could you meet with them first and find out which wording they consider essential? Woman 2: Sure, I'll set something up for this week. Man: And I'll put together a one-page summary of the new rules so employees don't have to read the whole guide."
+    },
+    {
+      "title": "⑥ Reading｜Course Web Page, Memo, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：進修課程網頁＋公司學費補助辦法＋員工 Email。網頁給「事實」（四門課的上課日、學費、3 月 20 日前報名每門折 $40、修完四門才發證書），補助辦法給「規則」（補助折扣後學費的 75%、每人每曆年上限 $700、課本不補助、要事先取得主管核准、結業 30 天內交 B 以上成績證明），Email 給「狀況」（冬季已修 BC 110 並在 2 月領回 $285、春季要修 BC 210 與 BC 230、3 月 18 日報名）。計算題要同時套用「折扣後學費」與「年度上限剩餘額度」兩條規則。\n\n### Web Page\n\n> Brennan Community College — Continuing Education\n>\n> Business Communication Certificate: Spring Term\n>\n> | Course | Title | Meets | Begins | Tuition |\n> |---|---|---|---|---|\n> | BC 110 | Grammar for Professionals | Tuesdays, 6 weeks | April 7 | $380 |\n> | BC 210 | Persuasive Business Writing | Wednesdays, 8 weeks | April 8 | $420 |\n> | BC 230 | Editing and Proofreading | Thursdays, 6 weeks | April 9 | $360 |\n> | BC 310 | Writing Reports and Proposals | Saturdays (online), 8 weeks | April 11 | $450 |\n>\n> Students who register by March 20 receive a $40 discount on each course. Textbooks are sold separately at the campus bookstore. The certificate is awarded to students who complete all four courses within two years.\n\n用途：參考文件\n\n### Memo\n\n> To: All Corvel Industries Employees\n> From: Human Resources\n> Subject: Tuition Assistance Program\n>\n> To support employees' professional growth, Corvel Industries reimburses employees for job-related courses taken at accredited schools.\n>\n> The program will cover 75 percent of tuition, after any discounts, up to a maximum of $700 per employee per calendar year. Textbooks, materials, and registration fees are not eligible.\n>\n> To qualify, employees must obtain written approval from their supervisor before the course begins. Within 30 days of the course's end date, they must submit proof of completion showing a grade of B or higher to Human Resources. Employees who leave Corvel within 12 months of receiving a reimbursement will be required to repay it in full.\n\n用途：參考文件\n\n### E-mail\n\n> From: Marcus Chen, Logistics Coordinator\n> To: Adaeze Okafor, Human Resources\n> Date: March 16\n> Subject: Tuition assistance for spring courses\n>\n> Dear Ms. Okafor,\n>\n> I completed Grammar for Professionals (BC 110) at Brennan Community College during the winter term and received a reimbursement of $285 in February. This spring, I would like to continue working toward the Business Communication Certificate by taking Persuasive Business Writing and Editing and Proofreading.\n>\n> My supervisor, Ms. Alvarez, has already approved both courses in writing, and I plan to register on March 18. Could you tell me the maximum amount I can expect to be reimbursed for these two courses? I would also like to know whether the cost of the textbooks can be included in my claim.\n>\n> Best regards,\n> Marcus Chen\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Marketing Staff\n> From: Lena Fischer, Communications Director\n> Date: September 8\n> Subject: Review process for external documents\n>\n> Starting next month, every document that leaves our department [1] _____ by at least one colleague before it is sent. This includes brochures, press releases, and client proposals. [2] _____ Last quarter, three brochures had to be reprinted because of errors that a second reader would almost certainly have caught. The reprints cost more than $6,000.\n>\n> To make the process easier, we have created a checklist that covers spelling, punctuation, dates, and figures. [3] _____, reviewers should confirm that all names and job titles are spelled correctly. Please allow at least one business day for each review. Documents submitted at the last minute may not be [4] _____ until the following week."
+    },
+    {
+      "title": "⑨ Day 85 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 82、Day 83、Day 84**，並把 Day 1–84 的文法錯題依五大類重新歸檔，作為考前文法總複習。\n\n### 複習重點\n- 詞性（WF）：more…than 中間當補語用形容詞 coherent（Part 5 第 1 題）；修飾動詞用副詞 succinctly（Part 5 第 11 題）；修飾比較級用 considerably（小考第 3 題）\n- 動詞三檢查：yesterday 之前完成 → had cross-checked（Part 5 第 2 題）；since + 過去子句 → have fallen（Part 5 第 14 題）；By the time + 現在式 → will have collected（小考第 4 題，Day 83–84 複習）；Starting next month + 被動 → will be checked（Part 6 第 1 題）；neither…nor 跟最近的複數 forms（Part 5 第 9 題）、Each of 單數（小考第 7 題，Day 78 複習）\n- 連接詞三分法：Although + 子句（Part 5 第 4 題）、due to + 名詞（小考第 6 題）、In addition 是連接副詞（Part 6 第 3 題）\n- 關係詞與名詞子句：whose + 名詞（Part 5 第 6 題、小考第 11 題）、逗號後用 which（Part 5 第 13 題）、decided whether（Part 5 第 5 題）、What 當主詞子句（小考第 5 題）\n- 假設與倒裝：Should you…（Part 5 第 7 題）、would have been noticed（Part 5 第 8 題）、Only after…did we send（Part 5 第 12 題）、Had the budget been approved（小考第 2 題）、Not only did she（小考第 9 題）、insist / ask that + be p.p.（Part 5 第 15 題、小考第 1 題，Day 81 複習）\n- Listening：Listening 1 兩個日期不一致（June 4 vs. June 14）＋ placeholder text；Listening 2 圖表題：明早前送檔 → 三日件收 standard $640，晚於明早 → 兩日件原價 $910；Listening 3 the legal department has to approve every template → 暗示縮短句子沒那麼簡單（INTENT）\n- Reading 計算：早鳥 3 月 20 日前每門折 $40 → $380 + $320 = $700 × 75% = $525；年度上限 $700 − 已領 $285 = $415 → 最多 $415；課本不補助；還差 BC 310 一門才拿到證書\n\n### 錯題標籤\n- `WF`：Word Form（詞性）\n- `AGR`：Subject-Verb Agreement（主詞動詞一致）\n- `TENSE`：Tense / Time Clauses（時態與時間子句）\n- `PASS`：Passive Voice（被動語態）\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb（連接詞三分法）\n- `REL`：Relative Pronoun（關係代名詞）\n- `NC`：Noun Clause（名詞子句）\n- `SUBJ`：Subjunctive / Conditional（假設語氣與原形子句）\n- `INV`：Inversion（倒裝）\n- `GER`：Gerund / Infinitive（動名詞與不定詞）\n- `PART`：Participle / Infinitive Modifier（分詞與不定詞修飾）\n- `VOC`：Vocabulary-in-context\n- `INS`：Sentence Insert\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `XREF`：Cross-reference\n- `INFER`：Inference\n- `CALC`：Calculation\n- `GRAPH`：Graphic Question\n- `INTENT`：Speaker's Intent"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 proofread、erratum、ambiguous、succinct、caveat、proviso、pursuant to、inadvertent、conform to、albeit 各造一個與「文件審閱或公司公告」有關的句子。\n- 文法錯題本總整理：把 Day 1–85 的文法錯題依 WF／AGR／TENSE／PASS／CONJ／REL／NC／SUBJ／INV／GER 十個標籤計數，錯最多的三類各寫一條「看到…就選…」的口訣。\n- Part 5 速度訓練：今日 15 題＋小考 12 題重做，目標每題 15 秒、全部 27 題 7 分鐘內完成；超過 20 秒的題目標記「慢」，寫出卡住的原因。\n- Reading 計算：寫出 ($420 − $40) + ($360 − $40) = $700、$700 × 0.75 = $525、$700 − $285 = $415 的算式；再算出若 Mr. Chen 在 3 月 25 日才報名，最多能領回多少（提示：先算 $780 × 0.75，再和剩餘額度比）。\n- Listening 三段各練兩次：第一輪看題目，第二輪用 TTS 1.1x 只聽不看；Listening 2 聽完後不看稿，說出兩種送檔時間各對應圖表哪一列、多少錢。\n- Day 85 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 86 考前總複習 II：把 Day 1–84 聽力錯題中最常錯的三種陷阱（同音字、時間改變、意圖題）各抄一題。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "proofread",
+      "meaning": "校對",
+      "phrase": "proofread the proposal before submission"
+    },
+    {
+      "id": 2,
+      "word": "erratum",
+      "meaning": "勘誤（複數 errata）",
+      "phrase": "issue an erratum for the brochure"
+    },
+    {
+      "id": 3,
+      "word": "ambiguous",
+      "meaning": "模稜兩可的；不明確的",
+      "phrase": "an ambiguous clause in the contract"
+    },
+    {
+      "id": 4,
+      "word": "succinct",
+      "meaning": "簡潔扼要的",
+      "phrase": "a succinct summary of the findings"
+    },
+    {
+      "id": 5,
+      "word": "coherent",
+      "meaning": "條理清楚的；連貫的",
+      "phrase": "a coherent marketing strategy"
+    },
+    {
+      "id": 6,
+      "word": "verbatim",
+      "meaning": "逐字地；一字不差地",
+      "phrase": "quote the client's comments verbatim"
+    },
+    {
+      "id": 7,
+      "word": "caveat",
+      "meaning": "但書；提醒",
+      "phrase": "with one important caveat"
+    },
+    {
+      "id": 8,
+      "word": "proviso",
+      "meaning": "附帶條件",
+      "phrase": "with the proviso that costs stay within budget"
+    },
+    {
+      "id": 9,
+      "word": "henceforth",
+      "meaning": "從今以後",
+      "phrase": "Henceforth, all invoices must be approved online."
+    },
+    {
+      "id": 10,
+      "word": "pursuant to",
+      "meaning": "依照；根據（正式）",
+      "phrase": "pursuant to Section 4 of the agreement"
+    },
+    {
+      "id": 11,
+      "word": "inadvertent",
+      "meaning": "無心的；疏忽造成的",
+      "phrase": "an inadvertent error in the invoice"
+    },
+    {
+      "id": 12,
+      "word": "elaborate on",
+      "meaning": "詳細說明",
+      "phrase": "elaborate on the proposed changes"
+    },
+    {
+      "id": 13,
+      "word": "articulate",
+      "meaning": "清楚表達",
+      "phrase": "articulate the company's long-term vision"
+    },
+    {
+      "id": 14,
+      "word": "legible",
+      "meaning": "清晰可讀的",
+      "phrase": "make sure all signatures are legible"
+    },
+    {
+      "id": 15,
+      "word": "jargon",
+      "meaning": "行話；術語",
+      "phrase": "avoid technical jargon in customer letters"
+    },
+    {
+      "id": 16,
+      "word": "wording",
+      "meaning": "措辭",
+      "phrase": "revise the wording of the notice"
+    },
+    {
+      "id": 17,
+      "word": "punctuation",
+      "meaning": "標點符號",
+      "phrase": "check spelling and punctuation"
+    },
+    {
+      "id": 18,
+      "word": "cross-check",
+      "meaning": "交叉核對",
+      "phrase": "cross-check the figures against the ledger"
+    },
+    {
+      "id": 19,
+      "word": "painstaking",
+      "meaning": "費盡心力的；極仔細的",
+      "phrase": "painstaking attention to detail"
+    },
+    {
+      "id": 20,
+      "word": "scrupulous",
+      "meaning": "一絲不苟的；嚴謹的",
+      "phrase": "scrupulous record-keeping"
+    },
+    {
+      "id": 21,
+      "word": "consistency",
+      "meaning": "一致性",
+      "phrase": "ensure consistency across all documents"
+    },
+    {
+      "id": 22,
+      "word": "conform to",
+      "meaning": "符合；遵守（規範）",
+      "phrase": "conform to the company style guide"
+    },
+    {
+      "id": 23,
+      "word": "deviate from",
+      "meaning": "偏離",
+      "phrase": "deviate from the approved plan"
+    },
+    {
+      "id": 24,
+      "word": "stylistic",
+      "meaning": "文體上的；風格上的",
+      "phrase": "make a few minor stylistic changes"
+    },
+    {
+      "id": 25,
+      "word": "placeholder",
+      "meaning": "暫代文字；占位符",
+      "phrase": "replace the placeholder text before printing"
+    },
+    {
+      "id": 26,
+      "word": "appendix",
+      "meaning": "附錄",
+      "phrase": "see the appendix for the full data"
+    },
+    {
+      "id": 27,
+      "word": "cumulative",
+      "meaning": "累計的",
+      "phrase": "cumulative sales for the year"
+    },
+    {
+      "id": 28,
+      "word": "provisionally",
+      "meaning": "暫時地；暫定地",
+      "phrase": "The date has been provisionally set for May 3."
+    },
+    {
+      "id": 29,
+      "word": "stringent",
+      "meaning": "嚴格的",
+      "phrase": "meet stringent quality standards"
+    },
+    {
+      "id": 30,
+      "word": "albeit",
+      "meaning": "雖然（接形容詞或片語）",
+      "phrase": "a modest, albeit steady, increase in sales"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "A Proposal Before the Deadline",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why does the man talk to the woman?",
+          "options": {
+            "A": "He wants her to review a document.",
+            "B": "He needs her to contact a client.",
+            "C": "He wants to change a deadline.",
+            "D": "He needs help calculating a price."
+          },
+          "answer": "A",
+          "explanation": "I'd like a second pair of eyes on it → 請她幫忙看（審閱）提案。截止時間是今天五點，沒有要改；安裝費金額他自己就知道。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the woman point out?",
+          "options": {
+            "A": "A price is higher than expected.",
+            "B": "Two dates do not match.",
+            "C": "A page is missing from the proposal.",
+            "D": "The client's name is misspelled."
+          },
+          "answer": "B",
+          "explanation": "delivery schedule says June 4, but the cover letter says June 14 → 兩個日期不一致。另一個問題是 placeholder text，不是頁數缺漏或價格過高。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next?",
+          "options": {
+            "A": "Call the client's purchasing manager",
+            "B": "Ask for more time to submit the proposal",
+            "C": "Revise the proposal and share it with the woman",
+            "D": "Lower the installation fee"
+          },
+          "answer": "C",
+          "explanation": "I'll rewrite that paragraph and send you the revised version before I submit it → 修改後先傳給女士看。June 4 是採購經理先前就指定的，不需要再打電話。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Message from a Print Shop",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To confirm a delivery address",
+            "B": "To announce a price increase",
+            "C": "To request payment for an order",
+            "D": "To report a discrepancy in a document"
+          },
+          "answer": "D",
+          "explanation": "the revenue figure in the chart doesn't match the number in the paragraph → 文件中數字不一致（discrepancy）。沒提到地址、漲價或付款。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the speaker say about his company's policy?",
+          "options": {
+            "A": "It does not change content without approval.",
+            "B": "It requires full payment before printing.",
+            "C": "It offers free delivery for large orders.",
+            "D": "It keeps proofs on file for one year."
+          },
+          "answer": "A",
+          "explanation": "we never make content changes without the customer's written approval → 未經同意不改內容。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does Ms. Grant need the booklets?",
+          "options": {
+            "A": "For a product launch",
+            "B": "For a training session",
+            "C": "For a shareholders' meeting",
+            "D": "For a trade show"
+          },
+          "answer": "C",
+          "explanation": "you need the booklets for your shareholders' meeting next Thursday → 股東會。（DETAIL）"
+        },
+        {
+          "id": 4,
+          "prompt": "Look at the graphic. How much will Ms. Grant pay if the corrected file arrives after tomorrow morning?",
+          "options": {
+            "A": "$640",
+            "B": "$910",
+            "C": "$790",
+            "D": "$1,150"
+          },
+          "answer": "B",
+          "explanation": "晚於明天早上 → 只能用 two-day service，at the regular price → 圖表 Priority（2 business days）$910。$640 是明早前送達時的價格（升級三日件但收 standard rate）；$790 是 Express 原價。（GRAPH）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Updating the Company Style Guide",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Hiring an outside editor",
+            "B": "Translating letters for overseas clients",
+            "C": "Reducing the cost of printing",
+            "D": "Revising guidelines for company writing"
+          },
+          "answer": "D",
+          "explanation": "we're updating the company style guide → 修訂公司寫作規範。海外客戶只是日期問題的原因，不是主題。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the speakers, why can writing dates as numbers cause problems?",
+          "options": {
+            "A": "Numbers are hard to read in small print.",
+            "B": "Software may change the format.",
+            "C": "Readers in other countries may interpret them differently.",
+            "D": "Legal documents require written dates."
+          },
+          "answer": "C",
+          "explanation": "3/4 means March 4 here, but April 3 in many other countries → 不同國家讀法不同。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does Hana say, \"Well, the legal department has to approve every template\"?",
+          "options": {
+            "A": "To explain why a document was delayed",
+            "B": "To suggest that the legal department write the guide",
+            "C": "To praise the legal department's work",
+            "D": "To indicate that shortening sentences may not be simple"
+          },
+          "answer": "D",
+          "explanation": "男士建議句子上限 20 字，Hana 回「法務部要核准每個範本」→ 暗示縮短句子會受限，不是說說就能改；所以主管接著請她先去問法務哪些措辭必須保留。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the man say he will do?",
+          "options": {
+            "A": "Create a short summary of the new rules",
+            "B": "Meet with the legal department",
+            "C": "Review last year's customer letters",
+            "D": "Contact overseas clients"
+          },
+          "answer": "A",
+          "explanation": "I'll put together a one-page summary of the new rules → 做一頁摘要。去見法務的是 Hana；上一季信件他已經看完了。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Course Web Page, Memo, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the purpose of the Web page?",
+          "options": {
+            "A": "To announce a change in tuition fees",
+            "B": "To describe courses in a certificate program",
+            "C": "To recruit new instructors",
+            "D": "To advertise a new campus bookstore"
+          },
+          "answer": "B",
+          "explanation": "Business Communication Certificate: Spring Term＋四門課表 → 介紹證書課程。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the memo, what is NOT eligible for reimbursement?",
+          "options": {
+            "A": "Tuition after a discount",
+            "B": "Courses at accredited schools",
+            "C": "Textbooks",
+            "D": "Job-related courses"
+          },
+          "answer": "C",
+          "explanation": "Textbooks, materials, and registration fees are not eligible → 課本不補助。所以 Mr. Chen 問的課本費也不能申請。（DETAIL）"
+        },
+        {
+          "id": 3,
+          "prompt": "In the memo, the word \"cover\" in paragraph 2, line 1, is closest in meaning to",
+          "options": {
+            "A": "report on",
+            "B": "conceal",
+            "C": "travel",
+            "D": "pay for"
+          },
+          "answer": "D",
+          "explanation": "The program will cover 75 percent of tuition → 支付學費的 75%，cover = pay for。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why did Mr. Chen write the e-mail?",
+          "options": {
+            "A": "To request his supervisor's approval",
+            "B": "To complain about a late payment",
+            "C": "To ask about a reimbursement amount",
+            "D": "To register for a course"
+          },
+          "answer": "C",
+          "explanation": "Could you tell me the maximum amount I can expect to be reimbursed → 詢問補助金額。主管已核准；報名是 3 月 18 日要自己去做。（PARA）"
+        },
+        {
+          "id": 5,
+          "prompt": "On which days will Mr. Chen attend classes this spring?",
+          "options": {
+            "A": "Tuesdays and Wednesdays",
+            "B": "Wednesdays and Saturdays",
+            "C": "Tuesdays and Thursdays",
+            "D": "Wednesdays and Thursdays"
+          },
+          "answer": "D",
+          "explanation": "Email：Persuasive Business Writing（BC 210）＋ Editing and Proofreading（BC 230）→ 網頁：BC 210 Wednesdays、BC 230 Thursdays。Tuesdays 是他已修完的 BC 110。（XREF）"
+        },
+        {
+          "id": 6,
+          "prompt": "What is the maximum amount Mr. Chen can be reimbursed for his spring courses?",
+          "options": {
+            "A": "$285",
+            "B": "$415",
+            "C": "$525",
+            "D": "$585"
+          },
+          "answer": "B",
+          "explanation": "3 月 18 日報名 ≤ 3 月 20 日 → 每門折 $40：$380 + $320 = $700；75% = $525。但年度上限 $700 已用掉 $285（2 月同一曆年）→ 剩 $700 − $285 = $415，所以最多 $415。$525 忘了上限；$585 是沒扣早鳥折扣的 $780 × 75%。（CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "What does Mr. Chen still need to do in order to be reimbursed?",
+          "options": {
+            "A": "Obtain written approval from his supervisor",
+            "B": "Register for the courses before March 16",
+            "C": "Submit proof of a grade of B or higher within 30 days",
+            "D": "Agree to stay with the company for two years"
+          },
+          "answer": "C",
+          "explanation": "主管書面核准 already approved；之後還要 Within 30 days of the course's end date… proof of completion showing a grade of B or higher。離職要還錢的期限是 12 個月，不是兩年。（XREF）"
+        },
+        {
+          "id": 8,
+          "prompt": "What is suggested about Mr. Chen?",
+          "options": {
+            "A": "He has already completed two certificate courses.",
+            "B": "He prefers to take courses online.",
+            "C": "He was reimbursed in full for BC 110.",
+            "D": "He will need one more course to earn the certificate."
+          },
+          "answer": "D",
+          "explanation": "證書要修完四門；他修完 BC 110，春季再修 BC 210、BC 230 共三門 → 還差 BC 310 一門。BC 110 學費 $380 只領回 $285（75%），不是全額。（INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The revised proposal was far more _____ than the first draft, which several reviewers had found confusing.",
+          "options": {
+            "A": "coherence",
+            "B": "coherently",
+            "C": "cohere",
+            "D": "coherent"
+          },
+          "answer": "D",
+          "explanation": "be 動詞 was + far more + ___ + than → 補語用形容詞 coherent。（WF）"
+        },
+        {
+          "id": 2,
+          "prompt": "Ms. Bauer _____ the quarterly figures against the ledger before the auditors arrived yesterday.",
+          "options": {
+            "A": "had cross-checked",
+            "B": "has cross-checked",
+            "C": "will cross-check",
+            "D": "cross-checks"
+          },
+          "answer": "A",
+          "explanation": "「在昨天稽核員抵達之前」已完成 → 過去完成式 had cross-checked。yesterday 不能配現在完成式。（TENSE）"
+        },
+        {
+          "id": 3,
+          "prompt": "All contracts _____ by the legal department before they are sent to clients.",
+          "options": {
+            "A": "review",
+            "B": "must be reviewed",
+            "C": "reviewing",
+            "D": "have reviewed"
+          },
+          "answer": "B",
+          "explanation": "合約「被」審閱，後有 by the legal department → 被動 must be reviewed。（PASS）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ the printer had been notified of the error, the brochures were distributed with the wrong date.",
+          "options": {
+            "A": "Despite",
+            "B": "However",
+            "C": "Because of",
+            "D": "Although"
+          },
+          "answer": "D",
+          "explanation": "空格後是完整子句，語意是讓步（已通知卻仍印錯）→ Although。Despite / Because of 接名詞；However 是副詞不能連接子句。（CONJ）"
+        },
+        {
+          "id": 5,
+          "prompt": "The committee has not yet decided _____ the new style guide will apply to internal e-mails.",
+          "options": {
+            "A": "whether",
+            "B": "what",
+            "C": "which",
+            "D": "that"
+          },
+          "answer": "A",
+          "explanation": "decided + 名詞子句，語意「是否」→ whether。後面子句完整不缺主受詞，不用 what / which。（NC）"
+        },
+        {
+          "id": 6,
+          "prompt": "Employees _____ expense reports contain errors will be asked to resubmit them.",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "which",
+            "D": "whom"
+          },
+          "answer": "B",
+          "explanation": "先行詞 Employees + ___ + 名詞 expense reports（員工的報告）→ 所有格關係代名詞 whose。（REL）"
+        },
+        {
+          "id": 7,
+          "prompt": "_____ you have any questions about the new guidelines, please contact Mr. Ito in Human Resources.",
+          "options": {
+            "A": "Should",
+            "B": "Were",
+            "C": "Had",
+            "D": "Unless"
+          },
+          "answer": "A",
+          "explanation": "If you should have questions → 省略 If 倒裝 Should you have…；主句是祈使句 please contact。（INV）"
+        },
+        {
+          "id": 8,
+          "prompt": "If the figures had been cross-checked, the error in the annual report _____.",
+          "options": {
+            "A": "would be noticed",
+            "B": "will be noticed",
+            "C": "would have been noticed",
+            "D": "had noticed"
+          },
+          "answer": "C",
+          "explanation": "與過去事實相反：If + had p.p.，主句 would have p.p.；錯誤「被」注意到 → would have been noticed。（SUBJ）"
+        },
+        {
+          "id": 9,
+          "prompt": "Neither the cover letter nor the attached forms _____ the client's new address.",
+          "options": {
+            "A": "include",
+            "B": "includes",
+            "C": "including",
+            "D": "is including"
+          },
+          "answer": "A",
+          "explanation": "neither A nor B 動詞跟最近的 B（the attached forms 複數）→ include。（AGR）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Park is responsible for _____ that all external documents conform to the company style guide.",
+          "options": {
+            "A": "ensure",
+            "B": "ensured",
+            "C": "to ensure",
+            "D": "ensuring"
+          },
+          "answer": "D",
+          "explanation": "介系詞 for 後接動名詞 → ensuring。（GER）"
+        },
+        {
+          "id": 11,
+          "prompt": "The new manual explains the procedure far more _____ than the previous edition did.",
+          "options": {
+            "A": "succinct",
+            "B": "succinctly",
+            "C": "succinctness",
+            "D": "more succinct"
+          },
+          "answer": "B",
+          "explanation": "修飾動詞 explains → 副詞 succinctly；far more 已經有 more，不能再加 more。（WF）"
+        },
+        {
+          "id": 12,
+          "prompt": "Only after the final proof had been approved _____ the files to the printer.",
+          "options": {
+            "A": "we sent",
+            "B": "we did send",
+            "C": "did we send",
+            "D": "sent we"
+          },
+          "answer": "C",
+          "explanation": "Only after + 子句放句首 → 主句倒裝：助動詞 did + 主詞 + 原形 → did we send。（INV）"
+        },
+        {
+          "id": 13,
+          "prompt": "The annual report, _____ was submitted two days early, contained several inadvertent errors.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "what",
+            "D": "whose"
+          },
+          "answer": "B",
+          "explanation": "逗號後的非限定關係子句，先行詞是物且缺主詞 → which；that 不能用在逗號後。（REL）"
+        },
+        {
+          "id": 14,
+          "prompt": "Customer complaints about billing errors have fallen sharply _____ the new invoicing software was introduced.",
+          "options": {
+            "A": "since",
+            "B": "during",
+            "C": "for",
+            "D": "by"
+          },
+          "answer": "A",
+          "explanation": "主句現在完成式 have fallen + ___ + 過去式子句（起點）→ since。during / for / by 是介系詞，不接子句。（TENSE）"
+        },
+        {
+          "id": 15,
+          "prompt": "The director insisted that every figure in the presentation _____ against the original data.",
+          "options": {
+            "A": "verifies",
+            "B": "is verified",
+            "C": "be verified",
+            "D": "was verifying"
+          },
+          "answer": "C",
+          "explanation": "insist that + 主詞 + 原形；數字「被」核對 → be verified。（SUBJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "will be checked",
+            "B": "checked",
+            "C": "has checked",
+            "D": "is checking"
+          },
+          "answer": "A",
+          "explanation": "Starting next month → 未來；文件「被」同事檢查（by at least one colleague）→ will be checked。（TENSE / PASS）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "The checklist is attached to this memo.",
+            "B": "This change is the result of several costly mistakes.",
+            "C": "Please submit your vacation requests by Friday.",
+            "D": "Our new brochure has already received positive feedback."
+          },
+          "answer": "B",
+          "explanation": "後一句說上一季三份手冊因錯誤重印、花了 $6,000 → 前面先說「這項改變是因為幾次代價高昂的錯誤」最連貫。checklist 第二段才出現，放這裡太早。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "Otherwise",
+            "B": "Nevertheless",
+            "C": "In contrast",
+            "D": "In addition"
+          },
+          "answer": "D",
+          "explanation": "清單涵蓋拼字、標點、日期、數字，再加上「確認姓名職稱」→ 補充 In addition。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "deviated",
+            "B": "conformed",
+            "C": "approved",
+            "D": "elaborated"
+          },
+          "answer": "C",
+          "explanation": "最後一刻才交的文件可能要到下週才會被「核准」→ approved。deviate / conform / elaborate 都是不及物用法（要加 from / to / on），也不合語意。（VOC）"
+        }
+      ]
+    },
+    {
+      "id": "day-85-quiz",
+      "title": "Day 85 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The manager asked that the wording of the notice _____ before it is posted.",
+          "options": {
+            "A": "revise",
+            "B": "be revised",
+            "C": "is revised",
+            "D": "will revise"
+          },
+          "answer": "B",
+          "explanation": "ask that + 主詞 + 原形；措辭「被」修改 → be revised。（SUBJ）"
+        },
+        {
+          "id": 2,
+          "prompt": "_____ the budget been approved earlier, we could have hired a professional editor.",
+          "options": {
+            "A": "If",
+            "B": "Had",
+            "C": "Were",
+            "D": "Should"
+          },
+          "answer": "B",
+          "explanation": "If the budget had been approved → 省略 If 倒裝 Had the budget been approved；主句 could have p.p. 確認是過去假設。（INV）"
+        },
+        {
+          "id": 3,
+          "prompt": "The figures in the appendix are _____ more accurate than those in the original draft.",
+          "options": {
+            "A": "considerably",
+            "B": "considerable",
+            "C": "consideration",
+            "D": "considerate"
+          },
+          "answer": "A",
+          "explanation": "修飾比較級 more accurate → 副詞 considerably。（WF）"
+        },
+        {
+          "id": 4,
+          "prompt": "By the time the auditors arrive next week, the accounting team _____ all the receipts.",
+          "options": {
+            "A": "collects",
+            "B": "will have collected",
+            "C": "has collected",
+            "D": "collected"
+          },
+          "answer": "B",
+          "explanation": "By the time + 現在式（未來時間），主句用未來完成式 will have collected。（TENSE）"
+        },
+        {
+          "id": 5,
+          "prompt": "_____ is most important in a client proposal is a clear explanation of the costs.",
+          "options": {
+            "A": "Which",
+            "B": "That",
+            "C": "What",
+            "D": "It"
+          },
+          "answer": "C",
+          "explanation": "名詞子句當主詞、子句缺主詞（___ is most important）→ What（= the thing that）。（NC）"
+        },
+        {
+          "id": 6,
+          "prompt": "The training session was postponed _____ the instructor's illness.",
+          "options": {
+            "A": "because",
+            "B": "although",
+            "C": "so that",
+            "D": "due to"
+          },
+          "answer": "D",
+          "explanation": "空格後是名詞片語 the instructor's illness，語意是原因 → due to。because / although / so that 接子句。（CONJ）"
+        },
+        {
+          "id": 7,
+          "prompt": "Each of the brochures _____ a short summary in three languages.",
+          "options": {
+            "A": "contain",
+            "B": "contains",
+            "C": "containing",
+            "D": "have contained"
+          },
+          "answer": "B",
+          "explanation": "Each of + 複數名詞，主詞是 Each → 單數動詞 contains。（AGR）"
+        },
+        {
+          "id": 8,
+          "prompt": "The editor recommended _____ technical jargon from the customer newsletter.",
+          "options": {
+            "A": "remove",
+            "B": "to remove",
+            "C": "removing",
+            "D": "removed"
+          },
+          "answer": "C",
+          "explanation": "recommend + V-ing（不接 to V）→ removing。（GER）"
+        },
+        {
+          "id": 9,
+          "prompt": "Not only _____ the error in the invoice, but she also offered the client a discount.",
+          "options": {
+            "A": "did she correct",
+            "B": "she corrected",
+            "C": "she did correct",
+            "D": "corrected she"
+          },
+          "answer": "A",
+          "explanation": "Not only 放句首 → 倒裝：did + 主詞 + 原形 → did she correct。（INV）"
+        },
+        {
+          "id": 10,
+          "prompt": "The new software is easy to use, _____ it requires a fast Internet connection.",
+          "options": {
+            "A": "despite",
+            "B": "because of",
+            "C": "in spite",
+            "D": "although"
+          },
+          "answer": "D",
+          "explanation": "空格後是子句，語意是讓步 → although。despite / because of 接名詞；in spite 要加 of。（CONJ）"
+        },
+        {
+          "id": 11,
+          "prompt": "Ms. Ruiz, _____ team proofread the entire catalog in two days, received an award for her work.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "whose",
+            "D": "which"
+          },
+          "answer": "C",
+          "explanation": "___ + 名詞 team（她的團隊）→ 所有格 whose。（REL）"
+        },
+        {
+          "id": 12,
+          "prompt": "The report _____ to the board next Monday has been revised three times.",
+          "options": {
+            "A": "to be presented",
+            "B": "presenting",
+            "C": "presents",
+            "D": "will present"
+          },
+          "answer": "A",
+          "explanation": "名詞後修飾、未來「將被」呈報 → 不定詞被動 to be presented；句子已有動詞 has been revised，不能再放 presents / will present。（PART）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "考前總複習 I：文法題先看選項判斷類型，再只看空格前後。五大易錯點——詞性看位置（補語用形容詞、修飾動詞與比較級用副詞）；動詞三檢查（一致→時態→主被動）；空格後是子句用連接詞、是名詞用介系詞、however / in addition 是副詞；關係詞看缺什麼（whose + 名詞、逗號後用 which、無先行詞用 what、完整子句表「是否」用 whether）；假設與倒裝（Had / Should / Were 開頭、insist that + 原形、Only after / Not only 後助動詞倒裝）。Reading 計算要同時套兩條規則：折扣後學費 $700 × 75% = $525，但年度上限只剩 $700 − $285 = $415，所以最多 $415。",
+  "nextDay": "考前總複習 II：聽力陷阱"
+}
