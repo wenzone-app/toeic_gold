@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 86,
+  "title": "考前總複習 II：聽力陷阱",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 86 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 86 學習概覽",
+      "markdown": "- 考前總複習 II：把 Day 1–85 聽力錯題最常見的五種陷阱一次整理——相似音與重複字、計畫改變（以最後版本為準）、數字比較與否定、Part 2 間接回應、意圖題語氣\n- 練「先讀題、抓關鍵字、聽到轉折詞就換答案」的聽力流程：actually、on second thought、instead of、was supposed to 後面才是正解\n- Listening：Part 3 會議室重複預訂與時間改變、Part 4 外燴業者語音留言（圖表題＋時間陷阱）、Part 3 三人討論新品上市客服人力（意圖題）\n- Reading：會議中心場地價目＋主辦人 Email＋場地回覆，練「容納人數篩選＋升級房間以原價計＋九折＋午餐」的多規則計算\n- 30 個聽力高頻口語片語：fully booked、hold off on、double-booked、on second thought、fall through、up in the air、a long shot、snowed under、for the time being、weigh in\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| fully booked | 全部訂滿的 | The hotel is fully booked that weekend. |\n| hold off on | 暫緩；延後（做某事） | hold off on ordering new equipment |\n| rain check | 改天再約；延後兌現 | take a rain check on lunch |\n| ballpark figure | 粗估的數字 | give a ballpark figure for the repairs |\n| double-booked | 重複預訂的 | The conference room was double-booked. |\n| on second thought | 再想一想（改變主意） | On second thought, let's meet on Friday. |\n| put on hold | 暫停；（電話）請對方稍候 | put the project on hold |\n| by all means | 當然可以；請便 | By all means, take the afternoon off. |\n| stand in for | 代替（某人出席） | stand in for the director at the meeting |\n| get back to | 回覆（某人） | I'll get back to you by Friday. |\n| run behind | 進度落後；延遲 | The afternoon session is running behind. |\n| fall through | （計畫、交易）告吹 | The deal fell through at the last minute. |\n| pitch in | 幫忙；出一份力 | Everyone pitched in to finish the mailing. |\n| firm up | 敲定；確定 | firm up the dates for the trip |\n| reconfirm | 再次確認 | reconfirm the reservation 24 hours in advance |\n| touch base | 聯絡一下；簡短交換近況 | touch base with the client next week |\n| heads-up | 提醒；預先通知 | Thanks for the heads-up about the delay. |\n| go over | 仔細檢查；看過一遍 | go over the figures before the meeting |\n| short-staffed | 人手不足的 | The help desk is short-staffed this week. |\n| mix-up | 混淆；搞錯 | a mix-up with the hotel reservation |\n| up in the air | 懸而未決的 | The launch date is still up in the air. |\n| in the works | 籌備中；進行中 | A new branch office is in the works. |\n| a long shot | 希望渺茫的事 | Getting approval by Monday is a long shot. |\n| mishear | 聽錯 | I must have misheard the room number. |\n| come to think of it | 這麼一想；仔細想想 | Come to think of it, the deadline was moved. |\n| snowed under | 忙得不可開交 | be snowed under with year-end reports |\n| for the time being | 暫時；目前 | Use the side entrance for the time being. |\n| circle back | 回頭再討論 | circle back to the budget next week |\n| weigh in | 發表意見 | weigh in on the proposed policy |\n| jot down | 快速記下 | jot down the confirmation number |"
+    },
+    {
+      "title": "② 今日文法｜五大陷阱句型總整理",
+      "markdown": "主題：**考前聽力陷阱總整理：相似音與重複字、計畫改變、數字比較與否定、間接回應、意圖題語氣**\n\n### 規則 1｜相似音與重複字：聽到一樣的字，往往是錯的選項（SND）\n\n選項重複錄音中的字（printer、third floor）或用相似音（copy / coffee、contract / contact、fifteen / fifty、park / parking）時，先懷疑它是陷阱。正確答案通常是**換句話說**：double-booked → reserved for two groups。\n\n> Q: Where's the new copier? → A: **It hasn't been delivered yet.**（不是 \"I'd like a coffee.\"）/ The room was double-booked. → **A room was reserved twice.**\n\n### 規則 2｜計畫改變：以最後一個版本為準（CHG）\n\nwas supposed to、was originally scheduled for、had planned to 後面是「舊計畫」；actually、on second thought、instead of X、has been moved to Y 之後才是新答案。instead of 後面接的是**被取消**的版本。\n\n> The shuttle **was supposed to** leave at 3:00, but it **was delayed** until 3:45. / **Instead of** eleven thirty, our driver will arrive **at eleven fifteen**.\n\n### 規則 3｜數字、比較與否定：聽完整個句子再選（NUM／NEG）\n\n倍數 twice as many + 複數名詞 + as；no more than＝最多；not until＝直到…才；hardly / barely＝幾乎沒有。數字題常先說錯的、再更正（We'll need fifty, actually.）。\n\n> The new system can handle **twice as many** calls **as** the old one. / **Not until** the caller repeated the figure **did I realize** the order was for fifty units.\n\n### 規則 4｜Part 2 間接回應：不直接回答，反而是正解（INDIR）\n\nWh- 問句不能用 Yes/No 回答；A or B 問句可以回答 Whichever / Neither / Either；否定疑問句（Didn't you…?）與附加問句在確認事實；Why don't we…? 是提議，不是問原因，所以 Because 開頭多半是陷阱。\n\n> Q: When is the shipment supposed to arrive? → A: **It's been held up at customs.** / Q: Why don't we hold off on the announcement? → A: **Good idea.**\n\n### 規則 5｜意圖題：看說話者「為什麼」說這句，不看字面（INTENT）\n\nThat's a long shot＝希望不大（委婉否定）；I'm snowed under with…＝我沒空（間接拒絕）；I'm afraid…＝委婉拒絕或壞消息；Tell me about it＝我也有同感。答案藏在**前一句的提議**和**後一句的反應**。\n\n> A: Could we borrow people from sales? B: **That's a long shot.** Sales has its own targets.（→ 懷疑提議可行）/ A: Could you train them? B: **I'm snowed under this week.**（→ 無法接手）"
+    },
+    {
+      "title": "03 Listening｜A Workshop Room Mix-up",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Daniel. I got your message about the client workshop. Are we still meeting in Conference Room B on Thursday at ten? Man: Actually, there's been a mix-up. Room B was double-booked, so the facilities team moved us to the training room on the fourth floor. And on second thought, I'd rather start at nine thirty instead of ten, so we have time to set up the equipment. Woman: Nine thirty works for me. Should I print fifteen copies of the agenda? Man: We'll need fifty, actually. The marketing team is joining us, too. Woman: Fifty — got it. I'll ask Tom to pitch in, since the copier on our floor is so slow. Man: Thanks. I'll send everyone a heads-up about the new room this afternoon."
+    },
+    {
+      "title": "04 Listening｜A Message from a Caterer",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Tasty Table Catering — Lunch Packages\n\n| Package | Includes | Price per person |\n|---|---|---|\n| Basic | Sandwiches, salad | $14 |\n| Standard | Sandwiches, salad, soup | $18 |\n| Deluxe | Hot entrée, salad, dessert | $24 |\n| Premium | Hot entrée, soup, salad, dessert | $29 |\n\n聽力稿：\n\n> Hi, this is Gloria Ruiz from Tasty Table Catering, calling for Mr. Hughes about the lunch for Friday's board meeting. You ordered the Deluxe package for eighteen guests. Unfortunately, our supplier has just told us that it won't be able to deliver the ingredients for the hot entrée until next week. I'm afraid that means we can't offer any package with a hot entrée on Friday. What I'd suggest instead is the package that comes with soup. Our soup is made fresh every morning, so it's a good substitute for a hot dish. And since this problem is on our end, we'll add the desserts from your original order at no extra charge. One more thing: our delivery schedule has changed slightly. Instead of eleven thirty, our driver will arrive at eleven fifteen, so the food can be set up before your guests come in. If you'd rather cancel the order, by all means let me know by Wednesday at noon, and we'll give you a full refund. Otherwise, I'll go ahead with the change. You can reach me at 555-0127."
+    },
+    {
+      "title": "05 Listening｜Preparing the Help Desk for a Launch",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man 1: Thanks for joining me, Aisha, Kenji. Our new tablet launches next Monday, and we're expecting the call volume at the help desk to double. Woman: That worries me. We're already short-staffed — two of our agents are on leave until the end of the month. Man 2: Could we borrow a few people from the sales team for the first week? Man 1: That's a long shot. Sales has its own launch targets to meet. Woman: What about the staffing agency we used last year? They could send us three or four agents for the time being. Man 1: Good idea, but they'd need some training first. Kenji, could you go over the product manual with them? Man 2: I'm snowed under with the billing report this week. Woman: I can do it. I've already written a short list of frequently asked questions about the tablet. Man 1: Great. I'll get back to the agency today and find out how quickly they can start."
+    },
+    {
+      "title": "⑥ Reading｜Web Page and Two E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：會議中心場地價目網頁＋主辦人詢問 Email＋場地協調人回覆。網頁給「事實與規則」（四間會議室的容納人數與價格、30 天前預訂租金九折、視訊設備另計、午餐每人 $22、14 天前取消退全額扣 $50），第一封 Email 給「狀況改變」（人數從約 35 人增加到 55 人、原本的視訊連線取消），第二封 Email 給「替代方案」（Willow 已訂滿，改以 Willow 價格提供 Grand Hall）。計算題要先用人數篩選房間，再套用升級價格與折扣。\n\n### Web Page\n\n> Harbor View Conference Center — Meeting Room Rates\n>\n> | Room | Capacity | Half day (4 hours) | Full day (8 hours) |\n> |---|---|---|---|\n> | Cedar Room | 20 | $300 | $520 |\n> | Maple Room | 40 | $450 | $780 |\n> | Willow Room | 80 | $700 | $1,200 |\n> | Grand Hall | 200 | $1,500 | $2,600 |\n>\n> All rooms include a projector, screen, and microphones. Video conferencing equipment is available for an additional $75 per day. Lunch can be provided for $22 per person.\n>\n> Reservations made at least 30 days in advance receive 10 percent off the room rental fee. Cancellations made more than 14 days before the event receive a full refund minus a $50 processing fee. Cancellations made 14 days or less before the event are not refunded.\n\n用途：參考文件\n\n### E-mail\n\n> From: Priya Nair, Lindell Pharmaceuticals\n> To: Events Office, Harbor View Conference Center\n> Date: October 2\n> Subject: Room reservation for November 12\n>\n> Hello,\n>\n> I would like to reserve a meeting room for a full-day training session on Wednesday, November 12. I had originally planned to book the Maple Room for about 35 participants and to set up a video link to our Singapore office. However, since our Singapore team will now join us in person, we expect 55 participants. We would also like lunch for everyone.\n>\n> I'd like to firm up the details by the end of next week, so I would appreciate a quick reply. Could you let me know which room you would recommend and what the total cost would be?\n>\n> Best regards,\n> Priya Nair\n\n用途：參考文件\n\n### E-mail\n\n> From: Tomás Ferreira, Events Coordinator\n> To: Priya Nair\n> Date: October 3\n> Subject: RE: Room reservation for November 12\n>\n> Dear Ms. Nair,\n>\n> Thank you for your inquiry. Unfortunately, the Willow Room, which would normally suit a group of your size, is fully booked on November 12. However, the Grand Hall is available that day, and we can offer it to you at the Willow Room's full-day rate. Because you are booking more than 30 days in advance, the early-booking discount will also apply.\n>\n> If you would like to proceed, please confirm by October 9 so that I can hold the room for you.\n>\n> Sincerely,\n> Tomás Ferreira\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Tenants, Westgate Tower\n> From: Building Management\n> Date: October 6\n> Subject: Revised elevator maintenance schedule\n>\n> As announced last week, the elevators in the east lobby will be serviced this month. However, the work, which was originally scheduled for October 14, [1] _____ to October 21 at the contractor's request. During the work, which will take place from 7:00 A.M. to 1:00 P.M., only the west elevators will be in service. [2] _____\n>\n> Tenants expecting large deliveries on that day should contact the management office in advance [3] _____ we can arrange access to the freight elevator. We apologize for any [4] _____ this may cause and appreciate your patience."
+    },
+    {
+      "title": "⑨ Day 86 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 83、Day 84、Day 85**，並把 Day 1–85 的聽力錯題依五大陷阱重新歸檔，作為考前聽力總複習。\n\n### 複習重點\n- 相似音與重複字（SND）：fifteen / fifty（Listening 1 第 3 題）；park / Park、stand / stood / standing（小考第 3、6 題）；選項重複錄音字的多半是陷阱\n- 計畫改變（CHG）：ten → on second thought nine thirty（Listening 1 第 2 題）；instead of eleven thirty → 11:15（Listening 2 第 4 題）；was supposed to 3:00 → was delayed until 3:45（Part 5 第 7 題）；originally scheduled for October 14 → has been moved（Part 6 第 1 題）\n- 數字、比較與否定：twice as many calls as（小考第 11 題）、Not until…did I realize（Part 5 第 5 題）、neither…nor 跟最近的複數 were（Part 5 第 14 題）\n- Part 2 間接回應（INDIR）：When 問句回答 held up at customs、A or B 回答 Whichever、否定疑問句、Why don't we 是提議（小考第 1–5 題）\n- 意圖題（INTENT）：That's a long shot＝提議不太可行、I'm snowed under＝無法接手訓練（Listening 3 第 2、3 題）；I'm afraid I'm tied up＝委婉拒絕（小考第 6 題）\n- 圖表題（GRAPH）：不能有熱主菜＋要有湯 → 只剩 Standard $18；Premium 也有湯但含熱主菜（Listening 2 第 2 題）\n- Reading 計算：55 人 → Maple（40 人）坐不下、Willow 已訂滿 → Grand Hall 以 Willow 全天價 $1,200 × 0.9 = $1,080；午餐 55 × $22 = $1,210；合計 $2,290。視訊設備因新加坡團隊親自出席而不需要；10 月 20 日取消距活動 23 天 → 全額退款扣 $50\n- Day 83–85 銜接：研討會與出差字彙（RSVP、block of rooms、early-bird rate）、模考 IV 的計算順序（先分開打折與不打折項目）、Day 85 文法五大類在 Part 5 第 12–15 題再出現\n\n### 錯題標籤\n- `SND`：Sound-alike / Repeated Word（相似音與重複字）\n- `CHG`：Changed Plan（計畫改變）\n- `NUM`：Numbers / Comparison（數字與比較）\n- `NEG`：Negation（否定與部分否定）\n- `INDIR`：Indirect Response（間接回應）\n- `INTENT`：Speaker's Intent\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `XREF`：Cross-reference\n- `INFER`：Inference\n- `CALC`：Calculation\n- `INS`：Sentence Insert\n- `VOC`：Vocabulary-in-context\n- `WF`：Word Form（詞性）\n- `AGR`：Subject-Verb Agreement\n- `TENSE`：Tense / Time Clauses\n- `PASS`：Passive Voice\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb\n- `REL`：Relative Pronoun\n- `SUBJ`：Subjunctive / Conditional\n- `INV`：Inversion\n- `GER`：Gerund / Infinitive"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 fully booked、hold off on、double-booked、on second thought、fall through、up in the air、a long shot、snowed under、for the time being、weigh in 各造一個「會議或行程改變」的口語句子，並大聲唸出來。\n- 聽力錯題本總整理：把 Day 1–86 的聽力錯題依 SND／CHG／NUM／NEG／INDIR／INTENT／GRAPH 七個標籤計數，錯最多的兩類各寫一條「聽到…就…」的提醒。\n- 計畫改變專練：重聽 Listening 1、2，每聽到 actually、on second thought、instead of 就暫停，寫下「舊版本 → 新版本」（ten → nine thirty、fifteen → fifty、11:30 → 11:15）。\n- Reading 計算：寫出 $1,200 × 0.9 = $1,080、55 × $22 = $1,210、$1,080 + $1,210 = $2,290 的算式；再算出若 Ms. Nair 在 10 月 15 日才確認預訂（距活動 28 天），總金額會變成多少（提示：先判斷九折是否還適用）。\n- Part 2 速度訓練：把小考第 1–6 題的問句蓋住選項，用 TTS 1.1x 聽問句後 5 秒內說出一個合理的間接回應，再對照答案。\n- Day 86 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 87 考前總複習 III：閱讀推論：把 Day 1–85 Part 7 錯題中的推論題（most likely、suggested、implied）各抄兩題。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "fully booked",
+      "meaning": "全部訂滿的",
+      "phrase": "The hotel is fully booked that weekend."
+    },
+    {
+      "id": 2,
+      "word": "hold off on",
+      "meaning": "暫緩；延後（做某事）",
+      "phrase": "hold off on ordering new equipment"
+    },
+    {
+      "id": 3,
+      "word": "rain check",
+      "meaning": "改天再約；延後兌現",
+      "phrase": "take a rain check on lunch"
+    },
+    {
+      "id": 4,
+      "word": "ballpark figure",
+      "meaning": "粗估的數字",
+      "phrase": "give a ballpark figure for the repairs"
+    },
+    {
+      "id": 5,
+      "word": "double-booked",
+      "meaning": "重複預訂的",
+      "phrase": "The conference room was double-booked."
+    },
+    {
+      "id": 6,
+      "word": "on second thought",
+      "meaning": "再想一想（改變主意）",
+      "phrase": "On second thought, let's meet on Friday."
+    },
+    {
+      "id": 7,
+      "word": "put on hold",
+      "meaning": "暫停；（電話）請對方稍候",
+      "phrase": "put the project on hold"
+    },
+    {
+      "id": 8,
+      "word": "by all means",
+      "meaning": "當然可以；請便",
+      "phrase": "By all means, take the afternoon off."
+    },
+    {
+      "id": 9,
+      "word": "stand in for",
+      "meaning": "代替（某人出席）",
+      "phrase": "stand in for the director at the meeting"
+    },
+    {
+      "id": 10,
+      "word": "get back to",
+      "meaning": "回覆（某人）",
+      "phrase": "I'll get back to you by Friday."
+    },
+    {
+      "id": 11,
+      "word": "run behind",
+      "meaning": "進度落後；延遲",
+      "phrase": "The afternoon session is running behind."
+    },
+    {
+      "id": 12,
+      "word": "fall through",
+      "meaning": "（計畫、交易）告吹",
+      "phrase": "The deal fell through at the last minute."
+    },
+    {
+      "id": 13,
+      "word": "pitch in",
+      "meaning": "幫忙；出一份力",
+      "phrase": "Everyone pitched in to finish the mailing."
+    },
+    {
+      "id": 14,
+      "word": "firm up",
+      "meaning": "敲定；確定",
+      "phrase": "firm up the dates for the trip"
+    },
+    {
+      "id": 15,
+      "word": "reconfirm",
+      "meaning": "再次確認",
+      "phrase": "reconfirm the reservation 24 hours in advance"
+    },
+    {
+      "id": 16,
+      "word": "touch base",
+      "meaning": "聯絡一下；簡短交換近況",
+      "phrase": "touch base with the client next week"
+    },
+    {
+      "id": 17,
+      "word": "heads-up",
+      "meaning": "提醒；預先通知",
+      "phrase": "Thanks for the heads-up about the delay."
+    },
+    {
+      "id": 18,
+      "word": "go over",
+      "meaning": "仔細檢查；看過一遍",
+      "phrase": "go over the figures before the meeting"
+    },
+    {
+      "id": 19,
+      "word": "short-staffed",
+      "meaning": "人手不足的",
+      "phrase": "The help desk is short-staffed this week."
+    },
+    {
+      "id": 20,
+      "word": "mix-up",
+      "meaning": "混淆；搞錯",
+      "phrase": "a mix-up with the hotel reservation"
+    },
+    {
+      "id": 21,
+      "word": "up in the air",
+      "meaning": "懸而未決的",
+      "phrase": "The launch date is still up in the air."
+    },
+    {
+      "id": 22,
+      "word": "in the works",
+      "meaning": "籌備中；進行中",
+      "phrase": "A new branch office is in the works."
+    },
+    {
+      "id": 23,
+      "word": "a long shot",
+      "meaning": "希望渺茫的事",
+      "phrase": "Getting approval by Monday is a long shot."
+    },
+    {
+      "id": 24,
+      "word": "mishear",
+      "meaning": "聽錯",
+      "phrase": "I must have misheard the room number."
+    },
+    {
+      "id": 25,
+      "word": "come to think of it",
+      "meaning": "這麼一想；仔細想想",
+      "phrase": "Come to think of it, the deadline was moved."
+    },
+    {
+      "id": 26,
+      "word": "snowed under",
+      "meaning": "忙得不可開交",
+      "phrase": "be snowed under with year-end reports"
+    },
+    {
+      "id": 27,
+      "word": "for the time being",
+      "meaning": "暫時；目前",
+      "phrase": "Use the side entrance for the time being."
+    },
+    {
+      "id": 28,
+      "word": "circle back",
+      "meaning": "回頭再討論",
+      "phrase": "circle back to the budget next week"
+    },
+    {
+      "id": 29,
+      "word": "weigh in",
+      "meaning": "發表意見",
+      "phrase": "weigh in on the proposed policy"
+    },
+    {
+      "id": 30,
+      "word": "jot down",
+      "meaning": "快速記下",
+      "phrase": "jot down the confirmation number"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "A Workshop Room Mix-up",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "A room was reserved for two groups at the same time.",
+            "B": "A client canceled the workshop.",
+            "C": "The copier on their floor is broken.",
+            "D": "Some equipment has not been delivered."
+          },
+          "answer": "A",
+          "explanation": "Room B was double-booked → 同一時段被兩組人預訂（paraphrase）。影印機只是「很慢」，不是壞掉；客戶沒有取消。（PARA / SND）"
+        },
+        {
+          "id": 2,
+          "prompt": "When will the workshop most likely begin?",
+          "options": {
+            "A": "At 9:00",
+            "B": "At 9:30",
+            "C": "At 10:00",
+            "D": "At 10:30"
+          },
+          "answer": "B",
+          "explanation": "女士先說原本 ten，男士 on second thought 改成 nine thirty，女士回 Nine thirty works for me → 以最後確認的版本為準。10:00 是「原計畫」陷阱。（CHG）"
+        },
+        {
+          "id": 3,
+          "prompt": "How many copies of the agenda will the woman prepare?",
+          "options": {
+            "A": "15",
+            "B": "40",
+            "C": "50",
+            "D": "60"
+          },
+          "answer": "C",
+          "explanation": "女士問 fifteen copies，男士更正 We'll need fifty，女士複述 Fifty — got it。fifteen / fifty 是經典相似音陷阱，重音在 -TEEN 與 FIF- 的位置不同。（NUM / SND）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Message from a Caterer",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Why is the speaker calling?",
+          "options": {
+            "A": "To confirm a payment was received",
+            "B": "To advertise a new lunch menu",
+            "C": "To ask for the number of guests",
+            "D": "To explain that an order must be changed"
+          },
+          "answer": "D",
+          "explanation": "our supplier won't be able to deliver the ingredients for the hot entrée → 原訂套餐做不出來，必須改單。人數 eighteen 她已經知道，不是來問人數。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Which package does the speaker recommend?",
+          "options": {
+            "A": "Basic",
+            "B": "Standard",
+            "C": "Deluxe",
+            "D": "Premium"
+          },
+          "answer": "B",
+          "explanation": "熱主菜做不出來 → Deluxe、Premium 都不行；她建議 the package that comes with soup → 沒有熱主菜又含湯的只有 Standard（$18）。Premium 也有湯，但含熱主菜，是圖表陷阱。（GRAPH）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker offer at no extra charge?",
+          "options": {
+            "A": "Soup",
+            "B": "Desserts",
+            "C": "Delivery",
+            "D": "Extra sandwiches"
+          },
+          "answer": "B",
+          "explanation": "we'll add the desserts from your original order at no extra charge → 免費附上甜點。湯是套餐本來就有的，不是額外贈送。（DETAIL）"
+        },
+        {
+          "id": 4,
+          "prompt": "What time will the food be delivered?",
+          "options": {
+            "A": "At 10:45",
+            "B": "At 11:00",
+            "C": "At 11:30",
+            "D": "At 11:15"
+          },
+          "answer": "D",
+          "explanation": "instead of eleven thirty, our driver will arrive at eleven fifteen → 新時間 11:15。11:30 是「原本」的時間，instead of 後面接的是被取消的版本。（CHG）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Preparing the Help Desk for a Launch",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "Choosing a launch date for a product",
+            "B": "Reviewing a billing report",
+            "C": "Hiring permanent sales staff",
+            "D": "Preparing for an increase in customer calls"
+          },
+          "answer": "D",
+          "explanation": "expecting the call volume at the help desk to double → 討論如何因應來電量增加。billing report 只是 Kenji 忙碌的理由。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does Paul say, \"That's a long shot\"?",
+          "options": {
+            "A": "He doubts that a suggestion will work.",
+            "B": "He thinks the sales team is too far away.",
+            "C": "He wants to postpone the product launch.",
+            "D": "He agrees to contact the sales department."
+          },
+          "answer": "A",
+          "explanation": "Kenji 建議向業務部借人，Paul 接著說 Sales has its own launch targets → a long shot 表示「希望不大」，委婉否定提議。不要被 long 字面意思（距離遠）誤導。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does Kenji say, \"I'm snowed under with the billing report this week\"?",
+          "options": {
+            "A": "To request help with a report",
+            "B": "To complain about the weather",
+            "C": "To indicate that he cannot lead the training",
+            "D": "To explain why a report was late"
+          },
+          "answer": "C",
+          "explanation": "Paul 請他帶臨時人員看產品手冊，他回答自己被帳單報告淹沒 → 間接拒絕，所以 Aisha 接手說 I can do it。（INTENT / INDIR）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will Paul most likely do today?",
+          "options": {
+            "A": "Write a list of frequently asked questions",
+            "B": "Train some temporary workers",
+            "C": "Contact a staffing agency",
+            "D": "Meet with the sales manager"
+          },
+          "answer": "C",
+          "explanation": "I'll get back to the agency today → 今天聯絡人力派遣公司。FAQ 是 Aisha 已經寫好的；訓練由 Aisha 負責。（DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page and Two E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the purpose of the Web page?",
+          "options": {
+            "A": "To list the prices of rooms available for rent",
+            "B": "To announce the opening of a new center",
+            "C": "To advertise a catering company",
+            "D": "To explain a change in booking policy"
+          },
+          "answer": "A",
+          "explanation": "Meeting Room Rates＋四間會議室容納人數與半天／全天價格 → 列出場地租金。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why did Ms. Nair change her original plan?",
+          "options": {
+            "A": "Her company's budget was reduced.",
+            "B": "The event date was moved.",
+            "C": "The video equipment was not available.",
+            "D": "More people will attend the event than expected."
+          },
+          "answer": "D",
+          "explanation": "since our Singapore team will now join us in person, we now expect 55 participants → 人數從約 35 增加到 55。原本的「視訊連線」計畫也因此取消。（PARA / CHG）"
+        },
+        {
+          "id": 3,
+          "prompt": "In the first e-mail, the phrase \"firm up\" in paragraph 2, line 1, is closest in meaning to",
+          "options": {
+            "A": "strengthen",
+            "B": "finalize",
+            "C": "reduce",
+            "D": "postpone"
+          },
+          "answer": "B",
+          "explanation": "I'd like to firm up the details by the end of next week → 敲定細節＝finalize。strengthen 是字面「使堅固」的陷阱。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why is the Maple Room no longer suitable for Ms. Nair's event?",
+          "options": {
+            "A": "It is fully booked on November 12.",
+            "B": "It cannot hold the expected number of participants.",
+            "C": "It does not include a projector.",
+            "D": "It is available only for half-day events."
+          },
+          "answer": "B",
+          "explanation": "網頁：Maple Room 容納 40 人；Email：現在預計 55 人 → 坐不下。fully booked 的是 Willow Room，不是 Maple。（XREF）"
+        },
+        {
+          "id": 5,
+          "prompt": "What does Mr. Ferreira offer Ms. Nair?",
+          "options": {
+            "A": "A free lunch for all participants",
+            "B": "A different date in the Willow Room",
+            "C": "Free video conferencing equipment",
+            "D": "A larger room at a reduced rate"
+          },
+          "answer": "D",
+          "explanation": "we can offer it to you at the Willow Room's full-day rate → Grand Hall（200 人）只收 Willow 的價格。他沒有提供改日期或免費午餐。（DETAIL）"
+        },
+        {
+          "id": 6,
+          "prompt": "What will Lindell Pharmaceuticals most likely NOT be charged for?",
+          "options": {
+            "A": "Video conferencing equipment",
+            "B": "Lunch",
+            "C": "Room rental",
+            "D": "A full-day booking"
+          },
+          "answer": "A",
+          "explanation": "原本要視訊連線新加坡辦公室，但新加坡團隊改為親自出席 → 不需要 $75 的視訊設備；投影機與麥克風本來就含在租金內。（INFER）"
+        },
+        {
+          "id": 7,
+          "prompt": "What will be the total cost of the room and lunch for Ms. Nair's event?",
+          "options": {
+            "A": "$2,290",
+            "B": "$2,365",
+            "C": "$2,410",
+            "D": "$3,550"
+          },
+          "answer": "A",
+          "explanation": "Grand Hall 以 Willow 全天價 $1,200 計，30 天前預訂打九折 → $1,080；午餐 55 × $22 = $1,210；合計 $2,290。$2,365 多算了視訊 $75，$2,410 忘了折扣，$3,550 是用 Grand Hall 原價 $2,600 × 0.9 + $1,210。（CALC）"
+        },
+        {
+          "id": 8,
+          "prompt": "If Ms. Nair cancels the reservation on October 20, what will she most likely receive?",
+          "options": {
+            "A": "No refund",
+            "B": "A credit for a future booking",
+            "C": "A full refund minus a processing fee",
+            "D": "A full refund with no fee"
+          },
+          "answer": "C",
+          "explanation": "10 月 20 日距離 11 月 12 日 23 天，超過 14 天 → full refund minus a $50 processing fee。（XREF / CALC）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The hotel near the convention center was _____ booked, so the sales team had to stay across the river.",
+          "options": {
+            "A": "full",
+            "B": "fuller",
+            "C": "fully",
+            "D": "fullness"
+          },
+          "answer": "C",
+          "explanation": "修飾過去分詞 booked → 副詞 fully。fully booked＝全部訂滿。（WF）"
+        },
+        {
+          "id": 2,
+          "prompt": "Ms. Ortega asked us to hold _____ on ordering new laptops until the budget is approved.",
+          "options": {
+            "A": "off",
+            "B": "up",
+            "C": "out",
+            "D": "back"
+          },
+          "answer": "A",
+          "explanation": "hold off on + V-ing＝暫緩做某事。hold up 是「耽擱」、hold back 是「抑制」，都不接 on。（VOC）"
+        },
+        {
+          "id": 3,
+          "prompt": "There was a _____ with the hotel reservations, and two guests were assigned the same room.",
+          "options": {
+            "A": "make-up",
+            "B": "check-up",
+            "C": "pickup",
+            "D": "mix-up"
+          },
+          "answer": "D",
+          "explanation": "兩位客人被分到同一間房 → 搞錯、混淆＝mix-up。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "The agreement with the overseas distributor fell _____ when the two sides could not agree on a price.",
+          "options": {
+            "A": "over",
+            "B": "through",
+            "C": "behind",
+            "D": "down"
+          },
+          "answer": "B",
+          "explanation": "fall through＝（計畫、交易）告吹。fall behind 是「落後」，fall over 是「跌倒」。（VOC）"
+        },
+        {
+          "id": 5,
+          "prompt": "Not until the caller repeated the figure _____ that the order was for fifty units, not fifteen.",
+          "options": {
+            "A": "I realized",
+            "B": "did I realize",
+            "C": "I did realize",
+            "D": "realized I"
+          },
+          "answer": "B",
+          "explanation": "Not until… 放句首 → 主要子句倒裝：助動詞 did + 主詞 + 原形 realize。（INV）"
+        },
+        {
+          "id": 6,
+          "prompt": "Mr. Kwan will stand in _____ Ms. Ito at Thursday's board meeting while she is on leave.",
+          "options": {
+            "A": "by",
+            "B": "with",
+            "C": "at",
+            "D": "for"
+          },
+          "answer": "D",
+          "explanation": "stand in for + 人＝代替某人出席。stand by 是「待命；支持」。（VOC）"
+        },
+        {
+          "id": 7,
+          "prompt": "The airport shuttle was supposed to leave at 3:00, but it _____ until 3:45 because of heavy traffic.",
+          "options": {
+            "A": "was delayed",
+            "B": "delayed",
+            "C": "has delayed",
+            "D": "delays"
+          },
+          "answer": "A",
+          "explanation": "was supposed to 表示原計畫（過去），接駁車「被」延誤 → 過去被動 was delayed。（PASS / TENSE）"
+        },
+        {
+          "id": 8,
+          "prompt": "_____ the training room is still fully booked next week, we will hold the session online.",
+          "options": {
+            "A": "Should",
+            "B": "Unless",
+            "C": "If",
+            "D": "Despite"
+          },
+          "answer": "C",
+          "explanation": "空格後是完整子句 the training room is… → 連接詞 If。Should 倒裝要用原形 Should the room be；Unless 語意相反；Despite 是介系詞。（CONJ）"
+        },
+        {
+          "id": 9,
+          "prompt": "For the time _____, all customer inquiries should be forwarded to the main help desk.",
+          "options": {
+            "A": "been",
+            "B": "be",
+            "C": "being",
+            "D": "to be"
+          },
+          "answer": "C",
+          "explanation": "for the time being＝暫時、目前，固定片語。（VOC）"
+        },
+        {
+          "id": 10,
+          "prompt": "Because the launch date is still up in the _____, we cannot print the brochures yet.",
+          "options": {
+            "A": "air",
+            "B": "sky",
+            "C": "wind",
+            "D": "cloud"
+          },
+          "answer": "A",
+          "explanation": "up in the air＝懸而未決。（VOC）"
+        },
+        {
+          "id": 11,
+          "prompt": "A second distribution center has been _____ the works for over a year and will open in March.",
+          "options": {
+            "A": "on",
+            "B": "at",
+            "C": "under",
+            "D": "in"
+          },
+          "answer": "D",
+          "explanation": "in the works＝籌備中。（VOC）"
+        },
+        {
+          "id": 12,
+          "prompt": "Ms. Lin, _____ department has been short-staffed since June, has asked for two temporary assistants.",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "which",
+            "D": "that"
+          },
+          "answer": "B",
+          "explanation": "空格後直接接名詞 department（她的部門）→ 所有格關係代名詞 whose。（REL）"
+        },
+        {
+          "id": 13,
+          "prompt": "Guests are asked to reconfirm their reservations no later than 48 hours _____ arrival.",
+          "options": {
+            "A": "ahead",
+            "B": "prior to",
+            "C": "before of",
+            "D": "in advance"
+          },
+          "answer": "B",
+          "explanation": "prior to + 名詞＝在…之前。ahead 要用 ahead of；in advance 要接 of；before of 不存在。（CONJ）"
+        },
+        {
+          "id": 14,
+          "prompt": "Neither the caterer nor the event planners _____ aware that the date of the banquet had been changed.",
+          "options": {
+            "A": "was",
+            "B": "is",
+            "C": "has been",
+            "D": "were"
+          },
+          "answer": "D",
+          "explanation": "neither A nor B 動詞跟最近的 B（planners，複數）；時間是過去 → were。（AGR）"
+        },
+        {
+          "id": 15,
+          "prompt": "The sales director asked that every customer complaint _____ to her within one business day.",
+          "options": {
+            "A": "be reported",
+            "B": "reports",
+            "C": "is reported",
+            "D": "reporting"
+          },
+          "answer": "A",
+          "explanation": "ask that + 主詞 + 原形；抱怨「被」回報 → be reported。（SUBJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "has moved",
+            "B": "is moving",
+            "C": "has been moved",
+            "D": "will have moved"
+          },
+          "answer": "C",
+          "explanation": "工作「被」改期（at the contractor's request）→ 被動；已經決定的改變 → 現在完成被動 has been moved。（PASS / CHG）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "The east elevators were installed three years ago.",
+            "B": "Parking fees will increase next month.",
+            "C": "We therefore recommend that tenants allow extra time to reach their offices that morning.",
+            "D": "Please return the tenant survey by Friday."
+          },
+          "answer": "C",
+          "explanation": "前一句說施工時只剩西側電梯可用 → 接「建議住戶當天早上預留更多時間」最合邏輯，therefore 承接因果。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "even though",
+            "B": "as if",
+            "C": "so that",
+            "D": "in case of"
+          },
+          "answer": "C",
+          "explanation": "事先聯絡管理室 → 「以便」我們安排貨梯：so that + 子句表目的。in case of 後面要接名詞。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "inconvenience",
+            "B": "inconvenient",
+            "C": "inconveniently",
+            "D": "inconvenienced"
+          },
+          "answer": "A",
+          "explanation": "any + ___ + (that) this may cause → 名詞 inconvenience。（WF）"
+        }
+      ]
+    },
+    {
+      "id": "day-86-quiz",
+      "title": "Day 86 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"When is the shipment supposed to arrive?\"",
+          "options": {
+            "A": "About twenty boxes.",
+            "B": "Yes, it's supposed to.",
+            "C": "In the shipping department.",
+            "D": "It's been held up at customs."
+          },
+          "answer": "D",
+          "explanation": "When 問時間，最佳回答是間接回應：貨物卡在海關（所以還不確定）。Yes/No 不能回答 Wh- 問句；shipping 是重複字陷阱。（INDIR）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Should I reserve the Maple Room or the Willow Room?\"",
+          "options": {
+            "A": "Yes, please reserve it.",
+            "B": "Whichever one is larger.",
+            "C": "I reserved a flight.",
+            "D": "It's been fully paid."
+          },
+          "answer": "B",
+          "explanation": "A or B 選擇問句不能用 Yes 回答；Whichever one is larger 讓對方依條件選擇。reserved a flight 是重複字陷阱。（INDIR）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Didn't Ms. Park already approve the budget?\"",
+          "options": {
+            "A": "I'd prefer the park across the street.",
+            "B": "She's still going over the numbers.",
+            "C": "A budget hotel downtown.",
+            "D": "The approval form is on my desk."
+          },
+          "answer": "B",
+          "explanation": "否定疑問句其實在確認：她還在看數字 → 還沒核准。park / budget / approval 都是相似字或重複字陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Why don't we hold off on the announcement until Friday?\"",
+          "options": {
+            "A": "Because it was announced on Friday.",
+            "B": "Please hold the door for me.",
+            "C": "No, I didn't hear it.",
+            "D": "Good idea. That gives us time to firm up the details."
+          },
+          "answer": "D",
+          "explanation": "Why don't we… 是「提議」，不是問原因 → 用贊成或反對回應。Because 開頭是 Why 問句的經典陷阱。（INDIR）"
+        },
+        {
+          "id": 5,
+          "prompt": "Choose the best response: \"The printer on the third floor is out of toner again.\"",
+          "options": {
+            "A": "I'll put in an order right away.",
+            "B": "Print twenty copies, please.",
+            "C": "It's on the third floor.",
+            "D": "Yes, it's a new printer."
+          },
+          "answer": "A",
+          "explanation": "直述句在說問題 → 回應解決方法（馬上訂碳粉）。third floor、printer 都是重複字陷阱。（INDIR）"
+        },
+        {
+          "id": 6,
+          "prompt": "Choose the best response: \"Could you stand in for me at the client lunch tomorrow?\"",
+          "options": {
+            "A": "The food stand opens at noon.",
+            "B": "Yes, I stood there yesterday.",
+            "C": "I'm afraid I'm tied up all day.",
+            "D": "The client is standing outside."
+          },
+          "answer": "C",
+          "explanation": "I'm afraid… 委婉拒絕，因為整天都很忙。stand / stood / standing 是同字根陷阱。（INTENT / SND）"
+        },
+        {
+          "id": 7,
+          "prompt": "The training session, _____ was originally scheduled for Tuesday, has been moved to Thursday.",
+          "options": {
+            "A": "that",
+            "B": "who",
+            "C": "which",
+            "D": "what"
+          },
+          "answer": "C",
+          "explanation": "逗號後的非限定關係子句、先行詞是事物 → which；逗號後不能用 that。（REL）"
+        },
+        {
+          "id": 8,
+          "prompt": "By the time the replacement parts arrive, the technicians _____ the old machine.",
+          "options": {
+            "A": "will have removed",
+            "B": "removed",
+            "C": "will remove",
+            "D": "have removed"
+          },
+          "answer": "A",
+          "explanation": "By the time + 現在式（arrive）→ 主要子句用未來完成式 will have removed。（TENSE）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Diaz called the hotel _____ reconfirm the number of rooms in the block.",
+          "options": {
+            "A": "for",
+            "B": "so that",
+            "C": "because",
+            "D": "to"
+          },
+          "answer": "D",
+          "explanation": "打電話「是為了」再確認 → 不定詞 to + 原形表目的。so that、because 後面要接子句。（GER）"
+        },
+        {
+          "id": 10,
+          "prompt": "We were told that the train would leave at 6:15; _____, it did not depart until 6:50.",
+          "options": {
+            "A": "although",
+            "B": "however",
+            "C": "despite",
+            "D": "because"
+          },
+          "answer": "B",
+          "explanation": "分號後接連接副詞 however，再加逗號；前後語意相反（說好 6:15，實際 6:50）。although 是連接詞，不能放在分號＋逗號之間。（CONJ / CHG）"
+        },
+        {
+          "id": 11,
+          "prompt": "The new phone system can handle twice as _____ calls as the old one.",
+          "options": {
+            "A": "much",
+            "B": "many",
+            "C": "more",
+            "D": "most"
+          },
+          "answer": "B",
+          "explanation": "twice as + many + 可數複數名詞 calls + as → 倍數比較。much 接不可數名詞。（NUM）"
+        },
+        {
+          "id": 12,
+          "prompt": "Because the CEO's visit is still up in the air, the conference agenda remains _____.",
+          "options": {
+            "A": "punctual",
+            "B": "redundant",
+            "C": "exhaustive",
+            "D": "tentative"
+          },
+          "answer": "D",
+          "explanation": "執行長是否來訪仍未定 → 議程「暫定的」tentative。（VOC）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "考前總複習 II：聽力題先讀題、抓關鍵字，再注意五大陷阱——相似音與重複字（fifteen / fifty、選項重複錄音字多半是錯的）；計畫改變以最後版本為準（actually、on second thought、instead of X 之後才是正解，was supposed to 是舊計畫）；數字比較與否定要聽完整句（twice as many…as、Not until…did）；Part 2 間接回應（Wh- 問句不用 Yes/No、Why don't we 是提議）；意圖題看前後句（That's a long shot＝不太可行、I'm snowed under＝沒空）。Reading 計算先用人數篩選房間：55 人 → Grand Hall 以 Willow 全天價 $1,200 × 0.9 = $1,080，加午餐 55 × $22 = $1,210，共 $2,290；視訊設備已不需要。",
+  "nextDay": "考前總複習 III：閱讀推論"
+}
