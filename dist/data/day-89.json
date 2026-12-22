@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 89,
+  "title": "最終全真模考與診斷",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 89 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 89 學習概覽",
+      "markdown": "- 最終全真模考與診斷：今天的 50 題全部當成正式考試來做——一次做完、不查字典、不暫停聽力，做完再訂正\n- 用「五類診斷」（詞性／動詞／連接／修飾／搭配與閱讀細節）找出考前最後要補的兩個弱點\n- Listening：Part 3 劇院音響故障（意圖題）、Part 4 第三季業績檢討（圖表題＋刪去法）、Part 3 三人討論屋頂餐廳開幕\n- Reading：博物館團體參觀網頁＋預約 Email＋館方回覆，練「團體價＋30 人以上一人免費＋導覽人數上限＋活動替代」的交叉比對與計算\n- 30 個衝刺 900 分的高階字：gauge、culminate in、in retrospect、keep abreast of、impeccable、on par with、at a premium、shed light on、fall short of、intermittent\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| gauge | 評估；測量 | gauge customer interest before the launch |\n| stamina | 耐力；持久力 | build up stamina for a two-hour test |\n| recur | 再次發生 | take steps to ensure the error does not recur |\n| wane | 減弱；衰退 | Interest in the product began to wane. |\n| culminate in | 以…告終；最終達到 | culminate in an awards ceremony |\n| exemplary | 模範的；優異的 | receive an award for exemplary service |\n| in retrospect | 回顧起來；事後看來 | In retrospect, we should have ordered earlier. |\n| keep abreast of | 隨時掌握（最新情況） | keep abreast of changes in tax law |\n| rigorous | 嚴格的；嚴謹的 | undergo rigorous safety testing |\n| impeccable | 無可挑剔的 | an impeccable attendance record |\n| diligently | 勤奮地；認真地 | work diligently to finish ahead of schedule |\n| concise | 簡潔的 | a concise summary of the report |\n| versatile | 多用途的；多才多藝的 | a versatile tool for small businesses |\n| on par with | 與…同水準 | on par with more expensive models |\n| cater to | 迎合；服務（特定客群） | cater to business travelers |\n| at a premium | 稀少而昂貴的；供不應求 | Parking is at a premium downtown. |\n| ramp up | 增加；擴大（產量、規模） | ramp up production before the holidays |\n| take stock of | 盤點；檢視（現況） | take stock of the quarter's results |\n| shed light on | 闡明；使…更清楚 | shed light on the cause of the delay |\n| simulate | 模擬 | simulate actual test conditions |\n| diagnose | 診斷；找出（問題） | diagnose a problem with the sound system |\n| fall short of | 未達到（目標、標準） | fall short of the sales target |\n| acclaimed | 備受讚譽的 | a critically acclaimed exhibit |\n| commemorate | 紀念；慶祝 | commemorate the company's anniversary |\n| inaugural | 首屆的；開幕的 | attend the inaugural dinner |\n| unprecedented | 前所未有的 | unprecedented demand for online classes |\n| intermittent | 斷斷續續的；間歇的 | intermittent problems with the Internet connection |\n| curtail | 縮減；限制 | curtail unnecessary travel spending |\n| alleviate | 減輕；緩和 | alleviate traffic congestion near the station |\n| embark on | 著手；開始（計畫、旅程） | embark on a two-year expansion project |"
+    },
+    {
+      "title": "② 今日文法｜模考五類診斷法",
+      "markdown": "主題：**最終模考診斷：詞性、動詞、連接、修飾、搭配——先判斷題型，再決定答案**\n\n### 規則 1｜詞性題：看空格前後，不必讀完整句（WF）\n\n選項是同一個字根的不同詞性時，只看空格位置：冠詞／所有格＋空格＋名詞 → 形容詞；動詞後面修飾動作 → 副詞；介系詞後面 → 名詞或 V-ing。這類題目 5–10 秒要解決。\n\n> a **concise** summary（形容詞修飾名詞）/ Sales have increased **steadily**.（副詞修飾動詞）/ We admire her **diligence**.（所有格後接名詞）\n\n### 規則 2｜動詞題：依序檢查「單複數 → 主被動 → 時態」（AGR／PASS／TENSE）\n\neach of＋複數名詞的主詞是 each，用單數動詞。空格後面沒有受詞、主詞又是被處理的東西，多半是被動。since＋過去時間點，主句用現在完成式；過去假設用 Had S p.p., S would have p.p.。\n\n> **Each** of the candidates **is** required to attend. / The extinguishers **are inspected** once a year. / **Had** we **known** about the closure, we **would have taken** another route.\n\n### 規則 3｜連接題：先看後面是「名詞」還是「句子」（CONJ）\n\n後面是名詞片語 → 介系詞（despite、due to、during、prior to）；後面是主詞＋動詞 → 連接詞（although、because、while、before、unless）；兩句之間有句號或分號 → 連接副詞（therefore、however、otherwise）。\n\n> **Despite** heavy traffic, the truck arrived on time. / Payment cannot be approved **unless** a receipt is attached. / Space is limited. **Therefore**, please reserve early.\n\n### 規則 4｜修飾題：關係代名詞與分詞（REL／PART）\n\n空格後直接接名詞、且有「…的」的意思 → whose；非限定用法（前面有逗號）不能用 that。句首分詞要問主詞是「做動作」還是「被…」：主詞被設計 → Designed。\n\n> The hotel, **whose** rooms overlook the harbor, caters to business travelers. / **Designed** by a local architect, the library has won several awards.\n\n### 規則 5｜搭配題與錯題診斷：分清楚「不會」「看錯」「來不及」（COLL／DIAG）\n\nfall **short** of、shed **light** on、at a **premium**、on **par** with、keep **abreast** of 都是整組背。訂正時，每一題錯題先標原因：不會（K）→ 回去背；看錯（C）→ 寫下漏看的字；來不及（T）→ 練跳題。考前一天只補 K 和 C，不再追新內容。\n\n> We **fell short of** our target.（K：不認得片語）/ The boat runs **until October**.（C：漏看月份）/ Part 7 最後 5 題空白（T：前面花太久）"
+    },
+    {
+      "title": "03 Listening｜Sound Problems at a Theater",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Daniel. Several people at last night's performance complained that the sound kept cutting out. Have you been able to diagnose the problem? Man: Not completely. It's intermittent, so it's hard to catch. I replaced the cables next to the stage, but I suspect the amplifier is overheating. Woman: Well, the mayor is attending tomorrow's show. Man: I know. There's a rental shop on Fifth Street that carries the same model. I could pick one up this afternoon and use it until ours is repaired. Woman: Please do. Just send me a price quote first. Anything over two hundred dollars needs my signature. Man: No problem. I'll call the shop now, and you'll have it within the hour."
+    },
+    {
+      "title": "04 Listening｜A Third-Quarter Sales Review",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Third-Quarter Sales by Store\n\n| Store | Target | Actual sales |\n|---|---|---|\n| Harbor | $120,000 | $131,000 |\n| Midtown | $150,000 | $138,000 |\n| Airport | $90,000 | $97,000 |\n| Lakeside | $110,000 | $94,000 |\n\n聽力稿：\n\n> Good morning, store managers. Let's take stock of the third quarter. As you can see on the chart, two of our four stores fell short of their sales targets. The one with the larger gap was closed for almost two weeks because of a water leak, so I'm not concerned about that one. The other store, however, was open every day. The main reason is lunch. A food court opened across the street in August, and office workers now have more choices. So starting next month, that store will test a new service. Customers will order a lunch box by phone and pick it up in under two minutes. If it goes well, we'll ramp up and offer it at all four stores in January. In the meantime, I have a request for everyone. Please have your staff record how long customers wait in line between noon and one o'clock. Use the form I e-mailed last night, and return it to me by Friday. Finally, congratulations to the Harbor store. Its customer service scores were exemplary. Its manager, Ms. Duarte, will share some of her team's methods with us right after the break."
+    },
+    {
+      "title": "05 Listening｜Opening a Rooftop Restaurant",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman 1: Colin, Mei, where do we stand with the rooftop restaurant? The inaugural dinner is on the twentieth. Man: The kitchen passed its inspection yesterday, and the menus are printed. The chairs are the only problem. The manufacturer says they won't ship until the twenty-second. Woman 2: What if we borrowed some from the hotel ballroom? Nothing is booked there that week. Man: Have you seen those chairs? They're bright orange. Woman 1: Good point. They'd look out of place up there. Woman 2: Then let me call the company that supplied the furniture for our spring gala. They rent by the day, and they have a wide selection. Woman 1: That sounds better. Try to keep it under fifteen hundred dollars. Colin, is the guest list final? Man: Almost. Two food critics haven't replied to their invitations. I'll e-mail them again right after this meeting. Woman 1: Thanks. A good review from either of them would bring in a lot of diners."
+    },
+    {
+      "title": "⑥ Reading｜Web Page and Two E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：博物館團體參觀網頁＋公司預約 Email＋館方回覆。網頁給「規則」（15 人以上團體價、30 人以上一位成人免費、每位導覽員最多帶 20 人、14 天前預約、7 天前付清），第一封 Email 給「需求」（28 位成人＋8 位學生、導覽、遊港船、特展），第二封 Email 給「狀況改變」（遊港船維修 → 模擬駕駛艙半價；特展 9 月 20 日結束）。計算題請依「門票 → 導覽 → 活動」的順序列式。\n\n### Web Page\n\n> Calder Maritime Museum — Group Visits\n\n| Ticket | Regular price | Group price (15 or more people) |\n|---|---|---|\n| Adult | $18 | $15 |\n| Senior (65 and over) | $14 | $11 |\n| Student (with ID) | $12 | $9 |\n\n> Groups of 30 or more receive one adult admission free of charge.\n>\n> Guided tours last 75 minutes and cost $80 per guide. To make sure that everyone can hear, each guide leads no more than 20 visitors.\n>\n> The harbor boat ride operates from April through October. It costs $10 per person, is not included in admission, and is not eligible for group prices.\n>\n> Group reservations must be made at least 14 days in advance. Full payment is due 7 days before the visit.\n\n用途：參考文件\n\n### E-mail\n\n> From: Lucia Ferrante, Human Resources, Dunmore Shipping\n> To: Group Reservations, Calder Maritime Museum\n> Date: September 3\n> Subject: Visit on September 24\n>\n> Hello,\n>\n> This year marks the fiftieth anniversary of Dunmore Shipping, and to celebrate, we would like to bring our head-office staff to your museum on September 24. There will be 36 of us: 28 adult employees and 8 student interns, all of whom have student ID cards.\n>\n> We would like a guided tour at 10:00 A.M. and, after lunch, the harbor boat ride for the entire group. Many of my colleagues are also eager to see \"Ports of the North,\" the acclaimed exhibit I read about in the newspaper last month.\n>\n> Finally, is there a place on-site where we could all eat together? We plan to bring our own food.\n>\n> Best regards,\n> Lucia Ferrante\n\n用途：參考文件\n\n### E-mail\n\n> From: Owen Pritchard, Group Reservations, Calder Maritime Museum\n> To: Lucia Ferrante\n> Date: September 4\n> Subject: RE: Visit on September 24\n>\n> Dear Ms. Ferrante,\n>\n> Congratulations on your company's anniversary! I have reserved two guides for your group at 10:00 A.M. You are also welcome to use our Compass Room for lunch at no cost.\n>\n> Unfortunately, our boat is being repaired and will not run again until October. In its place, I can offer your group our new ship simulator, which lets visitors experience steering a cargo ship through a storm. For your group, the price would be half that of the boat ride.\n>\n> I must also mention that \"Ports of the North\" closes on September 20. However, Dr. Miriam Hale, the curator who put the exhibit together, has offered to give your group a short talk about it after lunch, free of charge.\n>\n> If these arrangements suit you, please let me know, and I will send you an invoice.\n>\n> Sincerely,\n> Owen Pritchard\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> LARKSPUR (May 9) — The Larkspur Theater will reopen on June 1 after an eighteen-month renovation. The historic building, [1] _____ was constructed in 1924, now has wider seats, brighter lighting, and a modern sound system. [2] _____ \"We want visitors to feel the history of this place the moment they look up,\" said the theater's director, Paolo Reyes.\n>\n> To [3] _____ the reopening, the theater will offer free guided tours during the first week of June. Space on the tours is limited. [4] _____, visitors are encouraged to reserve a place in advance on the theater's Web site."
+    },
+    {
+      "title": "⑨ Day 89 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 86、Day 87、Day 88**，並用今天 50 題的結果做最後一次診斷。\n\n### 診斷步驟\n- 第一步：算三個分數——聽力 11 題＋小考第 1–4 題（共 15 題）、Part 5／6＋小考第 7–12 題（共 25 題）、閱讀 8 題＋小考第 5–6 題（共 10 題）\n- 第二步：每題錯題標原因 K（不會）、C（看錯）、T（來不及），再標下方的錯題標籤\n- 第三步：看答對率。50 題答對 45 題以上，表示已接近 900 分所需的準確度；40–44 題，優先補錯最多的兩個標籤；39 題以下，只重做錯題，不再做新題。這是練習用的參考，不是官方分數換算\n- 第四步：寫出「考前最後兩個弱點」，明天只複習這兩項\n\n### 複習重點\n- 意圖題（Day 86 延續）：the mayor is attending tomorrow's show＝問題必須盡快解決；They're bright orange＝不適合，婉拒建議\n- 圖表刪去法：未達標的有 Midtown（差 $12,000）與 Lakeside（差 $16,000）；差距較大的因漏水停業 → 剩 Midtown（Listening 2 第 2 題）\n- 推論（Day 87 延續）：特展 9 月 20 日結束、參觀日 9 月 24 日 → 看不到特展（Reading 第 8 題）；will remain open until 8 P.M. … beginning October 1 → 目前較早關門（小考第 5 題）\n- 搭配（Day 88 延續）：shed light on、fall short of、at a premium、culminate in（Part 5 第 5、9、13、14 題）；in retrospect、on par with、keep abreast of（小考第 7、9、12 題）\n- Reading 計算：成人 28 − 1（免費）= 27 × $15 = $405；學生 8 × $9 = $72；導覽 2 × $80 = $160；模擬駕駛艙 36 × $5 = $180；合計 $817\n- 日期計算：9 月 24 日參觀，7 天前付清 → 9 月 17 日；9 月 3 日預約，距離參觀 21 天 → 符合 14 天規定\n\n### 錯題標籤\n- `WF`：Word Form（詞性）\n- `AGR`：Subject-Verb Agreement\n- `TENSE`：Tense\n- `PASS`：Passive Voice\n- `SUBJ`：Subjunctive / Conditional\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb\n- `REL`：Relative Pronoun\n- `PART`：Participle Modifier\n- `GER`：Gerund / Infinitive\n- `COLL`：Collocation（固定搭配）\n- `VOC`：Vocabulary-in-context\n- `INTENT`：Speaker's / Writer's Intent\n- `INDIR`：Indirect Response（間接回應）\n- `SND`：Sound-alike / Repeated Word（相似音與重複字）\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `XREF`：Cross-reference\n- `INFER`：Inference\n- `CALC`：Calculation\n- `INS`：Sentence Insert\n- `DIAG`：錯因診斷（K 不會／C 看錯／T 來不及）"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 gauge、culminate in、in retrospect、keep abreast of、on par with、at a premium、shed light on、fall short of、intermittent、curtail 各造一個商業情境的句子。\n- 完成診斷表：列出今天所有錯題的題號、錯題標籤與錯因（K／C／T），圈出次數最多的兩個標籤，寫成「看到…先檢查…」的提醒卡。\n- 若手邊有完整模擬試題，找一段不受打擾的 2 小時做一次：聽力約 45 分鐘、閱讀 75 分鐘，中間不休息；閱讀建議 Part 5 約 10 分鐘、Part 6 約 8–10 分鐘、Part 7 約 55 分鐘。\n- Reading 計算：寫出 27 × $15 + 8 × $9 + 2 × $80 + 36 × $5 = $817；再算出若遊港船正常行駛、全團改搭船，總金額會是多少（提示：只有活動費改變，每人 $10）。\n- 聽力跟讀：重聽 Listening 1–3 各一次，跟讀意圖題那一句與它的前後句，說出說話者真正的意思。\n- Day 89 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 90 考前策略、時間分配與考場心態：準備好准考資訊、身分證件與考場交通路線。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "gauge",
+      "meaning": "評估；測量",
+      "phrase": "gauge customer interest before the launch"
+    },
+    {
+      "id": 2,
+      "word": "stamina",
+      "meaning": "耐力；持久力",
+      "phrase": "build up stamina for a two-hour test"
+    },
+    {
+      "id": 3,
+      "word": "recur",
+      "meaning": "再次發生",
+      "phrase": "take steps to ensure the error does not recur"
+    },
+    {
+      "id": 4,
+      "word": "wane",
+      "meaning": "減弱；衰退",
+      "phrase": "Interest in the product began to wane."
+    },
+    {
+      "id": 5,
+      "word": "culminate in",
+      "meaning": "以…告終；最終達到",
+      "phrase": "culminate in an awards ceremony"
+    },
+    {
+      "id": 6,
+      "word": "exemplary",
+      "meaning": "模範的；優異的",
+      "phrase": "receive an award for exemplary service"
+    },
+    {
+      "id": 7,
+      "word": "in retrospect",
+      "meaning": "回顧起來；事後看來",
+      "phrase": "In retrospect, we should have ordered earlier."
+    },
+    {
+      "id": 8,
+      "word": "keep abreast of",
+      "meaning": "隨時掌握（最新情況）",
+      "phrase": "keep abreast of changes in tax law"
+    },
+    {
+      "id": 9,
+      "word": "rigorous",
+      "meaning": "嚴格的；嚴謹的",
+      "phrase": "undergo rigorous safety testing"
+    },
+    {
+      "id": 10,
+      "word": "impeccable",
+      "meaning": "無可挑剔的",
+      "phrase": "an impeccable attendance record"
+    },
+    {
+      "id": 11,
+      "word": "diligently",
+      "meaning": "勤奮地；認真地",
+      "phrase": "work diligently to finish ahead of schedule"
+    },
+    {
+      "id": 12,
+      "word": "concise",
+      "meaning": "簡潔的",
+      "phrase": "a concise summary of the report"
+    },
+    {
+      "id": 13,
+      "word": "versatile",
+      "meaning": "多用途的；多才多藝的",
+      "phrase": "a versatile tool for small businesses"
+    },
+    {
+      "id": 14,
+      "word": "on par with",
+      "meaning": "與…同水準",
+      "phrase": "on par with more expensive models"
+    },
+    {
+      "id": 15,
+      "word": "cater to",
+      "meaning": "迎合；服務（特定客群）",
+      "phrase": "cater to business travelers"
+    },
+    {
+      "id": 16,
+      "word": "at a premium",
+      "meaning": "稀少而昂貴的；供不應求",
+      "phrase": "Parking is at a premium downtown."
+    },
+    {
+      "id": 17,
+      "word": "ramp up",
+      "meaning": "增加；擴大（產量、規模）",
+      "phrase": "ramp up production before the holidays"
+    },
+    {
+      "id": 18,
+      "word": "take stock of",
+      "meaning": "盤點；檢視（現況）",
+      "phrase": "take stock of the quarter's results"
+    },
+    {
+      "id": 19,
+      "word": "shed light on",
+      "meaning": "闡明；使…更清楚",
+      "phrase": "shed light on the cause of the delay"
+    },
+    {
+      "id": 20,
+      "word": "simulate",
+      "meaning": "模擬",
+      "phrase": "simulate actual test conditions"
+    },
+    {
+      "id": 21,
+      "word": "diagnose",
+      "meaning": "診斷；找出（問題）",
+      "phrase": "diagnose a problem with the sound system"
+    },
+    {
+      "id": 22,
+      "word": "fall short of",
+      "meaning": "未達到（目標、標準）",
+      "phrase": "fall short of the sales target"
+    },
+    {
+      "id": 23,
+      "word": "acclaimed",
+      "meaning": "備受讚譽的",
+      "phrase": "a critically acclaimed exhibit"
+    },
+    {
+      "id": 24,
+      "word": "commemorate",
+      "meaning": "紀念；慶祝",
+      "phrase": "commemorate the company's anniversary"
+    },
+    {
+      "id": 25,
+      "word": "inaugural",
+      "meaning": "首屆的；開幕的",
+      "phrase": "attend the inaugural dinner"
+    },
+    {
+      "id": 26,
+      "word": "unprecedented",
+      "meaning": "前所未有的",
+      "phrase": "unprecedented demand for online classes"
+    },
+    {
+      "id": 27,
+      "word": "intermittent",
+      "meaning": "斷斷續續的；間歇的",
+      "phrase": "intermittent problems with the Internet connection"
+    },
+    {
+      "id": 28,
+      "word": "curtail",
+      "meaning": "縮減；限制",
+      "phrase": "curtail unnecessary travel spending"
+    },
+    {
+      "id": 29,
+      "word": "alleviate",
+      "meaning": "減輕；緩和",
+      "phrase": "alleviate traffic congestion near the station"
+    },
+    {
+      "id": 30,
+      "word": "embark on",
+      "meaning": "著手；開始（計畫、旅程）",
+      "phrase": "embark on a two-year expansion project"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Sound Problems at a Theater",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where do the speakers most likely work?",
+          "options": {
+            "A": "At a rental shop",
+            "B": "At a theater",
+            "C": "At a recording studio",
+            "D": "At a city government office"
+          },
+          "answer": "B",
+          "explanation": "last night's performance、the stage、tomorrow's show → 劇院。rental shop 是男士要去租器材的地方；mayor 只是觀眾，不能推論是市政府。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman imply when she says, \"the mayor is attending tomorrow's show\"?",
+          "options": {
+            "A": "Additional seats will be needed.",
+            "B": "The show will start later than usual.",
+            "C": "A security check should be arranged.",
+            "D": "The problem must be solved quickly."
+          },
+          "answer": "D",
+          "explanation": "男士還沒完全找出故障原因，她提到市長明天要來 → 暗示音響不能再出問題，必須盡快解決。座位、時間、安檢都沒提到。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the man most likely do next?",
+          "options": {
+            "A": "Request a price quote",
+            "B": "Replace some cables",
+            "C": "Sign a rental agreement",
+            "D": "Repair an amplifier"
+          },
+          "answer": "A",
+          "explanation": "女士要他先傳報價，他說 I'll call the shop now, and you'll have it within the hour → 打電話詢價。電線已經換過了，超過 $200 要簽名的是女士。（DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Third-Quarter Sales Review",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the talk mainly about?",
+          "options": {
+            "A": "Plans to close a store",
+            "B": "A change in store hours",
+            "C": "Recent sales results",
+            "D": "A new employee training program"
+          },
+          "answer": "C",
+          "explanation": "Let's take stock of the third quarter＋銷售目標圖表 → 檢討最近一季業績。有店因漏水暫停營業，但不是計畫關店。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Which store will test a new service?",
+          "options": {
+            "A": "Harbor",
+            "B": "Midtown",
+            "C": "Airport",
+            "D": "Lakeside"
+          },
+          "answer": "B",
+          "explanation": "未達標的是 Midtown（差 $12,000）和 Lakeside（差 $16,000）。差距較大的 Lakeside 因漏水停業，講者不擔心；另一家 Midtown 才會測試新服務。（GRAPH）"
+        },
+        {
+          "id": 3,
+          "prompt": "What are the listeners asked to do by Friday?",
+          "options": {
+            "A": "Download a mobile application",
+            "B": "Choose items for a lunch menu",
+            "C": "Interview candidates for a position",
+            "D": "Submit information about waiting times"
+          },
+          "answer": "D",
+          "explanation": "record how long customers wait in line … return it to me by Friday → 週五前交回等候時間的紀錄。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will happen after the break?",
+          "options": {
+            "A": "A manager will describe her team's practices.",
+            "B": "The listeners will tour a store.",
+            "C": "An award will be presented.",
+            "D": "A new product will be sampled."
+          },
+          "answer": "A",
+          "explanation": "Ms. Duarte will share some of her team's methods with us right after the break → 店長分享團隊做法。講者有恭喜 Harbor，但沒有說要頒獎。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Opening a Rooftop Restaurant",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers preparing for?",
+          "options": {
+            "A": "A safety inspection",
+            "B": "A spring gala",
+            "C": "The opening of a restaurant",
+            "D": "The renovation of a ballroom"
+          },
+          "answer": "C",
+          "explanation": "rooftop restaurant … The inaugural dinner is on the twentieth → 準備餐廳開幕。廚房檢查已通過，spring gala 是以前的活動。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "Some furniture will arrive late.",
+            "B": "A kitchen failed an inspection.",
+            "C": "Some menus were printed incorrectly.",
+            "D": "A dining area is too small."
+          },
+          "answer": "A",
+          "explanation": "The chairs are the only problem … won't ship until the twenty-second，開幕是 20 日 → 家具會太晚到。（DETAIL）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the man say, \"They're bright orange\"?",
+          "options": {
+            "A": "To help a colleague find some chairs",
+            "B": "To compliment a colleague's choice of color",
+            "C": "To explain why some chairs were expensive",
+            "D": "To indicate that some chairs are unsuitable"
+          },
+          "answer": "D",
+          "explanation": "同事提議借宴會廳的椅子，他說椅子是亮橘色 → 不適合；下一句 They'd look out of place up there 證實。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the man say he will do after the meeting?",
+          "options": {
+            "A": "Write a restaurant review",
+            "B": "Contact some invited guests",
+            "C": "Call a furniture company",
+            "D": "Revise a budget"
+          },
+          "answer": "B",
+          "explanation": "Two food critics haven't replied … I'll e-mail them again right after this meeting → 聯絡受邀的來賓。打電話給家具公司的是 Mei。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page and Two E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated about the harbor boat ride on the Web page?",
+          "options": {
+            "A": "It is free for groups of 30 or more.",
+            "B": "It is included in the price of admission.",
+            "C": "It lasts for 75 minutes.",
+            "D": "It is available only during part of the year."
+          },
+          "answer": "D",
+          "explanation": "operates from April through October → 只有部分月份提供。30 人以上免費的是一張成人門票；75 分鐘是導覽時間；船票不含在門票內。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why is Ms. Ferrante planning the visit?",
+          "options": {
+            "A": "To train a group of new interns",
+            "B": "To celebrate a company milestone",
+            "C": "To entertain some overseas clients",
+            "D": "To research an article for a newspaper"
+          },
+          "answer": "B",
+          "explanation": "This year marks the fiftieth anniversary of Dunmore Shipping, and to celebrate → 慶祝公司 50 週年。（PARA）"
+        },
+        {
+          "id": 3,
+          "prompt": "What is suggested about Ms. Ferrante's request?",
+          "options": {
+            "A": "It met the museum's advance-notice requirement.",
+            "B": "It was sent after the reservation deadline.",
+            "C": "It was the second request she submitted.",
+            "D": "It included payment for the tickets."
+          },
+          "answer": "A",
+          "explanation": "網頁：至少 14 天前預約；她 9 月 3 日寫信、9 月 24 日參觀，相差 21 天 → 符合規定。付款要等 Mr. Pritchard 寄發票。（XREF / INFER）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why did Mr. Pritchard most likely reserve two guides?",
+          "options": {
+            "A": "Because the group speaks two languages",
+            "B": "Because the tour will be held in two buildings",
+            "C": "Because the group has more than 20 people",
+            "D": "Because one of the guides is still in training"
+          },
+          "answer": "C",
+          "explanation": "網頁：each guide leads no more than 20 visitors；團體有 36 人 → 需要兩位導覽員。（XREF）"
+        },
+        {
+          "id": 5,
+          "prompt": "If Ms. Ferrante accepts all of the arrangements, how much will the visit cost in total?",
+          "options": {
+            "A": "$737",
+            "B": "$817",
+            "C": "$832",
+            "D": "$997"
+          },
+          "answer": "B",
+          "explanation": "36 人 ≥ 30 → 一位成人免費：27 × $15 = $405；學生 8 × $9 = $72；導覽 2 × $80 = $160；模擬駕駛艙為船票半價 36 × $5 = $180。合計 $817。$737 只算一位導覽員，$832 忘了免費的一位，$997 誤用船票 $10。（CALC）"
+        },
+        {
+          "id": 6,
+          "prompt": "By what date must Dunmore Shipping pay for the visit?",
+          "options": {
+            "A": "September 4",
+            "B": "September 10",
+            "C": "September 20",
+            "D": "September 17"
+          },
+          "answer": "D",
+          "explanation": "網頁：Full payment is due 7 days before the visit；參觀日 9 月 24 日 → 9 月 17 日。9 月 10 日是 14 天前的預約期限，9 月 20 日是特展結束日。（XREF / CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "In the second e-mail, the word \"run\" in paragraph 2 is closest in meaning to",
+          "options": {
+            "A": "hurry",
+            "B": "manage",
+            "C": "operate",
+            "D": "extend"
+          },
+          "answer": "C",
+          "explanation": "our boat … will not run again until October → 船不會行駛／營運，run＝operate。manage 是「經營（公司）」，主詞不會是船。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "What can be inferred about \"Ports of the North\"?",
+          "options": {
+            "A": "It will no longer be on display on the day of the visit.",
+            "B": "It was designed by Mr. Pritchard.",
+            "C": "It was sponsored by Dunmore Shipping.",
+            "D": "It will be moved to the Compass Room."
+          },
+          "answer": "A",
+          "explanation": "特展 closes on September 20，參觀日是 9 月 24 日 → 當天已看不到。策展人是 Dr. Hale，Compass Room 是用餐地點。（XREF / INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The consultant was praised for providing a _____ summary of a very complex issue.",
+          "options": {
+            "A": "concisely",
+            "B": "conciseness",
+            "C": "concise",
+            "D": "more concisely"
+          },
+          "answer": "C",
+          "explanation": "冠詞 a＋空格＋名詞 summary → 形容詞 concise。副詞不能修飾名詞。（WF）"
+        },
+        {
+          "id": 2,
+          "prompt": "Customer complaints _____ by nearly 30 percent since the new manager took over in March.",
+          "options": {
+            "A": "have fallen",
+            "B": "fall",
+            "C": "will fall",
+            "D": "were falling"
+          },
+          "answer": "A",
+          "explanation": "since＋過去時間點 → 主句用現在完成式 have fallen。（TENSE）"
+        },
+        {
+          "id": 3,
+          "prompt": "Each of the candidates for the position _____ required to submit two letters of reference.",
+          "options": {
+            "A": "are",
+            "B": "have",
+            "C": "being",
+            "D": "is"
+          },
+          "answer": "D",
+          "explanation": "主詞是 Each（單數），不是 candidates → is required。being 不能當主要動詞。（AGR）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ heavy traffic near the stadium, the delivery truck arrived on time.",
+          "options": {
+            "A": "Although",
+            "B": "Despite",
+            "C": "Because",
+            "D": "However"
+          },
+          "answer": "B",
+          "explanation": "空格後是名詞片語 heavy traffic，且語意相反 → 介系詞 Despite。Although / Because 要接句子，However 是連接副詞。（CONJ）"
+        },
+        {
+          "id": 5,
+          "prompt": "The survey results shed _____ on the reasons customers switch to competing brands.",
+          "options": {
+            "A": "sight",
+            "B": "light",
+            "C": "view",
+            "D": "focus"
+          },
+          "answer": "B",
+          "explanation": "shed light on＝闡明、使…更清楚，固定搭配。（COLL）"
+        },
+        {
+          "id": 6,
+          "prompt": "The Bayside Hotel, _____ rooms overlook the harbor, caters mainly to business travelers.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "where",
+            "D": "whose"
+          },
+          "answer": "D",
+          "explanation": "空格後直接接名詞 rooms，表示「飯店的房間」→ 所有格 whose。（REL）"
+        },
+        {
+          "id": 7,
+          "prompt": "Had we known about the road closure, we _____ a different route to the airport.",
+          "options": {
+            "A": "would have taken",
+            "B": "will take",
+            "C": "have taken",
+            "D": "had taken"
+          },
+          "answer": "A",
+          "explanation": "Had we known＝If we had known，與過去事實相反 → 主句用 would have p.p.。（SUBJ）"
+        },
+        {
+          "id": 8,
+          "prompt": "The technicians worked _____ through the night to restore Internet service before the office opened.",
+          "options": {
+            "A": "mutually",
+            "B": "formerly",
+            "C": "diligently",
+            "D": "scarcely"
+          },
+          "answer": "C",
+          "explanation": "worked diligently＝認真努力地工作。mutually（互相地）、formerly（以前）、scarcely（幾乎不）語意不合。（VOC）"
+        },
+        {
+          "id": 9,
+          "prompt": "The company fell _____ of its annual sales target by just two percent.",
+          "options": {
+            "A": "down",
+            "B": "behind",
+            "C": "low",
+            "D": "short"
+          },
+          "answer": "D",
+          "explanation": "fall short of＝未達到（目標）。fall behind 後面不接 of。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "The revised contract must be signed by both parties _____ construction work can begin.",
+          "options": {
+            "A": "during",
+            "B": "prior to",
+            "C": "before",
+            "D": "despite"
+          },
+          "answer": "C",
+          "explanation": "空格後是主詞＋動詞 construction work can begin → 連接詞 before。prior to 意思相近，但是介系詞，只能接名詞。（CONJ）"
+        },
+        {
+          "id": 11,
+          "prompt": "The new scheduling software allows employees _____ their shifts from any mobile device.",
+          "options": {
+            "A": "to view",
+            "B": "view",
+            "C": "viewing",
+            "D": "viewed"
+          },
+          "answer": "A",
+          "explanation": "allow＋人＋to V，固定句型。（GER）"
+        },
+        {
+          "id": 12,
+          "prompt": "All fire extinguishers in the building _____ at least once a year by a certified technician.",
+          "options": {
+            "A": "inspect",
+            "B": "are inspected",
+            "C": "are inspecting",
+            "D": "have inspected"
+          },
+          "answer": "B",
+          "explanation": "滅火器是「被檢查」，後面有 by a certified technician → 被動 are inspected。（PASS）"
+        },
+        {
+          "id": 13,
+          "prompt": "Office space in the city center is at a _____, so many start-up companies are renting on the outskirts.",
+          "options": {
+            "A": "privilege",
+            "B": "reward",
+            "C": "possession",
+            "D": "premium"
+          },
+          "answer": "D",
+          "explanation": "at a premium＝供不應求、稀少而昂貴，與後半句「新創公司改租郊區」相符。（COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "The three-day leadership workshop will _____ in an awards ceremony on Friday evening.",
+          "options": {
+            "A": "culminate",
+            "B": "complete",
+            "C": "accomplish",
+            "D": "finalize"
+          },
+          "answer": "A",
+          "explanation": "culminate in＝以…作為高潮或結尾。complete、accomplish、finalize 都是及物動詞，直接接受詞，不接 in。（COLL）"
+        },
+        {
+          "id": 15,
+          "prompt": "Please submit the completed form to _____ Ms. Lin or her assistant by noon on Thursday.",
+          "options": {
+            "A": "both",
+            "B": "neither",
+            "C": "either",
+            "D": "whether"
+          },
+          "answer": "C",
+          "explanation": "either A or B＝A 或 B 其中之一。both 搭配 and，neither 搭配 nor。（CONJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "where",
+            "D": "it"
+          },
+          "answer": "B",
+          "explanation": "前面有逗號，是非限定關係子句，且空格當 was constructed 的主詞 → which。that 不用在逗號後；it 會造成兩個句子沒有連接詞。（REL）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "However, the renovation is not expected to begin until next year.",
+            "B": "Tickets for the final performance have already sold out.",
+            "C": "The new building is located outside the city center.",
+            "D": "Despite these updates, the original painted ceiling has been carefully preserved."
+          },
+          "answer": "D",
+          "explanation": "前一句列出更新項目（these updates），後一句說訪客 look up 就能感受歷史 → 中間要提到保留下來的天花板。整修已完成，而且是原建築，不是新大樓。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "commemorate",
+            "B": "alleviate",
+            "C": "simulate",
+            "D": "curtail"
+          },
+          "answer": "A",
+          "explanation": "commemorate the reopening＝慶祝、紀念重新開幕。alleviate（減輕）、simulate（模擬）、curtail（縮減）語意不合。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "Nevertheless",
+            "B": "For example",
+            "C": "Therefore",
+            "D": "Otherwise"
+          },
+          "answer": "C",
+          "explanation": "名額有限 → 所以鼓勵提前預約，因果關係用 Therefore。Otherwise（否則）後面要接不這麼做的後果。（CONJ）"
+        }
+      ]
+    },
+    {
+      "id": "day-89-quiz",
+      "title": "Day 89 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"When will the inaugural issue of the magazine come out?\"",
+          "options": {
+            "A": "At the newsstand downstairs.",
+            "B": "Yes, I've already read it.",
+            "C": "It's still being edited.",
+            "D": "The issue has been resolved."
+          },
+          "answer": "C",
+          "explanation": "還在編輯 → 間接表示出刊日期未定。newsstand 回答 Where；When 問句不能用 Yes；issue 是重複字陷阱（議題 vs. 期刊的一期）。（INDIR / SND）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Didn't you send the revised budget to the director?\"",
+          "options": {
+            "A": "She asked for a few more changes.",
+            "B": "The direct flight is faster.",
+            "C": "At the end of the hallway.",
+            "D": "I'm on a tight budget."
+          },
+          "answer": "A",
+          "explanation": "主管又要求修改 → 間接說明還沒定稿。direct 與 director 是相似音，budget 是重複字陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Should we take the train or drive to the client's office?\"",
+          "options": {
+            "A": "Yes, we should.",
+            "B": "I trained him last year.",
+            "C": "The client signed it.",
+            "D": "Parking is at a premium there."
+          },
+          "answer": "D",
+          "explanation": "那裡停車位很難找 → 間接建議搭火車。選擇疑問句通常不用 Yes 回答；trained 是相似音陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"The copier's making that noise again, isn't it?\"",
+          "options": {
+            "A": "Twenty copies, please.",
+            "B": "A technician is on the way.",
+            "C": "I'd rather have coffee.",
+            "D": "No, the boys are at school."
+          },
+          "answer": "B",
+          "explanation": "技術人員已在路上 → 間接承認影印機又有問題。copies、coffee、boys 都是相似音陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 5,
+          "prompt": "Notice: \"Beginning October 1, our Elm Street branch will extend its Thursday hours and remain open until 8 P.M. Hours at all other branches are unchanged.\" What is implied about the Elm Street branch?",
+          "options": {
+            "A": "It currently closes before 8 P.M. on Thursdays.",
+            "B": "It is the largest of the branches.",
+            "C": "It will be open later than usual every day.",
+            "D": "It opened for business on October 1."
+          },
+          "answer": "A",
+          "explanation": "extend its Thursday hours → 目前週四較早關門。只有週四延長，不是每天；10 月 1 日是新時間開始日，不是開幕日。（INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "Text messages: Ms. Vega (2:05): \"The clients just landed. Are the slides ready?\" Mr. Boyd (2:06): \"I'm adding the last chart now.\" What does Mr. Boyd mean?",
+          "options": {
+            "A": "He needs help with a chart.",
+            "B": "The slides are nearly finished.",
+            "C": "He is on his way to the airport.",
+            "D": "The presentation has been postponed."
+          },
+          "answer": "B",
+          "explanation": "正在加最後一張圖表 → 投影片快完成了。（INTENT）"
+        },
+        {
+          "id": 7,
+          "prompt": "In _____, we should have ordered the building materials several weeks earlier.",
+          "options": {
+            "A": "advance",
+            "B": "response",
+            "C": "addition",
+            "D": "retrospect"
+          },
+          "answer": "D",
+          "explanation": "In retrospect＝事後看來，搭配 should have p.p. 表示對過去的檢討。In advance 是「事先」，語意不合。（COLL）"
+        },
+        {
+          "id": 8,
+          "prompt": "Membership has grown _____ since the loyalty program was introduced.",
+          "options": {
+            "A": "steadily",
+            "B": "steady",
+            "C": "steadiness",
+            "D": "steadier"
+          },
+          "answer": "A",
+          "explanation": "空格修飾動詞 has grown → 副詞 steadily。（WF）"
+        },
+        {
+          "id": 9,
+          "prompt": "In terms of battery life, the new tablet is on _____ with models that cost twice as much.",
+          "options": {
+            "A": "level",
+            "B": "equal",
+            "C": "par",
+            "D": "match"
+          },
+          "answer": "C",
+          "explanation": "on par with＝與…同水準，固定搭配。on a level with 要有冠詞 a。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "_____ by a local architect, the new library has won several national awards.",
+          "options": {
+            "A": "Designing",
+            "B": "Designed",
+            "C": "Designs",
+            "D": "To design"
+          },
+          "answer": "B",
+          "explanation": "主詞 library 是「被設計」→ 過去分詞 Designed 開頭的分詞構句。（PART）"
+        },
+        {
+          "id": 11,
+          "prompt": "The finance department will not approve the request _____ an itemized receipt is attached.",
+          "options": {
+            "A": "without",
+            "B": "because",
+            "C": "in case of",
+            "D": "unless"
+          },
+          "answer": "D",
+          "explanation": "空格後是完整子句，語意是「除非附上收據，否則不核准」→ unless。without、in case of 要接名詞。（CONJ）"
+        },
+        {
+          "id": 12,
+          "prompt": "Accountants attend training every year to keep _____ of changes in tax law.",
+          "options": {
+            "A": "aware",
+            "B": "abreast",
+            "C": "informed",
+            "D": "updated"
+          },
+          "answer": "B",
+          "explanation": "keep abreast of＝隨時掌握最新情況。informed 要用 keep oneself informed of 或 stay informed；updated 搭配 on。（COLL）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "最終模考的重點不是分數，而是診斷：每題錯題先標原因——不會（K）、看錯（C）、來不及（T），再找出錯最多的兩個標籤，考前只補這兩項。Part 5 先判斷題型：詞性看空格前後，動詞依序查單複數、主被動、時態，連接詞先看後面是名詞還是句子（despite＋名詞、before＋句子）；fall short of、shed light on、at a premium、on par with、keep abreast of 整組背。圖表題用刪去法：兩家未達標，停業的那家刪掉，剩 Midtown。Reading 計算依序列式：27 × $15 + 8 × $9 + 2 × $80 + 36 × $5 = $817（36 人團體有一位成人免費，但活動費仍算 36 人）。",
+  "nextDay": "考前策略、時間分配與考場心態"
+}
