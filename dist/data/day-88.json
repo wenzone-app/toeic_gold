@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 88,
+  "title": "考前高頻單字與搭配總整理",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 88 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 88 學習概覽",
+      "markdown": "- 考前高頻單字與搭配總整理：把 Day 1–87 最常考、最常錯的 30 個「固定搭配」一次整理——動詞＋介系詞、形容詞＋介系詞、to＋V-ing、名詞＋動詞、商業書信固定片語\n- 練 Part 5 的「看搭配秒選」：先看空格前後的介系詞與名詞（comply ___ / eligible ___ / in the ___ of），3 秒內決定答案，把時間留給 Part 7\n- Listening：Part 3 展覽手冊趕不上期限、Part 4 停車場維修公告（圖表題＋樓層對調）、Part 3 三人討論顧客調查與倉庫加班（意圖題）\n- Reading：文具供應商企業帳戶條款＋訂購 Email＋業務回覆，練「單品 100 件以上 88 折＋滿 $500 免運＋缺貨以大型款原價替代」的計算\n- 30 個高頻搭配：comply with、refrain from、result in、be subject to、look forward to V-ing、meet the deadline、address concerns、at your earliest convenience、in the event of、acknowledge receipt of\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| comply with | 遵守（規定） | comply with safety regulations |\n| adhere to | 遵守；堅持（計畫、標準） | adhere to the project timeline |\n| refrain from | 避免；克制（做某事） | refrain from using mobile phones during the performance |\n| result in | 導致；造成（結果） | The new process resulted in faster deliveries. |\n| qualify for | 符合…的資格 | qualify for a volume discount |\n| be eligible for | 有資格獲得 | be eligible for tuition reimbursement |\n| be subject to | 受…約束；可能會（改變） | Prices are subject to change without notice. |\n| be responsible for | 負責 | be responsible for approving travel expenses |\n| comparable to | 可與…相比的；相當於 | salaries comparable to those at larger firms |\n| be equipped with | 配備有 | All rooms are equipped with projectors. |\n| look forward to | 期待（接 V-ing） | We look forward to working with you. |\n| be committed to | 致力於（接 V-ing） | be committed to reducing packaging waste |\n| in addition to | 除了…之外（還有） | in addition to a base salary |\n| place an order | 下訂單 | place an order for office supplies |\n| meet the deadline | 趕上截止期限 | meet the deadline for the grant application |\n| address concerns | 處理（回應）疑慮 | address customer concerns promptly |\n| reach an agreement | 達成協議 | reach an agreement on the contract terms |\n| conduct a survey | 進行調查 | conduct a survey of recent customers |\n| implement a policy | 實施政策 | implement a new remote-work policy |\n| allocate resources | 分配資源 | allocate resources to the help desk |\n| at your earliest convenience | 在您方便時儘早 | Please reply at your earliest convenience. |\n| in a timely manner | 及時地 | process refunds in a timely manner |\n| free of charge | 免費 | Replacement parts are provided free of charge. |\n| upon request | 應要求；索取即提供 | A printed manual is available upon request. |\n| in the event of | 萬一發生… | in the event of a power outage |\n| with the exception of | 除了…以外 | with the exception of the reception area |\n| on a first-come, first-served basis | 先到先得 | Seats are assigned on a first-come, first-served basis. |\n| in excess of | 超過（金額、數量） | orders in excess of $500 |\n| acknowledge receipt of | 確認收到 | acknowledge receipt of the signed contract |\n| fulfill an order | 完成（出貨）訂單 | fulfill orders within two business days |"
+    },
+    {
+      "title": "② 今日文法｜高頻搭配五大句型",
+      "markdown": "主題：**考前搭配總整理：動詞＋固定介系詞、形容詞＋固定介系詞、介系詞 to＋V-ing、名詞與動詞的固定組合、商業書信固定片語**\n\n### 規則 1｜動詞＋固定介系詞：介系詞錯了整題就錯（COLL）\n\ncomply **with**、adhere **to**、refrain **from**、account **for**、qualify **for**、consist **of**、result **in**、depend **on**。Part 5 常把「意思相近、但介系詞不同」的動詞放在一起：空格後是 with 就選 comply，不選 adhere；空格後是 for 就選 account，不選 amount。\n\n> All visitors must **comply with** the regulations. / Staff must **adhere to** the timeline. / Online sales **account for** 45 percent of revenue.\n\n### 規則 2｜形容詞（分詞）＋固定介系詞（COLL）\n\nbe eligible **for**＋名詞（be eligible **to**＋原形）、be subject **to**、be responsible **for**、comparable **to**、be equipped **with**。看到 be + 形容詞 + 空格，先判斷後面接名詞還是動詞，再選介系詞。\n\n> Part-time staff **are eligible for** the bonus. / Prices **are subject to** change. / All rooms **are equipped with** projectors.\n\n### 規則 3｜這些 to 是介系詞：後面接 V-ing（GER）\n\nlook forward **to**、be committed **to**、be dedicated **to**、be accustomed **to**、in addition **to**、with a view **to**。另外 refrain from、be responsible for 的介系詞後面也接 V-ing。選項同時有原形與 V-ing 時，先確認 to 是不定詞還是介系詞。\n\n> We **look forward to working** with you. / The firm **is committed to reducing** waste. / **In addition to offering** discounts, the store extended its hours.\n\n### 規則 4｜名詞＋動詞的固定組合：動詞不能隨便換（COLL）\n\nplace an order（不是 make / do an order）、meet a deadline（不是 catch / arrive）、address concerns（及物，不加 about）、reach an agreement（arrive **at** / come **to** an agreement 也對，但 Part 5 選項通常只有一個成立）、conduct a survey、implement a policy、allocate resources **to**、fulfill an order。\n\n> We **placed an order** on Monday. / The team worked overtime to **meet the deadline**. / The manager will **address** the staff's **concerns**.\n\n### 規則 5｜商業書信與公告的固定片語：一個字都不能改（COLL）\n\nat your **earliest** convenience（最高級）、**in** a timely manner、free **of** charge、**upon** request（無冠詞）、in the **event** of、with the **exception** of、on a first-come, first-**served** basis、**in excess of**、acknowledge **receipt** of（名詞，不是 receive）。這類題目考的是「整組背起來」，不需要分析句子。\n\n> Please reply **at your earliest convenience**. / Brochures are available **upon request**. / Orders **in excess of** $500 ship **free of charge**."
+    },
+    {
+      "title": "03 Listening｜Product Brochures for a Trade Show",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Hi, Marcus. Have you placed the order for the trade show brochures yet? Man: Not yet. The printer we usually use just told me they're behind on several big jobs, so they can't guarantee delivery before the eighteenth. The trade show starts on the sixteenth. Woman: Then they can't meet our deadline. What about Pressline? They printed our samples free of charge last month, and the quality was excellent. Man: Good point. Their prices are comparable to what we pay now, too. I'll call them this morning and ask whether they can deliver by the fourteenth. Woman: Great. And when you send them the files, ask them to acknowledge receipt of the files in writing. Last time, an e-mail got lost and we wasted two days. Man: Will do."
+    },
+    {
+      "title": "04 Listening｜An Announcement about Garage Repairs",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Ridgeway Plaza Garage — Resurfacing Schedule\n\n| Level | Closed |\n|---|---|\n| Level 1 | May 3–4 |\n| Level 2 | May 5–6 |\n| Level 3 | May 9–10 |\n| Level 4 | May 11–12 |\n\n聽力稿：\n\n> Good morning, tenants. This is Paula Kim from Ridgeway Plaza building management with an update on the garage resurfacing project. Please note one change to the schedule you received last week. Because the new electric-vehicle chargers on Level 3 won't be installed until May tenth, the contractor has switched the dates for Levels 3 and 4. In other words, Level 4 will now be closed on the dates originally set for Level 3, and Level 3 will be closed on the dates originally set for Level 4. The dates for Levels 1 and 2 have not changed. In the event of heavy rain, work on any level will be postponed by one day. During the closures, please refrain from parking in the loading zone, which must stay clear for deliveries. As a reminder, all tenants are eligible for a discounted rate at the City Center garage across the street. Simply show your tenant badge at the entrance, and the discount will be applied upon request. Finally, to comply with the contractor's safety requirements, all vehicles must be moved off a level by 6 A.M. on its first closure day. Thank you for your patience."
+    },
+    {
+      "title": "05 Listening｜Reviewing Customer Survey Results",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Thanks for coming, both of you. The results of the customer survey we conducted last month are in. Complaints about delivery times account for almost forty percent of all the negative comments. Man 1: That's higher than I expected. We added two drivers in the spring. Man 2: The drivers aren't the problem. I went through the records, and most of the late deliveries were orders placed on Friday afternoons, when the warehouse is closed. Those orders aren't packed until Monday. Woman: So if we kept the warehouse open until eight on Fridays, we could address most of those concerns. Man 1: That would mean allocating more staff to the Friday evening shift. Do we have the budget for that? Man 2: I've already run the numbers. Overtime would come to about three thousand dollars a month. That's less than what we're losing in refunds right now. Woman: Then let's propose it at Thursday's management meeting. Kenji, could you put that in a short report? Man 2: Sure. I'll have it ready by Wednesday."
+    },
+    {
+      "title": "⑥ Reading｜Web Page and Two E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：文具供應商企業帳戶條款網頁＋辦公室經理訂購 Email＋業務回覆。網頁給「規則」（價目、單一品項 100 件以上 12% off、滿 $500 免運、下午 2 點前下單當日出貨、3 月前 50 位企業客戶送桌上收納盒），第一封 Email 給「訂單內容」（原子筆 150 盒、影印紙 8 箱、白板 4 個；原本想訂的桌燈取消），第二封 Email 給「狀況改變」（白板標準款缺貨 → 大型款以原價替代）。計算題要分開「有折扣」與「沒折扣」的品項，再判斷運費。\n\n### Web Page\n\n> Brightline Office Supply — Business Account Terms\n>\n> | Item | Unit | Price |\n> |---|---|---|\n> | Ballpoint pens | Box of 12 | $6 |\n> | Copy paper | Case | $40 |\n> | Desk lamp | Each | $28 |\n> | Whiteboard, standard (90 cm) | Each | $75 |\n> | Whiteboard, large (120 cm) | Each | $90 |\n>\n> Volume discount: Orders of 100 or more units of a single item qualify for 12 percent off that item.\n>\n> Shipping: Standard shipping is $35 per order. Orders in excess of $500 (after discounts) ship free of charge. Next-business-day express delivery is available upon request for an additional $60.\n>\n> Orders received before 2:00 P.M. are shipped the same business day. Orders received after 2:00 P.M. are shipped the next business day.\n>\n> March promotion: The first 50 business customers to place an order in March will receive a complimentary bamboo desk organizer. Gifts are given on a first-come, first-served basis.\n\n用途：參考文件\n\n### E-mail\n\n> From: Haruto Sato, Office Manager, Velmont Consulting\n> To: Orders, Brightline Office Supply\n> Date: March 4\n> Subject: Order for our new branch office\n>\n> Hello,\n>\n> I would like to place an order for our new branch office, which opens on March 11: 150 boxes of ballpoint pens, 8 cases of copy paper, and 4 standard whiteboards. I had also planned to order 12 desk lamps, but the building owner has since told us that the offices are already equipped with lighting, so please leave them off the order.\n>\n> Standard shipping should be fine, as long as everything arrives before March 11. If any item cannot be delivered by then, please let me know at your earliest convenience so that I have time to address the concern before the office opens.\n>\n> Best regards,\n> Haruto Sato\n\n用途：參考文件\n\n### E-mail\n\n> From: Grace Lim, Account Representative, Brightline Office Supply\n> To: Haruto Sato\n> Date: March 5\n> Subject: RE: Order for our new branch office\n>\n> Dear Mr. Sato,\n>\n> Thank you for your order, which we received yesterday at 3:15 P.M. Unfortunately, the standard whiteboards are out of stock until March 15. To help you meet your opening date, we can send the larger 120 cm model at the price of the standard model. The rest of your order will ship today, and everything should arrive by March 8.\n>\n> I am also happy to tell you that you are among the first 50 business customers to order this month, so a gift will be included in your shipment.\n>\n> Please reply by noon tomorrow to let me know whether you accept this offer.\n>\n> Sincerely,\n> Grace Lim\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Anjali Patel\n> From: Customer Service, Coastal Paper Goods\n> Date: May 28\n> Subject: Your order #48213\n>\n> Dear Ms. Patel,\n>\n> Thank you for [1] _____ an order with Coastal Paper Goods. We are writing to let you know that the recycled notebooks you requested are temporarily out of stock. [2] _____ We expect new stock to arrive by June 10, and your order will be shipped [3] _____ a timely manner once it does.\n>\n> In the meantime, if you would prefer to cancel your order, please let us know at your [4] _____ convenience, and we will issue a full refund. We apologize for the delay."
+    },
+    {
+      "title": "⑨ Day 88 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 85、Day 86、Day 87**，並把 Day 1–87 的單字錯題依「搭配類型」重新歸檔，作為考前單字總複習。\n\n### 複習重點\n- 動詞＋固定介系詞：comply with vs. adhere to（Part 5 第 1 題）、account for vs. amount to（Part 5 第 5 題）、reach an agreement vs. arrive at（小考第 9 題）\n- 形容詞＋介系詞：eligible for＋名詞 / eligible to＋原形（Part 5 第 2 題）、subject to change（Part 5 第 3 題、小考第 2 題）、equipped with（Part 5 第 8 題）、comparable in…to（小考第 12 題）\n- to＋V-ing：look forward to collaborating、committed to reducing（Part 5 第 4 題、小考第 8 題）；refrain from bringing（Part 5 第 6 題）\n- 固定片語一字不改：in the event of、free of charge、first-come, first-served、with the exception of、acknowledge receipt of、at your earliest convenience、in a timely manner、upon request、in excess of（Part 5 第 10–15 題、Part 6、小考第 5–7、10 題）\n- 聽力換句話說：can't meet the deadline → cannot deliver on time；free of charge → at no cost；refrain from parking → not park；I've already run the numbers → 已估算成本（INTENT）\n- 圖表題（GRAPH／CHG）：Level 3 與 Level 4 日期對調 → 電動車樓層改為 May 11–12；只看表格會誤選 May 9–10\n- Reading 計算：原子筆 150 × $6 = $900 × 0.88 = $792；影印紙 8 × $40 = $320（未滿 100 件無折扣）；白板大型款以標準款價 4 × $75 = $300；合計 $1,412 > $500 → 免運；3:15 P.M. 下單超過 2 點 → 隔天出貨；前 50 名 → 收納盒\n- Day 85–87 銜接：Day 85 文法錯題（詞性、主動被動）在 Part 5 第 13、15 題再出現；Day 86 聽力陷阱（計畫改變、相似音）在 Listening 2 與小考第 1–4 題再出現；Day 87 閱讀推論（most likely）在 Reading 第 8 題再出現\n\n### 錯題標籤\n- `COLL`：Collocation（固定搭配）\n- `VOC`：Vocabulary-in-context\n- `WF`：Word Form（詞性）\n- `GER`：Gerund / Infinitive\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb\n- `SND`：Sound-alike / Repeated Word（相似音與重複字）\n- `CHG`：Changed Plan（計畫改變）\n- `NUM`：Numbers / Comparison（數字與比較）\n- `INDIR`：Indirect Response（間接回應）\n- `INTENT`：Speaker's Intent\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `XREF`：Cross-reference\n- `INFER`：Inference\n- `CALC`：Calculation\n- `INS`：Sentence Insert"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個搭配，把 comply with、refrain from、result in、be subject to、look forward to、meet the deadline、address concerns、in the event of、acknowledge receipt of、at your earliest convenience 各造一個「訂單或公告」情境的句子，並把介系詞圈起來。\n- 搭配錯題本總整理：把 Day 1–88 的單字錯題依「動詞＋介系詞／形容詞＋介系詞／to＋V-ing／名詞＋動詞／固定片語」五類計數，錯最多的一類整理成 20 個搭配的小卡。\n- 3 秒秒選練習：把 Part 5 第 1–15 題遮住題幹只看選項與空格前後兩個字，每題 3 秒內作答，記錄正確率；再完整做一次比較差異。\n- Reading 計算：寫出 $900 × 0.88 = $792、$792 + $320 + $300 = $1,412 的算式；再算出若 Mr. Sato 拒絕替代、改在 3 月 15 日另寄標準款白板，而且這批白板要另付一次標準運費，總金額會變成多少（提示：第二批只有 $300，未超過 $500）。\n- 聽力換句話說：重聽 Listening 1–3，把聽到的固定搭配（meet our deadline、free of charge、refrain from、eligible for、account for、address concerns）寫下，並在題目選項中找出它被換成的說法。\n- Day 88 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 89 最終全真模考與診斷：準備一個安靜的 2 小時時段，模考前把今天的 20 個搭配小卡再看一遍。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "comply with",
+      "meaning": "遵守（規定）",
+      "phrase": "comply with safety regulations"
+    },
+    {
+      "id": 2,
+      "word": "adhere to",
+      "meaning": "遵守；堅持（計畫、標準）",
+      "phrase": "adhere to the project timeline"
+    },
+    {
+      "id": 3,
+      "word": "refrain from",
+      "meaning": "避免；克制（做某事）",
+      "phrase": "refrain from using mobile phones during the performance"
+    },
+    {
+      "id": 4,
+      "word": "result in",
+      "meaning": "導致；造成（結果）",
+      "phrase": "The new process resulted in faster deliveries."
+    },
+    {
+      "id": 5,
+      "word": "qualify for",
+      "meaning": "符合…的資格",
+      "phrase": "qualify for a volume discount"
+    },
+    {
+      "id": 6,
+      "word": "be eligible for",
+      "meaning": "有資格獲得",
+      "phrase": "be eligible for tuition reimbursement"
+    },
+    {
+      "id": 7,
+      "word": "be subject to",
+      "meaning": "受…約束；可能會（改變）",
+      "phrase": "Prices are subject to change without notice."
+    },
+    {
+      "id": 8,
+      "word": "be responsible for",
+      "meaning": "負責",
+      "phrase": "be responsible for approving travel expenses"
+    },
+    {
+      "id": 9,
+      "word": "comparable to",
+      "meaning": "可與…相比的；相當於",
+      "phrase": "salaries comparable to those at larger firms"
+    },
+    {
+      "id": 10,
+      "word": "be equipped with",
+      "meaning": "配備有",
+      "phrase": "All rooms are equipped with projectors."
+    },
+    {
+      "id": 11,
+      "word": "look forward to",
+      "meaning": "期待（接 V-ing）",
+      "phrase": "We look forward to working with you."
+    },
+    {
+      "id": 12,
+      "word": "be committed to",
+      "meaning": "致力於（接 V-ing）",
+      "phrase": "be committed to reducing packaging waste"
+    },
+    {
+      "id": 13,
+      "word": "in addition to",
+      "meaning": "除了…之外（還有）",
+      "phrase": "in addition to a base salary"
+    },
+    {
+      "id": 14,
+      "word": "place an order",
+      "meaning": "下訂單",
+      "phrase": "place an order for office supplies"
+    },
+    {
+      "id": 15,
+      "word": "meet the deadline",
+      "meaning": "趕上截止期限",
+      "phrase": "meet the deadline for the grant application"
+    },
+    {
+      "id": 16,
+      "word": "address concerns",
+      "meaning": "處理（回應）疑慮",
+      "phrase": "address customer concerns promptly"
+    },
+    {
+      "id": 17,
+      "word": "reach an agreement",
+      "meaning": "達成協議",
+      "phrase": "reach an agreement on the contract terms"
+    },
+    {
+      "id": 18,
+      "word": "conduct a survey",
+      "meaning": "進行調查",
+      "phrase": "conduct a survey of recent customers"
+    },
+    {
+      "id": 19,
+      "word": "implement a policy",
+      "meaning": "實施政策",
+      "phrase": "implement a new remote-work policy"
+    },
+    {
+      "id": 20,
+      "word": "allocate resources",
+      "meaning": "分配資源",
+      "phrase": "allocate resources to the help desk"
+    },
+    {
+      "id": 21,
+      "word": "at your earliest convenience",
+      "meaning": "在您方便時儘早",
+      "phrase": "Please reply at your earliest convenience."
+    },
+    {
+      "id": 22,
+      "word": "in a timely manner",
+      "meaning": "及時地",
+      "phrase": "process refunds in a timely manner"
+    },
+    {
+      "id": 23,
+      "word": "free of charge",
+      "meaning": "免費",
+      "phrase": "Replacement parts are provided free of charge."
+    },
+    {
+      "id": 24,
+      "word": "upon request",
+      "meaning": "應要求；索取即提供",
+      "phrase": "A printed manual is available upon request."
+    },
+    {
+      "id": 25,
+      "word": "in the event of",
+      "meaning": "萬一發生…",
+      "phrase": "in the event of a power outage"
+    },
+    {
+      "id": 26,
+      "word": "with the exception of",
+      "meaning": "除了…以外",
+      "phrase": "with the exception of the reception area"
+    },
+    {
+      "id": 27,
+      "word": "on a first-come, first-served basis",
+      "meaning": "先到先得",
+      "phrase": "Seats are assigned on a first-come, first-served basis."
+    },
+    {
+      "id": 28,
+      "word": "in excess of",
+      "meaning": "超過（金額、數量）",
+      "phrase": "orders in excess of $500"
+    },
+    {
+      "id": 29,
+      "word": "acknowledge receipt of",
+      "meaning": "確認收到",
+      "phrase": "acknowledge receipt of the signed contract"
+    },
+    {
+      "id": 30,
+      "word": "fulfill an order",
+      "meaning": "完成（出貨）訂單",
+      "phrase": "fulfill orders within two business days"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Product Brochures for a Trade Show",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the man mention?",
+          "options": {
+            "A": "The trade show has been canceled.",
+            "B": "Some brochure files were lost.",
+            "C": "The company's usual printer cannot deliver on time.",
+            "D": "The printing costs have gone up."
+          },
+          "answer": "C",
+          "explanation": "The printer we usually use … can't guarantee delivery before the 18th，但展覽 16 日開始 → 平常的印刷廠趕不上期限（can't meet the deadline 的換句話說）。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman say about Pressline?",
+          "options": {
+            "A": "It printed some samples at no cost before.",
+            "B": "It is located near the trade show.",
+            "C": "It charges much higher prices.",
+            "D": "It has already received the files."
+          },
+          "answer": "A",
+          "explanation": "They printed our samples free of charge last month → free of charge＝at no cost。價格是 comparable to（差不多），不是比較貴。（PARA / DETAIL）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the woman ask the man to do?",
+          "options": {
+            "A": "Visit the trade show venue.",
+            "B": "Reduce the number of brochures.",
+            "C": "Get written confirmation that the files were received.",
+            "D": "Ask for a discount on the order."
+          },
+          "answer": "C",
+          "explanation": "ask them to acknowledge receipt of the files in writing → 書面確認收到檔案。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "An Announcement about Garage Repairs",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the main purpose of the announcement?",
+          "options": {
+            "A": "To announce a new parking fee",
+            "B": "To explain a schedule for garage maintenance work",
+            "C": "To introduce a new building manager",
+            "D": "To report a safety accident"
+          },
+          "answer": "B",
+          "explanation": "garage resurfacing project 的日程更新＋閉場期間注意事項 → 說明停車場維修日程。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. When will tenants with electric vehicles be unable to use their usual level?",
+          "options": {
+            "A": "May 3–4",
+            "B": "May 5–6",
+            "C": "May 9–10",
+            "D": "May 11–12"
+          },
+          "answer": "D",
+          "explanation": "電動車充電樁在 Level 3，原定 May 9–10，但 Level 3 和 Level 4 對調 → 改成原本 Level 4 的 May 11–12。只看表格會選 May 9–10（CHG / GRAPH）。"
+        },
+        {
+          "id": 3,
+          "prompt": "What are listeners asked not to do?",
+          "options": {
+            "A": "Park in the loading zone",
+            "B": "Use the visitor spaces",
+            "C": "Leave their badges in their cars",
+            "D": "Enter the garage after 6 P.M."
+          },
+          "answer": "A",
+          "explanation": "please refrain from parking in the loading zone → refrain from＝不要做。6 A.M. 是移車期限，不是晚上 6 點。（PARA / NUM）"
+        },
+        {
+          "id": 4,
+          "prompt": "According to the speaker, what can tenants receive upon request?",
+          "options": {
+            "A": "A free car wash",
+            "B": "A refund of their monthly fee",
+            "C": "A reduced rate at a nearby garage",
+            "D": "A temporary parking permit for visitors"
+          },
+          "answer": "C",
+          "explanation": "eligible for a discounted rate at the City Center garage across the street, upon request → 附近停車場的優惠價。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Reviewing Customer Survey Results",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": {
+            "A": "The hiring of new drivers",
+            "B": "The results of a customer survey",
+            "C": "A change in warehouse location",
+            "D": "The launch of a new product"
+          },
+          "answer": "B",
+          "explanation": "the customer survey we conducted last month is back＋討論負評原因與對策 → 顧客調查結果。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "According to the second man, what caused most of the late deliveries?",
+          "options": {
+            "A": "There were not enough drivers.",
+            "B": "Orders were placed while the warehouse was closed.",
+            "C": "A delivery truck broke down.",
+            "D": "Customers entered the wrong addresses."
+          },
+          "answer": "B",
+          "explanation": "Most of the late deliveries were orders placed on Friday afternoons, when the warehouse is closed. 司機人數不是問題（The drivers aren't the problem）。（DETAIL / CHG）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does the second man say, \"I've already run the numbers\"?",
+          "options": {
+            "A": "To complain that he has too much work",
+            "B": "To suggest hiring an outside accountant",
+            "C": "To admit that he made a calculation error",
+            "D": "To indicate that he has estimated the cost of the proposal"
+          },
+          "answer": "D",
+          "explanation": "前一句問 Do we have the budget for that?，他接著給出加班費約每月 $3,000、比退款損失少 → 表示已算過成本。（INTENT）"
+        },
+        {
+          "id": 4,
+          "prompt": "What does the woman ask Kenji to do?",
+          "options": {
+            "A": "Contact the drivers",
+            "B": "Write a short report",
+            "C": "Lead Thursday's meeting",
+            "D": "Open the warehouse on Friday"
+          },
+          "answer": "B",
+          "explanation": "Kenji, could you put that in a short report? → I'll have it ready by Wednesday。週四會議由大家提案，不是 Kenji 主持。（DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page and Two E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is the purpose of the Web page?",
+          "options": {
+            "A": "To explain ordering terms for business customers",
+            "B": "To announce the closing of a store",
+            "C": "To advertise job openings",
+            "D": "To describe a new product line"
+          },
+          "answer": "A",
+          "explanation": "Business Account Terms＋價格、運費、折扣、出貨時間 → 說明企業客戶的訂購條件。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "What is indicated about the ballpoint pens Mr. Sato ordered?",
+          "options": {
+            "A": "They qualify for a discount.",
+            "B": "They are out of stock.",
+            "C": "They will be shipped separately.",
+            "D": "Their price has recently increased."
+          },
+          "answer": "A",
+          "explanation": "單一品項 100 單位以上享 12% off；他訂 150 盒原子筆 → 符合折扣。（XREF）"
+        },
+        {
+          "id": 3,
+          "prompt": "If Mr. Sato accepts Ms. Lim's offer, how much will he pay for the items in his order?",
+          "options": {
+            "A": "$1,412",
+            "B": "$1,472",
+            "C": "$1,520",
+            "D": "$1,580"
+          },
+          "answer": "A",
+          "explanation": "原子筆 150 × $6 = $900，× 0.88 = $792；影印紙 8 × $40 = $320（不到 100 箱，無折扣）；白板改為大型款但以原價 $75 計：4 × $75 = $300。合計 $792 + $320 + $300 = $1,412；超過 $500 → 免運。$1,472 誤加了快遞費，$1,520 忘了折扣，$1,580 誤用大型款 $90。（CALC）"
+        },
+        {
+          "id": 4,
+          "prompt": "Why was Mr. Sato's order not shipped on March 4?",
+          "options": {
+            "A": "His payment had not been received.",
+            "B": "It was placed after the daily cutoff time.",
+            "C": "He requested a later delivery date.",
+            "D": "The warehouse was closed for a holiday."
+          },
+          "answer": "B",
+          "explanation": "網頁：2 P.M. 前下單當日出貨；回信：order was received at 3:15 P.M. → 超過截止時間。（XREF）"
+        },
+        {
+          "id": 5,
+          "prompt": "What does Ms. Lim offer to do?",
+          "options": {
+            "A": "Send a larger item for the original price",
+            "B": "Waive the express delivery fee",
+            "C": "Cancel the stationery order",
+            "D": "Extend the payment deadline"
+          },
+          "answer": "A",
+          "explanation": "we can send the larger 120 cm model at the price of the standard model → 以原價提供較大的型號。（PARA）"
+        },
+        {
+          "id": 6,
+          "prompt": "How much will Mr. Sato pay for standard shipping?",
+          "options": {
+            "A": "Nothing",
+            "B": "$35",
+            "C": "$60",
+            "D": "$95"
+          },
+          "answer": "A",
+          "explanation": "訂單金額 $1,412 in excess of $500 → standard shipping free of charge。$35 是一般運費、$60 是快遞費。（XREF / CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "In the first e-mail, the word \"address\" in paragraph 2 is closest in meaning to",
+          "options": {
+            "A": "speak to",
+            "B": "write on",
+            "C": "locate",
+            "D": "deal with"
+          },
+          "answer": "D",
+          "explanation": "to address the concern … before the office opens → 處理問題，address＝deal with。不是「對…演說」或「寫地址」。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "What will Mr. Sato most likely receive along with his order?",
+          "options": {
+            "A": "A printed catalog",
+            "B": "A gift certificate",
+            "C": "A desk organizer",
+            "D": "A desk lamp"
+          },
+          "answer": "C",
+          "explanation": "網頁：March 前 50 位企業客戶贈 desk organizer（first-come, first-served）；回信：you are among the first 50 → 會收到。他原本想訂桌燈但取消了。（XREF / INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "All visitors must _____ with the safety regulations posted at the entrance.",
+          "options": {
+            "A": "adhere",
+            "B": "comply",
+            "C": "follow",
+            "D": "obey"
+          },
+          "answer": "B",
+          "explanation": "comply with＝遵守；adhere 要接 to，follow / obey 是及物動詞不接 with。（COLL）"
+        },
+        {
+          "id": 2,
+          "prompt": "Employees who have worked here for at least six months are eligible _____ the tuition assistance program.",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "at",
+            "D": "for"
+          },
+          "answer": "D",
+          "explanation": "be eligible for＋名詞；be eligible to＋原形動詞。這裡後面是名詞 the program → for。（COLL）"
+        },
+        {
+          "id": 3,
+          "prompt": "Prices listed in the catalog are subject _____ change without notice.",
+          "options": {
+            "A": "for",
+            "B": "to",
+            "C": "of",
+            "D": "with"
+          },
+          "answer": "B",
+          "explanation": "be subject to＋名詞（change）＝可能會變動。to 是介系詞，change 在這裡是名詞。（COLL）"
+        },
+        {
+          "id": 4,
+          "prompt": "We look forward to _____ with your team on the upcoming campaign.",
+          "options": {
+            "A": "collaborate",
+            "B": "collaborated",
+            "C": "be collaborated",
+            "D": "collaborating"
+          },
+          "answer": "D",
+          "explanation": "look forward to 的 to 是介系詞 → 接 V-ing。（GER / COLL）"
+        },
+        {
+          "id": 5,
+          "prompt": "Online sales now _____ for nearly half of the company's total revenue.",
+          "options": {
+            "A": "amount",
+            "B": "account",
+            "C": "count",
+            "D": "consist"
+          },
+          "answer": "B",
+          "explanation": "account for＝占（比例）。amount to＝總計達、consist of＝由…組成，都不接 for。（COLL）"
+        },
+        {
+          "id": 6,
+          "prompt": "Guests are asked to refrain from _____ food or beverages into the gallery.",
+          "options": {
+            "A": "bringing",
+            "B": "bring",
+            "C": "to bring",
+            "D": "brought"
+          },
+          "answer": "A",
+          "explanation": "refrain from 的 from 是介系詞 → 接 V-ing。（GER）"
+        },
+        {
+          "id": 7,
+          "prompt": "To _____ the tight deadline, the design team worked through the weekend.",
+          "options": {
+            "A": "meet",
+            "B": "catch",
+            "C": "arrive",
+            "D": "do"
+          },
+          "answer": "A",
+          "explanation": "meet the deadline＝趕上期限；catch 接交通工具（catch a train）、arrive 是不及物動詞。（COLL）"
+        },
+        {
+          "id": 8,
+          "prompt": "The renovated conference rooms are equipped _____ wireless microphones and high-speed Internet.",
+          "options": {
+            "A": "by",
+            "B": "with",
+            "C": "for",
+            "D": "of"
+          },
+          "answer": "B",
+          "explanation": "be equipped with＝配備有。（COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Ms. Ortiz will _____ the concerns raised by shareholders at next week's meeting.",
+          "options": {
+            "A": "speak",
+            "B": "talk",
+            "C": "reply",
+            "D": "address"
+          },
+          "answer": "D",
+          "explanation": "address concerns＝處理疑慮（及物動詞直接接受詞）；speak / talk 要接 about，reply 要接 to。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "In the _____ of a power outage, the backup generator will start automatically.",
+          "options": {
+            "A": "occasion",
+            "B": "instance",
+            "C": "event",
+            "D": "incident"
+          },
+          "answer": "C",
+          "explanation": "in the event of＝萬一發生；occasion / instance / incident 都不組成這個固定片語。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "Replacement parts are provided free of _____ for products that are still under warranty.",
+          "options": {
+            "A": "payment",
+            "B": "price",
+            "C": "fee",
+            "D": "charge"
+          },
+          "answer": "D",
+          "explanation": "free of charge＝免費，固定搭配。（COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "The board has decided to _____ additional resources to the customer service department to reduce wait times.",
+          "options": {
+            "A": "consist",
+            "B": "result",
+            "C": "allocate",
+            "D": "depend"
+          },
+          "answer": "C",
+          "explanation": "allocate A to B＝把資源分配給；consist of、result in、depend on 都是不及物動詞＋介系詞，不能直接接 resources。（VOC）"
+        },
+        {
+          "id": 13,
+          "prompt": "Seats at the workshop will be assigned on a first-come, first-_____ basis.",
+          "options": {
+            "A": "serving",
+            "B": "serve",
+            "C": "service",
+            "D": "served"
+          },
+          "answer": "D",
+          "explanation": "on a first-come, first-served basis 固定說法，served 是過去分詞（先來的先被服務）。（WF / COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "All offices, with the _____ of the reception area, will be closed during the renovation.",
+          "options": {
+            "A": "exception",
+            "B": "exclusion",
+            "C": "omission",
+            "D": "exemption"
+          },
+          "answer": "A",
+          "explanation": "with the exception of＝除了…以外。exemption 是「（義務的）豁免」，不用在這個片語。（COLL）"
+        },
+        {
+          "id": 15,
+          "prompt": "Please acknowledge _____ of this contract by signing and returning the enclosed copy.",
+          "options": {
+            "A": "receipt",
+            "B": "receive",
+            "C": "receiving",
+            "D": "recipient"
+          },
+          "answer": "A",
+          "explanation": "acknowledge receipt of＝確認收到；receipt 是名詞（收到這件事），recipient 是收件人。（WF / COLL）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "making",
+            "B": "doing",
+            "C": "setting",
+            "D": "placing"
+          },
+          "answer": "D",
+          "explanation": "place an order＝下訂單，固定搭配；thank you for＋V-ing。（COLL）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "Your payment has therefore been returned to your account.",
+            "B": "We are pleased to confirm that your order shipped this morning.",
+            "C": "Demand has been unusually high since our spring catalog was released.",
+            "D": "Please visit our store to pick up your notebooks."
+          },
+          "answer": "C",
+          "explanation": "前一句說筆記本暫時缺貨，下一句說 6 月 10 日補貨 → 中間放「缺貨原因」最連貫。退款只在取消時才發生；已出貨、到店取貨都和缺貨矛盾。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "on",
+            "B": "at",
+            "C": "in",
+            "D": "by"
+          },
+          "answer": "C",
+          "explanation": "in a timely manner＝及時地，manner 搭配 in。（COLL）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "earlier",
+            "B": "early",
+            "C": "earliness",
+            "D": "earliest"
+          },
+          "answer": "D",
+          "explanation": "at your earliest convenience＝在您方便時儘早，固定用最高級。（WF / COLL）"
+        }
+      ]
+    },
+    {
+      "id": "day-88-quiz",
+      "title": "Day 88 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Who's responsible for approving travel expenses?\"",
+          "options": {
+            "A": "Yes, I'm responsible.",
+            "B": "Ms. Grant in accounting handles that.",
+            "C": "By next Friday.",
+            "D": "It was an expensive trip."
+          },
+          "answer": "B",
+          "explanation": "Who 問人 → 回答負責的人；Wh- 問句不能用 Yes 回答；expensive 與 expenses 是相似音陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Are the prices on our website subject to change?\"",
+          "options": {
+            "A": "Only during holiday promotions.",
+            "B": "Change trains at Central Station.",
+            "C": "The site was redesigned last year.",
+            "D": "About twenty dollars each."
+          },
+          "answer": "A",
+          "explanation": "subject to change＝可能變動 → 回答「只有假期促銷時會」。change trains 是重複字陷阱。（SND / COLL）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Has the supplier acknowledged receipt of our order?\"",
+          "options": {
+            "A": "A receipt for the lunch.",
+            "B": "Let me check my inbox.",
+            "C": "Yes, they ordered it last week.",
+            "D": "The supply room is upstairs."
+          },
+          "answer": "B",
+          "explanation": "問供應商是否確認收到 → 間接回應「我查一下信箱」。receipt / supply / order 都是重複字陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"Why don't we conduct a survey before launching the product?\"",
+          "options": {
+            "A": "Because it launched yesterday.",
+            "B": "The conductor was late.",
+            "C": "In the meeting room.",
+            "D": "That would give us useful data."
+          },
+          "answer": "D",
+          "explanation": "Why don't we…? 是提議 → 回應贊同；Because 開頭多半是陷阱；conductor 是相似音。（INDIR）"
+        },
+        {
+          "id": 5,
+          "prompt": "Orders in _____ of $500 qualify for free standard shipping.",
+          "options": {
+            "A": "excess",
+            "B": "extra",
+            "C": "exceed",
+            "D": "exceeding"
+          },
+          "answer": "A",
+          "explanation": "in excess of＝超過，excess 是名詞。（WF / COLL）"
+        },
+        {
+          "id": 6,
+          "prompt": "The new travel policy will be implemented _____ all regional offices starting in July.",
+          "options": {
+            "A": "across",
+            "B": "beside",
+            "C": "onto",
+            "D": "toward"
+          },
+          "answer": "A",
+          "explanation": "implement a policy across all offices＝在所有據點全面實施。（COLL）"
+        },
+        {
+          "id": 7,
+          "prompt": "Customers can receive a printed copy of the user manual upon _____.",
+          "options": {
+            "A": "requesting",
+            "B": "requested",
+            "C": "request",
+            "D": "requests"
+          },
+          "answer": "C",
+          "explanation": "upon request＝應要求、索取即提供，固定用單數名詞、不加冠詞。（COLL）"
+        },
+        {
+          "id": 8,
+          "prompt": "Our company is committed to _____ its carbon emissions by 30 percent over the next five years.",
+          "options": {
+            "A": "reduce",
+            "B": "reducing",
+            "C": "reduced",
+            "D": "be reduced"
+          },
+          "answer": "B",
+          "explanation": "be committed to 的 to 是介系詞 → 接 V-ing。（GER / COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "After three rounds of negotiations, the two companies finally _____ an agreement.",
+          "options": {
+            "A": "arrived",
+            "B": "succeeded",
+            "C": "reached",
+            "D": "resulted"
+          },
+          "answer": "C",
+          "explanation": "reach an agreement＝達成協議；arrive 要接 at、succeed 要接 in、result 要接 in。（COLL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Please respond to this invitation at your earliest _____.",
+          "options": {
+            "A": "convenient",
+            "B": "conveniently",
+            "C": "convenience",
+            "D": "conveniences"
+          },
+          "answer": "C",
+          "explanation": "at your earliest convenience 固定說法，最高級後接名詞單數 convenience。（WF / COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "_____ a base salary, sales representatives receive a monthly commission.",
+          "options": {
+            "A": "Moreover",
+            "B": "In addition to",
+            "C": "Furthermore",
+            "D": "As well"
+          },
+          "answer": "B",
+          "explanation": "後面接名詞片語 a base salary → 需要介系詞片語 In addition to；Moreover / Furthermore 是連接副詞，不能直接接名詞。（CONJ / COLL）"
+        },
+        {
+          "id": 12,
+          "prompt": "The new laptop is comparable _____ performance to models that cost twice as much.",
+          "options": {
+            "A": "at",
+            "B": "of",
+            "C": "by",
+            "D": "in"
+          },
+          "answer": "D",
+          "explanation": "comparable in＋面向（performance）＋to＋比較對象。（COLL）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "考前高頻搭配總整理：Part 5 先看空格前後的介系詞與名詞，3 秒內決定——動詞＋介系詞（comply with、adhere to、account for、refrain from）；形容詞＋介系詞（eligible for、subject to、equipped with）；look forward to / committed to 的 to 是介系詞，接 V-ing；名詞＋動詞不能亂換（place an order、meet the deadline、address concerns、reach an agreement）；書信片語一字不改（at your earliest convenience、in a timely manner、free of charge、upon request、in the event of）。Reading 計算先分開有折扣與沒折扣的品項：原子筆 $900 × 0.88 = $792，加影印紙 $320、白板以原價 $300，共 $1,412，超過 $500 免運。",
+  "nextDay": "最終全真模考與診斷"
+}
