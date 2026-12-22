@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 87,
+  "title": "考前總複習 III：閱讀推論",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 87 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 87 學習概覽",
+      "markdown": "- 考前總複習 III：把 Day 1–86 閱讀錯題中最難的推論題（most likely／suggested／implied／inferred）整理成五條判斷規則\n- 練「題目關鍵字 → 找證據句 → 換句話說 → 刪掉過度推論」的四步流程：每個答案都要能指出原文哪一句\n- Listening：Part 3 展覽布置（推論工作地點）、Part 4 會員退出原因（圖表刪去法）、Part 3 三人討論線上訂單下滑（意圖題）\n- Reading：維修方案網頁＋帳單＋客訴 Email，練「生效日＋保固期＋折扣」三條規則交叉比對與退款計算\n- 30 個推論與條款高頻字：presumably、plausible、hinge on、exempt from、unless otherwise noted、at the discretion of、take effect、void、lapse、on the grounds that\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| infer | 推論；推斷 | infer the reason from the e-mail |\n| presumably | 想必；大概 | The delay was presumably caused by the storm. |\n| plausible | 合理可信的 | a plausible explanation for the drop in sales |\n| refute | 反駁；駁斥 | refute the claim with sales data |\n| allude to | 暗指；間接提到 | allude to possible changes in management |\n| hinge on | 取決於 | The deal hinges on the final price. |\n| by default | 預設；自動地 | Customers are enrolled in the Basic plan by default. |\n| exempt from | 免除…的 | Clearance items are exempt from the return policy. |\n| unless otherwise noted | 除非另有註明 | Unless otherwise noted, prices include tax. |\n| preclude | 排除；使不可能 | preclude tenants from subletting the office |\n| at the discretion of | 由…自行決定 | at the discretion of the store manager |\n| take effect | 生效 | The new policy takes effect on July 1. |\n| void | 無效的；作廢的 | The warranty becomes void if the seal is broken. |\n| lapse | （資格、合約）失效；中斷 | let a membership lapse |\n| nominal | 象徵性的；極少的（費用） | charge a nominal fee of $2 |\n| erroneous | 錯誤的 | remove an erroneous charge from the invoice |\n| substantiate | （以證據）證實 | documents that substantiate the claim |\n| ascertain | 查明；確定 | ascertain the cause of the malfunction |\n| attest to | 證明；證實 | The reviews attest to the quality of the service. |\n| evidently | 顯然 | Evidently, the memo was never delivered. |\n| on the grounds that | 以…為理由 | rejected on the grounds that no receipt was submitted |\n| conclusive | 決定性的；確鑿的 | conclusive evidence of a defect |\n| explicit | 明確的；直接說明的 | give explicit written instructions |\n| implicit | 隱含的；未明說的 | an implicit agreement between the two parties |\n| account for | 說明（原因）；占（比例） | account for most of last year's delays |\n| underlying | 根本的；潛在的 | address the underlying cause of the complaints |\n| reinstate | 恢復（資格、職位） | have a canceled membership reinstated |\n| entail | 牽涉；需要 | The upgrade entails replacing the wiring. |\n| outweigh | 勝過；比…重要 | The benefits outweigh the costs. |\n| be inclined to | 傾向於（做某事） | be inclined to accept the lower bid |"
+    },
+    {
+      "title": "② 今日文法｜閱讀推論五大規則",
+      "markdown": "主題：**考前閱讀推論總整理：證據句、換句話說、過去推測、條件與例外、跨文件比對**\n\n### 規則 1｜推論題也要有證據句（INFER）\n\n看到 most likely、suggested、implied、inferred，答案不會直接寫在文中，但一定能指出「哪一句讓我這樣想」。說不出證據句，就不要選。\n\n> The cafeteria will **reopen** on Monday. → **It has been closed.**（證據字：reopen）/ She **has managed** the branch since 2021 after joining **as an intern**. → **She has held more than one position.**\n\n### 規則 2｜刪掉過度推論：all、only、already 要特別小心（OVER）\n\n錯誤選項常把「部分」說成「全部」、把「傾向」說成「決定」、把「增加」說成「搬遷」。選項比原文更絕對時，先懷疑它。\n\n> The managers **are inclined to accept** the lower bid. → ✗ They have signed a contract. / We are opening **a second location**. → ✗ They are moving. ✓ **The business is expanding.**\n\n### 規則 3｜推測過去：must／may／can't have + p.p.（TENSE）\n\nmust have p.p.＝一定是…了；may／might have p.p.＝可能…了；can't have p.p.＝不可能…過。假設倒裝 Had S p.p. 則暗示「事實上沒有發生」。\n\n> Ms. Hale **must have missed** the memo. / The courier **can't have delivered** the package; the office was closed. / **Had** the invoice **been reviewed**, the error would have been noticed.（→ 帳單沒有被仔細看過）\n\n### 規則 4｜條件與例外字：推論題最愛藏答案的地方（COND）\n\nunless otherwise noted、except、only if、provided that、exempt from、at the discretion of、take effect on、void if。讀到這些字先畫線，再回頭看人物的情況是否符合。\n\n> Upgrades **take effect on** the first day of the following month. → 6 月 12 日申請，6 月 24 日仍適用舊方案。/ Refunds are issued **at the discretion of** the manager. → 不保證能退款。\n\n### 規則 5｜跨文件推論：規則 × 事實 ＝ 答案（XREF）\n\n三篇題先分工：一篇給「規則」、一篇給「事實」、一篇給「問題或要求」。把日期、名稱、金額三種資訊互相對照。文件之間「不一致」的地方，通常就是出題點。\n\n> 規則：Parts are guaranteed **for 12 months**. ＋ 事實：installed **last November**, failed **in June** → **The part was still under guarantee.**"
+    },
+    {
+      "title": "03 Listening｜Display Cases for a New Exhibit",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman: Ethan, did the new display cases come in? The jewelry collection opens to the public on Friday. Man: They arrived this morning, but two of them have cracked glass. I've already called the supplier, and the replacements will be here on Wednesday. Woman: Wednesday? That's cutting it close. We still need a full day to arrange the pieces and put up the labels. Man: Well, the curators in the east gallery finished their project early, so they may be able to lend us a hand. Woman: Good idea. I'll talk to them this afternoon. In the meantime, could you take some photos of the damage? The supplier will presumably want to see them. Man: Sure, I'll do that right away."
+    },
+    {
+      "title": "04 Listening｜Why Members Cancel",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Exit Survey — Main Reason for Canceling\n\n| Reason | Share of members |\n|---|---|\n| Monthly cost | 34% |\n| Crowded evening hours | 27% |\n| Limited class selection | 21% |\n| Outdated equipment | 18% |\n\n聽力稿：\n\n> Good morning, everyone. Let's take a look at the results of our exit survey. As you can see, the most common reason members gave for leaving was the monthly cost. But our fees are set by the head office, so that isn't something we can change at this branch. The second reason, crowded evening hours, should take care of itself once our expansion is finished in May. And the new treadmills and bikes were delivered last week, which accounts for all those empty boxes by the front desk. So that leaves one item on the list, and that's where I'd like us to focus this quarter. I've asked Carla to find out what other clubs in the area offer, and she'll present her findings next Monday. In the meantime, please talk to members when you're out on the floor. Ask them what they'd like to see on the schedule. Oh, and one more thing. Anyone who canceled in the past three months can have their membership reinstated without paying the joining fee, so if a former member calls, be sure to mention that."
+    },
+    {
+      "title": "05 Listening｜A Drop in Online Orders",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Woman 1: Omar, Leila, thanks for coming on such short notice. Online orders fell by almost a third last week, and I'd like to find out why. Man: I checked the site on Friday, and everything seemed to be working, so I don't think it's a technical issue. Woman 2: Actually, Omar, I spoke with a customer this morning who couldn't get past the payment page. She was using her phone. Man: Her phone? I only tested it on my laptop. Woman 1: That might account for it. More than half of our orders come from mobile devices. Man: The update we installed last Monday changed the payment page. I can switch back to the previous version within an hour. Woman 1: Please do. Leila, how many customers have complained? Woman 2: Just three that I know of, but most people don't bother to call. They simply shop somewhere else. Woman 1: Good point. Let's send a discount code to everyone who left items in their cart last week. Woman 2: I'll draft the message now, and you can look it over before lunch."
+    },
+    {
+      "title": "⑥ Reading｜Web Page, Invoice, and E-mail",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：維修方案網頁＋維修帳單＋客戶 Email。網頁給「規則」（三種方案的工資折扣與到場時間、升級次月 1 日生效、零件保固 12 個月且含工資），帳單給「事實」（6 月 23 日來電、6 月 24 日到場、零件與工資明細），Email 給「問題」（升級折扣沒套用、馬達去年 11 月才換過）。先判斷兩個疑問哪一個成立，再計算該退多少錢。\n\n### Web Page\n\n> Norwell Commercial Refrigeration — Service Plans\n>\n> | Plan | Annual fee | Routine inspections | Labor discount | Response time |\n> |---|---|---|---|---|\n> | Basic | $360 | 1 per year | None | Within 3 business days |\n> | Plus | $600 | 2 per year | 20% | Next business day |\n> | Premier | $960 | 4 per year | 50% | Same day |\n>\n> Customers on any plan are not charged a travel fee. Discounts apply to labor only, not to parts. Plan upgrades take effect on the first day of the month following the request.\n>\n> Parts installed by Norwell technicians are guaranteed for 12 months from the date of installation. If a guaranteed part fails during that period, it will be replaced at no charge, including labor.\n\n用途：參考文件\n\n### Invoice\n\n> Norwell Commercial Refrigeration\n>\n> Customer: Rosewood Bakery\n> Call received: June 23\n> Service date: June 24\n> Technician: Luis Ortega\n> Equipment: Walk-in freezer\n>\n> | Description | Amount |\n> |---|---|\n> | Door seal (part) | $140 |\n> | Labor: door seal, 1 hour at $90 | $90 |\n> | Fan motor (part) | $220 |\n> | Labor: fan motor, 2 hours at $90 | $180 |\n> | Labor discount, Plus plan (20%) | −$54 |\n> | Travel fee | $0 |\n> | Total | $576 |\n\n用途：參考文件\n\n### E-mail\n\n> From: Priya Nandakumar, Rosewood Bakery\n> To: Billing Department, Norwell Commercial Refrigeration\n> Date: June 29\n> Subject: Invoice for June 24 service\n>\n> Hello,\n>\n> Mr. Ortega arrived promptly and had our freezer running again within hours, and I paid the invoice in full on June 26. After looking at it more closely, however, I have two concerns.\n>\n> First, I asked to upgrade from the Plus plan to the Premier plan on June 12, so I expected a larger discount on labor. Second, the same fan motor was installed by another of your technicians, Dana Reyes, last November. I have attached a copy of that invoice. I do not believe I should have been charged to replace it.\n>\n> We are opening a second location in September, and I would like to add its equipment to our plan once this matter is settled. I look forward to your reply.\n>\n> Sincerely,\n> Priya Nandakumar\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: Elaine Talbot\n> From: Membership Office, Ferncliff Business Association\n> Date: March 2\n> Subject: Your membership\n>\n> Dear Ms. Talbot,\n>\n> Our records show that your membership is due to expire on March 31. To avoid any interruption in your benefits, please renew it [1] _____ that date. Members who renew by March 15 will receive two free tickets to our spring networking dinner. [2] _____ Seating is limited, however, so we encourage you to respond soon.\n>\n> If your membership lapses, you will no longer have access to our online business directory. [3] _____, you will have to pay the $50 joining fee again in order to have your account [4] _____. Renewing takes only a few minutes on our Web site."
+    },
+    {
+      "title": "⑨ Day 87 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 84、Day 85、Day 86**，並把 Day 1–86 的閱讀推論錯題依五條規則重新歸檔，作為考前閱讀總複習。\n\n### 複習重點\n- 證據句（INFER）：reopen → 曾經關閉（小考第 1 題）；intern → managed the branch（小考第 5 題）；opens to the public＋curators → 博物館（Listening 1 第 1 題）\n- 過度推論（OVER）：只有 Premier 有當日到場，不能說「所有方案」（Reading 第 1 題）；second location 是擴展不是搬遷（Reading 第 8 題）；20 是筆電數量不是人數上限（小考第 6 題）\n- 推測過去：must have missed（Part 5 第 4 題）、can't have delivered（小考第 7 題）、Had…been reviewed（Part 5 第 11 題，Day 85 倒裝複習）\n- 條件與例外（COND）：Unless otherwise noted（Part 5 第 8 題）、at the discretion of（Part 5 第 3 題）、void if（Part 5 第 5 題）\n- 跨文件（XREF）：6 月 12 日申請升級 → 7 月 1 日生效，所以 20% 折扣正確（Reading 第 5 題）；去年 11 月安裝 → 6 月仍在 12 個月保固內（Reading 第 4 題）\n- Reading 計算：$220 + $180 × 0.8 = $220 + $144 = $364 應退；驗算：$576 − $364 = $212 ＝ $140 + $90 × 0.8\n- 意圖題（Day 86 延續）：That's cutting it close＝時間很趕；I only tested it on my laptop＝可能漏看問題；most people don't bother to call＝實際受影響的人更多\n- 圖表刪去法：總公司決定的月費、五月擴建、已到貨的器材都刪掉 → 剩 Limited class selection（Listening 2 第 2 題）\n\n### 錯題標籤\n- `INFER`：Inference（推論）\n- `OVER`：Over-inference（過度推論）\n- `COND`：Conditions / Exceptions（條件與例外）\n- `XREF`：Cross-reference\n- `CALC`：Calculation\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `INTENT`：Speaker's / Writer's Intent\n- `INDIR`：Indirect Response（間接回應）\n- `GRAPH`：Graphic Question\n- `NUM`：Numbers（數字）\n- `SND`：Sound-alike / Repeated Word（相似音與重複字）\n- `INS`：Sentence Insert\n- `VOC`：Vocabulary-in-context\n- `WF`：Word Form（詞性）\n- `AGR`：Subject-Verb Agreement\n- `TENSE`：Tense / Modals of Deduction\n- `PASS`：Passive Voice\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb\n- `REL`：Relative Pronoun\n- `NC`：Noun Clause（名詞子句）\n- `SUBJ`：Subjunctive / Conditional\n- `GER`：Gerund / Infinitive\n- `PART`：Participle Modifier"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 presumably、plausible、hinge on、exempt from、at the discretion of、take effect、void、lapse、on the grounds that、outweigh 各造一個「公司政策或客服信件」的句子。\n- 證據句訓練：把今日 Reading 8 題與小考第 1–6 題重做，每題在原文畫出證據句，並寫下選項把哪個字換成了哪個說法。\n- 過度推論訓練：挑 5 個今天的錯誤選項，各用一句中文說明它「多說了什麼」（部分變全部、傾向變決定、增加變搬遷、文中沒提）。\n- Reading 計算：寫出 $220 + $180 × 0.8 = $364 與 $576 − $364 = $212；再算出若同樣的維修在 7 月 2 日進行（Premier 已生效、馬達仍在保固內），總金額會是多少（提示：只需付門封條與它的工資，工資打五折）。\n- 閱讀錯題本總整理：把 Day 1–86 的 Part 7 錯題依 INFER／OVER／COND／XREF／CALC／PARA 六個標籤計數，錯最多的兩類各寫一條「看到…先檢查…」的提醒。\n- Day 87 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；預習 Day 88 考前高頻單字與搭配總整理：從 Day 1–87 單字表挑出 20 個還不能立刻說出搭配的字。"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "infer",
+      "meaning": "推論；推斷",
+      "phrase": "infer the reason from the e-mail"
+    },
+    {
+      "id": 2,
+      "word": "presumably",
+      "meaning": "想必；大概",
+      "phrase": "The delay was presumably caused by the storm."
+    },
+    {
+      "id": 3,
+      "word": "plausible",
+      "meaning": "合理可信的",
+      "phrase": "a plausible explanation for the drop in sales"
+    },
+    {
+      "id": 4,
+      "word": "refute",
+      "meaning": "反駁；駁斥",
+      "phrase": "refute the claim with sales data"
+    },
+    {
+      "id": 5,
+      "word": "allude to",
+      "meaning": "暗指；間接提到",
+      "phrase": "allude to possible changes in management"
+    },
+    {
+      "id": 6,
+      "word": "hinge on",
+      "meaning": "取決於",
+      "phrase": "The deal hinges on the final price."
+    },
+    {
+      "id": 7,
+      "word": "by default",
+      "meaning": "預設；自動地",
+      "phrase": "Customers are enrolled in the Basic plan by default."
+    },
+    {
+      "id": 8,
+      "word": "exempt from",
+      "meaning": "免除…的",
+      "phrase": "Clearance items are exempt from the return policy."
+    },
+    {
+      "id": 9,
+      "word": "unless otherwise noted",
+      "meaning": "除非另有註明",
+      "phrase": "Unless otherwise noted, prices include tax."
+    },
+    {
+      "id": 10,
+      "word": "preclude",
+      "meaning": "排除；使不可能",
+      "phrase": "preclude tenants from subletting the office"
+    },
+    {
+      "id": 11,
+      "word": "at the discretion of",
+      "meaning": "由…自行決定",
+      "phrase": "at the discretion of the store manager"
+    },
+    {
+      "id": 12,
+      "word": "take effect",
+      "meaning": "生效",
+      "phrase": "The new policy takes effect on July 1."
+    },
+    {
+      "id": 13,
+      "word": "void",
+      "meaning": "無效的；作廢的",
+      "phrase": "The warranty becomes void if the seal is broken."
+    },
+    {
+      "id": 14,
+      "word": "lapse",
+      "meaning": "（資格、合約）失效；中斷",
+      "phrase": "let a membership lapse"
+    },
+    {
+      "id": 15,
+      "word": "nominal",
+      "meaning": "象徵性的；極少的（費用）",
+      "phrase": "charge a nominal fee of $2"
+    },
+    {
+      "id": 16,
+      "word": "erroneous",
+      "meaning": "錯誤的",
+      "phrase": "remove an erroneous charge from the invoice"
+    },
+    {
+      "id": 17,
+      "word": "substantiate",
+      "meaning": "（以證據）證實",
+      "phrase": "documents that substantiate the claim"
+    },
+    {
+      "id": 18,
+      "word": "ascertain",
+      "meaning": "查明；確定",
+      "phrase": "ascertain the cause of the malfunction"
+    },
+    {
+      "id": 19,
+      "word": "attest to",
+      "meaning": "證明；證實",
+      "phrase": "The reviews attest to the quality of the service."
+    },
+    {
+      "id": 20,
+      "word": "evidently",
+      "meaning": "顯然",
+      "phrase": "Evidently, the memo was never delivered."
+    },
+    {
+      "id": 21,
+      "word": "on the grounds that",
+      "meaning": "以…為理由",
+      "phrase": "rejected on the grounds that no receipt was submitted"
+    },
+    {
+      "id": 22,
+      "word": "conclusive",
+      "meaning": "決定性的；確鑿的",
+      "phrase": "conclusive evidence of a defect"
+    },
+    {
+      "id": 23,
+      "word": "explicit",
+      "meaning": "明確的；直接說明的",
+      "phrase": "give explicit written instructions"
+    },
+    {
+      "id": 24,
+      "word": "implicit",
+      "meaning": "隱含的；未明說的",
+      "phrase": "an implicit agreement between the two parties"
+    },
+    {
+      "id": 25,
+      "word": "account for",
+      "meaning": "說明（原因）；占（比例）",
+      "phrase": "account for most of last year's delays"
+    },
+    {
+      "id": 26,
+      "word": "underlying",
+      "meaning": "根本的；潛在的",
+      "phrase": "address the underlying cause of the complaints"
+    },
+    {
+      "id": 27,
+      "word": "reinstate",
+      "meaning": "恢復（資格、職位）",
+      "phrase": "have a canceled membership reinstated"
+    },
+    {
+      "id": 28,
+      "word": "entail",
+      "meaning": "牽涉；需要",
+      "phrase": "The upgrade entails replacing the wiring."
+    },
+    {
+      "id": 29,
+      "word": "outweigh",
+      "meaning": "勝過；比…重要",
+      "phrase": "The benefits outweigh the costs."
+    },
+    {
+      "id": 30,
+      "word": "be inclined to",
+      "meaning": "傾向於（做某事）",
+      "phrase": "be inclined to accept the lower bid"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Display Cases for a New Exhibit",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where do the speakers most likely work?",
+          "options": {
+            "A": "At a jewelry store",
+            "B": "At a museum",
+            "C": "At a glass factory",
+            "D": "At a shipping company"
+          },
+          "answer": "B",
+          "explanation": "沒有人直接說出地點，要靠線索拼：the collection opens to the public、put up the labels、curators、east gallery → 博物館。jewelry 是展品，不是商品，選珠寶店就掉進「重複字」陷阱。（INFER / SND）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does the woman imply when she says, \"That's cutting it close\"?",
+          "options": {
+            "A": "She thinks a display case is too small.",
+            "B": "She wants to reduce the budget.",
+            "C": "She believes the supplier is located nearby.",
+            "D": "She is worried about having enough time."
+          },
+          "answer": "D",
+          "explanation": "替換品週三才到、週五就開展，而她接著說布置還需要一整天 → 擔心時間太趕。close 不是「距離近」。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What will the woman most likely do this afternoon?",
+          "options": {
+            "A": "Speak with some colleagues",
+            "B": "Take the damaged cases back",
+            "C": "Arrange the jewelry",
+            "D": "Call the supplier"
+          },
+          "answer": "A",
+          "explanation": "男士說東側展廳的策展人員也許能幫忙，女士回 I'll talk to them this afternoon → them＝那些同事。供應商男士已經打過電話了。（PARA / DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "Why Members Cancel",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Where does the speaker most likely work?",
+          "options": {
+            "A": "At an equipment manufacturer",
+            "B": "At a market research firm",
+            "C": "At a fitness club",
+            "D": "At a moving company"
+          },
+          "answer": "C",
+          "explanation": "members、class selection、new treadmills and bikes、on the floor → 健身俱樂部。survey 與 empty boxes 分別是市調公司、搬家公司的陷阱。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Which category does the speaker want to focus on this quarter?",
+          "options": {
+            "A": "Limited class selection",
+            "B": "Monthly cost",
+            "C": "Crowded evening hours",
+            "D": "Outdated equipment"
+          },
+          "answer": "A",
+          "explanation": "用刪去法：月費由總公司決定、傍晚擁擠等五月擴建後會改善、新器材上週已送到 → 只剩 Limited class selection（21%）。後面問會員想在 schedule 上看到什麼，也能印證。（GRAPH / INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the speaker imply about the branch?",
+          "options": {
+            "A": "It will close in May.",
+            "B": "It has fewer members than other branches.",
+            "C": "It recently hired a new manager.",
+            "D": "It cannot set its own membership fees."
+          },
+          "answer": "D",
+          "explanation": "our fees are set by the head office, so that isn't something we can change at this branch → 分店不能自行訂價。五月是擴建完工，不是關店。（PARA / INFER）"
+        },
+        {
+          "id": 4,
+          "prompt": "What are the listeners asked to do?",
+          "options": {
+            "A": "Visit other clubs in the area",
+            "B": "Collect ideas from members",
+            "C": "Unpack some equipment",
+            "D": "Present their findings on Monday"
+          },
+          "answer": "B",
+          "explanation": "please talk to members... Ask what they'd like to see on the schedule → 蒐集會員意見。調查其他俱樂部、週一報告都是 Carla 的工作。（PARA / DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "A Drop in Online Orders",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem are the speakers discussing?",
+          "options": {
+            "A": "A shortage of products",
+            "B": "A delay in deliveries",
+            "C": "A decrease in online sales",
+            "D": "An increase in advertising costs"
+          },
+          "answer": "C",
+          "explanation": "Online orders fell by almost a third last week → 線上訂單減少。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What does Omar imply when he says, \"I only tested it on my laptop\"?",
+          "options": {
+            "A": "He may have failed to notice a problem.",
+            "B": "He needs to borrow another computer.",
+            "C": "He thinks the customer is mistaken.",
+            "D": "He has not installed the update yet."
+          },
+          "answer": "A",
+          "explanation": "Leila 說客人用手機卡在付款頁，Omar 才發現自己沒測手機版 → 暗示先前「網站正常」的結論可能有漏洞。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why does Leila say, \"most people don't bother to call\"?",
+          "options": {
+            "A": "To recommend closing the call center",
+            "B": "To complain about a colleague",
+            "C": "To explain why she missed a call",
+            "D": "To suggest that more customers were affected than reported"
+          },
+          "answer": "D",
+          "explanation": "目前只知道三人投訴，但多數人不會打電話，直接去別家買 → 實際受影響的人數更多。這就是「由表面數字推論真實情況」。（INTENT / INFER）"
+        },
+        {
+          "id": 4,
+          "prompt": "What will Leila most likely do next?",
+          "options": {
+            "A": "Test a Web page",
+            "B": "Write a message to customers",
+            "C": "Restore an earlier version of the site",
+            "D": "Place an order"
+          },
+          "answer": "B",
+          "explanation": "I'll draft the message now → 起草寄給客戶的折扣碼訊息。恢復舊版網頁是 Omar 的工作。（DETAIL）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page, Invoice, and E-mail",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated about all of the service plans?",
+          "options": {
+            "A": "They provide a discount on labor.",
+            "B": "They guarantee same-day service.",
+            "C": "They include four inspections a year.",
+            "D": "They include service visits without a travel fee."
+          },
+          "answer": "D",
+          "explanation": "Customers on any plan are not charged a travel fee → 三種方案都免出車費。Basic 沒有工資折扣；當日到場與四次檢查只有 Premier 才有，是「部分 → 全部」的過度推論。（DETAIL）"
+        },
+        {
+          "id": 2,
+          "prompt": "What is suggested about the June 24 service visit?",
+          "options": {
+            "A": "It was a routine inspection.",
+            "B": "It was made within the time promised by the customer's plan.",
+            "C": "It was requested by e-mail.",
+            "D": "It was completed by two technicians."
+          },
+          "answer": "B",
+          "explanation": "帳單：June 23 來電、June 24 到場；網頁：Plus 方案為 next business day → 符合承諾時間。來電報修所以不是例行檢查。（XREF / INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why did Ms. Nandakumar write the e-mail?",
+          "options": {
+            "A": "To question some charges",
+            "B": "To cancel a service plan",
+            "C": "To schedule a repair",
+            "D": "To praise a technician"
+          },
+          "answer": "A",
+          "explanation": "I have two concerns about the invoice → 對收費有疑問。她確實稱讚了 Mr. Ortega 準時，但那只是次要細節，不是目的。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "What is implied about the fan motor listed on the invoice?",
+          "options": {
+            "A": "It was purchased from another company.",
+            "B": "It was installed by Ms. Nandakumar's staff.",
+            "C": "It replaced a part that was still under guarantee.",
+            "D": "It was the wrong size for the freezer."
+          },
+          "answer": "C",
+          "explanation": "信中說同一個馬達是 last November 由 Norwell 技師 Dana Reyes 安裝，到六月約七個月；網頁：零件保固 12 個月 → 故障的舊馬達仍在保固內。（XREF / INFER）"
+        },
+        {
+          "id": 5,
+          "prompt": "Why was a 20 percent labor discount most likely applied to the invoice?",
+          "options": {
+            "A": "Ms. Nandakumar had paid her bill late.",
+            "B": "The upgrade to the Premier plan had not yet taken effect.",
+            "C": "The technician arrived later than expected.",
+            "D": "The Premier plan does not cover freezers."
+          },
+          "answer": "B",
+          "explanation": "6 月 12 日申請升級，但網頁規定 upgrades take effect on the first day of the following month → 7 月 1 日才生效；6 月 24 日仍適用 Plus 的 20%。所以她的第一個疑問其實不成立。（XREF / INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "According to the company's policy, how much should Ms. Nandakumar be refunded?",
+          "options": {
+            "A": "$212",
+            "B": "$220",
+            "C": "$400",
+            "D": "$364"
+          },
+          "answer": "D",
+          "explanation": "保固內零件故障，零件與工資全免：馬達 $220 + 馬達工資 $180 × 0.8 = $144 → 共 $364。$220 漏了工資；$400 忘了工資已打八折；$212 是她真正該付的金額（$140 + $72）。（CALC）"
+        },
+        {
+          "id": 7,
+          "prompt": "In the e-mail, the word \"settled\" in paragraph 3, line 2, is closest in meaning to",
+          "options": {
+            "A": "paid",
+            "B": "relocated",
+            "C": "resolved",
+            "D": "calmed"
+          },
+          "answer": "C",
+          "explanation": "once this matter is settled → 這件事「解決」之後。settle a bill 才是付清；settle in 是安頓，都是字義陷阱。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "What can be inferred about Rosewood Bakery?",
+          "options": {
+            "A": "It is planning to expand its business.",
+            "B": "It will move to a new location in September.",
+            "C": "It has more than one freezer supplier.",
+            "D": "It recently changed its owner."
+          },
+          "answer": "A",
+          "explanation": "We are opening a second location in September → 要開第二家店＝擴展業務。second location 是「增加」，不是「搬遷」。（PARA / INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "The committee agreed that the benefits of the new system far _____ the cost of installing it.",
+          "options": {
+            "A": "outweigh",
+            "B": "outgrow",
+            "C": "overhear",
+            "D": "outlast"
+          },
+          "answer": "A",
+          "explanation": "benefits outweigh costs＝利大於弊，高頻搭配。outgrow 是「長大到不適用」，outlast 是「比…持久」。（VOC）"
+        },
+        {
+          "id": 2,
+          "prompt": "Items purchased during the clearance sale are _____ from the store's standard return policy.",
+          "options": {
+            "A": "absent",
+            "B": "remote",
+            "C": "exempt",
+            "D": "except"
+          },
+          "answer": "C",
+          "explanation": "be exempt from＝不受…約束。except 是介系詞／連接詞，不能放在 be 動詞後接 from；absent from 指「缺席」。（VOC）"
+        },
+        {
+          "id": 3,
+          "prompt": "Refunds requested after 30 days are issued at the _____ of the store manager.",
+          "options": {
+            "A": "distinction",
+            "B": "direction",
+            "C": "description",
+            "D": "discretion"
+          },
+          "answer": "D",
+          "explanation": "at the discretion of＝由…自行決定。暗示「不保證能退」，是 Part 7 推論題常見線索。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "Ms. Hale must have _____ the memo, because she went to the old meeting location this morning.",
+          "options": {
+            "A": "miss",
+            "B": "missed",
+            "C": "missing",
+            "D": "been missed"
+          },
+          "answer": "B",
+          "explanation": "must have + p.p.＝對過去的肯定推測「一定是沒看到」；後面有受詞 the memo → 主動，不用 been missed。（TENSE / PASS）"
+        },
+        {
+          "id": 5,
+          "prompt": "The warranty becomes void _____ the device is opened by an unauthorized technician.",
+          "options": {
+            "A": "unless",
+            "B": "if",
+            "C": "despite",
+            "D": "due to"
+          },
+          "answer": "B",
+          "explanation": "空格後是完整子句 → 連接詞；「被未授權人員拆開」就失效 → if。unless 語意相反；despite、due to 接名詞。（CONJ）"
+        },
+        {
+          "id": 6,
+          "prompt": "The revised travel policy, _____ takes effect on July 1, applies to all full-time employees.",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "whose",
+            "D": "which"
+          },
+          "answer": "D",
+          "explanation": "逗號後的非限定子句、缺主詞、先行詞為事物 → which。逗號後不用 that。（REL）"
+        },
+        {
+          "id": 7,
+          "prompt": "The insurance claim was rejected on the grounds _____ no receipts had been submitted.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "of",
+            "D": "what"
+          },
+          "answer": "A",
+          "explanation": "on the grounds that + 完整子句；on the grounds of + 名詞。which、what 後面的子句要缺成分。（NC）"
+        },
+        {
+          "id": 8,
+          "prompt": "Unless otherwise _____, all prices in this catalog include sales tax.",
+          "options": {
+            "A": "note",
+            "B": "noting",
+            "C": "noted",
+            "D": "notes"
+          },
+          "answer": "C",
+          "explanation": "Unless (it is) otherwise noted＝除非另有註明，省略後留過去分詞。（PART）"
+        },
+        {
+          "id": 9,
+          "prompt": "In her speech, the president _____ to a possible merger but did not provide any details.",
+          "options": {
+            "A": "implied",
+            "B": "alluded",
+            "C": "suggested",
+            "D": "hinted"
+          },
+          "answer": "B",
+          "explanation": "allude to＝間接提到。imply、suggest 直接接受詞，hint 要接 at。（VOC）"
+        },
+        {
+          "id": 10,
+          "prompt": "The success of the product launch will hinge _____ how quickly the packaging can be approved.",
+          "options": {
+            "A": "at",
+            "B": "for",
+            "C": "with",
+            "D": "on"
+          },
+          "answer": "D",
+          "explanation": "hinge on＝取決於，同 depend on。後面可接 how 引導的名詞子句。（VOC）"
+        },
+        {
+          "id": 11,
+          "prompt": "Had the invoice been reviewed more carefully, the _____ charge would have been noticed.",
+          "options": {
+            "A": "error",
+            "B": "erroneously",
+            "C": "erroneous",
+            "D": "err"
+          },
+          "answer": "C",
+          "explanation": "冠詞 the 與名詞 charge 之間 → 形容詞 erroneous。句首 Had…been 是與過去事實相反的倒裝，暗示「當時沒有仔細看」。（WF / SUBJ）"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ the test results are conclusive, the laboratory will not release the new product.",
+          "options": {
+            "A": "Until",
+            "B": "Despite",
+            "C": "During",
+            "D": "Because of"
+          },
+          "answer": "A",
+          "explanation": "空格後是子句 → 連接詞 Until：「在結果確定之前不會上市」。其餘三個都是介系詞，只能接名詞。（CONJ）"
+        },
+        {
+          "id": 13,
+          "prompt": "Shortages of raw materials _____ for most of last year's production delays.",
+          "options": {
+            "A": "accounting",
+            "B": "accounted",
+            "C": "accountable",
+            "D": "to account"
+          },
+          "answer": "B",
+          "explanation": "句子缺主要動詞，last year's 指過去 → accounted。account for＝是…的原因。（TENSE / VOC）"
+        },
+        {
+          "id": 14,
+          "prompt": "The sales figures are not detailed enough _____ a clear conclusion about customer preferences.",
+          "options": {
+            "A": "supporting",
+            "B": "supports",
+            "C": "support",
+            "D": "to support"
+          },
+          "answer": "D",
+          "explanation": "形容詞 + enough + to V＝足以…。not detailed enough to support＝不足以支持結論。（GER）"
+        },
+        {
+          "id": 15,
+          "prompt": "After comparing the two offers, the managers are inclined _____ the lower bid.",
+          "options": {
+            "A": "to accept",
+            "B": "accepting",
+            "C": "accept",
+            "D": "acceptance"
+          },
+          "answer": "A",
+          "explanation": "be inclined to + 原形＝傾向於。暗示「尚未正式決定」，推論題不要選「已簽約」。（GER）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "until",
+            "B": "before",
+            "C": "within",
+            "D": "by the time"
+          },
+          "answer": "B",
+          "explanation": "會籍 3 月 31 日到期，為避免中斷 → 在那天「之前」續約。until 表持續到；within 接一段時間；by the time 接子句。（CONJ）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "Your payment was received last week.",
+            "B": "The directory lists more than 400 companies.",
+            "C": "We are sorry that you have decided to leave.",
+            "D": "This year's event will take place at the Ferncliff Hotel on April 18."
+          },
+          "answer": "D",
+          "explanation": "前句提到春季交流晚宴的免費票，後句 Seating is limited, however → 中間應繼續介紹這場活動。通訊錄到下一段才出現；另外兩句與「尚未續約」矛盾。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "In addition",
+            "B": "For example",
+            "C": "Instead",
+            "D": "Nevertheless"
+          },
+          "answer": "A",
+          "explanation": "前句：不能再用線上通訊錄；後句：還要重繳入會費 → 兩個壞處並列，用 In addition。（CONJ）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "reinstate",
+            "B": "reinstating",
+            "C": "reinstated",
+            "D": "to reinstate"
+          },
+          "answer": "C",
+          "explanation": "have + 受詞 + p.p.：帳號「被」恢復 → reinstated。（PASS）"
+        }
+      ]
+    },
+    {
+      "id": "day-87-quiz",
+      "title": "Day 87 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Notice: \"The cafeteria will reopen on Monday with a new menu and twice as many seats.\" What is implied about the cafeteria?",
+          "options": {
+            "A": "It will raise its prices.",
+            "B": "It has moved to a different building.",
+            "C": "It has been closed for a period of time.",
+            "D": "It will stay open later than before."
+          },
+          "answer": "C",
+          "explanation": "reopen → 之前曾關閉。座位變兩倍不代表搬家，漲價與營業時間都沒有提到。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "Sign: \"Lot C: Visitors may park without a permit. Employees must display a permit at all times.\" What is most likely true?",
+          "options": {
+            "A": "Visitors must register at the front desk.",
+            "B": "Employees without a permit may not park in Lot C.",
+            "C": "Lot C is reserved for visitors only.",
+            "D": "Employee permits are free of charge."
+          },
+          "answer": "B",
+          "explanation": "員工必須隨時出示許可證 → 沒有就不能停。員工有證即可停，所以不是訪客專用；費用未提及。（INFER）"
+        },
+        {
+          "id": 3,
+          "prompt": "Text messages: Ms. Cho (9:14): \"Can you cover the front desk at noon?\" Mr. Adler (9:15): \"I'm meeting a client across town at 11:30.\" What does Mr. Adler imply?",
+          "options": {
+            "A": "He will arrive at the front desk early.",
+            "B": "He needs directions to an office.",
+            "C": "He wants Ms. Cho to meet a client.",
+            "D": "He is unable to help Ms. Cho."
+          },
+          "answer": "D",
+          "explanation": "11:30 在城另一頭見客戶 → 中午不可能在櫃檯，間接拒絕。（INTENT / INDIR）"
+        },
+        {
+          "id": 4,
+          "prompt": "Web page: \"Standard shipping is free on orders over $50.\" Receipt: \"Merchandise: $62.00. Shipping: $12.00.\" What is most likely true about the order?",
+          "options": {
+            "A": "The customer chose a faster shipping option.",
+            "B": "The customer spent less than $50.",
+            "C": "The customer used a discount code.",
+            "D": "The customer returned an item."
+          },
+          "answer": "A",
+          "explanation": "滿 $50 標準運送免運，商品 $62 卻付了 $12 運費 → 最可能選了非標準（較快）的運送方式。兩份文件「規則 vs. 結果不符」就是推論點。（XREF / INFER）"
+        },
+        {
+          "id": 5,
+          "prompt": "Article: \"Ms. Ito joined Farrow Ltd. as an intern in 2015 and has managed its Osaka branch since 2021.\" What is suggested about Ms. Ito?",
+          "options": {
+            "A": "She founded the Osaka branch.",
+            "B": "She used to work for a competitor.",
+            "C": "She has held more than one position at Farrow Ltd.",
+            "D": "She plans to retire soon."
+          },
+          "answer": "C",
+          "explanation": "實習生 → 分店經理，至少兩個職位。managed 是「管理」不是 founded「創立」。（INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "Notice: \"The workshop is open to all staff. Laptops will be provided for the first 20 people who register.\" What is implied?",
+          "options": {
+            "A": "Only 20 people may attend the workshop.",
+            "B": "Some participants may need to bring their own laptops.",
+            "C": "Participants must pay a registration fee.",
+            "D": "The workshop will be held online."
+          },
+          "answer": "B",
+          "explanation": "只有前 20 名提供筆電 → 其他人可能要自備。20 是筆電數量，不是人數上限。（INFER / NUM）"
+        },
+        {
+          "id": 7,
+          "prompt": "The courier can't _____ delivered the package yesterday, because the office was closed all day.",
+          "options": {
+            "A": "has",
+            "B": "be",
+            "C": "had",
+            "D": "have"
+          },
+          "answer": "D",
+          "explanation": "can't have + p.p.＝對過去的否定推測「不可能已經…」；情態助動詞後用原形 have。（TENSE）"
+        },
+        {
+          "id": 8,
+          "prompt": "The bank requires documents that _____ the applicant's stated income.",
+          "options": {
+            "A": "substantiate",
+            "B": "outweigh",
+            "C": "preclude",
+            "D": "reinstate"
+          },
+          "answer": "A",
+          "explanation": "以文件「證實」收入 → substantiate。preclude 是「使不可能」，reinstate 是「恢復」。（VOC）"
+        },
+        {
+          "id": 9,
+          "prompt": "If a membership _____, the joining fee must be paid again.",
+          "options": {
+            "A": "lapse",
+            "B": "lapses",
+            "C": "lapsing",
+            "D": "to lapse"
+          },
+          "answer": "B",
+          "explanation": "If 子句主詞 a membership 為單數 → 現在簡單式 lapses。（AGR）"
+        },
+        {
+          "id": 10,
+          "prompt": "The utility company charges a _____ fee of $1 per month for paper statements.",
+          "options": {
+            "A": "conclusive",
+            "B": "plausible",
+            "C": "implicit",
+            "D": "nominal"
+          },
+          "answer": "D",
+          "explanation": "$1 → 象徵性的小額費用 nominal fee。（VOC）"
+        },
+        {
+          "id": 11,
+          "prompt": "The terms of the lease preclude tenants _____ subletting any part of the office.",
+          "options": {
+            "A": "from",
+            "B": "to",
+            "C": "of",
+            "D": "with"
+          },
+          "answer": "A",
+          "explanation": "preclude / prevent / prohibit + 人 + from + V-ing。（VOC / GER）"
+        },
+        {
+          "id": 12,
+          "prompt": "The technicians have not yet ascertained _____ caused the server to fail.",
+          "options": {
+            "A": "that",
+            "B": "whether",
+            "C": "what",
+            "D": "how"
+          },
+          "answer": "C",
+          "explanation": "沒有先行詞、子句缺主詞 → what。that、whether、how 後面都要接完整子句。（NC）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "考前總複習 III：推論題一定要找得到證據句，再把選項當成「換句話說」來核對。五條規則——有證據才選（reopen → 曾關閉）；選項比原文更絕對就刪（部分≠全部、second location≠搬遷）；must / can't have + p.p. 推測過去；unless、exempt from、take effect、void if 等條件字先畫線；三篇題用「規則 × 事實」比對日期、名稱、金額。Reading 計算：升級 7 月 1 日才生效，所以 20% 折扣正確；馬達仍在 12 個月保固內，零件與工資全免 → $220 + $180 × 0.8 = $364 應退。",
+  "nextDay": "考前高頻單字與搭配總整理"
+}
