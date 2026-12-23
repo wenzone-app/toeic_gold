@@ -1,0 +1,892 @@
+{
+  "schemaVersion": "1.0",
+  "day": 90,
+  "title": "考前策略、時間分配與考場心態",
+  "courseTitle": "TOEIC 金色證書 90 天訓練",
+  "targetScore": 860,
+  "minutes": 115,
+  "durationMinutes": {
+    "min": 110,
+    "max": 120
+  },
+  "level": "860-900+ baseline",
+  "source": "Claude 依課程大綱產生的 Day 90 網站 JSON",
+  "sections": [
+    {
+      "title": "Day 90 學習概覽",
+      "markdown": "- 考前策略、時間分配與考場心態：最後一天不追新內容，把 90 天學過的東西變成「考場上做得到的動作」\n- 建立自己的時間表：Listening 約 45 分鐘跟著錄音走；Reading 75 分鐘自己分配，Part 5 約 10 分鐘、Part 6 約 8–10 分鐘、Part 7 約 55 分鐘\n- Listening：Part 3 同事討論證照考試（意圖題）、Part 4 馬拉松志工說明會（圖表題）、Part 3 三人討論簡報超時（意圖題＋時間改變）\n- Reading：證照考試中心網頁＋公司團體報名 Email＋異動 Email，練「早鳥價＋同科 5 人以上 9 折＋14 天前免費改期＋報到時間」的交叉比對與計算\n- 30 個考場與職場心態字：composure、pace oneself、eliminate、belongings、punctual、persevere、to no avail、narrow down、pay off、bear in mind\n\n建議訓練時間：**115 分鐘**。"
+    },
+    {
+      "title": "① 今日單字｜30 個",
+      "markdown": "| 單字 | 中文 | TOEIC 高頻搭配 |\n|---|---|---|\n| composure | 鎮定；沉著 | keep your composure under pressure |\n| pace oneself | 調整自己的步調 | pace yourself during a long exam |\n| eliminate | 刪除；排除 | eliminate two of the four options |\n| proctor | 監考人員；監考 | follow the proctor's instructions |\n| belongings | 隨身物品（恆用複數） | store personal belongings in a locker |\n| prohibited | 被禁止的 | Mobile phones are strictly prohibited. |\n| punctual | 準時的 | be punctual for appointments |\n| beforehand | 事先；預先 | review the agenda beforehand |\n| resilient | 有韌性的；恢復力強的 | a resilient supply chain |\n| persevere | 堅持不懈 | persevere despite early difficulties |\n| momentum | 動力；氣勢 | maintain momentum after a strong first quarter |\n| thrive | 蓬勃發展；表現出色 | thrive in a fast-paced environment |\n| distraction | 使人分心的事物 | minimize distractions in the workplace |\n| latecomer | 遲到者 | Latecomers will not be admitted. |\n| err on the side of caution | 寧可謹慎一點 | err on the side of caution when estimating costs |\n| well-versed in | 精通；熟知 | be well-versed in tax regulations |\n| to no avail | 徒勞無功 | try to restart the server, but to no avail |\n| in the long run | 長遠來看 | save money in the long run |\n| second-guess | 事後懷疑；質疑（決定） | second-guess a decision that has been made |\n| fatigue | 疲勞 | reduce fatigue among night-shift workers |\n| double-check | 再次確認 | double-check the figures before submitting them |\n| narrow down | 縮小（範圍） | narrow down the list to three candidates |\n| at a steady pace | 以穩定的步調 | Sales are growing at a steady pace. |\n| pay off | 取得成效；得到回報 | The investment in training paid off. |\n| run out of | 用完；耗盡 | run out of time during the presentation |\n| overwhelmed | 應付不來的；不知所措的 | feel overwhelmed by a heavy workload |\n| stay on track | 維持進度；不偏離計畫 | stay on track to meet the deadline |\n| bear in mind | 記住；考慮到 | Please bear in mind that seating is limited. |\n| rest assured | 請放心 | Rest assured that your data is secure. |\n| lose sight of | 忽略；忘記（目標） | lose sight of the original goal |"
+    },
+    {
+      "title": "② 今日文法｜考場作答五大策略",
+      "markdown": "主題：**把文法判斷變成考場動作：時間分配、Part 5 三步驟、聽力先讀題、Part 6／7 作答順序、不留空白與心態**\n\n### 規則 1｜先排好時間：Reading 的 75 分鐘要自己管（TIME）\n\n正式測驗是 Listening 100 題約 45 分鐘、Reading 100 題 75 分鐘，中間沒有休息。Reading 建議：Part 5（30 題）約 10 分鐘、Part 6（16 題）約 8–10 分鐘、Part 7（54 題）約 55 分鐘。Part 5 一題超過 30 秒，先選最可能的答案再往下走。\n\n> Test takers who **pace themselves** rarely **run out of** time. / **Bear in mind** that the last reading passages take the longest.\n\n### 規則 2｜Part 5 三步驟：看選項 → 看空格前後 → 才讀整句（WF／AGR／CONJ）\n\n選項是同字根的不同詞性 → 只看空格位置；選項是同一動詞的不同形式 → 查單複數、主被動、時態；選項是連接詞與介系詞混合 → 看後面是句子還是名詞；選項是四個不同單字 → 才需要讀完整句，找搭配。\n\n> The number of visitors **has increased**.（the number of＋單數動詞）/ **Although** the flight was delayed, …（接句子）/ explained it so **clearly**（修飾動詞）\n\n### 規則 3｜聽力：先讀題目，錯過就放掉（FOCUS）\n\nPart 3、4 利用空檔先看下一組的三個題目，圈出（在心裡）Who / Why / What next。沒聽到的那一題立刻猜一個，不要回想，否則下一組三題會一起丟掉。Part 2 只聽一次，重點放在句首的疑問詞，沒把握時優先刪掉重複字與相似音。\n\n> **Rather than second-guessing** your last answer, focus on the next question. / The speaker tried again, but **to no avail**.（換句話說：沒有成功）\n\n### 規則 4｜Part 6／7：先做有明確位置的題目，再做推論題（ORDER）\n\n單篇先做細節題與字義題，再做主旨與推論題；多篇題先看每份文件的種類、日期、人名，題目提到哪一份就回哪一份。看到 If、at least、no more than、unless 等條件字，就準備拿去和另一篇的數字比對。句子插入題要檢查前後句的代名詞（this、these、their）。\n\n> The fee is waived **if** the request is made **at least** 14 days before the exam.（條件＋期限，多半是交叉比對題）\n\n### 規則 5｜不留空白、不追新內容、不臨場改策略（MIND）\n\n多益答錯不倒扣，最後 2 分鐘把沒做的題目全部填滿。考前一天只看錯題卡，不做整份新題；考場規定（可攜帶物品、證件、報到時間）以准考證與官方最新公告為準。緊張時先慢慢吐一口氣，再看下一題：前一題的對錯，不影響下一題的分數。\n\n> **Had** she **left** the question blank, she **would have had** no chance of getting it right. / Ninety days of steady work will **pay off in the long run**."
+    },
+    {
+      "title": "03 Listening｜Getting Ready for a Certification Exam",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man: Priya, isn't your project management exam this Saturday? How are the practice tests going? Woman: Better, but I still can't get through the whole thing. Yesterday there were ten questions left when the timer went off. Man: That used to happen to me, too. What helped was skipping any question I couldn't answer in a minute and coming back to it at the end. Woman: I'll try that tonight. My other worry is getting there. The test center's in Fairmont, and the first train doesn't arrive until eight forty. They lock the doors at eight thirty. Man: You know, I drive through Fairmont every Saturday morning. Woman: Really? That would be a huge help. I could be in front of my building by seven thirty. Man: Perfect. Oh, and be sure to print your confirmation letter. They turned someone away last year because he only had it on his phone."
+    },
+    {
+      "title": "04 Listening｜A Briefing for Marathon Volunteers",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n### 圖表：Water Stations\n\n| Station | Location | Distance from start |\n|---|---|---|\n| 1 | Harbor Bridge | 8 km |\n| 2 | City Library | 15 km |\n| 3 | Elm Park | 20 km |\n| 4 | Stadium Gate | 30 km |\n\n聽力稿：\n\n> Good evening, and thank you for giving up your Sunday to help with the Lakeview Marathon. I'm Teresa Lang, and I'm in charge of the water stations. You'll find all four of them on your handout. This year, we'll also have a medical tent. In the past, it was at the finish line. However, our doctors say that fatigue usually sets in during the second half of the race, so this time the tent will be beside the first water station after the twenty-one-kilometer mark. If you see a runner who looks unwell, send him or her there. Now, about your arrival time. Please be at your station by six A.M. The police will close the roads at six thirty, and after that, you won't be able to drive to your location. If you start to run out of cups during the race, text Jamal. His number is on the back of your badge, and he'll have extra supplies in his van. One last thing. Before you go home tonight, pick up a blue jacket from the table by the door. You'll need to wear it on Sunday so that everyone can recognize you as a member of our team."
+    },
+    {
+      "title": "05 Listening｜Shortening a Client Presentation",
+      "markdown": "先閱讀題目，再聆聽內容並完成作答。\n\n聽力稿：\n\n> Man 1: All right, our presentation to Norcross Foods is on Thursday. They've given us forty minutes, but yesterday's rehearsal took fifty-five. What can we do? Woman: Well, the first eight minutes are about the history of our company. They've been our client for six years. Man 2: Good point. Let's drop that part. And we could put the survey data in a handout. That would save another ten minutes. Man 1: Great. Then we'd even have a few minutes for questions. Woman: Speaking of questions, last time their director asked about shipping costs, and none of us had an answer. Man 2: I'll call the logistics department this afternoon and get the latest figures. Man 1: Thanks, Omar. We should rehearse once more with the new timing. How about tomorrow at ten? Woman: I have a dentist appointment, and I won't be back until noon. Man 1: Let's make it one o'clock, then. I'll reserve the conference room."
+    },
+    {
+      "title": "⑥ Reading｜Web Page and Two E-mails",
+      "markdown": "限時：**10 分 0 秒**。\n\n今天的閱讀是**三篇整合題**：證照考試中心網頁＋公司團體報名 Email＋異動 Email。網頁給「規則」（30 天前早鳥價、同一科 5 人以上再打 9 折、改期 14 天前免費、換人 3 天前免費、開考前 45 分鐘開始報到），第一封 Email 給「報名內容」（活動企劃 6 人、專案管理 2 人），第二封 Email 給「狀況改變」（一人改期、一人換人、場次改為下午）。計算題先確認適用哪一欄價格，再判斷哪一科有折扣。\n\n### Web Page\n\n> Hartwell Testing Center — Professional Certification Exams\n\n| Exam | Length | Regular fee | Early fee |\n|---|---|---|---|\n| Bookkeeping | 2 hours | $140 | $120 |\n| Event Planning | 2.5 hours | $180 | $155 |\n| Project Management | 3 hours | $240 | $210 |\n\n> Early fees apply to registrations received at least 30 days before the exam date.\n>\n> Companies that register five or more employees for the same exam receive 10 percent off all fees for that exam.\n>\n> Date changes: Candidates may move to a later exam date free of charge if the request is made at least 14 days before the original date. After that, a $25 fee applies.\n>\n> Substitutions: A registration may be transferred to a coworker at no cost up to 3 days before the exam.\n>\n> On exam day: Check-in begins 45 minutes before the start time. The doors close at the start time. Latecomers will not be admitted, and their fees will not be refunded. The name on your photo ID must match the name on your registration. Phones, watches, and bags must be left in a locker.\n\n用途：參考文件\n\n### E-mail\n\n> From: Naomi Keller, Training Coordinator, Alder Events\n> To: Hartwell Testing Center\n> Date: April 10\n> Subject: Company registration\n>\n> Hello,\n>\n> I would like to register eight of our employees for your exams on May 16. Six of them will take the Event Planning exam, and two will take the Project Management exam. Their full names are listed in the attached file.\n>\n> If possible, we would like everyone to begin at 9:00 A.M. so that the group can travel together. I would also like to know whether there is a place nearby where they could have lunch after the exam.\n>\n> Please send the invoice to me directly.\n>\n> Best regards,\n> Naomi Keller\n\n用途：參考文件\n\n### E-mail\n\n> From: Naomi Keller\n> To: Hartwell Testing Center\n> Date: May 5\n> Subject: Two changes to our registration\n>\n> Hello,\n>\n> Thank you for your help so far. I understand that your morning session is full and that our Event Planning group will therefore start at 1:00 P.M. The Project Management exam will still begin at 9:00 A.M., as I requested.\n>\n> I now have two changes. First, Ravi Menon, who is registered for Project Management, is working at a trade show in Denver. The show has been extended, and he will not return until May 18. Please move him to your June 13 exam date. Second, Dana Ortiz, one of our Event Planning candidates, has left the company. Felix Brandt, who works on the same team, would like to take her place on May 16.\n>\n> If there are any charges for these changes, please let me know, and I will settle them right away.\n>\n> Best regards,\n> Naomi Keller\n\n用途：參考文件"
+    },
+    {
+      "title": "⑦ Part 5 仿真題｜15 題",
+      "markdown": "限時：**4 分 0 秒**。"
+    },
+    {
+      "title": "⑧ Part 6 篇章填空｜4 題",
+      "markdown": "限時：**3 分 0 秒**。\n\n### 閱讀文章\n\n> To: All Staff\n> From: Renata Cruz, Director of Training\n> Subject: Exam results\n>\n> I am delighted to announce that all twelve members of our first study group [1] _____ the Certified Bookkeeper exam last month. The group met twice a week for three months, often after a full day of work. [2] _____ Their success shows what steady effort can achieve.\n>\n> A second group will begin in September. Members will receive all study materials free of charge and will be [3] _____ two hours of paid study time each week. [4] _____, the company will reimburse the exam fee for everyone who passes. If you are interested in joining, please contact me by August 15."
+    },
+    {
+      "title": "⑨ Day 90 小考",
+      "markdown": "正式限時：**6 分 0 秒**。"
+    },
+    {
+      "title": "⑩ 複習與錯題分類",
+      "markdown": "回顧 **Day 87、Day 88、Day 89**，並把 90 天的錯題濃縮成一張「考場提醒卡」。\n\n### 考前時間表\n- 考前 3 天：每天只做一回限時 Part 5（15 題 5 分鐘）＋一段聽力跟讀，保持手感\n- 考前 1 天：只看錯題卡與搭配卡，準備證件、准考資訊與交通路線，早點休息\n- 考試當天：提早出門，照平常的份量吃早餐，路上聽一段熟悉的英文當暖身\n- 進考場後：Listening 跟著錄音走；Reading 開始時先看時間，Part 5＋6 約 20 分鐘內完成，最後 2 分鐘把空白全部填滿\n\n### 複習重點\n- 意圖題（Day 89 延續）：I drive through Fairmont every Saturday morning＝願意載對方；They've been our client for six years＝公司歷史不必再介紹\n- 圖表題：21 公里之後的第一站 → Stadium Gate（30 km）；Elm Park 在 20 km，還沒過 21 公里（Listening 2 第 2 題）\n- 時間改變：明天 10 點 → 有人要看牙醫 → 改成 1 點（Listening 3 第 4 題）\n- 推論（Day 87 延續）：May 5 提出改期，距離 May 16 只有 11 天，未滿 14 天 → 要付 $25（Reading 第 5 題）；換人在 3 天前都免費（Reading 第 6 題）\n- 搭配（Day 88 延續）：pay off、to no avail、well versed in、err on the side of caution（Part 5 第 6、8、10、13 題）；bear in mind、narrow down、rest assured（小考第 7、10、12 題）\n- 文法：未來完成式 will have organized、the number of＋單數動詞、neither…nor 看靠近動詞的主詞、倒裝 Had（Part 5 第 3、7、11、15 題）\n- Reading 計算：April 10 到 May 16 共 36 天 → 適用早鳥價；活動企劃 6 × $155 = $930 × 0.9 = $837；專案管理 2 × $210 = $420（只有 2 人，沒有折扣）；合計 $1,257\n\n### 錯題標籤\n- `WF`：Word Form（詞性）\n- `AGR`：Subject-Verb Agreement\n- `TENSE`：Tense\n- `PASS`：Passive Voice\n- `SUBJ`：Subjunctive / Conditional\n- `CONJ`：Conjunction / Preposition / Conjunctive Adverb\n- `REL`：Relative Pronoun\n- `GER`：Gerund / Infinitive\n- `COLL`：Collocation（固定搭配）\n- `VOC`：Vocabulary-in-context\n- `INTENT`：Speaker's / Writer's Intent\n- `INDIR`：Indirect Response（間接回應）\n- `SND`：Sound-alike / Repeated Word（相似音與重複字）\n- `CHG`：Changed Plan（計畫改變）\n- `GRAPH`：Graphic Question\n- `PARA`：Paraphrase\n- `DETAIL`：Key Detail\n- `XREF`：Cross-reference\n- `INFER`：Inference\n- `CALC`：Calculation\n- `INS`：Sentence Insert\n- `TIME`：時間分配（來不及或花太久）"
+    },
+    {
+      "title": "⑪ 今日作業",
+      "markdown": "- 複習今日 30 個單字，把 composure、pace oneself、belongings、punctual、persevere、to no avail、narrow down、pay off、bear in mind、lose sight of 各造一個商業情境的句子。\n- 寫一張「考場提醒卡」：自己的 Reading 時間表、最常錯的兩個標籤，以及對應的「看到…先檢查…」提醒，正反面以一張小卡為限。\n- 確認考試當天的行程：報到時間、考場地址、交通方式與備案、證件；規定以准考證與官方網站最新公告為準。\n- Reading 計算：寫出 6 × $155 × 0.9 + 2 × $210 = $1,257；再算出若 Ms. Keller 到 April 20 才報名，總金額會是多少（提示：April 20 到 May 16 只有 26 天，要用原價）。\n- 聽力跟讀：重聽 Listening 1–3 各一次，跟讀兩句意圖題的句子與前後句，說出說話者真正的意思。\n- Day 90 Quiz 第二輪限時 5 分 30 秒，記錄首次答案、耗時與 errorTags；完成後回到「收藏筆記」，把 90 天收藏的題目看最後一遍。恭喜完成全部課程！"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "composure",
+      "meaning": "鎮定；沉著",
+      "phrase": "keep your composure under pressure"
+    },
+    {
+      "id": 2,
+      "word": "pace oneself",
+      "meaning": "調整自己的步調",
+      "phrase": "pace yourself during a long exam"
+    },
+    {
+      "id": 3,
+      "word": "eliminate",
+      "meaning": "刪除；排除",
+      "phrase": "eliminate two of the four options"
+    },
+    {
+      "id": 4,
+      "word": "proctor",
+      "meaning": "監考人員；監考",
+      "phrase": "follow the proctor's instructions"
+    },
+    {
+      "id": 5,
+      "word": "belongings",
+      "meaning": "隨身物品（恆用複數）",
+      "phrase": "store personal belongings in a locker"
+    },
+    {
+      "id": 6,
+      "word": "prohibited",
+      "meaning": "被禁止的",
+      "phrase": "Mobile phones are strictly prohibited."
+    },
+    {
+      "id": 7,
+      "word": "punctual",
+      "meaning": "準時的",
+      "phrase": "be punctual for appointments"
+    },
+    {
+      "id": 8,
+      "word": "beforehand",
+      "meaning": "事先；預先",
+      "phrase": "review the agenda beforehand"
+    },
+    {
+      "id": 9,
+      "word": "resilient",
+      "meaning": "有韌性的；恢復力強的",
+      "phrase": "a resilient supply chain"
+    },
+    {
+      "id": 10,
+      "word": "persevere",
+      "meaning": "堅持不懈",
+      "phrase": "persevere despite early difficulties"
+    },
+    {
+      "id": 11,
+      "word": "momentum",
+      "meaning": "動力；氣勢",
+      "phrase": "maintain momentum after a strong first quarter"
+    },
+    {
+      "id": 12,
+      "word": "thrive",
+      "meaning": "蓬勃發展；表現出色",
+      "phrase": "thrive in a fast-paced environment"
+    },
+    {
+      "id": 13,
+      "word": "distraction",
+      "meaning": "使人分心的事物",
+      "phrase": "minimize distractions in the workplace"
+    },
+    {
+      "id": 14,
+      "word": "latecomer",
+      "meaning": "遲到者",
+      "phrase": "Latecomers will not be admitted."
+    },
+    {
+      "id": 15,
+      "word": "err on the side of caution",
+      "meaning": "寧可謹慎一點",
+      "phrase": "err on the side of caution when estimating costs"
+    },
+    {
+      "id": 16,
+      "word": "well-versed in",
+      "meaning": "精通；熟知",
+      "phrase": "be well-versed in tax regulations"
+    },
+    {
+      "id": 17,
+      "word": "to no avail",
+      "meaning": "徒勞無功",
+      "phrase": "try to restart the server, but to no avail"
+    },
+    {
+      "id": 18,
+      "word": "in the long run",
+      "meaning": "長遠來看",
+      "phrase": "save money in the long run"
+    },
+    {
+      "id": 19,
+      "word": "second-guess",
+      "meaning": "事後懷疑；質疑（決定）",
+      "phrase": "second-guess a decision that has been made"
+    },
+    {
+      "id": 20,
+      "word": "fatigue",
+      "meaning": "疲勞",
+      "phrase": "reduce fatigue among night-shift workers"
+    },
+    {
+      "id": 21,
+      "word": "double-check",
+      "meaning": "再次確認",
+      "phrase": "double-check the figures before submitting them"
+    },
+    {
+      "id": 22,
+      "word": "narrow down",
+      "meaning": "縮小（範圍）",
+      "phrase": "narrow down the list to three candidates"
+    },
+    {
+      "id": 23,
+      "word": "at a steady pace",
+      "meaning": "以穩定的步調",
+      "phrase": "Sales are growing at a steady pace."
+    },
+    {
+      "id": 24,
+      "word": "pay off",
+      "meaning": "取得成效；得到回報",
+      "phrase": "The investment in training paid off."
+    },
+    {
+      "id": 25,
+      "word": "run out of",
+      "meaning": "用完；耗盡",
+      "phrase": "run out of time during the presentation"
+    },
+    {
+      "id": 26,
+      "word": "overwhelmed",
+      "meaning": "應付不來的；不知所措的",
+      "phrase": "feel overwhelmed by a heavy workload"
+    },
+    {
+      "id": 27,
+      "word": "stay on track",
+      "meaning": "維持進度；不偏離計畫",
+      "phrase": "stay on track to meet the deadline"
+    },
+    {
+      "id": 28,
+      "word": "bear in mind",
+      "meaning": "記住；考慮到",
+      "phrase": "Please bear in mind that seating is limited."
+    },
+    {
+      "id": 29,
+      "word": "rest assured",
+      "meaning": "請放心",
+      "phrase": "Rest assured that your data is secure."
+    },
+    {
+      "id": 30,
+      "word": "lose sight of",
+      "meaning": "忽略；忘記（目標）",
+      "phrase": "lose sight of the original goal"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "listening-1",
+      "title": "Getting Ready for a Certification Exam",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem does the woman have with the practice tests?",
+          "options": {
+            "A": "She cannot find them online.",
+            "B": "She does not understand the instructions.",
+            "C": "She does not finish them in time.",
+            "D": "She scores lower each time."
+          },
+          "answer": "C",
+          "explanation": "ten questions left when the timer went off → 時間到了還沒做完。她說 Better，表示有進步，不是分數下降。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the man say, \"I drive through Fairmont every Saturday morning\"?",
+          "options": {
+            "A": "To offer the woman a ride",
+            "B": "To complain about traffic",
+            "C": "To recommend an earlier train",
+            "D": "To explain why he is unavailable"
+          },
+          "answer": "A",
+          "explanation": "女士擔心火車太晚到，男士說他每週六開車經過 → 暗示可以載她；她回答 That would be a huge help 證實。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does the man remind the woman to do?",
+          "options": {
+            "A": "Charge her phone",
+            "B": "Arrive before 7:30",
+            "C": "Call the test center",
+            "D": "Bring a printed document"
+          },
+          "answer": "D",
+          "explanation": "be sure to print your confirmation letter → 帶紙本確認信。7:30 是她在家門口等車的時間；手機裡的電子檔不被接受。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-2",
+      "title": "A Briefing for Marathon Volunteers",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Who most likely are the listeners?",
+          "options": {
+            "A": "Professional runners",
+            "B": "Event volunteers",
+            "C": "Medical doctors",
+            "D": "Police officers"
+          },
+          "answer": "B",
+          "explanation": "thank you for giving up your Sunday to help with the Lakeview Marathon、a member of our team → 活動志工。醫生與警察只是被提到的人。（INFER）"
+        },
+        {
+          "id": 2,
+          "prompt": "Look at the graphic. Where will the medical tent be located?",
+          "options": {
+            "A": "Harbor Bridge",
+            "B": "City Library",
+            "C": "Elm Park",
+            "D": "Stadium Gate"
+          },
+          "answer": "D",
+          "explanation": "the first water station after the twenty-one-kilometer mark → 21 公里之後的第一站是 30 km 的 Stadium Gate。Elm Park 在 20 km，還沒過 21 公里。（GRAPH）"
+        },
+        {
+          "id": 3,
+          "prompt": "Why should the listeners arrive by 6:00 A.M.?",
+          "options": {
+            "A": "Because some roads will be closed",
+            "B": "Because the race begins at 6:30",
+            "C": "Because a training session will be held",
+            "D": "Because parking spaces are limited"
+          },
+          "answer": "A",
+          "explanation": "The police will close the roads at six thirty → 之後無法開車到站點。6:30 是封路時間，不是起跑時間。（DETAIL）"
+        },
+        {
+          "id": 4,
+          "prompt": "What are the listeners asked to do before they leave?",
+          "options": {
+            "A": "Test some equipment",
+            "B": "Sign a form",
+            "C": "Pick up an item of clothing",
+            "D": "Send a text message"
+          },
+          "answer": "C",
+          "explanation": "Before you go home tonight, pick up a blue jacket → jacket＝an item of clothing。傳簡訊給 Jamal 是比賽當天杯子快用完時才做。（PARA）"
+        }
+      ]
+    },
+    {
+      "id": "listening-3",
+      "title": "Shortening a Client Presentation",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What problem are the speakers discussing?",
+          "options": {
+            "A": "A client has canceled a meeting.",
+            "B": "Some survey data is incorrect.",
+            "C": "A conference room is unavailable.",
+            "D": "A presentation is too long."
+          },
+          "answer": "D",
+          "explanation": "客戶給 40 分鐘，排練卻花了 55 分鐘 → 簡報太長。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "Why does the woman say, \"They've been our client for six years\"?",
+          "options": {
+            "A": "To recommend offering a discount",
+            "B": "To suggest that some information is unnecessary",
+            "C": "To express pride in a colleague's work",
+            "D": "To correct a mistake in a document"
+          },
+          "answer": "B",
+          "explanation": "她先說前 8 分鐘在講公司歷史，再說對方已是六年的客戶 → 不需要再介紹公司；Omar 接著說 Let's drop that part。（INTENT）"
+        },
+        {
+          "id": 3,
+          "prompt": "What does Omar say he will do this afternoon?",
+          "options": {
+            "A": "Contact another department",
+            "B": "Print a handout",
+            "C": "Meet with a director",
+            "D": "Reserve a room"
+          },
+          "answer": "A",
+          "explanation": "I'll call the logistics department this afternoon → 聯絡其他部門。訂會議室的是另一位男士。（PARA）"
+        },
+        {
+          "id": 4,
+          "prompt": "When will the speakers rehearse again?",
+          "options": {
+            "A": "Later today",
+            "B": "Tomorrow morning",
+            "C": "Tomorrow afternoon",
+            "D": "On Thursday"
+          },
+          "answer": "C",
+          "explanation": "原本提議明天 10 點，女士中午才回來 → 改成 one o'clock，也就是明天下午。星期四是正式簡報日。（CHG）"
+        }
+      ]
+    },
+    {
+      "id": "reading-triple-passage",
+      "title": "Web Page and Two E-mails",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "What is indicated on the Web page about candidates who arrive after the start time?",
+          "options": {
+            "A": "They must pay a $25 fee.",
+            "B": "They will not get their money back.",
+            "C": "They may enter during the first 45 minutes.",
+            "D": "They will be moved to a later session."
+          },
+          "answer": "B",
+          "explanation": "Latecomers will not be admitted, and their fees will not be refunded → 不能入場，也不退費。$25 是改期費；45 分鐘是開考前的報到時間。（PARA）"
+        },
+        {
+          "id": 2,
+          "prompt": "What is the purpose of the first e-mail?",
+          "options": {
+            "A": "To register a group of employees",
+            "B": "To request a refund",
+            "C": "To apply for a job at a testing center",
+            "D": "To correct an error on an invoice"
+          },
+          "answer": "A",
+          "explanation": "I would like to register eight of our employees for your exams → 團體報名。（DETAIL）"
+        },
+        {
+          "id": 3,
+          "prompt": "What is the total cost of the registrations Ms. Keller requested on April 10?",
+          "options": {
+            "A": "$1,215",
+            "B": "$1,257",
+            "C": "$1,350",
+            "D": "$1,452"
+          },
+          "answer": "B",
+          "explanation": "April 10 到 May 16 有 36 天 → 早鳥價。活動企劃 6 人 ≥ 5 人：6 × $155 × 0.9 = $837；專案管理只有 2 人，沒有折扣：2 × $210 = $420。合計 $1,257。$1,215 是兩科都打折，$1,350 是沒打折，$1,452 是誤用原價。（CALC）"
+        },
+        {
+          "id": 4,
+          "prompt": "At what time will check-in begin for the Event Planning group?",
+          "options": {
+            "A": "8:15 A.M.",
+            "B": "9:00 A.M.",
+            "C": "12:15 P.M.",
+            "D": "1:00 P.M."
+          },
+          "answer": "C",
+          "explanation": "第二封 Email：活動企劃組改為 1:00 P.M. 開始；網頁：開考前 45 分鐘開始報到 → 12:15 P.M.。8:15 A.M. 是專案管理組的報到時間。（XREF / CALC）"
+        },
+        {
+          "id": 5,
+          "prompt": "What is suggested about the request to change Mr. Menon's exam date?",
+          "options": {
+            "A": "It was made at least 14 days in advance.",
+            "B": "It cannot be approved by the center.",
+            "C": "It was also mentioned in the first e-mail.",
+            "D": "It will result in an additional charge."
+          },
+          "answer": "D",
+          "explanation": "網頁：改期須在原日期 14 天前提出才免費；Ms. Keller 在 May 5 提出，距離 May 16 只有 11 天 → 要付 $25。（XREF / INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "What is most likely true about Mr. Brandt?",
+          "options": {
+            "A": "He can take the exam without an extra fee.",
+            "B": "He recently joined Alder Events.",
+            "C": "He will take the Project Management exam.",
+            "D": "He must register for the June 13 exam."
+          },
+          "answer": "A",
+          "explanation": "網頁：考試 3 天前都可免費轉給同事；May 5 提出，距離考試 11 天 → 不必另外付費。他接替的是 Event Planning 的 Ms. Ortiz；離職的是 Ms. Ortiz，信中沒說他是新進員工。（XREF / INFER）"
+        },
+        {
+          "id": 7,
+          "prompt": "In the second e-mail, the word \"settle\" in paragraph 3 is closest in meaning to",
+          "options": {
+            "A": "decide",
+            "B": "calm",
+            "C": "pay",
+            "D": "occupy"
+          },
+          "answer": "C",
+          "explanation": "charges … I will settle them right away → 立刻付清費用，settle＝pay。decide（決定）是 settle 的另一個意思，但受詞是費用時不適用。（VOC）"
+        },
+        {
+          "id": 8,
+          "prompt": "What is implied about Mr. Menon?",
+          "options": {
+            "A": "He is no longer employed by Alder Events.",
+            "B": "He organized a trade show in June.",
+            "C": "He has already passed an exam at Hartwell.",
+            "D": "He will be out of town on May 16."
+          },
+          "answer": "D",
+          "explanation": "他在 Denver 的商展工作，he will not return until May 18 → May 16 原考試日人在外地。離職的是 Ms. Ortiz。（INFER）"
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part 5 仿真題",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Visitors to the laboratory must leave their personal _____ in a locker near the entrance.",
+          "options": {
+            "A": "surroundings",
+            "B": "belongings",
+            "C": "proceedings",
+            "D": "findings"
+          },
+          "answer": "B",
+          "explanation": "personal belongings＝個人隨身物品。surroundings（周遭環境）、proceedings（程序；訴訟）、findings（調查結果）語意不合。（VOC）"
+        },
+        {
+          "id": 2,
+          "prompt": "The instructor explained the new procedure so _____ that no one had any questions.",
+          "options": {
+            "A": "clear",
+            "B": "clearer",
+            "C": "clarity",
+            "D": "clearly"
+          },
+          "answer": "D",
+          "explanation": "空格修飾動詞 explained → 副詞 clearly，so＋副詞＋that…。（WF）"
+        },
+        {
+          "id": 3,
+          "prompt": "By the time the auditors arrive next Monday, the accounting team _____ all of the records.",
+          "options": {
+            "A": "will have organized",
+            "B": "has organized",
+            "C": "organized",
+            "D": "was organizing"
+          },
+          "answer": "A",
+          "explanation": "By the time＋現在式（表未來）→ 主句用未來完成式 will have p.p.。（TENSE）"
+        },
+        {
+          "id": 4,
+          "prompt": "_____ her flight was delayed by two hours, Ms. Okada reached the conference before the opening speech.",
+          "options": {
+            "A": "Despite",
+            "B": "Because of",
+            "C": "Although",
+            "D": "Nevertheless"
+          },
+          "answer": "C",
+          "explanation": "空格後是完整子句，且前後相反 → 連接詞 Although。Despite、Because of 接名詞，Nevertheless 是副詞，不能連接兩個子句。（CONJ）"
+        },
+        {
+          "id": 5,
+          "prompt": "If you have any questions about your benefits, please do not hesitate _____ the human resources department.",
+          "options": {
+            "A": "contacting",
+            "B": "to contact",
+            "C": "contact",
+            "D": "contacted"
+          },
+          "answer": "B",
+          "explanation": "hesitate＋to V，do not hesitate to contact 是書信固定用語。（GER）"
+        },
+        {
+          "id": 6,
+          "prompt": "The company's investment in staff training has begun to pay _____ in the form of higher customer satisfaction.",
+          "options": {
+            "A": "in",
+            "B": "up",
+            "C": "over",
+            "D": "off"
+          },
+          "answer": "D",
+          "explanation": "pay off＝取得成效、得到回報。pay up 是「付清欠款」，語意不合。（COLL）"
+        },
+        {
+          "id": 7,
+          "prompt": "The number of visitors to the museum _____ considerably since admission fees were lowered.",
+          "options": {
+            "A": "has increased",
+            "B": "have increased",
+            "C": "are increasing",
+            "D": "increase"
+          },
+          "answer": "A",
+          "explanation": "The number of＋複數名詞，主詞是 number → 單數動詞；since＋過去時間點 → 現在完成式。（AGR / TENSE）"
+        },
+        {
+          "id": 8,
+          "prompt": "The technician tried to restart the server several times, but to no _____.",
+          "options": {
+            "A": "solution",
+            "B": "reply",
+            "C": "avail",
+            "D": "matter"
+          },
+          "answer": "C",
+          "explanation": "to no avail＝徒勞無功，固定片語。（COLL）"
+        },
+        {
+          "id": 9,
+          "prompt": "Candidates _____ applications are incomplete will be notified by e-mail.",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "which",
+            "D": "their"
+          },
+          "answer": "B",
+          "explanation": "空格後直接接名詞 applications，表示「應徵者的申請」→ 所有格關係代名詞 whose。their 不能引導關係子句。（REL）"
+        },
+        {
+          "id": 10,
+          "prompt": "Ms. Rao is well _____ in international tax law and often advises our overseas clients.",
+          "options": {
+            "A": "aware",
+            "B": "acquainted",
+            "C": "known",
+            "D": "versed"
+          },
+          "answer": "D",
+          "explanation": "be well versed in＝精通。aware 搭配 of，acquainted 搭配 with，known 搭配 for。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "Neither the director nor her assistants _____ available to meet this afternoon.",
+          "options": {
+            "A": "are",
+            "B": "is",
+            "C": "has",
+            "D": "being"
+          },
+          "answer": "A",
+          "explanation": "neither A nor B 的動詞看靠近的主詞 assistants（複數）→ are。has 後面不能直接接形容詞 available。（AGR）"
+        },
+        {
+          "id": 12,
+          "prompt": "The use of mobile phones is strictly _____ during the examination.",
+          "options": {
+            "A": "prohibiting",
+            "B": "prohibition",
+            "C": "prohibited",
+            "D": "prohibit"
+          },
+          "answer": "C",
+          "explanation": "使用手機「被禁止」→ 被動 is prohibited，strictly 修飾過去分詞。（PASS）"
+        },
+        {
+          "id": 13,
+          "prompt": "When estimating the cost of a project, it is best to err on the side of _____.",
+          "options": {
+            "A": "permission",
+            "B": "attention",
+            "C": "opinion",
+            "D": "caution"
+          },
+          "answer": "D",
+          "explanation": "err on the side of caution＝寧可謹慎一點，固定片語。（COLL）"
+        },
+        {
+          "id": 14,
+          "prompt": "The training manual was reorganized _____ employees could find safety information more quickly.",
+          "options": {
+            "A": "in order to",
+            "B": "so that",
+            "C": "due to",
+            "D": "as well as"
+          },
+          "answer": "B",
+          "explanation": "空格後是主詞＋could＋動詞 → so that＋子句，表目的。in order to 接原形動詞，due to 接名詞。（CONJ）"
+        },
+        {
+          "id": 15,
+          "prompt": "_____ the renovations been completed on schedule, the store would have opened in time for the holidays.",
+          "options": {
+            "A": "If",
+            "B": "Were",
+            "C": "Had",
+            "D": "Should"
+          },
+          "answer": "C",
+          "explanation": "been completed＋would have opened → 與過去事實相反的倒裝 Had S p.p.。用 If 時要寫成 If the renovations had been completed。（SUBJ）"
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part 6 篇章填空",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "[1]",
+          "options": {
+            "A": "have passed",
+            "B": "will pass",
+            "C": "passed",
+            "D": "passing"
+          },
+          "answer": "C",
+          "explanation": "last month 是明確的過去時間 → 過去式 passed，不能用現在完成式。passing 不能當主要動詞。（TENSE）"
+        },
+        {
+          "id": 2,
+          "prompt": "[2]",
+          "options": {
+            "A": "Even when early practice scores were disappointing, no one gave up.",
+            "B": "Unfortunately, the exam has been postponed until next year.",
+            "C": "The company no longer offers classes after work.",
+            "D": "Several new employees will be hired in the accounting department."
+          },
+          "answer": "A",
+          "explanation": "前一句說下班後仍持續聚會，後一句說 Their success shows what steady effort can achieve → 中間應說明他們堅持不放棄。考試上個月已經考完，不可能延期。（INS）"
+        },
+        {
+          "id": 3,
+          "prompt": "[3]",
+          "options": {
+            "A": "eliminated",
+            "B": "persevered",
+            "C": "prohibited",
+            "D": "allotted"
+          },
+          "answer": "D",
+          "explanation": "be allotted two hours＝獲分配兩小時。eliminated（被刪除）、prohibited（被禁止）語意相反，persevere 是不及物動詞，沒有被動。（VOC）"
+        },
+        {
+          "id": 4,
+          "prompt": "[4]",
+          "options": {
+            "A": "In contrast",
+            "B": "In addition",
+            "C": "Otherwise",
+            "D": "For instance"
+          },
+          "answer": "B",
+          "explanation": "免費教材與帶薪讀書時間之後，又補充一項福利（補助考試費）→ In addition。（CONJ）"
+        }
+      ]
+    },
+    {
+      "id": "day-90-quiz",
+      "title": "Day 90 小考",
+      "questions": [
+        {
+          "id": 1,
+          "prompt": "Choose the best response: \"Where should we leave our belongings during the workshop?\"",
+          "options": {
+            "A": "It lasts about two hours.",
+            "B": "There are lockers down the hall.",
+            "C": "No, it doesn't belong to me.",
+            "D": "She left early this morning."
+          },
+          "answer": "B",
+          "explanation": "用置物櫃的位置回答 Where。belong 與 left 是相似音／重複字陷阱；two hours 回答 How long。（SND）"
+        },
+        {
+          "id": 2,
+          "prompt": "Choose the best response: \"Do you know who's leading the afternoon session?\"",
+          "options": {
+            "A": "Yes, at one o'clock.",
+            "B": "Turn left at the corner.",
+            "C": "It was a productive session.",
+            "D": "The schedule hasn't been posted yet."
+          },
+          "answer": "D",
+          "explanation": "時間表還沒公布 → 間接表示不知道。one o'clock 回答 When；session 是重複字陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 3,
+          "prompt": "Choose the best response: \"Why don't we take a short break before the next presentation?\"",
+          "options": {
+            "A": "I could use some coffee.",
+            "B": "Because it was broken.",
+            "C": "A box of presents.",
+            "D": "No, I haven't met him."
+          },
+          "answer": "A",
+          "explanation": "Why don't we 是提議，不是問原因；「我正想喝杯咖啡」＝同意休息。broken、presents 是相似音陷阱。（INDIR / SND）"
+        },
+        {
+          "id": 4,
+          "prompt": "Choose the best response: \"You've already printed the handouts, haven't you?\"",
+          "options": {
+            "A": "By hand, please.",
+            "B": "It's on the second floor.",
+            "C": "We ran out of paper.",
+            "D": "Yes, he's quite talented."
+          },
+          "answer": "C",
+          "explanation": "紙用完了 → 間接表示還沒印好。hand 與 handouts 是相似音陷阱；Yes 後面的內容與問題無關。（INDIR / SND）"
+        },
+        {
+          "id": 5,
+          "prompt": "Notice: \"Parking in Lot B is limited to two hours on weekdays. Vehicles displaying a resident permit are exempt from this limit.\" What is implied?",
+          "options": {
+            "A": "Lot B is closed on weekends.",
+            "B": "Visitors may not use Lot B.",
+            "C": "Resident permits are free of charge.",
+            "D": "Permit holders may park for more than two hours on weekdays."
+          },
+          "answer": "D",
+          "explanation": "exempt from this limit → 有住戶許可證的車不受兩小時限制。週末只是沒有這項限制的說明，不能推論停車場關閉。（INFER）"
+        },
+        {
+          "id": 6,
+          "prompt": "Text messages: Ms. Adeyemi (8:50): \"My train is stuck outside the station. Could you start the meeting without me?\" Mr. Lund (8:51): \"I helped you write the agenda.\" What does Mr. Lund mean?",
+          "options": {
+            "A": "He would like to postpone the meeting.",
+            "B": "He is prepared to lead the meeting.",
+            "C": "He forgot to print the agenda.",
+            "D": "He will meet her at the station."
+          },
+          "answer": "B",
+          "explanation": "她請他先開始會議，他說議程是一起寫的 → 他熟悉內容，可以主持。（INTENT）"
+        },
+        {
+          "id": 7,
+          "prompt": "Please _____ in mind that the building closes at 6 P.M. on Fridays.",
+          "options": {
+            "A": "bear",
+            "B": "take",
+            "C": "carry",
+            "D": "put"
+          },
+          "answer": "A",
+          "explanation": "bear in mind that…＝請記住，固定搭配（也可說 keep in mind）。（COLL）"
+        },
+        {
+          "id": 8,
+          "prompt": "Despite a difficult first year, the start-up remained _____ and eventually became profitable.",
+          "options": {
+            "A": "resilience",
+            "B": "resiliently",
+            "C": "resilient",
+            "D": "resiliency"
+          },
+          "answer": "C",
+          "explanation": "remain＋形容詞，說明主詞的狀態 → resilient。（WF）"
+        },
+        {
+          "id": 9,
+          "prompt": "The director postponed the announcement _____ the legal team had reviewed the contract.",
+          "options": {
+            "A": "until",
+            "B": "during",
+            "C": "despite",
+            "D": "by"
+          },
+          "answer": "A",
+          "explanation": "空格後是完整子句 → 連接詞 until（直到…才）。during、despite、by 是介系詞，後面不接子句。（CONJ）"
+        },
+        {
+          "id": 10,
+          "prompt": "The survey results helped the team _____ down the list of possible locations to three.",
+          "options": {
+            "A": "slow",
+            "B": "turn",
+            "C": "calm",
+            "D": "narrow"
+          },
+          "answer": "D",
+          "explanation": "narrow down A to B＝把範圍縮小到…。turn down 是「拒絕」，不搭配 to three。（COLL）"
+        },
+        {
+          "id": 11,
+          "prompt": "We look forward to _____ our newest branch with you next month.",
+          "options": {
+            "A": "open",
+            "B": "opened",
+            "C": "opening",
+            "D": "be opened"
+          },
+          "answer": "C",
+          "explanation": "look forward to 的 to 是介系詞 → 接 V-ing。（GER）"
+        },
+        {
+          "id": 12,
+          "prompt": "_____ assured that your payment information is stored securely.",
+          "options": {
+            "A": "Keep",
+            "B": "Rest",
+            "C": "Hold",
+            "D": "Set"
+          },
+          "answer": "B",
+          "explanation": "Rest assured that…＝請放心，固定用語。（COLL）"
+        }
+      ]
+    }
+  ],
+  "keyTakeaway": "考場上只做三件事：照時間表走、刪掉錯的、不留空白。Reading 75 分鐘的分配是 Part 5 約 10 分鐘、Part 6 約 8–10 分鐘、Part 7 約 55 分鐘；聽力錯過一題就放掉，先讀下一組題目；答錯不倒扣，最後 2 分鐘全部填滿。pay off、to no avail、bear in mind、rest assured、err on the side of caution 整組背。圖表題看清楚「21 公里之後」的第一站是 Stadium Gate。Reading 計算先選價格欄再看折扣：6 × $155 × 0.9 + 2 × $210 = $1,257；改期只剩 11 天，要付 $25。90 天的累積已經足夠，考前只看錯題卡，穩穩地把會的題目拿到手。",
+  "nextDay": "90 天課程全部完成：以錯題卡維持手感，正式應考"
+}
