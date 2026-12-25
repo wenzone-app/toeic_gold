@@ -446,7 +446,7 @@
   },
   {
     "day": 90,
-    "available": false,
-    "title": "教材待匯入"
+    "available": true,
+    "title": "考前策略、時間分配與考場心態"
   }
 ]
